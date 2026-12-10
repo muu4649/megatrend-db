@@ -19,7 +19,7 @@ trend_keys_proposed: []
 needs: [100歳を超えて暮らす人の生活と医療・介護, 長い人生を前提にした年金と働き方]
 functions: [extend-healthspan, assist-body, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source: {title: 'Ageing populations: the challenges ahead', publisher: Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet, publisher_type: 学術, region: 欧州, country: デンマーク, year: 2009, series: null, url: 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19801098%20AND%20SRC:MED&resultType=core&format=json', accessed: 2026-12-10, language: en}
+source: {title: 'Ageing populations: the challenges ahead', publisher: Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet, publisher_type: 学術, region: 欧州, country: デンマーク, year: 2009, series: null, url: 'https://pubmed.ncbi.nlm.nih.gov/19801098/', accessed: 2026-12-10, language: en}
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

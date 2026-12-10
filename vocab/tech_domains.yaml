@@ -59,7 +59,7 @@ tech_domains:
     ipc: [E01, E02, E03, E04, E05, E06]
     functions: [structure-durable, climate-adapt, disaster-protect]
   - key: 防災・気候適応
-    ipc: [E02B, G08B, G01W, F24F]
+    ipc: [E02B, G01W, F24F]
     functions: [disaster-protect, climate-adapt, heat-manage]
   - key: 防衛・安全保障
     ipc: [F41, F42]

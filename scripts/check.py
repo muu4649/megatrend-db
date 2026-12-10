@@ -101,12 +101,12 @@ def build_index(claims, vocab, table, proposals) -> str:
         lines += [f"- {cl(cid)}" for cid in e["claims"]]
         lines.append("")
 
-    timing = mtlib.timing_dissent(claims)
-    lines += ["## 時期の分岐", "", "出来事・閾値の見通しで、向きは同じなのに時期が 20 年以上ずれるもの。", ""]
+    timing = mtlib.timing_dissent(claims, vocab=vocab)
+    lines += ["## 時期の分岐", "", "1 つの出来事を表す流れ（`vocab/trend_keys.yaml` の timing_event）で、対象地域と向きが同じなのに時期が 20 年以上ずれるもの。", ""]
     if not timing:
         lines.append("（まだありません）")
     for t in timing:
-        lines.append(f"- `{t['trend_key']}`（{t['direction']}、{t['n']} 件）: 早い {t['earliest'][0]}年（{t['earliest'][2]}） 〜 "
+        lines.append(f"- `{t['trend_key']}`（{t['scope']}・{t['direction']}、{t['n']} 件）: 早い {t['earliest'][0]}年（{t['earliest'][2]}） 〜 "
                      f"遅い {t['latest'][0]}年（{t['latest'][2]}）、差 {t['spread']} 年")
 
     iso = [(k, b, e) for (k, b), e in table.items() if e["label"] == "孤立"]

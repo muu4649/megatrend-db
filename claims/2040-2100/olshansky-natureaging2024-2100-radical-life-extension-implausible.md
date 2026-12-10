@@ -19,7 +19,7 @@ trend_keys_proposed: []
 needs: [老化そのものを遅らせる治療, 寿命より健康寿命を延ばす医療]
 functions: [extend-healthspan, treat-prevent]
 tech_domains: [医薬・バイオ]
-source: {title: Implausibility of radical life extension in humans in the twenty-first century, publisher: S. Jay Olshansky（イリノイ大学シカゴ校）ほか, publisher_type: 学術, region: 米国, country: null, year: 2024, series: null, url: 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11564081/fullTextXML', accessed: 2026-12-10, language: en}
+source: {title: Implausibility of radical life extension in humans in the twenty-first century, publisher: S. Jay Olshansky（イリノイ大学シカゴ校）ほか, publisher_type: 学術, region: 米国, country: null, year: 2024, series: null, url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11564081/', accessed: 2026-12-10, language: en}
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

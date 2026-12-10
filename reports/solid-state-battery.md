@@ -4,13 +4,23 @@
 
 ## 突き合わせに使った機能
 
-| 機能 | 重み | 理由 |
-|---|---|---|
-| エネルギーを貯める（`energy-store`） | 1.0 | 明示、分野:蓄電・電池・水素、語:蓄電・電池 |
-| エネルギーを生み出す（`energy-generate`） | 0.7 | 語:再生可能エネルギー |
-| エネルギーを運ぶ（`energy-transmit`） | 0.25 | 分野:蓄電・電池・水素 |
+特異度は、多くの見通しに付いている機能ほど小さい（0.5〜1.5）。一致したときの重みは「重み × 特異度」。
 
-合う見通しは 39 件。需要が 2 件以上の見通しで示される最初の年代: 21世紀後半（2040〜2100年）。
+| 機能 | 重み | 特異度 | 理由 |
+|---|---|---|---|
+| エネルギーを貯める（`energy-store`） | 1.0 | 0.89 | 明示、分野:蓄電・電池・水素、語:蓄電・電池 |
+| エネルギーを生み出す（`energy-generate`） | 0.7 | 0.58 | 語:再生可能エネルギー |
+| エネルギーを運ぶ（`energy-transmit`） | 0.25 | 0.87 | 分野:蓄電・電池・水素 |
+
+## 突き合わせに使った流れ
+
+| 流れ | 主流の見方 | 一致した見通し |
+|---|---|---|
+| `energy-transition` | エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る | 41 |
+| `mobility-transformation` | 人と物の移動が電動化・自動化し、交通の基盤が作り替えられる | 13 |
+| `critical-mineral-demand` | 電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える | 6 |
+
+合う見通しは 66 件。需要が 2 件以上の見通しで示される最初の年代: 21世紀後半（2040〜2100年）。
 
 ## 年代ごとの需要の見通し
 
@@ -18,74 +28,69 @@
 
 | 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
 |---|---|---|---|---|---|---|
-| 21世紀後半（2040〜2100年） | 36 | 21.69 | 4 | 30 | 2 | 中国15、欧州7、米国5、国際5、日本4 |
-| 22世紀（2101〜2200年） | 1 | 0.16 | 0 | 0 | 1 | 米国1 |
-| 24世紀（2301〜2400年） | 1 | 0.32 | 0 | 0 | 1 | 米国1 |
-| 3000年より先（参考） | 1 | 0.13 | 0 | 0 | 1 | 米国1 |
+| 21世紀後半（2040〜2100年） | 64 | 37.09 | 7 | 49 | 8 | 中国22、国際10、その他9、米国9、欧州7、日本7 |
+| 22世紀（2101〜2200年） | 1 | 0.15 | 0 | 0 | 1 | 米国1 |
+| 24世紀（2301〜2400年） | 1 | 0.3 | 0 | 0 | 1 | 米国1 |
 
-合う見通しが無い年代（沈黙）: 23世紀（2201〜2300年）、25世紀（2401〜2500年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、29世紀（2801〜2900年）、30世紀（2901〜3000年）
+合う見通しが無い年代（沈黙）: 23世紀（2201〜2300年）、25世紀（2401〜2500年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、29世紀（2801〜2900年）、30世紀（2901〜3000年）、3000年より先（参考）
 
 ### 21 世紀後半の 10 年ごと
 
 | 10 年 | 得点の合計 |
 |---|---|
-| 2040年代 | 2.01 |
-| 2050年代 | 10.15 |
-| 2060年代 | 8.69 |
-| 2100年代 | 0.84 |
+| 2040年代 | 11.44 |
+| 2050年代 | 15.49 |
+| 2060年代 | 9.7 |
+| 2100年代 | 0.45 |
 
 ## 21世紀後半（2040〜2100年）: 上位の見通し
 
-- [分岐] 2060年には太陽光が世界の電力の46%、風力が31%を供給し、石炭の需要は82%減って30EJになる（2060年・モデル予測・DNV・欧州） 得点 1.102 — 機能 energy-generate, energy-store, energy-transmit — `dnv-eto2026-2060-solar-wind-electricity`
-- [分岐] 米国の発電に占める太陽光・風力・天然ガスの合計は、2050年に約8割へ上がり、石炭はほぼ使われなくなる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 1.083 — 機能 energy-generate, energy-store, energy-transmit — `eia-aeo2026-2050-us-solar-wind-gas-generation-share`
-- [分岐] 中国の電力需要は2060年に2025年の2倍の20兆kWh超となり、最終エネルギーの電化率は62%に達する（2060年・モデル予測・中国石油経済技術研究院（CNPC ETRI）・中国） 得点 0.969 — 機能 energy-generate, energy-transmit, energy-store — `cnpc-etri2025-2060-china-electricity-20-trillion-kwh`
-- [分岐] 中国の電力需要は2060年に21.8兆kWhに達し、西部・北部の再生可能エネルギーを遠くへ送る構図が続く（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.964 — 機能 energy-transmit, energy-generate, energy-store — `sgeri2025-2060-china-electricity-21p8-trillion-kwh`
-- [合意] 2060年に中国の西部・北部の再生可能エネルギーの電気のうち4兆kWh超が水電解で水素に変えられる（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.937 — 機能 energy-store, energy-transmit, energy-generate — `sgeri2025-2060-electrolysis-hydrogen-4-trillion-kwh`
-- [分岐] 中国のエネルギー消費は2035〜2040年に頭打ちになり、2060年には標準炭53億トンまで減る（国網能源研究院の2023年の見通し）（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.845 — 機能 energy-store, energy-generate — `sgeri2023-2060-china-primary-energy-5p3-billion-tce`
-- [分岐] 中国は2060年までにエネルギー消費に占める非化石エネルギーの比率を80%以上にすることを目指す（2060年・計画・目標・中国共産党中央委員会・国務院（中共中央・国务院）・中国） 得点 0.813 — 機能 energy-generate, energy-store, energy-transmit — `cn-dualcarbon-2060-non-fossil-80pct`
-- [分岐] 日本政府は第7次エネルギー基本計画で、2040年度に再生可能エネルギーを電源構成の4〜5割程度とし、最大の電源にする見通しを示す（2040年・計画・目標・資源エネルギー庁（経済産業省）・日本） 得点 0.804 — 機能 energy-generate, energy-store, energy-transmit — `enecho-plan7-2040-renewables-share`
+- [分岐] 2060年には太陽光が世界の電力の46%、風力が31%を供給し、石炭の需要は82%減って30EJになる（2060年・モデル予測・DNV・欧州） 得点 1.213 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `dnv-eto2026-2060-solar-wind-electricity`
+- [分岐] シンガポールの太陽光の技術的な導入の上限は約8.6GWpで、2050年に予想される電力需要の約10%にとどまる（2050年・モデル予測・シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。太陽光の上限はシンガポール太陽エネルギー研究所（SERIS）の見積もり・その他） 得点 1.207 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `sg-nhs2022-2050-solar-potential-10pct-of-demand`
+- [分岐] 米国の発電に占める太陽光・風力・天然ガスの合計は、2050年に約8割へ上がり、石炭はほぼ使われなくなる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 1.194 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-solar-wind-gas-generation-share`
+- [分岐] 米国の小型車の保有台数に占める電気自動車の割合は、2050年に排出基準が残れば40〜46%、なくなれば約18%にとどまる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 1.031 — 機能 energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-ev-share-light-duty-stock`
+- [分岐] 2040年には世界の乗用車・バン・トラックの新車の3分の2超が電動車になる（2040年・モデル予測・ブルームバーグNEF（BloombergNEF、BNEF）・米国） 得点 0.993 — 機能 energy-store, energy-transmit／流れ mobility-transformation — `bnef-evo2026-2040-two-thirds-vehicle-sales-electric`
+- [分岐] 中国のエネルギー消費は2035〜2040年に頭打ちになり、2060年には標準炭53億トンまで減る（国網能源研究院の2023年の見通し）（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.951 — 機能 energy-store, energy-generate／流れ energy-transition — `sgeri2023-2060-china-primary-energy-5p3-billion-tce`
+- [分岐] 中国の電力需要は2060年に2025年の2倍の20兆kWh超となり、最終エネルギーの電化率は62%に達する（2060年・モデル予測・中国石油経済技術研究院（CNPC ETRI）・中国） 得点 0.936 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `cnpc-etri2025-2060-china-electricity-20-trillion-kwh`
+- [分岐] 中国の電力需要は2060年に21.8兆kWhに達し、西部・北部の再生可能エネルギーを遠くへ送る構図が続く（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.931 — 機能 energy-transmit, energy-generate, energy-store／流れ energy-transition — `sgeri2025-2060-china-electricity-21p8-trillion-kwh`
 
 ## 22世紀（2101〜2200年）: 上位の見通し
 
-- [孤立] 人類は今後100〜200年（22世紀ごろ）でカルダシェフ尺度のタイプ I 文明に達しうる（2160年・推測・加来道雄（ニューヨーク市立大学）・米国） 得点 0.157 — 機能 energy-generate, energy-transmit — `kaku2010-2160-kardashev-type1`
+- [孤立] 人類は今後100〜200年（22世紀ごろ）でカルダシェフ尺度のタイプ I 文明に達しうる（2160年・推測・加来道雄（ニューヨーク市立大学）・米国） 得点 0.151 — 機能 energy-generate, energy-transmit／流れ energy-transition — `kaku2010-2160-kardashev-type1`
 
 ## 24世紀（2301〜2400年）: 上位の見通し
 
-- [孤立] 人類がカルダシェフ尺度のタイプ I 文明に達するのは2371年ごろ（幅は2333〜2404年）（2371年・推測・Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）、学術誌 Galaxies・米国） 得点 0.315 — 機能 energy-generate, energy-transmit, energy-store — `jiang2022-2371-kardashev-type1`
-
-## 3000年より先（参考）: 上位の見通し
-
-- [孤立] 人類が恒星のエネルギーを使うタイプ II 文明に達するのは数千年後（5000年ごろ）、タイプ III は10万〜100万年後（5000年・推測・加来道雄（ニューヨーク市立大学）・米国） 得点 0.131 — 機能 energy-generate, energy-transmit — `kaku2010-5000-kardashev-type2`
+- [孤立] 人類がカルダシェフ尺度のタイプ I 文明に達するのは2371年ごろ（幅は2333〜2404年）（2371年・推測・Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）、学術誌 Galaxies・米国） 得点 0.302 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `jiang2022-2371-kardashev-type1`
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CNPC ETRI, DCDC, DG ENER, DNV, EC, EIA, ICCSD, IEA, IRENA, NDRC ERI, NDRC・NEA, NEA, SGERI, 中共中央・国务院, 経済産業省 ／ 反対 EIA, ExxonMobil, IEEJ
+- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CCA, CNPC ETRI, DCDC, DG ENER, DNV, EC, EIA, ICCSD, IEA, IRENA, JST APRC, NDRC ERI, NDRC・NEA, NEA, NISTEP, SGERI, シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。太陽光の上限はシンガポール太陽エネルギー研究所（SERIS）の見積もり, 中共中央・国务院, 経済産業省 ／ 反対 EIA, ExxonMobil, IEEJ
+- **mobility-transformation**（21世紀後半（2040〜2100年））: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BloombergNEF、BNEF, CCA, China SAE, JST APRC, NISTEP, シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。2040 年の構想は陸上交通庁（LTA）の陸上交通マスタープラン 2040, ビクトリア交通政策研究所（Victoria Transport Policy Institute、VTPI）。著者は Todd Litman, 中共中央・国务院 ／ 反対 EUROCONTROL
 - **electricity-demand-growth**（21世紀後半（2040〜2100年））: 主流「電化が進み、電力の需要は今世紀半ばまで増え続ける」 — 支持 CNPC ETRI, IEEJ, RTE, SGERI ／ 反対 NEA
-- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CGN, CNEA, IAEA, RTE, White House, 経済産業省 ／ 反対 EIA, RTE
-- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 EU, ICAO, ICCSD, IEA, IEEJ, IMO, JCER, Microsoft, NGFS, RITE, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 閣議決定。概要は内閣官房・環境省・経済産業省 ／ 反対 DNV, EIA, ESPAS, ICCSD, IEA, JRC, NGFS, RITE, RTE
+- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CGN, CNEA, IAEA, NISTEP, RTE, White House, インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）, インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）, 経済産業省 ／ 反対 EIA, RTE
+- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 EU, IATA、航空会社の業界団体, ICAO, ICCSD, IEA, IEEJ, IMO, JCER, Microsoft, NGFS, NISTEP, RITE, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 閣議決定。概要は内閣官房・環境省・経済産業省 ／ 反対 DNV, EIA, ESPAS, ICCSD, IEA, JRC, NGFS, RITE, RTE
 - **conflict-war**（21世紀後半（2040〜2100年））: 主流「大国を含む武力紛争の危険が高まる」 — 支持 DCDC, George Friedman（地政学の予測家。著書は Doubleday 刊、The Week の書評） ／ 反対 DCDC, NIC
-- **climate-warming**（21世紀後半（2040〜2100年））: 主流「世界の平均気温は上がり続ける」 — 支持 DNV, IPCC, MEE, Shell plc, ローマクラブの取り組み。Stoknes ほか, 文部科学省・気象庁 ／ 反対 IPCC, Shell plc, ローマクラブの取り組み。Stoknes ほか
 
 ## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）
 
-- **long-term-civilization**（到達）: 早い 2160年（ニューヨーク市立大学）〜 遅い 5000年（ニューヨーク市立大学）、差 2840 年
-- **carbon-neutrality**（到達）: 早い 2045年（IEA）〜 遅い 2080年（Shell plc）、差 35 年
+- **carbon-neutrality**（世界・到達）: 早い 2045年（IEA）〜 遅い 2080年（Shell plc）、差 35 年
 
 ## 出典の地域ごとの見方（21 世紀後半）
 
 | 地域 | 支持 | 反対 | 条件付き |
 |---|---|---|---|
-| 米国 | 1 | 2 | 2 |
-| 中国 | 15 | 0 | 0 |
+| 米国 | 4 | 3 | 2 |
+| 中国 | 21 | 0 | 1 |
 | 欧州 | 5 | 2 | 0 |
-| 日本 | 3 | 1 | 0 |
-| 国際 | 5 | 0 | 0 |
+| 日本 | 6 | 1 | 0 |
+| 国際 | 10 | 0 | 0 |
+| その他 | 7 | 0 | 2 |
 
 ## 二重型付け（見通しの型 × 技術の状態）
 
 | 機能 | 技術の状態 | 見通しの型ごとの件数 | 読み |
 |---|---|---|---|
-| エネルギーを貯める | 定着 | 分岐×定着 24、合意×定着 4、孤立×定着 2 | 先行投資（見方は割れているが、技術は既に一方へ賭けている） |
+| エネルギーを貯める | 定着 | 分岐×定着 33、合意×定着 6、孤立×定着 3 | 先行投資（見方は割れているが、技術は既に一方へ賭けている） |
 
 ## 読み方の注意
 

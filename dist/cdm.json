@@ -170,6 +170,72 @@
   "claims": []
  },
  {
+  "trend_key": "ai-diffusion",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "MSIT"
+  ],
+  "support": [
+   "MSIT"
+  ],
+  "oppose": [],
+  "regions": [
+   "その他"
+  ],
+  "claims": [
+   "kistep6-2040-future-tech-realization-korea"
+  ]
+ },
+ {
+  "trend_key": "ai-diffusion",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "antimicrobial-resistance",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 3,
+  "publishers": [
+   "世界疾病負荷研究 2021 薬剤耐性共同研究者（GBD 2021 Antimicrobial Resistance Collaborators）、The Lancet"
+  ],
+  "support": [
+   "世界疾病負荷研究 2021 薬剤耐性共同研究者（GBD 2021 Antimicrobial Resistance Collaborators）、The Lancet"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "gram2024-2050-amr-deaths-1-91m",
+   "gram2024-2050-better-care-averts-92m",
+   "gram2024-2050-gram-negative-drugs-avert-11m"
+  ]
+ },
+ {
+  "trend_key": "antimicrobial-resistance",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
   "trend_key": "astronomical-events",
   "bucket": "2040-2100",
   "label": "孤立",
@@ -340,24 +406,31 @@
  {
   "trend_key": "automation-robotics",
   "bucket": "2040-2100",
-  "label": "孤立",
+  "label": "合意",
   "weak_basis": false,
-  "n": 2,
+  "n": 4,
   "publishers": [
    "CSTI",
-   "MRI"
+   "MRI",
+   "NISTEP",
+   "スイスの金融機関"
   ],
   "support": [
    "CSTI",
-   "MRI"
+   "MRI",
+   "NISTEP",
+   "スイスの金融機関"
   ],
   "oppose": [],
   "regions": [
-   "日本"
+   "日本",
+   "欧州"
   ],
   "claims": [
    "moonshot-2050-goal3-ai-robot",
-   "mri-humanoid2026-2075-household-humanoid-half"
+   "mri-humanoid2026-2075-household-humanoid-half",
+   "nistep12-2043-3d-printing-large-structures",
+   "ubs-humanoids2025-2050-300-million"
   ]
  },
  {
@@ -402,6 +475,74 @@
  },
  {
   "trend_key": "biodiversity-loss",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "biotech-genomics",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "NISTEP"
+  ],
+  "support": [
+   "NISTEP"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "nistep12-2041-regenerative-medicine-organ-preservation",
+   "nistep12-2042-species-reconstruction-from-genome"
+  ]
+ },
+ {
+  "trend_key": "biotech-genomics",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "brain-science-medicine",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 4,
+  "publishers": [
+   "NISTEP"
+  ],
+  "support": [
+   "NISTEP"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "nistep12-2045-addiction-prevention-relapse",
+   "nistep12-2046-mood-disorder-cellular-classification-therapy",
+   "nistep12-2047-schizophrenia-new-drug",
+   "nistep12-2051-human-connectome-synchrotron"
+  ]
+ },
+ {
+  "trend_key": "brain-science-medicine",
   "bucket": "2101-2200",
   "label": "沈黙",
   "weak_basis": false,
@@ -536,20 +677,24 @@
   "trend_key": "carbon-dioxide-removal",
   "bucket": "2040-2100",
   "label": "孤立",
-  "weak_basis": true,
-  "n": 1,
+  "weak_basis": false,
+  "n": 2,
   "publishers": [
-   "IEA"
+   "IEA",
+   "NISTEP"
   ],
   "support": [
-   "IEA"
+   "IEA",
+   "NISTEP"
   ],
   "oppose": [],
   "regions": [
-   "国際"
+   "国際",
+   "日本"
   ],
   "claims": [
-   "iea-nzroadmap2023-2100-delayed-action-5gt-removal"
+   "iea-nzroadmap2023-2100-delayed-action-5gt-removal",
+   "nistep12-2041-photosynthesis-plant-co2-capture"
   ]
  },
  {
@@ -568,13 +713,14 @@
   "trend_key": "carbon-neutrality",
   "bucket": "2040-2100",
   "label": "分岐",
-  "weak_basis": true,
-  "n": 33,
+  "weak_basis": false,
+  "n": 35,
   "publishers": [
    "DNV",
    "EIA",
    "ESPAS",
    "EU",
+   "IATA、航空会社の業界団体",
    "ICAO",
    "ICCSD",
    "IEA",
@@ -584,6 +730,7 @@
    "JRC",
    "Microsoft",
    "NGFS",
+   "NISTEP",
    "RITE",
    "RTE",
    "Shell plc",
@@ -593,6 +740,7 @@
   ],
   "support": [
    "EU",
+   "IATA、航空会社の業界団体",
    "ICAO",
    "ICCSD",
    "IEA",
@@ -601,6 +749,7 @@
    "JCER",
    "Microsoft",
    "NGFS",
+   "NISTEP",
    "RITE",
    "Shell plc",
    "中共中央・国务院",
@@ -635,6 +784,7 @@
    "espas2024-2040-ghg-emissions-rise-implemented-policies",
    "eu-climatelaw-2040-90pct-reduction",
    "eu-climatelaw-2050-climate-neutrality",
+   "iata-fnz2021-2050-net-zero-saf-65pct",
    "icao-ltag2022-2050-international-aviation-net-zero",
    "iea-nzroadmap2023-2045-nze-advanced-economies-net-zero",
    "iea-weo2025-2100-cps-warming-near-3c",
@@ -652,6 +802,7 @@
    "ngfs2024-2100-fragmented-world-2-4c",
    "ngfs2024-2100-low-demand-1-1c",
    "ngfs2024-2100-ndcs-2-3c",
+   "nistep12-2040-co2-free-blast-furnace",
    "rite-cn2024-2050-emissions-overshoot",
    "rite-cn2024-2050-power-cost-rise",
    "rte-fe2026-2060-slow-decarbonisation",
@@ -731,24 +882,26 @@
   "trend_key": "china-trajectory",
   "bucket": "2040-2100",
   "label": "分岐",
-  "weak_basis": true,
-  "n": 13,
+  "weak_basis": false,
+  "n": 14,
   "publishers": [
    "CASS",
-   "CAS・CNSA・CMSA",
    "ESPAS",
    "RAND Corporation",
    "SASS",
    "中共中央",
    "中共中央・国务院",
+   "中国科学院（CAS）・国家航天局（CNSA）・中国有人宇宙飛行プロジェクト弁公室（CMSEO）。報道は新華社",
+   "周暁紀ほか",
    "国务院"
   ],
   "support": [
-   "CAS・CNSA・CMSA",
    "ESPAS",
    "RAND Corporation",
    "中共中央",
    "中共中央・国务院",
+   "中国科学院（CAS）・国家航天局（CNSA）・中国有人宇宙飛行プロジェクト弁公室（CMSEO）。報道は新華社",
+   "周暁紀ほか",
    "国务院"
   ],
   "oppose": [
@@ -762,12 +915,13 @@
    "米国"
   ],
   "claims": [
+   "cae-foresight2040-2040-china-tech-gap",
    "cass2019-2065-china-population-1p17-billion",
    "cn-19cpc-2050-modern-socialist-country",
    "cn-hainan-ftp-2050-high-level-free-trade-port",
    "cn-innovation-strategy-2050-world-sci-tech-power",
    "cn-mic2025-2049-manufacturing-power",
-   "cn-space-science-plan-2050-space-science-power",
+   "cn-spacesci-plan2024-2050-30-missions-world-leading",
    "cn-transport-power-2050-world-leading-transport",
    "espas2024-2040-china-economic-weight-plateau",
    "rand2020-2050-ascendant-china",
@@ -792,21 +946,66 @@
  {
   "trend_key": "chronic-disease-burden",
   "bucket": "2040-2100",
-  "label": "孤立",
+  "label": "合意",
   "weak_basis": false,
-  "n": 1,
+  "n": 16,
   "publishers": [
-   "IHME"
+   "Su ほか（首都医科大学 北京天壇医院）、BMJ",
+   "WHO",
+   "世界疾病負荷研究 2019 視覚障害共同研究者・視覚喪失専門家グループ（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group）、The Lancet Global Health",
+   "世界疾病負荷研究 2019 認知症予測共同研究者（GBD 2019 Dementia Forecasting Collaborators）、The Lancet Public Health",
+   "世界疾病負荷研究 2021 予測共同研究者（GBD 2021 Forecasting Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 変形性関節症共同研究者（GBD 2021 Osteoarthritis Collaborators）、The Lancet Rheumatology",
+   "世界疾病負荷研究 2021 子ども・若者 BMI 共同研究者（GBD 2021 Adolescent BMI Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 成人 BMI 共同研究者（GBD 2021 Adult BMI Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 糖尿病共同研究者（GBD 2021 Diabetes Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 腰痛共同研究者（GBD 2021 Low Back Pain Collaborators）、The Lancet Rheumatology",
+   "世界疾病負荷研究 2023 がん共同研究者（GBD 2023 Cancer Collaborators）、The Lancet",
+   "世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）、The Lancet Neurology",
+   "国際糖尿病連合（IDF）、The Lancet Diabetes & Endocrinology",
+   "米国眼科学会"
   ],
   "support": [
-   "IHME"
+   "Su ほか（首都医科大学 北京天壇医院）、BMJ",
+   "WHO",
+   "世界疾病負荷研究 2019 視覚障害共同研究者・視覚喪失専門家グループ（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group）、The Lancet Global Health",
+   "世界疾病負荷研究 2019 認知症予測共同研究者（GBD 2019 Dementia Forecasting Collaborators）、The Lancet Public Health",
+   "世界疾病負荷研究 2021 予測共同研究者（GBD 2021 Forecasting Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 変形性関節症共同研究者（GBD 2021 Osteoarthritis Collaborators）、The Lancet Rheumatology",
+   "世界疾病負荷研究 2021 子ども・若者 BMI 共同研究者（GBD 2021 Adolescent BMI Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 成人 BMI 共同研究者（GBD 2021 Adult BMI Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 糖尿病共同研究者（GBD 2021 Diabetes Collaborators）、The Lancet",
+   "世界疾病負荷研究 2021 腰痛共同研究者（GBD 2021 Low Back Pain Collaborators）、The Lancet Rheumatology",
+   "世界疾病負荷研究 2023 がん共同研究者（GBD 2023 Cancer Collaborators）、The Lancet",
+   "世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）、The Lancet Neurology",
+   "国際糖尿病連合（IDF）、The Lancet Diabetes & Endocrinology",
+   "米国眼科学会"
   ],
   "oppose": [],
   "regions": [
+   "その他",
+   "中国",
+   "国際",
+   "欧州",
    "米国"
   ],
   "claims": [
-   "ihme-lancetph2022-2050-dementia-cases"
+   "gbd2019-2050-dementia-153m",
+   "gbd2021-2050-adult-overweight-obesity-3-8b",
+   "gbd2021-2050-child-adolescent-obesity-360m",
+   "gbd2021-2050-combined-scenario-dalys-15pct",
+   "gbd2021-2050-diabetes-1-31b",
+   "gbd2021-2050-knee-osteoarthritis-642m",
+   "gbd2021-2050-low-back-pain-843m",
+   "gbd2021-2050-ncd-top-causes-yld-41pct",
+   "gbd2023-2050-cancer-deaths-18-6m",
+   "holden2016-2050-myopia-4-8b",
+   "iarc-globocan2022-2050-cancer-35m",
+   "idf-atlas11-2050-diabetes-853m",
+   "su-bmj2025-2050-parkinsons-25m",
+   "vleg2021-2050-blindness-61m",
+   "who-factsheet-2050-hearing-loss-2-5b",
+   "wso-lancetneurol2023-2050-stroke-deaths-9-7m"
   ]
  },
  {
@@ -824,25 +1023,54 @@
  {
   "trend_key": "circular-economy",
   "bucket": "2040-2100",
-  "label": "孤立",
+  "label": "分岐",
   "weak_basis": true,
-  "n": 2,
+  "n": 12,
   "publishers": [
+   "IAI",
+   "IEA",
    "IRP",
+   "JST APRC",
+   "UNEP",
+   "UNEP IETC",
+   "World Bank",
+   "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ",
    "中共中央・国务院"
   ],
   "support": [
+   "IAI",
+   "IEA",
    "IRP",
+   "JST APRC",
+   "UNEP",
+   "World Bank",
+   "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ",
    "中共中央・国务院"
   ],
-  "oppose": [],
+  "oppose": [
+   "UNEP IETC",
+   "World Bank",
+   "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ"
+  ],
   "regions": [
+   "その他",
    "中国",
-   "国際"
+   "国際",
+   "米国"
   ],
   "claims": [
    "cn-dualcarbon-2060-green-circular-economy",
-   "unep-gro2024-2060-sustainability-transition"
+   "iai-ghgpathways2021-2050-recycled-aluminium",
+   "iea-gcmo2025-2050-recycling-cuts-new-mining",
+   "iea-istr2020-2050-steel-material-efficiency",
+   "innovatekorea2045-2045-zero-plastic-society",
+   "pew-plasticwave2020-2040-plastic-generation",
+   "pew-plasticwave2020-2040-system-change",
+   "step-futureewaste2019-2050-ewaste-baseline",
+   "unep-gro2024-2060-sustainability-transition",
+   "unep-turningoffthetap2023-2040-80pct-reduction",
+   "worldbank-whatawaste3-2050-msw-bau",
+   "worldbank-whatawaste3-2050-msw-high-ambition"
   ]
  },
  {
@@ -1049,16 +1277,18 @@
  {
   "trend_key": "compute-demand-growth",
   "bucket": "2040-2100",
-  "label": "孤立",
+  "label": "合意",
   "weak_basis": false,
-  "n": 2,
+  "n": 3,
   "publishers": [
    "DNV",
-   "EIA"
+   "EIA",
+   "Yee Van Fan・Charlie Wilson・George Kamiya・Alessio Mastrucci（オックスフォード大学、国際応用システム分析研究所（IIASA））"
   ],
   "support": [
    "DNV",
-   "EIA"
+   "EIA",
+   "Yee Van Fan・Charlie Wilson・George Kamiya・Alessio Mastrucci（オックスフォード大学、国際応用システム分析研究所（IIASA））"
   ],
   "oppose": [],
   "regions": [
@@ -1067,11 +1297,44 @@
   ],
   "claims": [
    "dnv-eto2026-2060-data-centre-electricity",
-   "eia-aeo2026-2050-us-data-center-electricity"
+   "eia-aeo2026-2050-us-data-center-electricity",
+   "fan-egycc2026-2050-datacentre-1800-5000twh"
   ]
  },
  {
   "trend_key": "compute-demand-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "computing-limits",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "半導体研究協会（Semiconductor Research Corporation、SRC）"
+  ],
+  "support": [
+   "半導体研究協会（Semiconductor Research Corporation、SRC）"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "src-mapt2025-2045-computing-efficiency-1000x"
+  ]
+ },
+ {
+  "trend_key": "computing-limits",
   "bucket": "2101-2200",
   "label": "沈黙",
   "weak_basis": false,
@@ -1146,6 +1409,46 @@
  },
  {
   "trend_key": "cooling-demand",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "critical-mineral-demand",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 6,
+  "publishers": [
+   "IEA",
+   "S&P Global"
+  ],
+  "support": [
+   "IEA",
+   "S&P Global"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "米国"
+  ],
+  "claims": [
+   "iea-gcmo2025-2040-copper-demand",
+   "iea-gcmo2025-2040-graphite-nickel-rare-earth-demand",
+   "iea-gcmo2025-2040-lithium-demand",
+   "iea-rcm2021-2040-mineral-demand-sds",
+   "iea-rcm2021-2040-mineral-demand-steps",
+   "spglobal-copperai2026-2040-copper-demand"
+  ]
+ },
+ {
+  "trend_key": "critical-mineral-demand",
   "bucket": "2101-2200",
   "label": "沈黙",
   "weak_basis": false,
@@ -1461,8 +1764,9 @@
   "bucket": "2040-2100",
   "label": "分岐",
   "weak_basis": false,
-  "n": 24,
+  "n": 28,
   "publishers": [
+   "CCA",
    "CNPC ETRI",
    "DCDC",
    "DG ENER",
@@ -1474,14 +1778,18 @@
    "IEA",
    "IEEJ",
    "IRENA",
+   "JST APRC",
    "NDRC ERI",
    "NDRC・NEA",
    "NEA",
+   "NISTEP",
    "SGERI",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。太陽光の上限はシンガポール太陽エネルギー研究所（SERIS）の見積もり",
    "中共中央・国务院",
    "経済産業省"
   ],
   "support": [
+   "CCA",
    "CNPC ETRI",
    "DCDC",
    "DG ENER",
@@ -1491,10 +1799,13 @@
    "ICCSD",
    "IEA",
    "IRENA",
+   "JST APRC",
    "NDRC ERI",
    "NDRC・NEA",
    "NEA",
+   "NISTEP",
    "SGERI",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。太陽光の上限はシンガポール太陽エネルギー研究所（SERIS）の見積もり",
    "中共中央・国务院",
    "経済産業省"
   ],
@@ -1504,6 +1815,7 @@
    "IEEJ"
   ],
   "regions": [
+   "その他",
    "中国",
    "国際",
    "日本",
@@ -1528,12 +1840,16 @@
    "exxonmobil-go2026-2050-oil-gas-majority-energy-mix",
    "iea-nzroadmap2023-2050-nze-fossil-demand-minus-80pct",
    "ieej-outlook2026-2050-lng-demand-growth",
+   "innovatekorea2045-2045-renewables-30pct-space-solar",
    "irena-weto2024-2050-renewables-91pct-electricity",
    "nea-newpowersystem-2060-renewables-main-generation",
    "nea-newpowersystem-2060-superconducting-energy-pipeline",
+   "nistep12-2047-supercritical-geothermal",
+   "sg-nhs2022-2050-solar-potential-10pct-of-demand",
    "sgeri2023-2060-china-primary-energy-5p3-billion-tce",
    "tsinghua-iccsd2021-2050-1p5c-energy-investment-174-trillion-yuan",
    "tsinghua-iccsd2021-2050-2c-path-nonfossil-73pct",
+   "tw-netzero2050-2050-power-renewables-60-70pct",
    "uk-gst2055-2055-fossil-fuel-peak"
   ]
  },
@@ -1754,16 +2070,18 @@
   "trend_key": "fusion",
   "bucket": "2040-2100",
   "label": "合意",
-  "weak_basis": true,
-  "n": 3,
+  "weak_basis": false,
+  "n": 5,
   "publishers": [
    "CSTI",
    "NEA",
+   "NISTEP",
    "SWIP"
   ],
   "support": [
    "CSTI",
    "NEA",
+   "NISTEP",
    "SWIP"
   ],
   "oppose": [],
@@ -1774,7 +2092,9 @@
   "claims": [
    "cnnc-swip2025-2050-commercial-fusion-power",
    "moonshot-2050-goal10-fusion",
-   "nea-newpowersystem-2060-fusion-geothermal-commercialization"
+   "nea-newpowersystem-2060-fusion-geothermal-commercialization",
+   "nistep12-2047-fusion-reactor-materials",
+   "nistep12-2056-fusion-power"
   ]
  },
  {
@@ -1794,13 +2114,15 @@
   "bucket": "2040-2100",
   "label": "合意",
   "weak_basis": false,
-  "n": 5,
+  "n": 6,
   "publishers": [
+   "NISTEP",
    "USGS",
    "地震本部",
    "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
   ],
   "support": [
+   "NISTEP",
    "USGS",
    "地震本部",
    "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
@@ -1816,6 +2138,7 @@
    "herp-2076-nankai-trough-m8-9",
    "herp-2076-sagami-trough-m7",
    "ipcc-ar6-wg1-2100-large-volcanic-eruption",
+   "nistep12-2056-m8-earthquake-prediction",
    "usgs-ucerf3-2043-sf-bay-m6-7-earthquake"
   ]
  },
@@ -1928,26 +2251,29 @@
  {
   "trend_key": "health-longevity",
   "bucket": "2040-2100",
-  "label": "合意",
+  "label": "分岐",
   "weak_basis": false,
-  "n": 6,
+  "n": 8,
   "publishers": [
    "EPC",
-   "IHME",
+   "Foreman ほか（保健指標評価研究所（IHME））、The Lancet",
    "MRI",
+   "世界疾病負荷研究 2021 予測共同研究者（GBD 2021 Forecasting Collaborators）、The Lancet",
    "中共中央・国务院",
    "健康・医療戦略推進本部決定",
    "社人研"
   ],
   "support": [
    "EPC",
-   "IHME",
    "MRI",
+   "世界疾病負荷研究 2021 予測共同研究者（GBD 2021 Forecasting Collaborators）、The Lancet",
    "中共中央・国务院",
    "健康・医療戦略推進本部決定",
    "社人研"
   ],
-  "oppose": [],
+  "oppose": [
+   "Foreman ほか（保健指標評価研究所（IHME））、The Lancet"
+  ],
   "regions": [
    "中国",
    "日本",
@@ -1957,7 +2283,9 @@
   "claims": [
    "cn-healthy-china-2050-health-nation",
    "ec-ageingreport2024-2070-life-expectancy",
-   "ihme-lancet2024-2050-disease-burden-shift",
+   "foreman2018-2040-worse-scenario-life-expectancy-stalls",
+   "gbd2021-2050-hale-67",
+   "gbd2021-2050-life-expectancy-78",
    "ipss2023-2070-life-expectancy",
    "moonshot-2040-goal7-health-100",
    "mri-vision2019-2050-healthy-life-plus7"
@@ -2008,6 +2336,50 @@
   "claims": []
  },
  {
+  "trend_key": "heavy-industry-decarbonization",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 5,
+  "publishers": [
+   "CCA",
+   "IEA",
+   "国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ"
+  ],
+  "support": [
+   "CCA",
+   "IEA",
+   "国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ"
+  ],
+  "oppose": [
+   "IEA",
+   "国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ"
+  ],
+  "regions": [
+   "その他",
+   "国際"
+  ],
+  "claims": [
+   "iea-cement2018-2050-ccs-clinker-2ds",
+   "iea-cement2018-2050-production-emissions-rts",
+   "iea-istr2020-2050-hydrogen-dri-sds",
+   "iea-istr2020-2050-steel-demand-baseline",
+   "tw-netzero2050-2050-low-carbon-industrial-process"
+  ]
+ },
+ {
+  "trend_key": "heavy-industry-decarbonization",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
   "trend_key": "housing-surplus",
   "bucket": "2040-2100",
   "label": "孤立",
@@ -2043,25 +2415,34 @@
  {
   "trend_key": "human-enhancement",
   "bucket": "2040-2100",
-  "label": "孤立",
-  "weak_basis": true,
-  "n": 2,
+  "label": "合意",
+  "weak_basis": false,
+  "n": 6,
   "publishers": [
    "CSTI",
+   "JST APRC",
+   "NISTEP",
    "Viking 刊"
   ],
   "support": [
    "CSTI",
+   "JST APRC",
+   "NISTEP",
    "Viking 刊"
   ],
   "oppose": [],
   "regions": [
+   "その他",
    "日本",
    "米国"
   ],
   "claims": [
+   "innovatekorea2045-2045-body-augmentation-50pct",
    "kurzweil2024-2045-singularity-brain-ai-merge",
-   "moonshot-2050-goal1-avatar"
+   "moonshot-2050-goal1-avatar",
+   "nistep12-2040-bmi-experience-extraction",
+   "nistep12-2042-neural-interface-double-intelligence",
+   "nistep12-2043-biomimetic-sensory-materials"
   ]
  },
  {
@@ -2081,29 +2462,36 @@
   "bucket": "2040-2100",
   "label": "合意",
   "weak_basis": false,
-  "n": 4,
+  "n": 6,
   "publishers": [
+   "China SAE",
    "DG ENER",
    "DOE",
    "NEA",
-   "SGERI"
+   "SGERI",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）"
   ],
   "support": [
+   "China SAE",
    "DG ENER",
    "DOE",
    "NEA",
-   "SGERI"
+   "SGERI",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）"
   ],
   "oppose": [],
   "regions": [
+   "その他",
    "中国",
    "欧州",
    "米国"
   ],
   "claims": [
+   "csae-tr3-2040-fuel-cell-commercial-vehicles-4-5-million",
    "doe-h2strategy2023-2050-us-clean-hydrogen-50mmt",
    "ec-hydrogen-2050-renewable-hydrogen-10pct",
    "nea-newpowersystem-2060-power-hydrogen-synergy",
+   "sg-nhs2022-2050-hydrogen-half-of-power",
    "sgeri2025-2060-electrolysis-hydrogen-4-trillion-kwh"
   ]
  },
@@ -2729,12 +3117,14 @@
   "trend_key": "material-use-growth",
   "bucket": "2040-2100",
   "label": "孤立",
-  "weak_basis": true,
-  "n": 1,
+  "weak_basis": false,
+  "n": 2,
   "publishers": [
+   "IAI",
    "IRP"
   ],
   "support": [
+   "IAI",
    "IRP"
   ],
   "oppose": [],
@@ -2742,11 +3132,44 @@
    "国際"
   ],
   "claims": [
+   "iai-ghgpathways2021-2050-primary-aluminium-demand",
    "unep-gro2024-2060-resource-use-historical-trends"
   ]
  },
  {
   "trend_key": "material-use-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "materials-revolution",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "NISTEP"
+  ],
+  "support": [
+   "NISTEP"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "nistep12-2043-multifunctional-building-material"
+  ]
+ },
+ {
+  "trend_key": "materials-revolution",
   "bucket": "2101-2200",
   "label": "沈黙",
   "weak_basis": false,
@@ -2800,21 +3223,53 @@
  {
   "trend_key": "mobility-transformation",
   "bucket": "2040-2100",
-  "label": "孤立",
-  "weak_basis": true,
-  "n": 1,
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 12,
   "publishers": [
+   "BloombergNEF、BNEF",
+   "CCA",
+   "China SAE",
+   "EUROCONTROL",
+   "JST APRC",
+   "NISTEP",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。2040 年の構想は陸上交通庁（LTA）の陸上交通マスタープラン 2040",
+   "ビクトリア交通政策研究所（Victoria Transport Policy Institute、VTPI）。著者は Todd Litman",
    "中共中央・国务院"
   ],
   "support": [
+   "BloombergNEF、BNEF",
+   "CCA",
+   "China SAE",
+   "JST APRC",
+   "NISTEP",
+   "シンガポール政府（公表は貿易産業省（MTI）、現在はエネルギー・貿易産業省（METI）のサイトに掲載）。2040 年の構想は陸上交通庁（LTA）の陸上交通マスタープラン 2040",
+   "ビクトリア交通政策研究所（Victoria Transport Policy Institute、VTPI）。著者は Todd Litman",
    "中共中央・国务院"
   ],
-  "oppose": [],
+  "oppose": [
+   "EUROCONTROL"
+  ],
   "regions": [
-   "中国"
+   "その他",
+   "中国",
+   "日本",
+   "欧州",
+   "米国"
   ],
   "claims": [
-   "cn-3d-transport-network-2050-modern-network"
+   "bnef-evo2026-2040-two-thirds-vehicle-sales-electric",
+   "bnef-evo2026-2047-ev-fleet-overtakes-combustion",
+   "cn-3d-transport-network-2050-modern-network",
+   "csae-tr3-2040-l4-autonomous-widespread",
+   "csae-tr3-2040-nev-share-over-80pct",
+   "eurocontrol-ao2050-2050-electric-hydrogen-aircraft-2pct",
+   "innovatekorea2045-2045-full-autonomous-mobility",
+   "innovatekorea2045-2045-ultra-high-speed-transport",
+   "nistep12-2044-pilotless-airliner",
+   "sg-nhs2022-2040-cleaner-energy-vehicles-100pct",
+   "tw-netzero2050-2040-car-scooter-sales-100pct-electric",
+   "vtpi-avip2026-2060-half-fleet-autonomous"
   ]
  },
  {
@@ -2870,22 +3325,28 @@
   "bucket": "2040-2100",
   "label": "分岐",
   "weak_basis": false,
-  "n": 9,
+  "n": 12,
   "publishers": [
    "CGN",
    "CNEA",
    "EIA",
    "IAEA",
+   "NISTEP",
    "RTE",
    "White House",
+   "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
    "経済産業省"
   ],
   "support": [
    "CGN",
    "CNEA",
    "IAEA",
+   "NISTEP",
    "RTE",
    "White House",
+   "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
    "経済産業省"
   ],
   "oppose": [
@@ -2893,6 +3354,7 @@
    "RTE"
   ],
   "regions": [
+   "その他",
    "中国",
    "国際",
    "日本",
@@ -2905,7 +3367,10 @@
    "cnea2026-2040-china-nuclear-capacity-200gw",
    "eia-aeo2026-2050-us-nuclear-share-decline",
    "enecho-plan7-2040-nuclear-share",
+   "india-dae-rs2025-2047-npcil-54gw-smr-coal-repurposing",
+   "india-nem2025-2047-nuclear-100gw",
    "nea-iaea-redbook2026-2050-uranium-requirements-143900t",
+   "nistep12-2043-fast-reactor-fuel-cycle",
    "rte-fe2026-2050-m0-nuclear-exit",
    "rte-fe2026-2050-n4-nuclear-68pct",
    "whitehouse-eo14300-2050-us-nuclear-400gw"
@@ -2926,32 +3391,44 @@
  {
   "trend_key": "nuclear-waste",
   "bucket": "2040-2100",
-  "label": "沈黙",
+  "label": "孤立",
   "weak_basis": false,
-  "n": 0,
-  "publishers": [],
-  "support": [],
+  "n": 1,
+  "publishers": [
+   "NISTEP"
+  ],
+  "support": [
+   "NISTEP"
+  ],
   "oppose": [],
-  "regions": [],
-  "claims": []
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "nistep12-2043-radioactive-waste-disposal-sealing-material"
+  ]
  },
  {
   "trend_key": "nuclear-waste",
   "bucket": "2101-2200",
   "label": "孤立",
   "weak_basis": false,
-  "n": 1,
+  "n": 2,
   "publishers": [
+   "JST APRC",
    "世界原子力協会"
   ],
   "support": [
+   "JST APRC",
    "世界原子力協会"
   ],
   "oppose": [],
   "regions": [
+   "その他",
    "欧州"
   ],
   "claims": [
+   "innovatekorea2045-2110-nuclear-decommissioning-market",
    "wnn-2120-posiva-onkalo-closure"
   ]
  },
@@ -3184,6 +3661,42 @@
   "claims": []
  },
  {
+  "trend_key": "pandemic-risk",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "PNAS",
+   "世界開発センター（Center for Global Development, CGD）"
+  ],
+  "support": [
+   "PNAS",
+   "世界開発センター（Center for Global Development, CGD）"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cgd2021-2046-covid-scale-pandemic-47-57pct",
+   "marani2021-2080-covid-scale-pandemic-likely"
+  ]
+ },
+ {
+  "trend_key": "pandemic-risk",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
   "trend_key": "polar-arctic",
   "bucket": "2040-2100",
   "label": "孤立",
@@ -3223,28 +3736,32 @@
   "trend_key": "pollution",
   "bucket": "2040-2100",
   "label": "分岐",
-  "weak_basis": true,
-  "n": 3,
+  "weak_basis": false,
+  "n": 4,
   "publishers": [
    "OECD",
-   "World Bank",
+   "Roland Geyer・Jenna R. Jambeck・Kara Lavender Law",
+   "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ",
    "中共中央・国务院"
   ],
   "support": [
    "OECD",
-   "World Bank"
+   "Roland Geyer・Jenna R. Jambeck・Kara Lavender Law",
+   "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ"
   ],
   "oppose": [
    "中共中央・国务院"
   ],
   "regions": [
    "中国",
-   "国際"
+   "国際",
+   "米国"
   ],
   "claims": [
    "cn-beautiful-china-2050-healthy-environment",
+   "geyer2017-2050-plastic-waste-landfill",
    "oecd-gpo2022-2060-plastics-use-triples-1231mt",
-   "wb-whatawaste3-2050-msw-3-86bt-bau"
+   "pew-plasticwave2020-2040-leakage"
   ]
  },
  {
@@ -3449,21 +3966,35 @@
  {
   "trend_key": "quantum",
   "bucket": "2040-2100",
-  "label": "孤立",
-  "weak_basis": true,
-  "n": 1,
+  "label": "合意",
+  "weak_basis": false,
+  "n": 7,
   "publishers": [
-   "CSTI"
+   "BCG",
+   "CSTI",
+   "NISTEP",
+   "evolutionQ"
   ],
   "support": [
-   "CSTI"
+   "BCG",
+   "CSTI",
+   "NISTEP",
+   "evolutionQ"
   ],
   "oppose": [],
   "regions": [
-   "日本"
+   "その他",
+   "日本",
+   "米国"
   ],
   "claims": [
-   "moonshot-2050-goal6-quantum-computer"
+   "bcg-quantum2024-2040-value-450-850bn",
+   "gri-qttr2024-2044-crqc-likelihood-60-82pct",
+   "gri-qttr2024-2054-crqc-likelihood-77-92pct",
+   "moonshot-2050-goal6-quantum-computer",
+   "nistep12-2047-quantum-internet-communication-device",
+   "nistep12-2048-quantum-computer-industrial-products",
+   "nistep12-2050-palm-size-quantum-computer"
   ]
  },
  {
@@ -3516,16 +4047,53 @@
   "claims": []
  },
  {
+  "trend_key": "renewable-carbon-feedstock",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "nova-Institut",
+   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+  ],
+  "support": [
+   "nova-Institut",
+   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "nova-rci2024-2050-feedstock-meta-analysis",
+   "nova2023-2050-netzero-chemical-feedstock"
+  ]
+ },
+ {
+  "trend_key": "renewable-carbon-feedstock",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
   "trend_key": "resource-scarcity",
   "bucket": "2040-2100",
   "label": "合意",
   "weak_basis": false,
-  "n": 6,
+  "n": 8,
   "publishers": [
    "DG GROW",
    "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
    "ESPAS",
    "IAEA",
+   "NISTEP",
+   "S&P Global",
    "World Bank",
    "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
   ],
@@ -3534,12 +4102,15 @@
    "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
    "ESPAS",
    "IAEA",
+   "NISTEP",
+   "S&P Global",
    "World Bank",
    "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
   ],
   "oppose": [],
   "regions": [
    "国際",
+   "日本",
    "欧州",
    "米国"
   ],
@@ -3549,6 +4120,8 @@
    "gpri-2050-phosphorus-scarcity",
    "ltg1972-2100-growth-limits-reached",
    "nea-iaea-redbook2024-2080-cumulative-uranium-demand-exceeds-resources",
+   "nistep12-2045-seabed-space-resource-refining",
+   "spglobal-copperai2026-2040-copper-shortfall",
    "wb-mineralsclimate2020-2050-graphite-lithium-cobalt-up-500pct"
   ]
  },
@@ -3781,24 +4354,39 @@
  {
   "trend_key": "space-economy",
   "bucket": "2040-2100",
-  "label": "孤立",
-  "weak_basis": true,
-  "n": 2,
+  "label": "合意",
+  "weak_basis": false,
+  "n": 8,
   "publishers": [
    "CASC",
-   "CAST"
+   "CAST",
+   "KASA",
+   "NISTEP",
+   "シティグループ（Citi）の Citi GPS"
   ],
   "support": [
    "CASC",
-   "CAST"
+   "CAST",
+   "KASA",
+   "NISTEP",
+   "シティグループ（Citi）の Citi GPS"
   ],
   "oppose": [],
   "regions": [
-   "中国"
+   "その他",
+   "中国",
+   "日本",
+   "米国"
   ],
   "claims": [
    "casc2019-2050-earth-moon-economic-zone",
-   "cast-ssps2022-2050-space-solar-power-2gw"
+   "cast-ssps2022-2050-space-solar-power-2gw",
+   "citigps-space2022-2040-industry-1-trillion",
+   "citigps-space2022-2040-launch-cost-100-usd-per-kg",
+   "kasa-vision-2045-aerospace-market-share-10pct",
+   "nistep12-2043-space-solar-power-land-use",
+   "nistep12-2053-space-infrastructure-maintenance",
+   "nistep12-2053-space-solar-power-energy"
   ]
  },
  {
@@ -3979,26 +4567,36 @@
   "trend_key": "space-settlement",
   "bucket": "2040-2100",
   "label": "合意",
-  "weak_basis": true,
-  "n": 3,
+  "weak_basis": false,
+  "n": 7,
   "publishers": [
    "CNSA",
    "ESA",
+   "ISRO",
+   "NISTEP",
    "Xinhua"
   ],
   "support": [
    "CNSA",
    "ESA",
+   "ISRO",
+   "NISTEP",
    "Xinhua"
   ],
   "oppose": [],
   "regions": [
+   "その他",
    "中国",
+   "日本",
    "欧州"
   ],
   "claims": [
    "cnsa-ilrs-2045-extended-lunar-station",
    "esa-terraenovae-2040-europeans-to-mars",
+   "isro-vision2047-2040-crewed-moon-landing",
+   "nistep12-2040-closed-plant-factory-space-polar",
+   "nistep12-2048-self-sufficient-space-colony",
+   "nistep12-2051-lunar-mars-habitat",
    "xinhua-ilrs-2050-lunar-station-network"
   ]
  },
@@ -4112,6 +4710,89 @@
  },
  {
   "trend_key": "supply-chain-regionalization",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "transport-demand-growth",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 7,
+  "publishers": [
+   "Airbus",
+   "Boeing",
+   "COMAC",
+   "EUROCONTROL",
+   "IATA、航空会社の業界団体",
+   "国連アジア太平洋経済社会委員会（ESCAP）事務局"
+  ],
+  "support": [
+   "Airbus",
+   "Boeing",
+   "COMAC",
+   "EUROCONTROL",
+   "IATA、航空会社の業界団体",
+   "国連アジア太平洋経済社会委員会（ESCAP）事務局"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "国際",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "airbus-gmf2026-2045-passenger-fleet-doubles",
+   "boeing-cmo2026-2045-fleet-over-50000",
+   "comac-mf2026-2045-china-fleet-10306",
+   "escap-mct2026-2050-asia-pacific-freight-60-trillion-tkm",
+   "escap-mct2026-2050-asia-pacific-passenger-demand",
+   "eurocontrol-ao2050-2050-europe-flights-16-million",
+   "iata-fnz2021-2050-air-passengers-10-billion"
+  ]
+ },
+ {
+  "trend_key": "transport-demand-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "urban-air-mobility",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "Rodney Brooks（ロボット研究者、マサチューセッツ工科大学の名誉教授）"
+  ],
+  "support": [],
+  "oppose": [
+   "Rodney Brooks（ロボット研究者、マサチューセッツ工科大学の名誉教授）"
+  ],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "brooks-predictions2026-2042-flying-cars-0p01pct"
+  ]
+ },
+ {
+  "trend_key": "urban-air-mobility",
   "bucket": "2101-2200",
   "label": "沈黙",
   "weak_basis": false,

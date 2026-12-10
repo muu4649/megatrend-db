@@ -383,20 +383,24 @@ def cdm_table(claims: list[Claim], vocab: dict[str, Any]) -> dict[tuple[str, str
     return table
 
 
-def timing_dissent(claims: list[Claim], min_spread: int = 20) -> list[dict[str, Any]]:
-    """事象・閾値の見通しで、同じ流れ・同じ向きなのに時期が min_spread 年以上ずれるもの."""
-    groups: dict[tuple[str, str], list[Claim]] = defaultdict(list)
+def timing_dissent(claims: list[Claim], min_spread: int = 20,
+                   vocab: dict[str, Any] | None = None) -> list[dict[str, Any]]:
+    """1 つの出来事を表す流れ（vocab の timing_event）で、同じ向き・同じ対象地域なのに
+    時期が min_spread 年以上ずれる見通しの組."""
+    vocab = vocab if vocab is not None else load_vocab(ROOT)
+    events = {k for k, t in vocab["trend_keys"].items() if t.get("timing_event")}
+    groups: dict[tuple[str, str, str], list[Claim]] = defaultdict(list)
     for c in claims:
-        if c.meta.get("kind") in ("事象", "閾値") and c.primary_key and c.stance != "反対":
-            groups[(c.primary_key, str(c.meta.get("direction")))].append(c)
+        if (c.meta.get("kind") in ("事象", "閾値") and c.primary_key in events and c.stance == "支持"):
+            groups[(c.primary_key, str(c.meta.get("direction")), str(c.meta.get("scope")))].append(c)
     out = []
-    for (tk, direction), cs in sorted(groups.items()):
+    for (tk, direction, scope), cs in sorted(groups.items()):
         if len({c.publisher for c in cs}) < 2:
             continue
         lo = min(cs, key=lambda c: c.year)
         hi = max(cs, key=lambda c: c.year)
         if hi.year - lo.year >= min_spread:
-            out.append({"trend_key": tk, "direction": direction, "spread": hi.year - lo.year,
+            out.append({"trend_key": tk, "direction": direction, "scope": scope, "spread": hi.year - lo.year,
                         "earliest": (lo.year, lo.id, lo.publisher), "latest": (hi.year, hi.id, hi.publisher),
                         "n": len(cs)})
     return sorted(out, key=lambda d: -d["spread"])
@@ -521,9 +525,11 @@ def seed_functions(seed: dict[str, Any], vocab: dict[str, Any]) -> dict[str, dic
         else:
             cur["reasons"].append(reason)
 
-    explicit = _as_list(seed.get("functions"))
-    for f in explicit:
-        put(f, 1.0, "明示")
+    # functions は一覧（すべて重み 1.0）か、{機能: 重み} の対応で書く
+    raw = seed.get("functions")
+    explicit = dict(raw) if isinstance(raw, dict) else {f: 1.0 for f in _as_list(raw)}
+    for f, w in explicit.items():
+        put(f, float(w), "明示")
     domains = list(_as_list(seed.get("tech_domains")))
     for d in ipc_to_domains(_as_list(seed.get("ipc")), vocab):
         if d not in domains:
@@ -540,32 +546,71 @@ def seed_functions(seed: dict[str, Any], vocab: dict[str, Any]) -> dict[str, dic
     return fns
 
 
+SPECIFICITY_RANGE = (0.5, 1.5)
+SPECIFICITY_MIN_CLAIMS = 50
+KEY_BONUS = {"primary": 0.4, "secondary": 0.2}
+FN_THRESHOLD = 0.4
+TEXT_THRESHOLD = 0.35
+
+
+def function_specificity(claims: list[Claim], vocab: dict[str, Any]) -> dict[str, float]:
+    """機能の特異度. 多くの見通しに付いている機能ほど小さく、少ない機能ほど大きくする.
+
+    log((N+1)/(df+1)) を、使われている機能の df の中央値での値で割り、SPECIFICITY_RANGE に収める。
+    N は見通しの数、df はその機能が付いた見通しの数。
+    """
+    n = len(claims)
+    if n < SPECIFICITY_MIN_CLAIMS:  # 見通しが少ないと偏りを測れないので、重みを変えない
+        return {k: 1.0 for k in vocab["functions"]}
+    df = Counter(f for c in claims for f in set(c.functions))
+    counts = sorted(d for d in df.values() if d > 0)  # 使われている機能の中での中央値を基準にする
+    median = counts[len(counts) // 2] if counts else 0
+    base = math.log((n + 1) / (median + 1)) if n > median else 1.0
+    lo, hi = SPECIFICITY_RANGE
+    return {k: round(min(hi, max(lo, math.log((n + 1) / (df.get(k, 0) + 1)) / base)), 2)
+            for k in vocab["functions"]}
+
+
 def score_claims(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
-                 fns: dict[str, dict[str, Any]] | None = None) -> list[dict[str, Any]]:
-    """見通しごとに、シーズとの関係の強さ（relevance）と根拠の強さを掛けた得点を出す."""
+                 fns: dict[str, dict[str, Any]] | None = None,
+                 spec: dict[str, float] | None = None) -> list[dict[str, Any]]:
+    """見通しごとに、シーズとの関係の強さ（relevance）と根拠の強さを掛けた得点を出す.
+
+    関係の強さ = Σ(機能の重み × 特異度) / √(見通しの機能の数) + 0.5 × 文の一致
+                 + 分野の一致 0.2 + 流れの一致（第 1 の見出し 0.4、2 つ目以降 0.2）
+    機能の一致が FN_THRESHOLD 未満で、文の一致も無く、第 1 の見出しがシーズの流れに無いものは外す。
+    """
     fns = fns if fns is not None else seed_functions(seed, vocab)
+    spec = spec if spec is not None else function_specificity(claims, vocab)
     seed_text = " ".join(str(x) for x in [seed.get("name", ""), seed.get("description", ""),
                                            " ".join(str(n) for n in _as_list(seed.get("needs")))])
     sb = bigrams(seed_text)
     domains = set(_as_list(seed.get("tech_domains"))) | set(ipc_to_domains(_as_list(seed.get("ipc")), vocab))
+    seed_keys = {k for k in _as_list(seed.get("trend_keys")) if k in vocab["trend_keys"]}
     out = []
     for c in claims:
         matched = [f for f in c.functions if f in fns]
-        fn_score = sum(fns[f]["weight"] for f in matched) / math.sqrt(max(len(c.functions), 1))
+        fn_score = sum(fns[f]["weight"] * spec.get(f, 1.0) for f in matched) / math.sqrt(max(len(c.functions), 1))
         text_sim = 0.0
         if sb:
             cb = bigrams(" ".join([str(c.meta.get("title", "")), " ".join(str(n) for n in _as_list(c.meta.get("needs"))),
                                    c.body]))
             text_sim = len(sb & cb) / len(sb)
         dom_bonus = 0.2 if domains & set(_as_list(c.meta.get("tech_domains"))) else 0.0
-        relevance = fn_score + 0.5 * text_sim + dom_bonus
-        # 弱い機能の一致だけ（分野からの推定）で文も合わないものは外す
-        if fn_score < 0.5 and text_sim < 0.35:
+        keys = [str(k) for k in _as_list(c.meta.get("trend_keys"))]
+        key_hit = [k for k in keys if k in seed_keys]
+        primary_hit = bool(keys) and keys[0] in seed_keys
+        key_bonus = KEY_BONUS["primary"] if primary_hit else (KEY_BONUS["secondary"] if key_hit else 0.0)
+        # 機能の一致が弱く、文も合わず、第 1 の見出しも流れに合わないものは外す
+        # （2 つ目以降の見出しの一致は、入ったものの加点だけにする）
+        if fn_score < FN_THRESHOLD and text_sim < TEXT_THRESHOLD and not primary_hit:
             continue
+        relevance = fn_score + 0.5 * text_sim + dom_bonus + key_bonus
         w_cert = float(vocab["certainty"].get(c.certainty, {}).get("weight", 0.3))
         w_ver = VERIFICATION_FACTOR.get(str(c.meta.get("verification")), 0.7)
-        out.append({"claim": c, "matched": matched, "relevance": round(relevance, 3),
-                    "text_sim": round(text_sim, 3), "score": round(relevance * w_cert * w_ver, 3)})
+        out.append({"claim": c, "matched": matched, "keys": key_hit, "relevance": round(relevance, 3),
+                    "fn_score": round(fn_score, 3), "text_sim": round(text_sim, 3),
+                    "score": round(relevance * w_cert * w_ver, 3)})
     return sorted(out, key=lambda r: (-r["score"], r["claim"].year))
 
 
@@ -585,7 +630,8 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
     """シーズから、年代ごとの需要の見通し・分岐・地域の見方・PSIM の型を組み立てる."""
     table = table if table is not None else cdm_table(claims, vocab)
     fns = seed_functions(seed, vocab)
-    scored = score_claims(claims, vocab, seed, fns)
+    spec = function_specificity(claims, vocab)
+    scored = score_claims(claims, vocab, seed, fns, spec)
     by_bucket: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in scored:
         by_bucket[r["claim"].bucket].append(r)
@@ -624,7 +670,7 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
                             "support": entry["support"], "oppose": entry["oppose"]})
 
     matched_keys = {r["claim"].primary_key for r in scored}
-    timing = [t for t in timing_dissent(claims) if t["trend_key"] in matched_keys]
+    timing = [t for t in timing_dissent(claims, vocab=vocab) if t["trend_key"] in matched_keys]
 
     region_view: dict[str, Counter] = defaultdict(Counter)
     for r in by_bucket.get("2040-2100", []):
@@ -651,7 +697,10 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
                          "reading": PSIM_CELLS.get(main, f"{main[0]}×{main[1]}")})
 
     first = next((row["bucket"] for row in rows if row["n"] >= 2), None)
-    return {"seed": seed, "functions": fns, "rows": rows, "decades": dict(sorted(decades.items())),
+    seed_keys = [k for k in _as_list(seed.get("trend_keys")) if k in vocab["trend_keys"]]
+    key_counts = Counter(k for r in scored for k in r["keys"])
+    return {"seed": seed, "functions": fns, "specificity": spec, "seed_keys": seed_keys, "key_counts": dict(key_counts),
+            "rows": rows, "decades": dict(sorted(decades.items())),
             "dissent": dissent, "timing": timing, "region_view": {k: dict(v) for k, v in region_view.items()},
             "psim": psim, "first_bucket": first, "n_matched": len(scored)}
 
@@ -661,8 +710,11 @@ def _claim_line(r: dict[str, Any], table: dict[tuple[str, str], dict[str, Any]])
     e = table.get((c.primary_key, c.bucket), {})
     lab = e.get("label", "孤立") + ("*" if e.get("weak_basis") and e.get("label") in ("合意", "地域内合意", "逆の合意") else "")
     pub = c.source.get("publisher", "")
+    via = ", ".join(r["matched"]) or "なし"
+    if r.get("keys"):
+        via += f"／流れ {', '.join(r['keys'])}"
     return (f"- [{lab}] {c.meta.get('title')}（{c.year}年・{c.certainty}・{pub}・{c.region}）"
-            f" 得点 {r['score']} — 機能 {', '.join(r['matched']) or '（語の一致）'} — `{c.id}`")
+            f" 得点 {r['score']} — 機能 {via} — `{c.id}`")
 
 
 def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
@@ -672,9 +724,16 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
     lines = [f"# 見通しとの突き合わせ: {seed.get('name', '（名前なし）')}", ""]
     if seed.get("description"):
         lines += [str(seed["description"]).strip(), ""]
-    lines += ["## 突き合わせに使った機能", "", "| 機能 | 重み | 理由 |", "|---|---|---|"]
-    for f, d in sorted(result["functions"].items(), key=lambda x: -x[1]["weight"]):
-        lines.append(f"| {vocab['functions'][f]['label']}（`{f}`） | {d['weight']} | {'、'.join(d['reasons'])} |")
+    spec = result.get("specificity", {})
+    lines += ["## 突き合わせに使った機能", "",
+              "特異度は、多くの見通しに付いている機能ほど小さい（0.5〜1.5）。一致したときの重みは「重み × 特異度」。", "",
+              "| 機能 | 重み | 特異度 | 理由 |", "|---|---|---|---|"]
+    for f, d in sorted(result["functions"].items(), key=lambda x: -x[1]["weight"] * spec.get(x[0], 1.0)):
+        lines.append(f"| {vocab['functions'][f]['label']}（`{f}`） | {d['weight']} | {spec.get(f, 1.0)} | {'、'.join(d['reasons'])} |")
+    if result.get("seed_keys"):
+        lines += ["", "## 突き合わせに使った流れ", "", "| 流れ | 主流の見方 | 一致した見通し |", "|---|---|---|"]
+        for k in result["seed_keys"]:
+            lines.append(f"| `{k}` | {vocab['trend_keys'][k]['statement']} | {result['key_counts'].get(k, 0)} |")
     lines += ["", f"合う見通しは {result['n_matched']} 件。"
               f"需要が 2 件以上の見通しで示される最初の年代: {bucket_label(vocab, result['first_bucket']) if result['first_bucket'] else 'なし'}。", ""]
 
@@ -711,7 +770,7 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
     if result["timing"]:
         lines += ["", "## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）", ""]
         for t in result["timing"][:10]:
-            lines.append(f"- **{t['trend_key']}**（{t['direction']}）: 早い {t['earliest'][0]}年（{t['earliest'][2]}）"
+            lines.append(f"- **{t['trend_key']}**（{t['scope']}・{t['direction']}）: 早い {t['earliest'][0]}年（{t['earliest'][2]}）"
                          f"〜 遅い {t['latest'][0]}年（{t['latest'][2]}）、差 {t['spread']} 年")
     if result["region_view"]:
         lines += ["", "## 出典の地域ごとの見方（21 世紀後半）", "", "| 地域 | 支持 | 反対 | 条件付き |", "|---|---|---|---|"]

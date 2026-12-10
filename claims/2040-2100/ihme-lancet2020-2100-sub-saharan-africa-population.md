@@ -32,7 +32,7 @@ source:
   country: null
   year: 2020
   series: Global Burden of Disease Study
-  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7561721/fullTextXML
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
   accessed: 2026-12-10
   language: en
 verification: 確認済み

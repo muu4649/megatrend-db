@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import fix_yaml  # noqa: E402
 import mtlib  # noqa: E402
+import retag  # noqa: E402
 
 
 def make_claim(**over):
@@ -189,3 +190,43 @@ def test_fix_yaml():
     meta = yaml.safe_load(fixed.split("---\n")[1])
     assert meta["title"] == "世界: 人口のピーク"
     assert meta["needs"] == ["介護: 人手", "見守り"]
+
+
+def test_retag_text():
+    text = ("---\nid: x\ntrend_keys: [material-use-growth]\nstance: 支持\n"
+            'trend_keys_proposed: ["new-key: 新しい流れ", "other-key: 別の流れ"]\n---\n\n本文 stance: 支持\n')
+    out = retag.retag_text(text, ["new-key", "material-use-growth"], "反対")
+    meta = yaml.safe_load(out.split("---\n")[1])
+    assert meta["trend_keys"] == ["new-key", "material-use-growth"]
+    assert meta["stance"] == "反対"
+    assert meta["trend_keys_proposed"] == ["other-key: 別の流れ"]
+    assert out.endswith("本文 stance: 支持\n")
+    same = retag.retag_text(text, ["material-use-growth"], None)
+    assert yaml.safe_load(same.split("---\n")[1])["stance"] == "支持"
+
+
+def test_function_specificity():
+    v = mtlib.load_vocab(ROOT)
+    few = [mtlib.Claim(Path("x.md"), {"functions": ["energy-generate"]}, "") for _ in range(10)]
+    assert set(mtlib.function_specificity(few, v).values()) == {1.0}
+    plan = {"energy-generate": 60, "energy-store": 20, "heat-manage": 10, "space-protect": 5, "lightweight": 3}
+    many = [mtlib.Claim(Path("a.md"), {"functions": [f]}, "") for f, n in plan.items() for _ in range(n)]
+    spec = mtlib.function_specificity(many, v)
+    assert spec["energy-generate"] == mtlib.SPECIFICITY_RANGE[0]
+    assert spec["space-protect"] > 1.0
+    assert spec["heat-manage"] == 1.0
+
+
+def test_seed_weights_and_keys(repo):
+    v = mtlib.load_vocab(repo)
+    write(repo, make_claim(id="aa-2050-heat", functions=["climate-adapt", "disaster-protect", "food-produce", "water-supply"],
+                           trend_keys=["climate-warming"]))
+    write(repo, make_claim(id="bb-2050-plane", functions=["move-transport", "energy-efficiency"],
+                           trend_keys=["mobility-transformation"]))
+    claims, _ = mtlib.load_claims(repo)
+    fns = mtlib.seed_functions({"functions": {"heat-manage": 1.0, "energy-efficiency": 0.2}}, v)
+    assert fns["energy-efficiency"]["weight"] == 0.2
+    seed = {"name": "建材", "functions": {"heat-manage": 1.0, "energy-efficiency": 0.2}, "trend_keys": ["climate-warming"]}
+    res = {r["claim"].id: r for r in mtlib.score_claims(claims, v, seed)}
+    assert "aa-2050-heat" in res and res["aa-2050-heat"]["keys"] == ["climate-warming"]
+    assert "bb-2050-plane" not in res

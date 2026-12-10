@@ -32,7 +32,7 @@ source:
   country: null
   year: 2024
   series: Global Burden of Disease Study
-  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38521087%20AND%20SRC%3AMED&resultType=core&format=json
+  url: https://pubmed.ncbi.nlm.nih.gov/38521087/
   accessed: 2026-12-10
   language: en
 verification: 確認済み

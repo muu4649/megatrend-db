@@ -32,7 +32,7 @@ source:
   country: null
   year: 2014
   series: null
-  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22World%20population%20stabilization%20unlikely%20this%20century%22&resultType=core&format=json
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4230924/
   accessed: 2026-12-10
   language: en
 verification: 確認済み

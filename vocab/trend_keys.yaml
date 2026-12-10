@@ -1,3 +1,4 @@
+# timing_event: true の見出しは、1 つの出来事・閾値を表す。時期の分岐はこの見出しだけで数える。
 # 流れ（トレンド）の見出し。statement は「主流の見方」を一文で書いたもの。
 # 見通しはこの一文に対して stance（支持 / 反対 / 条件付き）を付ける。反対があると「分岐」になる。
 # 当てはまる見出しが無いときは、見通しの trend_keys_proposed に「key: 一文」で提案する。
@@ -5,7 +6,8 @@ trend_keys:
   # --- 社会 ---
   - key: population-peak
     domain: 社会
-    statement: 世界人口は今世紀中にピークに達し、その後は減少に転じる
+    statement: 世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる
+    timing_event: true
   - key: ageing
     domain: 社会
     statement: 世界的に高齢化が進み、高齢者の割合が上がり続ける
@@ -45,6 +47,7 @@ trend_keys:
   - key: long-run-depopulation
     domain: 社会
     statement: 世界人口は頂点の後も減り続け、22 世紀以降に大きく縮む
+    timing_event: true
   - key: education-attainment-rise
     domain: 社会
     statement: 中等・高等教育を終えた人の割合が上がり続ける
@@ -67,12 +70,14 @@ trend_keys:
   - key: agi
     domain: 技術
     statement: 人と同等以上の汎用的な知能を持つ AI が実現する
+    timing_event: true
   - key: automation-robotics
     domain: 技術
     statement: ロボットと自動化が人の作業を大きく代わる
   - key: quantum
     domain: 技術
     statement: 量子計算・量子通信・量子計測が実用になる
+    timing_event: true
   - key: computing-limits
     domain: 技術
     statement: 半導体の微細化が物理の限界に近づき、新しい計算の原理が求められる
@@ -82,6 +87,9 @@ trend_keys:
   - key: biotech-genomics
     domain: 技術
     statement: 生命工学とゲノム技術が医療・農業・ものづくりを大きく変える
+  - key: brain-science-medicine
+    domain: 技術
+    statement: 脳の仕組みと病態の解明が進み、精神・神経の病気の診断と治療が病態にもとづくものへ変わる
   - key: human-enhancement
     domain: 技術
     statement: 脳と機械の接続や、身体の機能の拡張が広がる
@@ -94,9 +102,13 @@ trend_keys:
   - key: fusion
     domain: 技術
     statement: 核融合が発電に使われるようになる
+    timing_event: true
   - key: hydrogen
     domain: 技術
     statement: 水素と合成燃料がエネルギーの体系の一角を担う
+  - key: heavy-industry-decarbonization
+    domain: 技術
+    statement: 鉄鋼・セメント・化学の製造工程が、水素還元・電炉・CCUS（二酸化炭素の回収・利用・貯留）などの低排出の技術へ置き換わる
   - key: nuclear-fission
     domain: 技術
     statement: 原子力（核分裂）による発電が増える
@@ -112,12 +124,14 @@ trend_keys:
   - key: interstellar
     domain: 宇宙・地球
     statement: 人類は太陽系の外（恒星間空間・他の恒星系）へ探査機を送る
+    timing_event: true
   - key: digital-time-limits
     domain: 技術
     statement: 時刻・暦・符号の上限により、情報システムの改修が必要になる
   - key: radical-life-extension
     domain: 技術
     statement: 寿命が大きく延び、多くの人が 100 歳を超えて生きるようになる
+    timing_event: true
   - key: compute-demand-growth
     domain: 技術
     statement: 計算とデータの需要が増え続け、データセンターの電力と資源の需要が大きく増える
@@ -127,12 +141,16 @@ trend_keys:
   - key: mobility-transformation
     domain: 技術
     statement: 人と物の移動が電動化・自動化し、交通の基盤が作り替えられる
+  - key: urban-air-mobility
+    domain: 技術
+    statement: 電動の垂直離着陸機（空飛ぶクルマ）が都市の旅客の移動の一角を担う
   - key: long-term-archiving
     domain: 技術
     statement: 記録を数百年〜千年残す需要が増え、そのための媒体と仕組みが広がる
   - key: space-mass-settlement
     domain: 宇宙・地球
     statement: 地球の外に、地球から自立した大規模な居住地ができる
+    timing_event: true
   # --- 経済 ---
   - key: economic-power-shift
     domain: 経済
@@ -149,9 +167,15 @@ trend_keys:
   - key: circular-economy
     domain: 経済
     statement: 資源を循環させて使うことが経済の前提になる
+  - key: renewable-carbon-feedstock
+    domain: 経済
+    statement: 化学品・プラスチックの原料が、化石資源からバイオマス・回収した二酸化炭素・再生材へ移る
   - key: resource-scarcity
     domain: 経済
     statement: 鉱物・リン・ヘリウムなどの資源の制約が強まる
+  - key: critical-mineral-demand
+    domain: 経済
+    statement: 電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える
   - key: food-system
     domain: 経済
     statement: 需要の増加と気候の変化により、食料のつくり方と流れ方の転換が迫られる
@@ -167,12 +191,17 @@ trend_keys:
   - key: china-overtakes-us
     domain: 経済
     statement: 中国の経済規模（実質 GDP）が今世紀中に米国を上回る
+    timing_event: true
   - key: oil-demand-peak
     domain: 経済
     statement: 世界の石油需要は 2030 年代までに頭打ちになり、その後は減る
+    timing_event: true
   - key: material-use-growth
     domain: 経済
     statement: 世界の資源の採掘量と使用量は増え続ける
+  - key: transport-demand-growth
+    domain: 経済
+    statement: 旅客と貨物の移動の量は今世紀半ばまで増え続ける
   - key: housing-surplus
     domain: 経済
     statement: 人口と世帯の減少で住宅が余り、新築が減って既存住宅の改修と空き家の処理が中心になる
@@ -198,6 +227,7 @@ trend_keys:
   - key: carbon-neutrality
     domain: 環境
     statement: 温室効果ガスの排出が実質ゼロに近づく
+    timing_event: true
   - key: pollution
     domain: 環境
     statement: 大気・プラスチック・化学物質による汚染の負荷が続く

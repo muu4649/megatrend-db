@@ -5,6 +5,7 @@ description: >
   放射性廃棄物の処分場の記録、文化の記録、長期の科学データの保存に使う。
 needs: [処分場の記録を遠い世代に残す, 文化と科学データの長期保存]
 functions: [preserve-record, data-store]
+trend_keys: [long-term-archiving, nuclear-waste]
 ipc: [G11B]
 tech_status:
   preserve-record: 空白U

@@ -4,6 +4,7 @@ description: >
   可燃性の電解液を固体の電解質に置き換えた蓄電池。電気自動車と電力網の蓄電に使う。
 needs: [再生可能エネルギーの変動を吸収する蓄電, 電気自動車の航続距離]
 functions: [energy-store]
+trend_keys: [energy-transition, mobility-transformation, critical-mineral-demand]
 ipc: [H01M10/0562]
 tech_status:
   energy-store: 定着

@@ -4,7 +4,10 @@ description: >
   日射を反射し、熱を宇宙へ放射して、電力を使わずに屋根や壁を冷やす塗料・建材。
   熱波が増える都市で、冷房の電力を減らし、熱中症を防ぐ。
 needs: [熱波への適応, 冷房の電力の削減]
-functions: [climate-adapt, heat-manage, energy-efficiency]
+# 機能は一覧（すべて重み 1.0）か、{機能: 重み} で書く。副次的な機能は重みを下げる
+functions: {climate-adapt: 1.0, heat-manage: 1.0, energy-efficiency: 0.5}
+# 関係する流れの見出し（vocab/trend_keys.yaml）。その流れの見通しも突き合わせに入る。無ければ省く
+trend_keys: [climate-warming, extreme-weather, cooling-demand]
 ipc: [C09D, E04D, F24F]
 tech_status:
   climate-adapt: 単発

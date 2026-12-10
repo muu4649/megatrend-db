@@ -19,7 +19,7 @@ trend_keys_proposed: []
 needs: [働き手が減る国での生産性の向上, 移民の受け入れと統合]
 functions: [automate-labor, learn-transfer-skill]
 tech_domains: [ロボット・自動化]
-source: {title: 'Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study', publisher: ワシントン大学 保健指標評価研究所（IHME）, publisher_type: 学術, region: 米国, country: null, year: 2020, series: Global Burden of Disease Study, url: 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7561721/fullTextXML', accessed: 2026-12-10, language: en}
+source: {title: 'Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study', publisher: ワシントン大学 保健指標評価研究所（IHME）, publisher_type: 学術, region: 米国, country: null, year: 2020, series: Global Burden of Disease Study, url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/', accessed: 2026-12-10, language: en}
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10
