@@ -300,6 +300,8 @@ def validate(claims: list[Claim], vocab: dict[str, Any], root: Path = ROOT) -> t
                     e(f"source.{k} がありません")
             if s.get("publisher_type") and s["publisher_type"] not in PUBLISHER_TYPES:
                 e(f"source.publisher_type の値が不正です: {s['publisher_type']}")
+            if "。" in str(s.get("publisher") or ""):
+                w("source.publisher に注記があります。発行元は「日本語名（略称）」で終え、著者・報道の経路は本文に書きます")
             if s.get("region") and s["region"] not in SOURCE_REGIONS:
                 e(f"source.region の値が不正です: {s['region']}")
             if s.get("url") and not str(s["url"]).startswith(("http://", "https://")):

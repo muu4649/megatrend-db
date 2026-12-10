@@ -110,6 +110,25 @@ def test_validate_errors(repo):
     assert "scenario" in text
 
 
+def test_publisher_note_warning(repo):
+    write(repo, make_claim(source={"publisher": "テスト機関（TA）。報道は新聞"}))
+    v = mtlib.load_vocab(repo)
+    claims, _ = mtlib.load_claims(repo)
+    errors, warnings = mtlib.validate(claims, v, repo)
+    assert errors == []
+    assert any("source.publisher に注記があります" in x for x in warnings)
+    assert mtlib.normalize_publisher("中国工程院（CAE）") == "CAE"
+
+
+def test_cdm_same_institution_counts_once(repo):
+    v = mtlib.load_vocab(repo)
+    for i, region in enumerate(["中国", "米国", "欧州"]):
+        write(repo, make_claim(id=f"cae{i}-2050-ageing", source={"publisher": "中国工程院（CAE）", "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    t = mtlib.cdm_table(claims, v)
+    assert t[("ageing", "2040-2100")]["label"] == "孤立"
+
+
 def test_cdm_labels(repo):
     v = mtlib.load_vocab(repo)
     for i, (pub, region) in enumerate([("A機関（A）", "米国"), ("B機関（B）", "中国"), ("C機関（C）", "欧州")]):

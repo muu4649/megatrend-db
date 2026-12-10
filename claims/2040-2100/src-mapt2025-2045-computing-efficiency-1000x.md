@@ -26,7 +26,7 @@ functions: [compute, energy-efficiency, manufacture-precise, heat-manage]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア]
 source:
   title: "MAPT Roadmap 2.0, Chapter 2: Sustainability & Energy Efficiency"
-  publisher: 半導体研究協会（Semiconductor Research Corporation、SRC）
+  publisher: 半導体研究協会（SRC）
   publisher_type: シンクタンク
   region: 米国
   country: null

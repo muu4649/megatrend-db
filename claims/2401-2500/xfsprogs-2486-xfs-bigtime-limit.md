@@ -26,7 +26,7 @@ functions: [time-position, data-store]
 tech_domains: [計算・AI・ソフトウェア, 記録・保存]
 source:
   title: "mkfs.xfs(8) - Linux manual page"
-  publisher: xfsprogs の開発コミュニティ（man7.org 掲載）
+  publisher: xfsprogs の開発コミュニティ
   publisher_type: 財団・市民団体
   region: 国際
   country: null

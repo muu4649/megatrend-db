@@ -109,6 +109,9 @@ trend_keys:
   - key: heavy-industry-decarbonization
     domain: 技術
     statement: 鉄鋼・セメント・化学の製造工程が、水素還元・電炉・CCUS（二酸化炭素の回収・利用・貯留）などの低排出の技術へ置き換わる
+  - key: shipping-fuel-transition
+    domain: 技術
+    statement: 船の燃料は重油から、アンモニア・メタノール・水素・合成メタン・バイオ燃料・電気など、一生を通じて排出の少ないエネルギーへ今世紀半ばまでに移る
   - key: nuclear-fission
     domain: 技術
     statement: 原子力（核分裂）による発電が増える
@@ -134,7 +137,7 @@ trend_keys:
     timing_event: true
   - key: compute-demand-growth
     domain: 技術
-    statement: 計算とデータの需要が増え続け、データセンターの電力と資源の需要が大きく増える
+    statement: 計算・通信とデータの需要が増え続け、データセンターと通信網の電力・資源の需要と排出が大きく増える
   - key: electricity-demand-growth
     domain: 技術
     statement: 電化が進み、電力の需要は今世紀半ばまで増え続ける
@@ -176,6 +179,9 @@ trend_keys:
   - key: critical-mineral-demand
     domain: 経済
     statement: 電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える
+  - key: ocean-economy
+    domain: 経済
+    statement: 海洋の資源・空間の開発と観測が深海まで広がり、経済に占める海洋の比重が高まる
   - key: food-system
     domain: 経済
     statement: 需要の増加と気候の変化により、食料のつくり方と流れ方の転換が迫られる
@@ -202,6 +208,9 @@ trend_keys:
   - key: transport-demand-growth
     domain: 経済
     statement: 旅客と貨物の移動の量は今世紀半ばまで増え続ける
+  - key: rail-modal-shift
+    domain: 経済
+    statement: 旅客と貨物の輸送の一部が道路・航空から鉄道へ移り、鉄道の分担率が上がる
   - key: housing-surplus
     domain: 経済
     statement: 人口と世帯の減少で住宅が余り、新築が減って既存住宅の改修と空き家の処理が中心になる

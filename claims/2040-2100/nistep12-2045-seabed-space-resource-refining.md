@@ -18,7 +18,7 @@ quantity:
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2041年
 conditions: 第12回デルファイ調査の2回目の回答の集計。社会的実現は日本で施設・設備として使えるようになる時期
 scenario: null
-trend_keys: [resource-scarcity, space-economy]
+trend_keys: [resource-scarcity, ocean-economy, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [陸の鉱山に頼らない金属の供給, 海底・月・小惑星の資源の現地での精製]

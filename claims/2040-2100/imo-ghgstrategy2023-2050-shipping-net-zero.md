@@ -13,7 +13,7 @@ direction: 到達
 quantity: null
 conditions: 2023年の国際海事機関（IMO）の温室効果ガス削減戦略の目標。期限は「2050年までに、またはその前後に」とされる。実現の手段となるネットゼロ枠組み（燃料基準と排出の価格づけ）は2025年10月に採択が1年延期され、2026年も協議が続いている
 scenario: null
-trend_keys: [carbon-neutrality, global-governance]
+trend_keys: [carbon-neutrality, shipping-fuel-transition, global-governance]
 stance: 支持
 trend_keys_proposed: []
 needs: [ゼロ排出の船舶燃料の世界的な供給網, 海運の排出に価格をつける国際的なしくみ]

@@ -18,7 +18,7 @@ quantity:
   baseline: 2008年の国際海運の年間排出量。2030年の目安は少なくとも20%（できれば30%）削減
 conditions: 2023年の国際海事機関（IMO）の温室効果ガス削減戦略の中間の目安（indicative checkpoint）。義務づけの手段となるネットゼロ枠組みは2025年10月の特別会合で採択が1年延期された
 scenario: null
-trend_keys: [carbon-neutrality, energy-transition]
+trend_keys: [carbon-neutrality, shipping-fuel-transition, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [温室効果ガスをほぼ出さない船舶燃料の大量の供給, 新しい燃料に対応した船と港の設備]

@@ -80,7 +80,7 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python pyyaml p
 
 ## 集め方
 
-6 つの区分（米国・中国・欧州・国際機関・超長期・日本）をそれぞれ 2 つの担当に分けて集め、そのあと技術の見通しを 5 つの担当（日本の科学技術予測、アジアの技術予測、病気と医療、資源・材料・循環、計算・通信・ロボット・移動）で足しました。分担とまだ薄いところは [collect/segments.md](collect/segments.md)、担当への指示は [templates/_brief.md](templates/_brief.md)、足し方は [collect/README.md](collect/README.md) にあります。
+6 つの区分（米国・中国・欧州・国際機関・超長期・日本）をそれぞれ 2 つの担当に分けて集め、そのあと技術の見通しを 5 つの担当（日本の科学技術予測、アジアの技術予測、病気と医療、資源・材料・循環、計算・通信・ロボット・移動）で足しました。さらに、薄かった 3 つの区分（通信と記憶、中国と韓国の技術予測、海運・鉄道・物流）を、それぞれ 2 つの担当で足しました。分担とまだ薄いところは [collect/segments.md](collect/segments.md)、担当への指示は [templates/_brief.md](templates/_brief.md)、足し方は [collect/README.md](collect/README.md) にあります。
 
 ## ライセンス
 
