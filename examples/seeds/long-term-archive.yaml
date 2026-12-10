@@ -1,0 +1,10 @@
+# 例: 数百年〜千年もつ記録媒体（架空のシーズ）
+name: 千年もつ記録媒体
+description: >
+  ガラスや石英に情報を書き込み、電源も保守も無しで数百年から千年以上読める記録媒体。
+  放射性廃棄物の処分場の記録、文化の記録、長期の科学データの保存に使う。
+needs: [処分場の記録を遠い世代に残す, 文化と科学データの長期保存]
+functions: [preserve-record, data-store]
+ipc: [G11B]
+tech_status:
+  preserve-record: 空白U

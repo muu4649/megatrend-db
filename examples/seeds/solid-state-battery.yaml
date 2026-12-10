@@ -1,0 +1,9 @@
+# 例: 全固体電池（架空のシーズ）
+name: 全固体電池
+description: >
+  可燃性の電解液を固体の電解質に置き換えた蓄電池。電気自動車と電力網の蓄電に使う。
+needs: [再生可能エネルギーの変動を吸収する蓄電, 電気自動車の航続距離]
+functions: [energy-store]
+ipc: [H01M10/0562]
+tech_status:
+  energy-store: 定着

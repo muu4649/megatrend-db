@@ -1,0 +1,731 @@
+"""メガトレンド・データベースの共通処理.
+
+読み込み・検査・合意と分岐の判定・突き合わせを 1 か所にまとめる。
+scripts/check.py（検査と一覧の生成）と scripts/mtdb.py（突き合わせの CLI）から使う。
+"""
+from __future__ import annotations
+
+import csv
+import io
+import json
+import math
+import re
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+
+KINDS = ["トレンド", "事象", "閾値", "状態"]
+DIRECTIONS = ["増加", "減少", "頂点", "底", "転換", "出現", "消滅", "維持", "到達", "分岐"]
+DOMAINS = ["社会", "技術", "経済", "環境", "政治", "価値観", "宇宙・地球"]
+STANCES = ["支持", "反対", "条件付き"]
+PUBLISHER_TYPES = ["政府", "国際機関", "公的研究機関", "シンクタンク", "企業", "学術", "財団・市民団体", "未来学者・個人"]
+SOURCE_REGIONS = ["米国", "中国", "欧州", "日本", "国際", "その他"]
+MAIN_REGIONS = ["米国", "中国", "欧州", "日本", "国際"]
+VERIFICATIONS = ["確認済み", "一部未検証", "未検証"]
+VERIFICATION_FACTOR = {"確認済み": 1.0, "一部未検証": 0.85, "未検証": 0.7}
+
+REQUIRED = [
+    "id", "title", "kind", "certainty", "target_year", "bucket", "scope", "domain", "direction",
+    "conditions", "trend_keys", "stance", "needs", "functions", "source", "verification",
+    "collected_by", "updated",
+]
+SOURCE_REQUIRED = ["title", "publisher", "publisher_type", "region", "year", "url", "accessed", "language"]
+BODY_SECTIONS = ["## 見通し", "## 根拠と前提", "## 技術・事業への含意"]
+ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+COLLECTOR_RE = re.compile(r"^[a-z]+(?:-[a-z0-9]+)*$")
+FIRST_PERSON = ["筆者", "私は", "私の", "記憶している", "記憶では"]
+# URL の中の /home/ は除く（直前がホスト名の文字なら手元のパスではない）
+PERSONAL_RE = re.compile(r"(?<![A-Za-z0-9.])/Users/[A-Za-z]|(?<![A-Za-z0-9.])/home/[a-z]|C:\\\\Users|[\w.+-]+@[\w-]+\.[a-z]{2,}")
+
+# 合意の根拠が、目標・シナリオ・推測だけのものを見分けるための「予測の側の確度」
+STRONG_CERTAINTY = {"確定", "準確定", "モデル予測", "専門家予測"}
+CDM_LABELS = ["合意", "地域内合意", "逆の合意", "分岐", "孤立", "沈黙"]
+CDM_SHORT = {"合意": "合", "地域内合意": "域", "逆の合意": "逆", "分岐": "分", "孤立": "孤", "沈黙": "黙"}
+
+
+# ---------------------------------------------------------------------------
+# 語彙
+# ---------------------------------------------------------------------------
+
+def _load_yaml(path: Path) -> Any:
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def load_vocab(root: Path = ROOT) -> dict[str, Any]:
+    """vocab/ の 5 ファイルを読み込む."""
+    v: dict[str, Any] = {}
+    v["buckets"] = _load_yaml(root / "vocab/buckets.yaml")["buckets"]
+    v["certainty"] = {c["key"]: c for c in _load_yaml(root / "vocab/certainty.yaml")["certainty"]}
+    v["functions"] = {f["key"]: f for f in _load_yaml(root / "vocab/functions.yaml")["functions"]}
+    v["trend_keys"] = {t["key"]: t for t in _load_yaml(root / "vocab/trend_keys.yaml")["trend_keys"]}
+    v["tech_domains"] = {d["key"]: d for d in _load_yaml(root / "vocab/tech_domains.yaml")["tech_domains"]}
+    return v
+
+
+def bucket_keys(vocab: dict[str, Any]) -> list[str]:
+    return [b["key"] for b in vocab["buckets"]]
+
+
+def bucket_label(vocab: dict[str, Any], key: str) -> str:
+    for b in vocab["buckets"]:
+        if b["key"] == key:
+            return b["label"]
+    return key
+
+
+def bucket_of(year: int, vocab: dict[str, Any]) -> str | None:
+    """年から年代の key を返す. 2040 年より前なら None."""
+    for b in vocab["buckets"]:
+        if b["from"] <= year <= b["to"]:
+            return b["key"]
+    return None
+
+
+# ---------------------------------------------------------------------------
+# 見通しの読み込み
+# ---------------------------------------------------------------------------
+
+@dataclass
+class Claim:
+    path: Path
+    meta: dict[str, Any]
+    body: str
+
+    @property
+    def id(self) -> str:
+        return str(self.meta.get("id", ""))
+
+    @property
+    def bucket(self) -> str:
+        return str(self.meta.get("bucket", ""))
+
+    @property
+    def source(self) -> dict[str, Any]:
+        s = self.meta.get("source")
+        return s if isinstance(s, dict) else {}
+
+    @property
+    def publisher(self) -> str:
+        return normalize_publisher(str(self.source.get("publisher", "")))
+
+    @property
+    def region(self) -> str:
+        return str(self.source.get("region", ""))
+
+    @property
+    def primary_key(self) -> str | None:
+        keys = self.meta.get("trend_keys") or []
+        return keys[0] if keys else None
+
+    @property
+    def functions(self) -> list[str]:
+        return [f for f in (self.meta.get("functions") or []) if isinstance(f, str)]
+
+    @property
+    def certainty(self) -> str:
+        return str(self.meta.get("certainty", ""))
+
+    @property
+    def stance(self) -> str:
+        return str(self.meta.get("stance", ""))
+
+    @property
+    def year(self) -> int:
+        try:
+            return int(self.meta.get("target_year"))
+        except (TypeError, ValueError):
+            return 0
+
+
+def normalize_publisher(name: str) -> str:
+    """発行元の名前をそろえる. 括弧の中に略称があれば略称を使う."""
+    name = name.strip()
+    m = re.search(r"[（(]([^）)]+)[）)]\s*$", name)
+    if m and len(m.group(1)) <= 24:
+        return m.group(1).strip()
+    return name
+
+
+def split_front_matter(text: str) -> tuple[dict[str, Any] | None, str, str | None]:
+    """front matter と本文に分ける. 読めなければ (None, 本文, 理由)."""
+    if not text.startswith("---\n"):
+        return None, text, "front matter がありません"
+    end = text.find("\n---", 4)
+    if end < 0:
+        return None, text, "front matter の終わり（---）がありません"
+    head = text[4:end]
+    body = text[end + 4:].lstrip("\n")
+    try:
+        meta = yaml.safe_load(head)
+    except yaml.YAMLError as e:  # noqa: PERF203
+        return None, body, f"YAML が読めません: {str(e).splitlines()[0]}"
+    if not isinstance(meta, dict):
+        return None, body, "front matter が辞書ではありません"
+    return meta, body, None
+
+
+def claim_paths(root: Path = ROOT) -> list[Path]:
+    return sorted(p for p in (root / "claims").glob("*/*.md") if not p.name.startswith("_"))
+
+
+def load_claims(root: Path = ROOT) -> tuple[list[Claim], list[str]]:
+    """claims/ の全件を読み込む. 読めなかったものは理由を返す."""
+    claims, errors = [], []
+    for p in claim_paths(root):
+        meta, body, err = split_front_matter(p.read_text(encoding="utf-8"))
+        rel = p.relative_to(root).as_posix()
+        if err:
+            errors.append(f"{rel}: {err}")
+            continue
+        claims.append(Claim(path=p, meta=meta, body=body))
+    return claims, errors
+
+
+# ---------------------------------------------------------------------------
+# 検査
+# ---------------------------------------------------------------------------
+
+def _is_date(v: Any) -> bool:
+    if isinstance(v, date):
+        return True
+    return isinstance(v, str) and bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", v))
+
+
+def _as_list(v: Any) -> list[Any]:
+    if v is None:
+        return []
+    return v if isinstance(v, list) else [v]
+
+
+def validate(claims: list[Claim], vocab: dict[str, Any], root: Path = ROOT) -> tuple[list[str], list[str]]:
+    """全件を検査し、(誤り, 注意) を返す."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    seen: dict[str, str] = {}
+    buckets = set(bucket_keys(vocab))
+    for c in claims:
+        rel = c.path.relative_to(root).as_posix()
+        m = c.meta
+        e = lambda msg: errors.append(f"{rel}: {msg}")  # noqa: E731
+        w = lambda msg: warnings.append(f"{rel}: {msg}")  # noqa: E731
+
+        for k in REQUIRED:
+            if m.get(k) in (None, "", []):
+                e(f"必須の {k} がありません")
+        cid = c.id
+        if cid and not ID_RE.match(cid):
+            e(f"id は英小文字・数字・ハイフンだけにします: {cid}")
+        if cid and c.path.stem != cid:
+            e(f"id とファイル名が違います: {cid}")
+        if cid in seen:
+            e(f"id が {seen[cid]} と重複しています")
+        seen[cid] = rel
+
+        if m.get("kind") and m["kind"] not in KINDS:
+            e(f"kind の値が不正です: {m['kind']}")
+        if m.get("certainty") and m["certainty"] not in vocab["certainty"]:
+            e(f"certainty の値が不正です: {m['certainty']}")
+        if m.get("direction") and m["direction"] not in DIRECTIONS:
+            e(f"direction の値が不正です: {m['direction']}")
+        if m.get("stance") and m["stance"] not in STANCES:
+            e(f"stance の値が不正です: {m['stance']}")
+        if m.get("verification") and m["verification"] not in VERIFICATIONS:
+            e(f"verification の値が不正です: {m['verification']}")
+        for d in _as_list(m.get("domain")):
+            if d not in DOMAINS:
+                e(f"domain の値が不正です: {d}")
+
+        year = m.get("target_year")
+        if year is not None and not isinstance(year, int):
+            e(f"target_year は整数にします: {year}")
+        elif isinstance(year, int):
+            b = bucket_of(year, vocab)
+            if b is None:
+                e(f"target_year が 2040 年より前です: {year}")
+            elif m.get("bucket") != b:
+                e(f"bucket が target_year と合いません（{year} 年は {b}）")
+        if m.get("bucket") and m["bucket"] not in buckets:
+            e(f"bucket の値が不正です: {m['bucket']}")
+        if m.get("bucket") and c.path.parent.name != m.get("bucket"):
+            e(f"フォルダ {c.path.parent.name} と bucket {m.get('bucket')} が違います")
+        yr = m.get("year_range")
+        if yr not in (None, []):
+            if not (isinstance(yr, list) and len(yr) == 2 and all(isinstance(x, int) for x in yr) and yr[0] <= yr[1]):
+                e(f"year_range は [始め, 終わり] の整数にします: {yr}")
+
+        q = m.get("quantity")
+        if q not in (None, {}, ""):
+            if not isinstance(q, dict):
+                e("quantity は辞書にします")
+            else:
+                for k in ("value", "low", "high"):
+                    if q.get(k) is not None and not isinstance(q.get(k), (int, float)):
+                        w(f"quantity.{k} が数値ではありません: {q.get(k)}")
+                if q.get("value") is not None and not q.get("unit"):
+                    w("quantity に unit がありません")
+
+        if m.get("certainty") == "シナリオ" and not m.get("scenario"):
+            e("certainty がシナリオなのに scenario（シナリオ名）がありません")
+
+        keys = _as_list(m.get("trend_keys"))
+        if len(keys) > 3:
+            w("trend_keys は 3 個までにします")
+        for k in keys:
+            if k not in vocab["trend_keys"]:
+                e(f"trend_keys の値が vocab にありません: {k}（無いときは trend_keys_proposed に書く）")
+        fns = _as_list(m.get("functions"))
+        if len(fns) > 4:
+            w("functions は 4 個までにします")
+        for f in fns:
+            if f not in vocab["functions"]:
+                e(f"functions の値が vocab にありません: {f}")
+        for t in _as_list(m.get("tech_domains")):
+            if t not in vocab["tech_domains"]:
+                e(f"tech_domains の値が vocab にありません: {t}")
+        if not isinstance(m.get("needs"), list):
+            e("needs はリストにします")
+
+        s = m.get("source")
+        if not isinstance(s, dict):
+            e("source は辞書にします")
+        else:
+            for k in SOURCE_REQUIRED:
+                if s.get(k) in (None, ""):
+                    e(f"source.{k} がありません")
+            if s.get("publisher_type") and s["publisher_type"] not in PUBLISHER_TYPES:
+                e(f"source.publisher_type の値が不正です: {s['publisher_type']}")
+            if s.get("region") and s["region"] not in SOURCE_REGIONS:
+                e(f"source.region の値が不正です: {s['region']}")
+            if s.get("url") and not str(s["url"]).startswith(("http://", "https://")):
+                e(f"source.url が URL ではありません: {s['url']}")
+            if s.get("accessed") and not _is_date(s["accessed"]):
+                e(f"source.accessed は YYYY-MM-DD にします: {s['accessed']}")
+            if s.get("year") is not None and not isinstance(s.get("year"), int):
+                w(f"source.year が整数ではありません: {s.get('year')}")
+        if m.get("updated") and not _is_date(m["updated"]):
+            e(f"updated は YYYY-MM-DD にします: {m['updated']}")
+        if m.get("collected_by") and not COLLECTOR_RE.match(str(m["collected_by"])):
+            e(f"collected_by の形が不正です: {m['collected_by']}")
+
+        body = c.body
+        for sec in BODY_SECTIONS:
+            if sec not in body:
+                w(f"本文に {sec} がありません")
+        if "（未検証）" in body and m.get("verification") == "確認済み":
+            e("本文に（未検証）があるのに verification が確認済みです")
+        for word in FIRST_PERSON:
+            if word in body:
+                w(f"本文に書き手の一人称があります: {word}")
+        full = c.path.read_text(encoding="utf-8")
+        if PERSONAL_RE.search(full):
+            e("個人のパスまたはメールアドレスが含まれています")
+        n = len(re.sub(r"\s", "", body))
+        if n < 150:
+            w(f"本文が短すぎます（{n} 字）")
+    return errors, warnings
+
+
+# ---------------------------------------------------------------------------
+# 合意・分岐・孤立・沈黙
+# ---------------------------------------------------------------------------
+
+def cdm_table(claims: list[Claim], vocab: dict[str, Any]) -> dict[tuple[str, str], dict[str, Any]]:
+    """流れの見出し（最初の trend_keys）と年代の組ごとに判定する."""
+    groups: dict[tuple[str, str], list[Claim]] = defaultdict(list)
+    for c in claims:
+        if c.primary_key and c.bucket:
+            groups[(c.primary_key, c.bucket)].append(c)
+    table: dict[tuple[str, str], dict[str, Any]] = {}
+    for key, cs in groups.items():
+        support = {c.publisher for c in cs if c.stance in ("支持", "条件付き")}
+        oppose = {c.publisher for c in cs if c.stance == "反対"}
+        publishers = {c.publisher for c in cs}
+        regions = {c.region for c in cs if c.stance in ("支持", "条件付き")}
+        if oppose and support:
+            label = "分岐"
+        elif oppose and not support:
+            label = "逆の合意" if len(oppose) >= 3 else "孤立"
+        elif len(support) >= 3:
+            label = "合意" if len(regions) >= 2 else "地域内合意"
+        else:
+            label = "孤立"
+        backing = [c for c in cs if c.stance in ("支持", "条件付き")] if label != "逆の合意" else \
+            [c for c in cs if c.stance == "反対"]
+        weak = bool(backing) and not any(c.certainty in STRONG_CERTAINTY for c in backing)
+        table[key] = {
+            "label": label,
+            "weak_basis": weak,
+            "n": len(cs),
+            "publishers": sorted(publishers),
+            "support": sorted(support),
+            "oppose": sorted(oppose),
+            "regions": sorted({c.region for c in cs}),
+            "claims": sorted(c.id for c in cs),
+        }
+    # 沈黙: その年代に無いが、前後の年代にある
+    order = bucket_keys(vocab)
+    for tk in {k for k, _ in groups}:
+        present = {b for (k, b) in groups if k == tk}
+        for i, b in enumerate(order):
+            if b in present:
+                continue
+            prev_b = order[i - 1] if i > 0 else None
+            next_b = order[i + 1] if i + 1 < len(order) else None
+            if (prev_b in present) or (next_b in present):
+                table[(tk, b)] = {"label": "沈黙", "weak_basis": False, "n": 0, "publishers": [], "support": [],
+                                  "oppose": [], "regions": [], "claims": []}
+    return table
+
+
+def timing_dissent(claims: list[Claim], min_spread: int = 20) -> list[dict[str, Any]]:
+    """事象・閾値の見通しで、同じ流れ・同じ向きなのに時期が min_spread 年以上ずれるもの."""
+    groups: dict[tuple[str, str], list[Claim]] = defaultdict(list)
+    for c in claims:
+        if c.meta.get("kind") in ("事象", "閾値") and c.primary_key and c.stance != "反対":
+            groups[(c.primary_key, str(c.meta.get("direction")))].append(c)
+    out = []
+    for (tk, direction), cs in sorted(groups.items()):
+        if len({c.publisher for c in cs}) < 2:
+            continue
+        lo = min(cs, key=lambda c: c.year)
+        hi = max(cs, key=lambda c: c.year)
+        if hi.year - lo.year >= min_spread:
+            out.append({"trend_key": tk, "direction": direction, "spread": hi.year - lo.year,
+                        "earliest": (lo.year, lo.id, lo.publisher), "latest": (hi.year, hi.id, hi.publisher),
+                        "n": len(cs)})
+    return sorted(out, key=lambda d: -d["spread"])
+
+
+def region_views(claims: list[Claim], bucket: str) -> dict[str, dict[str, Counter]]:
+    """年代を 1 つ決め、流れごとに出典の地域別の立場を数える."""
+    views: dict[str, dict[str, Counter]] = defaultdict(lambda: defaultdict(Counter))
+    for c in claims:
+        if c.bucket == bucket and c.primary_key:
+            views[c.primary_key][c.region][c.stance] += 1
+    return views
+
+
+# ---------------------------------------------------------------------------
+# 出力（jsonl・csv）
+# ---------------------------------------------------------------------------
+
+def _plain(v: Any) -> Any:
+    if isinstance(v, date):
+        return v.isoformat()
+    if isinstance(v, dict):
+        return {k: _plain(x) for k, x in v.items()}
+    if isinstance(v, list):
+        return [_plain(x) for x in v]
+    return v
+
+
+def claim_record(c: Claim, table: dict[tuple[str, str], dict[str, Any]] | None = None) -> dict[str, Any]:
+    rec = _plain(dict(c.meta))
+    rec["path"] = c.path.relative_to(c.path.parents[2]).as_posix()
+    rec["body"] = c.body.strip()
+    if table is not None and c.primary_key:
+        rec["cdm"] = table.get((c.primary_key, c.bucket), {}).get("label")
+    return rec
+
+
+CSV_COLUMNS = [
+    "id", "bucket", "target_year", "title", "kind", "certainty", "direction", "stance", "cdm", "scope",
+    "domain", "trend_keys", "functions", "needs", "tech_domains", "publisher", "publisher_type",
+    "source_region", "source_year", "url", "verification", "collected_by",
+]
+
+
+def to_csv(records: list[dict[str, Any]]) -> str:
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=CSV_COLUMNS)
+    w.writeheader()
+    for r in records:
+        s = r.get("source") or {}
+        w.writerow({
+            "id": r.get("id"), "bucket": r.get("bucket"), "target_year": r.get("target_year"),
+            "title": r.get("title"), "kind": r.get("kind"), "certainty": r.get("certainty"),
+            "direction": r.get("direction"), "stance": r.get("stance"), "cdm": r.get("cdm"),
+            "scope": r.get("scope"), "domain": "|".join(_as_list(r.get("domain"))),
+            "trend_keys": "|".join(_as_list(r.get("trend_keys"))),
+            "functions": "|".join(_as_list(r.get("functions"))),
+            "needs": "|".join(str(x) for x in _as_list(r.get("needs"))),
+            "tech_domains": "|".join(_as_list(r.get("tech_domains"))),
+            "publisher": s.get("publisher"), "publisher_type": s.get("publisher_type"),
+            "source_region": s.get("region"), "source_year": s.get("year"), "url": s.get("url"),
+            "verification": r.get("verification"), "collected_by": r.get("collected_by"),
+        })
+    return buf.getvalue()
+
+
+def to_jsonl(records: list[dict[str, Any]]) -> str:
+    return "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in records)
+
+
+# ---------------------------------------------------------------------------
+# 突き合わせ（シーズ・技術・ニーズ → 見通し）
+# ---------------------------------------------------------------------------
+
+CONTENT_CHAR = re.compile(r"[一-龥々〆ァ-ヶーa-z0-9]")
+
+
+def bigrams(text: str) -> set[str]:
+    """日本語でも使える文字の 2-gram. 空白・記号を除き、ひらがなだけの組（「する」「ため」など）は捨てる."""
+    t = re.sub(r"[\s、。・，．,.()（）「」『』\[\]【】:：;；/／!！?？\-—]", "", text.lower())
+    grams = {t[i:i + 2] for i in range(len(t) - 1)}
+    return {g for g in grams if CONTENT_CHAR.search(g)}
+
+
+def ipc_to_domains(codes: list[str], vocab: dict[str, Any]) -> list[str]:
+    """特許分類（IPC・CPC の先頭）から技術分野を引く. 長く一致したものを優先する."""
+    hits: list[str] = []
+    for code in codes:
+        code = code.replace(" ", "").upper()
+        best, best_len = None, 0
+        for key, d in vocab["tech_domains"].items():
+            for prefix in d.get("ipc", []):
+                p = prefix.upper()
+                if code.startswith(p) and len(p) > best_len:
+                    best, best_len = key, len(p)
+        if best and best not in hits:
+            hits.append(best)
+    return hits
+
+
+def text_to_functions(text: str, vocab: dict[str, Any]) -> dict[str, list[str]]:
+    """自由文から機能を当てる. 機能ごとに当たった語を返す."""
+    found: dict[str, list[str]] = {}
+    low = text.lower()
+    for key, f in vocab["functions"].items():
+        words = [kw for kw in f.get("keywords", []) if str(kw).lower() in low]
+        if words:
+            found[key] = words
+    return found
+
+
+def seed_functions(seed: dict[str, Any], vocab: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """シーズの記述から、需要を見る機能と重み・理由を決める."""
+    fns: dict[str, dict[str, Any]] = {}
+
+    def put(key: str, weight: float, reason: str) -> None:
+        if key not in vocab["functions"]:
+            return
+        cur = fns.get(key)
+        if cur is None or weight > cur["weight"]:
+            fns[key] = {"weight": weight, "reasons": (cur or {}).get("reasons", []) + [reason]}
+        else:
+            cur["reasons"].append(reason)
+
+    explicit = _as_list(seed.get("functions"))
+    for f in explicit:
+        put(f, 1.0, "明示")
+    domains = list(_as_list(seed.get("tech_domains")))
+    for d in ipc_to_domains(_as_list(seed.get("ipc")), vocab):
+        if d not in domains:
+            domains.append(d)
+    # 機能を明示したときは、分野からの推定は補助にとどめる（分野の機能は広すぎるため）
+    w_domain = 0.25 if explicit else 0.6
+    for d in domains:
+        for f in vocab["tech_domains"].get(d, {}).get("functions", []):
+            put(f, w_domain, f"分野:{d}")
+    text = " ".join(str(x) for x in [seed.get("name", ""), seed.get("description", ""),
+                                      " ".join(str(n) for n in _as_list(seed.get("needs")))])
+    for f, words in text_to_functions(text, vocab).items():
+        put(f, 0.7, "語:" + "・".join(words[:3]))
+    return fns
+
+
+def score_claims(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
+                 fns: dict[str, dict[str, Any]] | None = None) -> list[dict[str, Any]]:
+    """見通しごとに、シーズとの関係の強さ（relevance）と根拠の強さを掛けた得点を出す."""
+    fns = fns if fns is not None else seed_functions(seed, vocab)
+    seed_text = " ".join(str(x) for x in [seed.get("name", ""), seed.get("description", ""),
+                                           " ".join(str(n) for n in _as_list(seed.get("needs")))])
+    sb = bigrams(seed_text)
+    domains = set(_as_list(seed.get("tech_domains"))) | set(ipc_to_domains(_as_list(seed.get("ipc")), vocab))
+    out = []
+    for c in claims:
+        matched = [f for f in c.functions if f in fns]
+        fn_score = sum(fns[f]["weight"] for f in matched) / math.sqrt(max(len(c.functions), 1))
+        text_sim = 0.0
+        if sb:
+            cb = bigrams(" ".join([str(c.meta.get("title", "")), " ".join(str(n) for n in _as_list(c.meta.get("needs"))),
+                                   c.body]))
+            text_sim = len(sb & cb) / len(sb)
+        dom_bonus = 0.2 if domains & set(_as_list(c.meta.get("tech_domains"))) else 0.0
+        relevance = fn_score + 0.5 * text_sim + dom_bonus
+        # 弱い機能の一致だけ（分野からの推定）で文も合わないものは外す
+        if fn_score < 0.5 and text_sim < 0.35:
+            continue
+        w_cert = float(vocab["certainty"].get(c.certainty, {}).get("weight", 0.3))
+        w_ver = VERIFICATION_FACTOR.get(str(c.meta.get("verification")), 0.7)
+        out.append({"claim": c, "matched": matched, "relevance": round(relevance, 3),
+                    "text_sim": round(text_sim, 3), "score": round(relevance * w_cert * w_ver, 3)})
+    return sorted(out, key=lambda r: (-r["score"], r["claim"].year))
+
+
+TECH_STATUS = ["定着", "単発", "空白U", "空白IK", "不明"]
+PSIM_CELLS = {
+    ("合意", "空白U"): "★空隙（皆が要ると言い、誰も作っていない）",
+    ("地域内合意", "空白U"): "★空隙（一つの地域で合意、技術の投資は無い）",
+    ("合意", "空白IK"): "▲過剰期待（皆が要ると言うが、技術的に閉じているか枯れている）",
+    ("分岐", "定着"): "先行投資（見方は割れているが、技術は既に一方へ賭けている）",
+    ("合意", "定着"): "主戦場（差別化が難しい）",
+    ("孤立", "空白U"): "ワイルドカード（少数説で、技術も無い）",
+}
+
+
+def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
+             table: dict[tuple[str, str], dict[str, Any]] | None = None, top: int = 8) -> dict[str, Any]:
+    """シーズから、年代ごとの需要の見通し・分岐・地域の見方・PSIM の型を組み立てる."""
+    table = table if table is not None else cdm_table(claims, vocab)
+    fns = seed_functions(seed, vocab)
+    scored = score_claims(claims, vocab, seed, fns)
+    by_bucket: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in scored:
+        by_bucket[r["claim"].bucket].append(r)
+
+    rows = []
+    for b in bucket_keys(vocab):
+        rs = by_bucket.get(b, [])
+        labels = Counter()
+        regions = Counter()
+        certs = Counter()
+        for r in rs:
+            c = r["claim"]
+            labels[table.get((c.primary_key, b), {}).get("label", "孤立")] += 1
+            regions[c.region] += 1
+            certs[c.certainty] += 1
+        rows.append({"bucket": b, "label": bucket_label(vocab, b), "n": len(rs),
+                     "demand": round(sum(r["score"] for r in rs), 2), "cdm": dict(labels),
+                     "regions": dict(regions), "certainty": dict(certs), "top": rs[:top]})
+
+    decades = Counter()
+    for r in by_bucket.get("2040-2100", []):
+        decades[(r["claim"].year // 10) * 10] += r["score"]
+
+    dissent = []
+    seen_keys = set()
+    for r in scored:
+        c = r["claim"]
+        key = (c.primary_key, c.bucket)
+        if key in seen_keys:
+            continue
+        entry = table.get(key)
+        if entry and entry["label"] == "分岐":
+            seen_keys.add(key)
+            dissent.append({"trend_key": c.primary_key, "bucket": c.bucket,
+                            "statement": vocab["trend_keys"].get(c.primary_key, {}).get("statement", ""),
+                            "support": entry["support"], "oppose": entry["oppose"]})
+
+    matched_keys = {r["claim"].primary_key for r in scored}
+    timing = [t for t in timing_dissent(claims) if t["trend_key"] in matched_keys]
+
+    region_view: dict[str, Counter] = defaultdict(Counter)
+    for r in by_bucket.get("2040-2100", []):
+        c = r["claim"]
+        region_view[c.region][c.stance] += 1
+
+    psim = []
+    status = seed.get("tech_status") or {}
+    if status:
+        for f, st in status.items():
+            if f not in vocab["functions"]:
+                continue
+            cs = [r for r in scored if f in r["claim"].functions]
+            cell_counts = Counter()
+            for r in cs:
+                lab = table.get((r["claim"].primary_key, r["claim"].bucket), {}).get("label", "孤立")
+                cell_counts[(lab, st)] += 1
+            if not cs:
+                cell = "◆技術押し（技術はあるが、見通しが語らない）" if st == "定着" else "判定不能（見通しにも技術にも無い）"
+                psim.append({"function": f, "status": st, "cells": {}, "reading": cell})
+                continue
+            main = cell_counts.most_common(1)[0][0]
+            psim.append({"function": f, "status": st, "cells": {f"{a}×{b}": n for (a, b), n in cell_counts.items()},
+                         "reading": PSIM_CELLS.get(main, f"{main[0]}×{main[1]}")})
+
+    first = next((row["bucket"] for row in rows if row["n"] >= 2), None)
+    return {"seed": seed, "functions": fns, "rows": rows, "decades": dict(sorted(decades.items())),
+            "dissent": dissent, "timing": timing, "region_view": {k: dict(v) for k, v in region_view.items()},
+            "psim": psim, "first_bucket": first, "n_matched": len(scored)}
+
+
+def _claim_line(r: dict[str, Any], table: dict[tuple[str, str], dict[str, Any]]) -> str:
+    c = r["claim"]
+    e = table.get((c.primary_key, c.bucket), {})
+    lab = e.get("label", "孤立") + ("*" if e.get("weak_basis") and e.get("label") in ("合意", "地域内合意", "逆の合意") else "")
+    pub = c.source.get("publisher", "")
+    return (f"- [{lab}] {c.meta.get('title')}（{c.year}年・{c.certainty}・{pub}・{c.region}）"
+            f" 得点 {r['score']} — 機能 {', '.join(r['matched']) or '（語の一致）'} — `{c.id}`")
+
+
+def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
+                    table: dict[tuple[str, str], dict[str, Any]]) -> str:
+    """forecast の結果を Markdown にする."""
+    seed = result["seed"]
+    lines = [f"# 見通しとの突き合わせ: {seed.get('name', '（名前なし）')}", ""]
+    if seed.get("description"):
+        lines += [str(seed["description"]).strip(), ""]
+    lines += ["## 突き合わせに使った機能", "", "| 機能 | 重み | 理由 |", "|---|---|---|"]
+    for f, d in sorted(result["functions"].items(), key=lambda x: -x[1]["weight"]):
+        lines.append(f"| {vocab['functions'][f]['label']}（`{f}`） | {d['weight']} | {'、'.join(d['reasons'])} |")
+    lines += ["", f"合う見通しは {result['n_matched']} 件。"
+              f"需要が 2 件以上の見通しで示される最初の年代: {bucket_label(vocab, result['first_bucket']) if result['first_bucket'] else 'なし'}。", ""]
+
+    lines += ["## 年代ごとの需要の見通し", "",
+              "得点は「シーズとの関係の強さ × 見通しの根拠の強さ」の合計で、起こる確率ではありません。", "",
+              "| 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |", "|---|---|---|---|---|---|---|"]
+    for row in result["rows"]:
+        if row["n"] == 0:
+            continue
+        cdm = row["cdm"]
+        regions = "、".join(f"{k}{v}" for k, v in sorted(row["regions"].items(), key=lambda x: -x[1]))
+        lines.append(f"| {row['label']} | {row['n']} | {row['demand']} | {cdm.get('合意', 0) + cdm.get('地域内合意', 0)} | "
+                     f"{cdm.get('分岐', 0)} | {cdm.get('孤立', 0)} | {regions} |")
+    empty = [row["label"] for row in result["rows"] if row["n"] == 0]
+    if empty:
+        lines += ["", f"合う見通しが無い年代（沈黙）: {'、'.join(empty)}"]
+
+    if result["decades"]:
+        lines += ["", "### 21 世紀後半の 10 年ごと", "", "| 10 年 | 得点の合計 |", "|---|---|"]
+        for d, s in result["decades"].items():
+            lines.append(f"| {d}年代 | {round(s, 2)} |")
+
+    for row in result["rows"]:
+        if not row["top"]:
+            continue
+        lines += ["", f"## {row['label']}: 上位の見通し", ""]
+        lines += [_claim_line(r, table) for r in row["top"]]
+
+    if result["dissent"]:
+        lines += ["", "## 分岐している論点（不確実性。ここが signpost の候補）", ""]
+        for d in result["dissent"][:10]:
+            lines.append(f"- **{d['trend_key']}**（{bucket_label(vocab, d['bucket'])}）: 主流「{d['statement']}」"
+                         f" — 支持 {', '.join(d['support'])} ／ 反対 {', '.join(d['oppose'])}")
+    if result["timing"]:
+        lines += ["", "## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）", ""]
+        for t in result["timing"][:10]:
+            lines.append(f"- **{t['trend_key']}**（{t['direction']}）: 早い {t['earliest'][0]}年（{t['earliest'][2]}）"
+                         f"〜 遅い {t['latest'][0]}年（{t['latest'][2]}）、差 {t['spread']} 年")
+    if result["region_view"]:
+        lines += ["", "## 出典の地域ごとの見方（21 世紀後半）", "", "| 地域 | 支持 | 反対 | 条件付き |", "|---|---|---|---|"]
+        for region in MAIN_REGIONS + ["その他"]:
+            v = result["region_view"].get(region)
+            if v:
+                lines.append(f"| {region} | {v.get('支持', 0)} | {v.get('反対', 0)} | {v.get('条件付き', 0)} |")
+    if result["psim"]:
+        lines += ["", "## 二重型付け（見通しの型 × 技術の状態）", "", "| 機能 | 技術の状態 | 見通しの型ごとの件数 | 読み |", "|---|---|---|---|"]
+        for p in result["psim"]:
+            cells = "、".join(f"{k} {v}" for k, v in p["cells"].items()) or "—"
+            lines.append(f"| {vocab['functions'][p['function']]['label']} | {p['status']} | {cells} | {p['reading']} |")
+    lines += ["", "## 読み方の注意", "",
+              "- 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。",
+              "- 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。",
+              "- 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。"]
+    return "\n".join(lines) + "\n"

@@ -1,0 +1,179 @@
+# 要求機能（システムの水準、20 年以上変わりにくい粒度）。
+# 見通しが本当になったとき、需要が増える（または減る）機能を、ここから選ぶ。
+# keywords は自由文から機能を当てるための語（日本語・英語）。scripts/mtdb.py が使う。
+functions:
+  # --- エネルギー ---
+  - key: energy-generate
+    label: エネルギーを生み出す
+    group: エネルギー
+    keywords: [発電, 再生可能エネルギー, 太陽光, 風力, 地熱, 核融合, 原子力, 熱源, power generation, renewable, solar, wind, fusion, nuclear]
+  - key: energy-store
+    label: エネルギーを貯める
+    group: エネルギー
+    keywords: [蓄電, 電池, 蓄熱, 水素貯蔵, 揚水, battery, storage, hydrogen storage]
+  - key: energy-transmit
+    label: エネルギーを運ぶ
+    group: エネルギー
+    keywords: [送電, 配電, 送電網, 超電導, パイプライン, 無線給電, grid, transmission, superconducting]
+  - key: energy-efficiency
+    label: エネルギーを節約する
+    group: エネルギー
+    keywords: [省エネ, 高効率, 低消費電力, パワー半導体, ヒートポンプ, efficiency, low power]
+  - key: heat-manage
+    label: 熱を逃がす・管理する
+    group: エネルギー
+    keywords: [放熱, 冷却, 断熱, 熱管理, 排熱, cooling, thermal management]
+  # --- 物質・資源 ---
+  - key: resource-secure
+    label: 資源を採る・確保する
+    group: 物質・資源
+    keywords: [鉱物, レアアース, 採掘, 深海鉱物, 宇宙資源, リン, ヘリウム, critical minerals, mining]
+  - key: material-recover
+    label: 物質を分離・回収する
+    group: 物質・資源
+    keywords: [リサイクル, 再資源化, 分離, 精製, 回収, 解重合, recycling, recovery, separation]
+  - key: material-substitute
+    label: 物質を置き換える
+    group: 物質・資源
+    keywords: [代替材料, 脱フッ素, PFAS, 脱石油, バイオマス, 代替, substitution, bio-based]
+  - key: carbon-capture
+    label: 二酸化炭素を回収・固定する
+    group: 物質・資源
+    keywords: [二酸化炭素回収, CCS, CCUS, 直接空気回収, DAC, 炭素除去, carbon capture, carbon removal]
+  - key: pollutant-remove
+    label: 有害物質を除く・無害化する
+    group: 物質・資源
+    keywords: [浄化, 除染, 無害化, マイクロプラスチック, 大気汚染, remediation, pollution control]
+  - key: water-supply
+    label: 水をつくる・届ける
+    group: 物質・資源
+    keywords: [淡水化, 浄水, 水資源, 節水, 水循環, desalination, water]
+  - key: food-produce
+    label: 食料をつくる・保存する
+    group: 物質・資源
+    keywords: [農業, 食料生産, 代替タンパク, 培養肉, 植物工場, 品種改良, food production, agriculture]
+  # --- 情報 ---
+  - key: compute
+    label: 情報を計算・処理する
+    group: 情報
+    keywords: [計算, 半導体, 量子計算, データセンター, プロセッサ, computing, semiconductor, quantum computing]
+  - key: communicate
+    label: 情報を伝える
+    group: 情報
+    keywords: [通信, 6G, 光通信, 光配線, 衛星通信, ネットワーク, communication, network, optical interconnect]
+  - key: data-store
+    label: 情報を蓄える
+    group: 情報
+    keywords: [記憶, メモリ, ストレージ, DNA ストレージ, memory, storage device]
+  - key: sense-measure
+    label: 感知・計測する
+    group: 情報
+    keywords: [センサ, 計測, 観測, 監視, リモートセンシング, sensor, measurement, monitoring]
+  - key: decide-autonomy
+    label: 判断・自律制御する
+    group: 情報
+    keywords: [人工知能, AI, 自律, 自動運転, 意思決定支援, artificial intelligence, autonomous]
+  - key: secure-info
+    label: 情報を守る
+    group: 情報
+    keywords: [セキュリティ, 暗号, 耐量子暗号, 認証, プライバシー, cybersecurity, cryptography]
+  - key: time-position
+    label: 時刻・位置を合わせる
+    group: 情報
+    keywords: [時刻, 暦, 測位, GPS, 原子時計, うるう秒, timekeeping, positioning, navigation]
+  # --- 物理・製造 ---
+  - key: move-transport
+    label: 人や物を動かす・運ぶ
+    group: 物理・製造
+    keywords: [モビリティ, 物流, 輸送, 電動車, 航空, 船舶, mobility, logistics, transport]
+  - key: automate-labor
+    label: 人の作業を代わる
+    group: 物理・製造
+    keywords: [ロボット, 自動化, 省人化, 人手不足, robot, automation, labor shortage]
+  - key: structure-durable
+    label: 構造を支え、長持ちさせる
+    group: 物理・製造
+    keywords: [耐久, 長寿命, 老朽化, インフラ, 補修, durability, infrastructure, aging infrastructure]
+  - key: repair-disassemble
+    label: 直す・解体する
+    group: 物理・製造
+    keywords: [修理, 解体, 易解体, 分解, 再利用, 修理する権利, repair, disassembly, reuse]
+  - key: lightweight
+    label: 軽くする
+    group: 物理・製造
+    keywords: [軽量化, 複合材料, 炭素繊維, lightweight, composite]
+  - key: manufacture-precise
+    label: 精密につくる
+    group: 物理・製造
+    keywords: [微細加工, 精密加工, 積層造形, 3D プリンタ, 半導体製造, precision manufacturing, additive manufacturing]
+  - key: supply-localize
+    label: 生産・供給を地域に分散する
+    group: 物理・製造
+    keywords: [地産地消, サプライチェーン, 国内回帰, 分散生産, reshoring, regionalization, supply chain]
+  # --- 生命・健康 ---
+  - key: diagnose
+    label: 病気を見つける
+    group: 生命・健康
+    keywords: [診断, 検査, 早期発見, 画像診断, diagnosis, screening]
+  - key: treat-prevent
+    label: 病気を治す・防ぐ
+    group: 生命・健康
+    keywords: [治療, 医薬, ワクチン, 遺伝子治療, 再生医療, 抗菌薬, therapy, vaccine, drug]
+  - key: assist-body
+    label: 体の働きを補う
+    group: 生命・健康
+    keywords: [介護, 補綴, 義肢, 高齢者支援, 脳とコンピュータ, care, prosthesis, brain-computer interface]
+  - key: extend-healthspan
+    label: 健康寿命を延ばす
+    group: 生命・健康
+    keywords: [長寿, 老化, 健康寿命, 抗老化, longevity, ageing, healthspan]
+  # --- 環境・安全 ---
+  - key: climate-adapt
+    label: 気候の変化に適応する
+    group: 環境・安全
+    keywords: [適応, 暑熱, 熱波, 洪水, 干ばつ, 海面上昇対策, adaptation, heat, flood, drought]
+  - key: disaster-protect
+    label: 災害から守る
+    group: 環境・安全
+    keywords: [防災, 減災, 地震, 津波, 噴火, 早期警報, disaster, resilience, early warning]
+  - key: ecosystem-restore
+    label: 生態系を保ち、回復する
+    group: 環境・安全
+    keywords: [生物多様性, 生態系, 森林, サンゴ, 回復, biodiversity, ecosystem, restoration]
+  - key: space-operate
+    label: 宇宙で活動する
+    group: 環境・安全
+    keywords: [宇宙輸送, ロケット, 月面, 火星, 宇宙ステーション, 宇宙居住, space transport, lunar, Mars]
+  - key: space-protect
+    label: 宇宙の危険から守る
+    group: 環境・安全
+    keywords: [惑星防衛, 小惑星, 宇宙天気, 太陽嵐, 宇宙ごみ, planetary defense, asteroid, space weather, debris]
+  - key: extreme-environment
+    label: 極限の環境で生き、働く
+    group: 環境・安全
+    keywords: [深海, 極地, 高温環境, 放射線環境, extreme environment, deep sea, polar]
+  # --- 社会 ---
+  - key: connect-people
+    label: 人をつなぎ、協働させる
+    group: 社会
+    keywords: [遠隔, 協働, コミュニケーション, 仮想空間, remote, collaboration, virtual]
+  - key: learn-transfer-skill
+    label: 学び、技能を受け継ぐ
+    group: 社会
+    keywords: [教育, 学び直し, 技能継承, 人材育成, education, reskilling]
+  - key: govern-trust
+    label: 合意と統治を支える
+    group: 社会
+    keywords: [ガバナンス, 民主主義, 信頼, 規制, 国際協調, governance, democracy, trust]
+  - key: exchange-value
+    label: 取引し、価値を交換する
+    group: 社会
+    keywords: [金融, 決済, 保険, 資産, finance, payment, insurance]
+  - key: defend-security
+    label: 安全を守る
+    group: 社会
+    keywords: [安全保障, 防衛, 治安, 抑止, security, defense]
+  - key: preserve-record
+    label: 記録を長く残す
+    group: 社会
+    keywords: [長期保存, アーカイブ, 記録媒体, 警告標識, 文化遺産, preservation, archive, long-term marker]

@@ -1,0 +1,11 @@
+# 例: 暑さに適応する建材（架空のシーズ）
+name: 放射冷却の建材
+description: >
+  日射を反射し、熱を宇宙へ放射して、電力を使わずに屋根や壁を冷やす塗料・建材。
+  熱波が増える都市で、冷房の電力を減らし、熱中症を防ぐ。
+needs: [熱波への適応, 冷房の電力の削減]
+functions: [climate-adapt, heat-manage, energy-efficiency]
+ipc: [C09D, E04D, F24F]
+tech_status:
+  climate-adapt: 単発
+  heat-manage: 定着

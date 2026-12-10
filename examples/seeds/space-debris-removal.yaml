@@ -1,0 +1,9 @@
+# 例: 宇宙ごみの除去（架空のシーズ）
+name: 宇宙ごみの除去
+description: >
+  軌道上の使い終わった衛星やロケットの破片を捕まえ、大気圏に落として除く技術。
+needs: [軌道の持続的な利用, 衛星の衝突の防止]
+functions: [space-protect, space-operate]
+ipc: [B64G]
+tech_status:
+  space-protect: 単発

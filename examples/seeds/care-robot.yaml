@@ -1,0 +1,11 @@
+# 例: 介護・見守りのロボット（架空のシーズ）
+name: 介護・見守りのロボット
+description: >
+  高齢者の移乗・見守りを支えるロボット。人手不足の介護の現場で、介護職員の負担を減らす。
+needs: [介護の人手不足, 高齢者の自立した生活]
+functions: [automate-labor, assist-body]
+ipc: [B25J, A61H, G08B]
+# 技術の状態（定着／単発／空白U／空白IK／不明）。手元の特許の分析から入れる。無ければ省く
+tech_status:
+  automate-labor: 定着
+  assist-body: 単発

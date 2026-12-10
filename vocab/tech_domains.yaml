@@ -1,0 +1,75 @@
+# 技術分野。ipc は国際特許分類（IPC）の主な先頭（目安）。手元の特許の分類から技術分野を引くのに使う。
+# functions はその分野の技術がふつう担う要求機能（scripts/mtdb.py が特許分類→機能の推定に使う）。
+tech_domains:
+  - key: 材料・化学
+    ipc: [C01, C04, C07, C08, C09, C10, C11, C14, B01]
+    functions: [material-substitute, material-recover, lightweight, structure-durable, heat-manage]
+  - key: 金属・鉱業
+    ipc: [C21, C22, C25, E21, B22]
+    functions: [resource-secure, material-recover, structure-durable]
+  - key: 半導体・電子部品
+    ipc: [H01L, H10, H05K, H01G, H03]
+    functions: [compute, energy-efficiency, heat-manage, manufacture-precise]
+  - key: 計算・AI・ソフトウェア
+    ipc: [G06F, G06N, G06T, G06V]
+    functions: [compute, decide-autonomy, secure-info]
+  - key: 通信・ネットワーク
+    ipc: [H04]
+    functions: [communicate, connect-people, secure-info]
+  - key: センサ・計測
+    ipc: [G01, G08]
+    functions: [sense-measure, diagnose, disaster-protect]
+  - key: 光・フォトニクス
+    ipc: [G02, H01S, G03]
+    functions: [communicate, sense-measure, energy-generate]
+  - key: 発電・再生可能エネルギー
+    ipc: [F03, H02S, F24S, F01, F02]
+    functions: [energy-generate]
+  - key: 蓄電・電池・水素
+    ipc: [H01M, C25B, F17C]
+    functions: [energy-store, energy-transmit]
+  - key: 送配電・パワーエレクトロニクス
+    ipc: [H02J, H02M, H01B, H02H]
+    functions: [energy-transmit, energy-efficiency]
+  - key: 原子力・核融合
+    ipc: [G21]
+    functions: [energy-generate, pollutant-remove, preserve-record]
+  - key: 輸送機器・モビリティ
+    ipc: [B60, B61, B62, B63, B64C, B64D, F16]
+    functions: [move-transport, energy-efficiency, lightweight]
+  - key: 宇宙
+    ipc: [B64G]
+    functions: [space-operate, space-protect, sense-measure, communicate]
+  - key: ロボット・自動化
+    ipc: [B25J, G05B, G05D]
+    functions: [automate-labor, decide-autonomy]
+  - key: 医療機器・診断
+    ipc: [A61B, A61F, A61H, A61M, A61N, G16H]
+    functions: [diagnose, assist-body, treat-prevent]
+  - key: 医薬・バイオ
+    ipc: [A61K, A61P, C12N, C12P, C12Q, C07K]
+    functions: [treat-prevent, extend-healthspan, food-produce]
+  - key: 農業・食品
+    ipc: [A01, A23, A21, A22]
+    functions: [food-produce, water-supply]
+  - key: 水処理・環境
+    ipc: [C02F, B01D, B09, F23J]
+    functions: [water-supply, pollutant-remove, carbon-capture, material-recover]
+  - key: 建設・土木・都市
+    ipc: [E01, E02, E03, E04, E05, E06]
+    functions: [structure-durable, climate-adapt, disaster-protect]
+  - key: 防災・気候適応
+    ipc: [E02B, G08B, G01W, F24F]
+    functions: [disaster-protect, climate-adapt, heat-manage]
+  - key: 防衛・安全保障
+    ipc: [F41, F42]
+    functions: [defend-security, sense-measure]
+  - key: 金融・サービス・ビジネス方法
+    ipc: [G06Q, G07]
+    functions: [exchange-value, govern-trust, connect-people]
+  - key: 製造・加工
+    ipc: [B21, B22, B23, B24, B26, B29, B33, B41]
+    functions: [manufacture-precise, supply-localize, repair-disassemble]
+  - key: 記録・保存
+    ipc: [G11, B42]
+    functions: [data-store, preserve-record]

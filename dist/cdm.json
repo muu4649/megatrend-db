@@ -1,0 +1,4277 @@
+[
+ {
+  "trend_key": "africa-population-growth",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 4,
+  "publishers": [
+   "IHME",
+   "Pew Research Center",
+   "UN DESA"
+  ],
+  "support": [
+   "IHME",
+   "Pew Research Center",
+   "UN DESA"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "米国"
+  ],
+  "claims": [
+   "ihme-lancet2020-2100-sub-saharan-africa-population",
+   "ihme-lancet2024-2100-sub-saharan-africa-births-share",
+   "pew2026-2070-muslims-largest-religious-group",
+   "un-wpp2024-2100-sub-saharan-africa-population"
+  ]
+ },
+ {
+  "trend_key": "africa-population-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "ageing",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 10,
+  "publishers": [
+   "Census Bureau",
+   "Eurostat",
+   "Medicare Trustees",
+   "PKU-Lancet Commission",
+   "UN DESA",
+   "WHO",
+   "中共中央・国务院",
+   "人口戦略会議",
+   "社人研"
+  ],
+  "support": [
+   "Census Bureau",
+   "Eurostat",
+   "Medicare Trustees",
+   "PKU-Lancet Commission",
+   "UN DESA",
+   "WHO",
+   "中共中央・国务院",
+   "社人研"
+  ],
+  "oppose": [
+   "人口戦略会議"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "census2023-2100-us-ageing-65plus-share",
+   "cn-ageing-plan-2050-mature-response-system",
+   "eurostat-europop2025-2100-old-age-dependency",
+   "ipss2023-2070-ageing-rate",
+   "jinkosenryaku-vision2100-2100-ageing-reversal",
+   "medicare-tr2025-2099-medicare-cost-illustrative-alternative",
+   "medicare-tr2025-2099-medicare-cost-share-gdp",
+   "pku-lancet2022-2050-china-65plus-395-million",
+   "un-wpp2024-2078-older-persons-outnumber-children",
+   "who-ageing-2050-older-population-double"
+  ]
+ },
+ {
+  "trend_key": "ageing",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "agi",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 6,
+  "publishers": [
+   "JCER",
+   "Katja Grace ほか",
+   "Oren Etzioni（アレン人工知能研究所（AI2））、MIT Technology Review 掲載",
+   "Rodney Brooks（マサチューセッツ工科大学（MIT）名誉教授、ロボット研究者）",
+   "Vincent C. Müller・Nick Bostrom（オックスフォード大学 人類の未来研究所（FHI））"
+  ],
+  "support": [
+   "JCER",
+   "Katja Grace ほか",
+   "Rodney Brooks（マサチューセッツ工科大学（MIT）名誉教授、ロボット研究者）",
+   "Vincent C. Müller・Nick Bostrom（オックスフォード大学 人類の未来研究所（FHI））"
+  ],
+  "oppose": [
+   "Oren Etzioni（アレン人工知能研究所（AI2））、MIT Technology Review 掲載"
+  ],
+  "regions": [
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "aiimpacts2024-2047-hlmi",
+   "brooks2026-2048-dog-level-robot",
+   "etzioni2016-2041-superintelligence-beyond-horizon",
+   "jcer-ltf2025-2070-reform-agi-gdp-4th",
+   "mullerbostrom2016-2040-hlmi-even-odds",
+   "mullerbostrom2016-2070-superintelligence-within-30-years"
+  ]
+ },
+ {
+  "trend_key": "agi",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Robin Hanson（ジョージ・メイソン大学）、Oxford University Press"
+  ],
+  "support": [
+   "Robin Hanson（ジョージ・メイソン大学）、Oxford University Press"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "hanson2016-2116-em-era"
+  ]
+ },
+ {
+  "trend_key": "agi",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "NASA"
+  ],
+  "support": [
+   "NASA"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-2061-halley-return"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-2117-venus-transit"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-2360-venus-transit"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2501-2600",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2601-2700",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-2603-venus-transit"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2701-2800",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-2733-venus-transit"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2801-2900",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-2846-venus-transit"
+  ]
+ },
+ {
+  "trend_key": "astronomical-events",
+  "bucket": "2901-3000",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "automation-robotics",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "CSTI",
+   "MRI"
+  ],
+  "support": [
+   "CSTI",
+   "MRI"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "moonshot-2050-goal3-ai-robot",
+   "mri-humanoid2026-2075-household-humanoid-half"
+  ]
+ },
+ {
+  "trend_key": "automation-robotics",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "biodiversity-loss",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 3,
+  "publishers": [
+   "ESPAS",
+   "EU",
+   "IPBES"
+  ],
+  "support": [
+   "ESPAS",
+   "IPBES"
+  ],
+  "oppose": [
+   "EU"
+  ],
+  "regions": [
+   "国際",
+   "欧州"
+  ],
+  "claims": [
+   "espas2024-2040-land-vertebrate-extinctions",
+   "eu-naturerestoration-2050-ecosystems-restored",
+   "ipbes-ga2019-2050-nature-decline-continues"
+  ]
+ },
+ {
+  "trend_key": "biodiversity-loss",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "CGPM"
+  ],
+  "support": [
+   "CGPM"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "bipm-cgpm2022-2135-utc-continuity"
+  ]
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2601-2700",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2701-2800",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "Nenad Gajić（History of Geo- and Space Sciences, Copernicus Publications）"
+  ],
+  "support": [
+   "Nenad Gajić（History of Geo- and Space Sciences, Copernicus Publications）"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "hgss-2800-revised-julian-gregorian-divergence"
+  ]
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2801-2900",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "2901-3000",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak・Jean Meeus"
+  ],
+  "support": [
+   "航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak・Jean Meeus"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nasa-eclipse-3000-delta-t-uncertainty"
+  ]
+ },
+ {
+  "trend_key": "calendar-time",
+  "bucket": "3001-",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "carbon-dioxide-removal",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "IEA"
+  ],
+  "support": [
+   "IEA"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "iea-nzroadmap2023-2100-delayed-action-5gt-removal"
+  ]
+ },
+ {
+  "trend_key": "carbon-dioxide-removal",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "carbon-neutrality",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 33,
+  "publishers": [
+   "DNV",
+   "EIA",
+   "ESPAS",
+   "EU",
+   "ICAO",
+   "ICCSD",
+   "IEA",
+   "IEEJ",
+   "IMO",
+   "JCER",
+   "JRC",
+   "Microsoft",
+   "NGFS",
+   "RITE",
+   "RTE",
+   "Shell plc",
+   "中共中央・国务院",
+   "内閣官房・環境省・経済産業省",
+   "閣議決定。概要は内閣官房・環境省・経済産業省"
+  ],
+  "support": [
+   "EU",
+   "ICAO",
+   "ICCSD",
+   "IEA",
+   "IEEJ",
+   "IMO",
+   "JCER",
+   "Microsoft",
+   "NGFS",
+   "RITE",
+   "Shell plc",
+   "中共中央・国务院",
+   "内閣官房・環境省・経済産業省",
+   "閣議決定。概要は内閣官房・環境省・経済産業省"
+  ],
+  "oppose": [
+   "DNV",
+   "EIA",
+   "ESPAS",
+   "ICCSD",
+   "IEA",
+   "JRC",
+   "NGFS",
+   "RITE",
+   "RTE"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cn-dualcarbon-2060-carbon-neutrality",
+   "dnv-eto2026-2050-fossil-share-51pct",
+   "eia-aeo2026-2050-us-energy-co2-emissions",
+   "eia-ieo2023-2050-global-energy-co2-rise",
+   "env-gwplan2025-2040-ghg-73pct",
+   "env-gwplan2025-2050-net-zero",
+   "espas2024-2040-ghg-emissions-rise-implemented-policies",
+   "eu-climatelaw-2040-90pct-reduction",
+   "eu-climatelaw-2050-climate-neutrality",
+   "icao-ltag2022-2050-international-aviation-net-zero",
+   "iea-nzroadmap2023-2045-nze-advanced-economies-net-zero",
+   "iea-weo2025-2100-cps-warming-near-3c",
+   "iea-weo2025-2100-nze-warming-back-below-1-5c",
+   "iea-weo2025-2100-steps-warming-2-5c",
+   "ieej-outlook2026-2073-global-co2-net-zero",
+   "imo-ghgstrategy2023-2040-shipping-ghg-minus-70pct",
+   "imo-ghgstrategy2023-2050-shipping-net-zero",
+   "jcer-ltf2025-2075-dac-cost-floor",
+   "jrc-geco2025-2050-emissions-back-to-2005-level",
+   "microsoft2020-2050-remove-historical-emissions",
+   "ngfs2024-2050-net-zero-2050-orderly",
+   "ngfs2024-2100-current-policies-3c",
+   "ngfs2024-2100-delayed-transition-1-7c",
+   "ngfs2024-2100-fragmented-world-2-4c",
+   "ngfs2024-2100-low-demand-1-1c",
+   "ngfs2024-2100-ndcs-2-3c",
+   "rite-cn2024-2050-emissions-overshoot",
+   "rite-cn2024-2050-power-cost-rise",
+   "rte-fe2026-2060-slow-decarbonisation",
+   "shell-ess2026-2080-surge",
+   "tsinghua-iccsd2021-2050-1p5c-path-net-zero-co2",
+   "tsinghua-iccsd2021-2050-1p5c-power-sector-negative-emissions",
+   "tsinghua-iccsd2021-2050-policy-scenario-power-co2-3p3gt"
+  ]
+ },
+ {
+  "trend_key": "carbon-neutrality",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "china-overtakes-us",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 7,
+  "publishers": [
+   "DCDC",
+   "George Friedman（地政学の予測家。著書は Doubleday 刊、The Week の書評）",
+   "Goldman Sachs",
+   "IHME",
+   "JCER",
+   "MRI",
+   "北京大学 新構造経済学研究院"
+  ],
+  "support": [
+   "DCDC",
+   "Goldman Sachs",
+   "IHME",
+   "MRI",
+   "北京大学 新構造経済学研究院"
+  ],
+  "oppose": [
+   "George Friedman（地政学の予測家。著書は Doubleday 刊、The Week の書評）",
+   "JCER"
+  ],
+  "regions": [
+   "中国",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "friedman2009-2100-us-remains-leading-power",
+   "gs-path2075-2075-china-largest-economy",
+   "ihme-lancet2020-2098-us-regains-largest-economy",
+   "jcer-ltf2025-2075-no-us-china-reversal",
+   "mri-vision2025-2040-us-china-parity",
+   "pku-inse-lin2025-2049-china-economy-twice-us",
+   "uk-gst2055-2055-pathway3-china-led-spheres"
+  ]
+ },
+ {
+  "trend_key": "china-overtakes-us",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "china-trajectory",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 13,
+  "publishers": [
+   "CASS",
+   "CAS・CNSA・CMSA",
+   "ESPAS",
+   "RAND Corporation",
+   "SASS",
+   "中共中央",
+   "中共中央・国务院",
+   "国务院"
+  ],
+  "support": [
+   "CAS・CNSA・CMSA",
+   "ESPAS",
+   "RAND Corporation",
+   "中共中央",
+   "中共中央・国务院",
+   "国务院"
+  ],
+  "oppose": [
+   "CASS",
+   "RAND Corporation",
+   "SASS"
+  ],
+  "regions": [
+   "中国",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cass2019-2065-china-population-1p17-billion",
+   "cn-19cpc-2050-modern-socialist-country",
+   "cn-hainan-ftp-2050-high-level-free-trade-port",
+   "cn-innovation-strategy-2050-world-sci-tech-power",
+   "cn-mic2025-2049-manufacturing-power",
+   "cn-space-science-plan-2050-space-science-power",
+   "cn-transport-power-2050-world-leading-transport",
+   "espas2024-2040-china-economic-weight-plateau",
+   "rand2020-2050-ascendant-china",
+   "rand2020-2050-imploding-china",
+   "rand2020-2050-stagnant-china",
+   "sass2024-2077-china-elderly-outnumber-working-age",
+   "sass2024-2100-china-population-525-million"
+  ]
+ },
+ {
+  "trend_key": "china-trajectory",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "chronic-disease-burden",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "IHME"
+  ],
+  "support": [
+   "IHME"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "ihme-lancetph2022-2050-dementia-cases"
+  ]
+ },
+ {
+  "trend_key": "chronic-disease-burden",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "circular-economy",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "IRP",
+   "中共中央・国务院"
+  ],
+  "support": [
+   "IRP",
+   "中共中央・国务院"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "国際"
+  ],
+  "claims": [
+   "cn-dualcarbon-2060-green-circular-economy",
+   "unep-gro2024-2060-sustainability-transition"
+  ]
+ },
+ {
+  "trend_key": "circular-economy",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-tipping",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "IPCC"
+  ],
+  "support": [],
+  "oppose": [
+   "IPCC"
+  ],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "ipcc-ar6-2100-amoc-no-abrupt-collapse"
+  ]
+ },
+ {
+  "trend_key": "climate-tipping",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-tipping",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-tipping",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "ワシントン大学（University of Washington）、Ian Joughin"
+  ],
+  "support": [
+   "ワシントン大学（University of Washington）、Ian Joughin"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "uw-2364-thwaites-glacier-collapse"
+  ]
+ },
+ {
+  "trend_key": "climate-tipping",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-warming",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 13,
+  "publishers": [
+   "DNV",
+   "IPCC",
+   "MEE",
+   "Shell plc",
+   "ローマクラブの取り組み。Stoknes ほか",
+   "文部科学省・気象庁"
+  ],
+  "support": [
+   "DNV",
+   "IPCC",
+   "MEE",
+   "Shell plc",
+   "ローマクラブの取り組み。Stoknes ほか",
+   "文部科学省・気象庁"
+  ],
+  "oppose": [
+   "IPCC",
+   "Shell plc",
+   "ローマクラブの取り組み。Stoknes ほか"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州"
+  ],
+  "claims": [
+   "cn-nc4-2100-china-warming-by-scenario",
+   "dnv-eto2026-2100-warming-2-3c",
+   "earth4all2025-2100-giant-leap-below-2c",
+   "earth4all2025-2100-tltl-warming-above-2c",
+   "ipcc-ar6-2100-warming-ssp1-19",
+   "ipcc-ar6-2100-warming-ssp1-26",
+   "ipcc-ar6-2100-warming-ssp2-45",
+   "ipcc-ar6-2100-warming-ssp3-70",
+   "ipcc-ar6-2100-warming-ssp5-85",
+   "jma-ccj2025-2100-temperature-2c",
+   "jma-ccj2025-2100-temperature-4c",
+   "shell-ess2026-2100-archipelagos",
+   "shell-ess2026-2100-horizon"
+  ]
+ },
+ {
+  "trend_key": "climate-warming",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-warming",
+  "bucket": "2801-2900",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "climate-warming",
+  "bucket": "2901-3000",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "ipcc-ar5-wg1-3000-co2-persistence"
+  ]
+ },
+ {
+  "trend_key": "climate-warming",
+  "bucket": "3001-",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "PIK"
+  ],
+  "support": [
+   "PIK"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "pik-102000-next-ice-age-postponed"
+  ]
+ },
+ {
+  "trend_key": "compute-demand-growth",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "DNV",
+   "EIA"
+  ],
+  "support": [
+   "DNV",
+   "EIA"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "dnv-eto2026-2060-data-centre-electricity",
+   "eia-aeo2026-2050-us-data-center-electricity"
+  ]
+ },
+ {
+  "trend_key": "compute-demand-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "conflict-war",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 4,
+  "publishers": [
+   "DCDC",
+   "George Friedman（地政学の予測家。著書は Doubleday 刊、The Week の書評）",
+   "NIC"
+  ],
+  "support": [
+   "DCDC",
+   "George Friedman（地政学の予測家。著書は Doubleday 刊、The Week の書評）"
+  ],
+  "oppose": [
+   "DCDC",
+   "NIC"
+  ],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "friedman2009-2050-us-japan-turkey-war",
+   "nic-gt2040-2040-competitive-coexistence",
+   "uk-gst2055-2055-pathway2-current-system-endures",
+   "uk-gst2055-2055-pathway4-conflict-deglobalisation"
+  ]
+ },
+ {
+  "trend_key": "conflict-war",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "cooling-demand",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "IEA"
+  ],
+  "support": [
+   "IEA"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "iea-futurecooling2018-2050-space-cooling-energy-triples"
+  ]
+ },
+ {
+  "trend_key": "cooling-demand",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "debt",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 3,
+  "publishers": [
+   "EPC",
+   "Treasury"
+  ],
+  "support": [
+   "EPC",
+   "Treasury"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "ec-ageingreport2024-2070-age-related-spending",
+   "ec-ageingreport2024-2070-pension-benefit-ratio",
+   "treasury-fr2025-2100-us-debt-to-gdp"
+  ]
+ },
+ {
+  "trend_key": "debt",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "democracy-governance",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "NIC"
+  ],
+  "support": [],
+  "oppose": [
+   "NIC"
+  ],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nic-gt2040-2040-renaissance-of-democracies"
+  ]
+ },
+ {
+  "trend_key": "democracy-governance",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "Apple",
+   "Microsoft"
+  ],
+  "support": [
+   "Apple",
+   "Microsoft"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "apple-tn1150-2040-hfsplus-date-limit",
+   "microsoft-sqlserver-2079-smalldatetime-limit"
+  ]
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "Microsoft",
+   "宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）"
+  ],
+  "support": [
+   "Microsoft",
+   "宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "gpsgov-2137-cnav-week-number-rollover",
+   "microsoft-exfat-2107-timestamp-limit"
+  ]
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2201-2300",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "pandas development team"
+  ],
+  "support": [
+   "pandas development team"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "pandas-2262-timestamp-limit"
+  ]
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2401-2500",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "kernel.org",
+   "man7.org 掲載"
+  ],
+  "support": [
+   "kernel.org",
+   "man7.org 掲載"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "kernel-ext4-2446-timestamp-limit",
+   "xfsprogs-2486-xfs-bigtime-limit"
+  ]
+ },
+ {
+  "trend_key": "digital-time-limits",
+  "bucket": "2501-2600",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "economic-power-shift",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 3,
+  "publishers": [
+   "DCDC",
+   "ESPAS",
+   "Ian Morris（スタンフォード大学）、ロング・ナウ財団の講演の要約"
+  ],
+  "support": [
+   "DCDC",
+   "ESPAS",
+   "Ian Morris（スタンフォード大学）、ロング・ナウ財団の講演の要約"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "espas2024-2040-eu-share-global-gdp",
+   "morris2011-2100-east-retakes-lead",
+   "uk-gst2055-2055-europe-share-decline"
+  ]
+ },
+ {
+  "trend_key": "economic-power-shift",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "education-attainment-rise",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "WIC"
+  ],
+  "support": [
+   "WIC"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "iiasa-wic2023-2050-education-attainment"
+  ]
+ },
+ {
+  "trend_key": "education-attainment-rise",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "electricity-demand-growth",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 5,
+  "publishers": [
+   "CNPC ETRI",
+   "IEEJ",
+   "NEA",
+   "RTE",
+   "SGERI"
+  ],
+  "support": [
+   "CNPC ETRI",
+   "IEEJ",
+   "RTE",
+   "SGERI"
+  ],
+  "oppose": [
+   "NEA"
+  ],
+  "regions": [
+   "中国",
+   "日本",
+   "欧州"
+  ],
+  "claims": [
+   "cnpc-etri2025-2060-china-electricity-20-trillion-kwh",
+   "ieej-outlook2026-2050-power-generation-growth",
+   "nea-newpowersystem-2045-power-demand-saturation",
+   "rte-fe2026-2050-mediane-electricity-810twh",
+   "sgeri2025-2060-china-electricity-21p8-trillion-kwh"
+  ]
+ },
+ {
+  "trend_key": "electricity-demand-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "energy-transition",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 24,
+  "publishers": [
+   "CNPC ETRI",
+   "DCDC",
+   "DG ENER",
+   "DNV",
+   "EC",
+   "EIA",
+   "ExxonMobil",
+   "ICCSD",
+   "IEA",
+   "IEEJ",
+   "IRENA",
+   "NDRC ERI",
+   "NDRC・NEA",
+   "NEA",
+   "SGERI",
+   "中共中央・国务院",
+   "経済産業省"
+  ],
+  "support": [
+   "CNPC ETRI",
+   "DCDC",
+   "DG ENER",
+   "DNV",
+   "EC",
+   "EIA",
+   "ICCSD",
+   "IEA",
+   "IRENA",
+   "NDRC ERI",
+   "NDRC・NEA",
+   "NEA",
+   "SGERI",
+   "中共中央・国务院",
+   "経済産業省"
+  ],
+  "oppose": [
+   "EIA",
+   "ExxonMobil",
+   "IEEJ"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cn-dualcarbon-2060-non-fossil-80pct",
+   "cn-energy-revolution-2050-non-fossil-over-half",
+   "cnpc-etri2025-2040-china-gas-demand-plateau",
+   "cnpc-etri2025-2050-oil-chemical-feedstock-peak",
+   "dnv-eto2026-2060-solar-wind-electricity",
+   "ec-mobilitystrategy-2050-zero-emission-transport",
+   "ec-offshorere-2050-offshore-wind-capacity",
+   "eia-aeo2026-2050-us-ev-share-light-duty-stock",
+   "eia-aeo2026-2050-us-lng-exports",
+   "eia-aeo2026-2050-us-solar-wind-gas-generation-share",
+   "enecho-plan7-2040-renewables-share",
+   "eri-ceto2024-2060-end-use-electricity-79-84pct",
+   "eri-ceto2024-2060-wind-solar-10000gw",
+   "eri-ceto2026-2060-oil-import-dependence-24pct",
+   "exxonmobil-go2026-2050-oil-gas-majority-energy-mix",
+   "iea-nzroadmap2023-2050-nze-fossil-demand-minus-80pct",
+   "ieej-outlook2026-2050-lng-demand-growth",
+   "irena-weto2024-2050-renewables-91pct-electricity",
+   "nea-newpowersystem-2060-renewables-main-generation",
+   "nea-newpowersystem-2060-superconducting-energy-pipeline",
+   "sgeri2023-2060-china-primary-energy-5p3-billion-tce",
+   "tsinghua-iccsd2021-2050-1p5c-energy-investment-174-trillion-yuan",
+   "tsinghua-iccsd2021-2050-2c-path-nonfossil-73pct",
+   "uk-gst2055-2055-fossil-fuel-peak"
+  ]
+ },
+ {
+  "trend_key": "energy-transition",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "FRI"
+  ],
+  "support": [
+   "FRI"
+  ],
+  "oppose": [
+   "FRI"
+  ],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "xpt2023-2100-extinction-experts",
+   "xpt2023-2100-extinction-superforecasters"
+  ]
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "オックスフォード大学"
+  ],
+  "support": [
+   "オックスフォード大学"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "ord2020-2120-existential-risk",
+   "ord2020-2120-natural-risk-one-in-10000"
+  ]
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2401-2500",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "Josh Rosenberg・Ezra Karger ほか（予測研究所（FRI））、学術誌 Risk Analysis"
+  ],
+  "support": [
+   "Josh Rosenberg・Ezra Karger ほか（予測研究所（FRI））、学術誌 Risk Analysis"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "fri2025-2500-ai-extreme-outcomes-30-40pct"
+  ]
+ },
+ {
+  "trend_key": "existential-risk",
+  "bucket": "2501-2600",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "extreme-weather",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 9,
+  "publishers": [
+   "CSTI",
+   "IPCC",
+   "JRC",
+   "MEE",
+   "NOAA",
+   "文部科学省・気象庁"
+  ],
+  "support": [
+   "CSTI",
+   "IPCC",
+   "JRC",
+   "MEE",
+   "NOAA",
+   "文部科学省・気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cn-nc4-2100-china-extremes-precipitation",
+   "ipcc-ar6-2100-extremes-at-1-5c",
+   "ipcc-ar6-2100-extremes-at-4c",
+   "jma-ccj2025-2100-heavy-rain",
+   "jrc-pesetaiv-2100-heatwave-exposure",
+   "jrc-pesetaiv-2100-river-flood-damage",
+   "jrc-pesetaiv-2100-windstorms-no-significant-rise",
+   "moonshot-2050-goal8-weather-control",
+   "noaa-slr2022-2050-us-flood-frequency"
+  ]
+ },
+ {
+  "trend_key": "extreme-weather",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "food-system",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 5,
+  "publishers": [
+   "DCDC",
+   "MEE",
+   "NRI",
+   "WRI",
+   "中共中央・国务院"
+  ],
+  "support": [
+   "DCDC",
+   "MEE",
+   "NRI",
+   "WRI",
+   "中共中央・国务院"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cn-nc4-2095-crop-yield-decline",
+   "cn-rural-revitalization-2050-strong-agriculture",
+   "nri-nenpyo2025-2040-plant-factory-vegetables",
+   "uk-gst2055-2055-food-yields-minus-30pct",
+   "wri-sff2019-2050-food-gap"
+  ]
+ },
+ {
+  "trend_key": "food-system",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "fusion",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": true,
+  "n": 3,
+  "publishers": [
+   "CSTI",
+   "NEA",
+   "SWIP"
+  ],
+  "support": [
+   "CSTI",
+   "NEA",
+   "SWIP"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "日本"
+  ],
+  "claims": [
+   "cnnc-swip2025-2050-commercial-fusion-power",
+   "moonshot-2050-goal10-fusion",
+   "nea-newpowersystem-2060-fusion-geothermal-commercialization"
+  ]
+ },
+ {
+  "trend_key": "fusion",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "geologic-hazards",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 5,
+  "publishers": [
+   "USGS",
+   "地震本部",
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "USGS",
+   "地震本部",
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "日本",
+   "米国"
+  ],
+  "claims": [
+   "herp-2076-chishima-trench-m8-8",
+   "herp-2076-nankai-trough-m8-9",
+   "herp-2076-sagami-trough-m7",
+   "ipcc-ar6-wg1-2100-large-volcanic-eruption",
+   "usgs-ucerf3-2043-sf-bay-m6-7-earthquake"
+  ]
+ },
+ {
+  "trend_key": "geologic-hazards",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "global-governance",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 6,
+  "publishers": [
+   "DCDC",
+   "JRC",
+   "NIC"
+  ],
+  "support": [
+   "DCDC",
+   "JRC",
+   "NIC"
+  ],
+  "oppose": [
+   "DCDC",
+   "JRC",
+   "NIC"
+  ],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "jrc-refscenarios2023-2040-storms-post-multilateral",
+   "jrc-refscenarios2023-2040-struggling-synergies-climate-consensus",
+   "nic-gt2040-2040-a-world-adrift",
+   "nic-gt2040-2040-tragedy-and-mobilization",
+   "uk-gst2055-2055-pathway1-multilateral-accommodation",
+   "uk-gst2055-2055-pathway5-networked-order"
+  ]
+ },
+ {
+  "trend_key": "global-governance",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "growth-slowdown",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 7,
+  "publishers": [
+   "EPC",
+   "IMF",
+   "JCER",
+   "MRI",
+   "OECD"
+  ],
+  "support": [
+   "EPC",
+   "IMF",
+   "JCER",
+   "MRI",
+   "OECD"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "日本",
+   "欧州"
+  ],
+  "claims": [
+   "ec-ageingreport2024-2070-labour-force-decline",
+   "imf-weo2025apr-2050-ageing-cuts-world-growth-1-1pt",
+   "imf-weo2025apr-2050-labor-policy-offsets-ageing-drag",
+   "imf-weo2025apr-2100-growth-2pt-lower-india-largest-drag",
+   "jcer-ltf2025-2040-world-growth-slowdown",
+   "mri-vision2025-2040-world-growth-2pct",
+   "oecd-longgame2021-2060-oecd-g20-growth-halves"
+  ]
+ },
+ {
+  "trend_key": "growth-slowdown",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "health-longevity",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 6,
+  "publishers": [
+   "EPC",
+   "IHME",
+   "MRI",
+   "中共中央・国务院",
+   "健康・医療戦略推進本部決定",
+   "社人研"
+  ],
+  "support": [
+   "EPC",
+   "IHME",
+   "MRI",
+   "中共中央・国务院",
+   "健康・医療戦略推進本部決定",
+   "社人研"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cn-healthy-china-2050-health-nation",
+   "ec-ageingreport2024-2070-life-expectancy",
+   "ihme-lancet2024-2050-disease-burden-shift",
+   "ipss2023-2070-life-expectancy",
+   "moonshot-2040-goal7-health-100",
+   "mri-vision2019-2050-healthy-life-plus7"
+  ]
+ },
+ {
+  "trend_key": "health-longevity",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "health-longevity",
+  "bucket": "2201-2300",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "UN DESA"
+  ],
+  "support": [
+   "UN DESA"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "un-pop2300-2300-life-expectancy"
+  ]
+ },
+ {
+  "trend_key": "health-longevity",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "housing-surplus",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "NRI"
+  ],
+  "support": [
+   "NRI"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "nri-housing2024-2043-vacancy-rate",
+   "nri-housing2025-2040-housing-starts"
+  ]
+ },
+ {
+  "trend_key": "housing-surplus",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "human-enhancement",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "CSTI",
+   "Viking 刊"
+  ],
+  "support": [
+   "CSTI",
+   "Viking 刊"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本",
+   "米国"
+  ],
+  "claims": [
+   "kurzweil2024-2045-singularity-brain-ai-merge",
+   "moonshot-2050-goal1-avatar"
+  ]
+ },
+ {
+  "trend_key": "human-enhancement",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "hydrogen",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 4,
+  "publishers": [
+   "DG ENER",
+   "DOE",
+   "NEA",
+   "SGERI"
+  ],
+  "support": [
+   "DG ENER",
+   "DOE",
+   "NEA",
+   "SGERI"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "doe-h2strategy2023-2050-us-clean-hydrogen-50mmt",
+   "ec-hydrogen-2050-renewable-hydrogen-10pct",
+   "nea-newpowersystem-2060-power-hydrogen-synergy",
+   "sgeri2025-2060-electrolysis-hydrogen-4-trillion-kwh"
+  ]
+ },
+ {
+  "trend_key": "hydrogen",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "inequality",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 3,
+  "publishers": [
+   "ローマクラブの取り組み。Stoknes ほか",
+   "中共中央"
+  ],
+  "support": [
+   "ローマクラブの取り組み。Stoknes ほか"
+  ],
+  "oppose": [
+   "ローマクラブの取り組み。Stoknes ほか",
+   "中共中央"
+  ],
+  "regions": [
+   "中国",
+   "欧州"
+  ],
+  "claims": [
+   "cn-19cpc-2050-common-prosperity",
+   "earth4all2025-2100-giant-leap-inequality-falls",
+   "earth4all2025-2100-tltl-inequality-wellbeing-decline"
+  ]
+ },
+ {
+  "trend_key": "inequality",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Breakthrough Initiatives"
+  ],
+  "support": [
+   "Breakthrough Initiatives"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "starshot2016-2060-alpha-centauri-flyby"
+  ]
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "ドロシー・ジェミソン財団",
+   "第61回国際宇宙会議での発表"
+  ],
+  "support": [
+   "ドロシー・ジェミソン財団",
+   "第61回国際宇宙会議での発表"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "100yss-2112-human-interstellar-capability",
+   "millis2010-2200-colony-ship-earliest-launch"
+  ]
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2401-2500",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "第61回国際宇宙会議での発表"
+  ],
+  "support": [
+   "第61回国際宇宙会議での発表"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "millis2010-2500-interstellar-probe-earliest-launch"
+  ]
+ },
+ {
+  "trend_key": "interstellar",
+  "bucket": "2501-2600",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "labor-shortage",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "リクルートワークス研究所"
+  ],
+  "support": [
+   "リクルートワークス研究所"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "works-mirai2040-2040-essential-services-shortage",
+   "works-mirai2040-2040-labor-shortage"
+  ]
+ },
+ {
+  "trend_key": "labor-shortage",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-run-depopulation",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-run-depopulation",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）"
+  ],
+  "support": [
+   "テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "spears-pwi2023-2125-fertility-rebound-stationary-population"
+  ]
+ },
+ {
+  "trend_key": "long-run-depopulation",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-run-depopulation",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）"
+  ],
+  "support": [
+   "テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "spears-pwi2023-2340-world-population-below-1-billion"
+  ]
+ },
+ {
+  "trend_key": "long-run-depopulation",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-archiving",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-archiving",
+  "bucket": "2501-2600",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "コーネル大学図書館（Cornell University Library）"
+  ],
+  "support": [
+   "コーネル大学図書館（Cornell University Library）"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "cornell-2525-microfilm-500-years"
+  ]
+ },
+ {
+  "trend_key": "long-term-archiving",
+  "bucket": "2601-2700",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-archiving",
+  "bucket": "2901-3000",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-archiving",
+  "bucket": "3001-",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "EPA",
+   "GitHub"
+  ],
+  "support": [
+   "EPA",
+   "GitHub"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "epa-12000-wipp-permanent-markers",
+   "github-3020-arctic-code-vault"
+  ]
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "ニューヨーク市立大学"
+  ],
+  "support": [
+   "ニューヨーク市立大学"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "kaku2010-2160-kardashev-type1"
+  ]
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）、学術誌 Galaxies"
+  ],
+  "support": [
+   "Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）、学術誌 Galaxies"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "jiang2022-2371-kardashev-type1"
+  ]
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2501-2600",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Stephen Hawking（ケンブリッジ大学。Tencent WE Summit での講演、The Week の報道）"
+  ],
+  "support": [
+   "Stephen Hawking（ケンブリッジ大学。Tencent WE Summit での講演、The Week の報道）"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "hawking2017-2600-earth-overheating"
+  ]
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2601-2700",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "2901-3000",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-civilization",
+  "bucket": "3001-",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "ニューヨーク市立大学"
+  ],
+  "support": [
+   "ニューヨーク市立大学"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "kaku2010-5000-kardashev-type2"
+  ]
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Future Library Trust"
+  ],
+  "support": [
+   "Future Library Trust"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "futurelibrary-2114-publication"
+  ]
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2501-2600",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2601-2700",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "ジョン・ケージ・オルガン財団ハルバーシュタット（John-Cage-Orgel-Stiftung Halberstadt）"
+  ],
+  "support": [
+   "ジョン・ケージ・オルガン財団ハルバーシュタット（John-Cage-Orgel-Stiftung Halberstadt）"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "aslsp-2640-halberstadt-organ-performance-ends"
+  ]
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2701-2800",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2801-2900",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "2901-3000",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "Longplayer Trust"
+  ],
+  "support": [
+   "Longplayer Trust"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "longplayer-2999-thousand-year-composition"
+  ]
+ },
+ {
+  "trend_key": "long-term-thinking",
+  "bucket": "3001-",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "The Long Now Foundation"
+  ],
+  "support": [
+   "The Long Now Foundation"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "longnow-12000-ten-thousand-year-clock"
+  ]
+ },
+ {
+  "trend_key": "material-use-growth",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "IRP"
+  ],
+  "support": [
+   "IRP"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "unep-gro2024-2060-resource-use-historical-trends"
+  ]
+ },
+ {
+  "trend_key": "material-use-growth",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "migration",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 4,
+  "publishers": [
+   "Census Bureau",
+   "Pew Research Center",
+   "World Bank"
+  ],
+  "support": [
+   "Census Bureau",
+   "Pew Research Center",
+   "World Bank"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "米国"
+  ],
+  "claims": [
+   "census2023-2100-us-foreign-born-share",
+   "pew2026-2070-europe-muslim-share-migration",
+   "wb-groundswell2021-2050-216m-internal-climate-migrants",
+   "wb-groundswell2021-2050-early-action-cuts-migration-80pct"
+  ]
+ },
+ {
+  "trend_key": "migration",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "mobility-transformation",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "中共中央・国务院"
+  ],
+  "support": [
+   "中共中央・国务院"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国"
+  ],
+  "claims": [
+   "cn-3d-transport-network-2050-modern-network"
+  ]
+ },
+ {
+  "trend_key": "mobility-transformation",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "multipolarity",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "JRC",
+   "中共中央"
+  ],
+  "support": [
+   "JRC",
+   "中共中央"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "欧州"
+  ],
+  "claims": [
+   "cn-19cpc-2050-world-class-military",
+   "jrc-refscenarios2023-2040-opposing-views-two-alliances"
+  ]
+ },
+ {
+  "trend_key": "multipolarity",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-fission",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 9,
+  "publishers": [
+   "CGN",
+   "CNEA",
+   "EIA",
+   "IAEA",
+   "RTE",
+   "White House",
+   "経済産業省"
+  ],
+  "support": [
+   "CGN",
+   "CNEA",
+   "IAEA",
+   "RTE",
+   "White House",
+   "経済産業省"
+  ],
+  "oppose": [
+   "EIA",
+   "RTE"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "cgn2023-2060-china-nuclear-400gw",
+   "cnea2024-2060-nuclear-generation-share-18pct",
+   "cnea2026-2040-china-nuclear-capacity-200gw",
+   "eia-aeo2026-2050-us-nuclear-share-decline",
+   "enecho-plan7-2040-nuclear-share",
+   "nea-iaea-redbook2026-2050-uranium-requirements-143900t",
+   "rte-fe2026-2050-m0-nuclear-exit",
+   "rte-fe2026-2050-n4-nuclear-68pct",
+   "whitehouse-eo14300-2050-us-nuclear-400gw"
+  ]
+ },
+ {
+  "trend_key": "nuclear-fission",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "世界原子力協会"
+  ],
+  "support": [
+   "世界原子力協会"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "wnn-2120-posiva-onkalo-closure"
+  ]
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "NRC"
+  ],
+  "support": [
+   "NRC"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nrc-10cfr61-2325-waste-form-300-years"
+  ]
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2501-2600",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "NRC"
+  ],
+  "support": [
+   "NRC"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nrc-10cfr61-2525-class-c-intruder-barrier"
+  ]
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2601-2700",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2801-2900",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "2901-3000",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "EPA"
+  ],
+  "support": [
+   "EPA"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "epa-40cfr192-3000-uranium-tailings-1000-years"
+  ]
+ },
+ {
+  "trend_key": "nuclear-waste",
+  "bucket": "3001-",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "ocean-change",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "IPBES",
+   "文部科学省・気象庁"
+  ],
+  "support": [
+   "IPBES",
+   "文部科学省・気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "日本"
+  ],
+  "claims": [
+   "ipbes-ga2019-2100-fish-biomass-decline",
+   "jma-ccj2025-2100-ocean-acidification"
+  ]
+ },
+ {
+  "trend_key": "ocean-change",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "ocean-change",
+  "bucket": "2201-2300",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "ipcc-ar6-wg1-2300-ocean-warming-continues"
+  ]
+ },
+ {
+  "trend_key": "ocean-change",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "oil-demand-peak",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 3,
+  "publishers": [
+   "CNPC ETRI",
+   "IEA",
+   "OPEC"
+  ],
+  "support": [
+   "CNPC ETRI"
+  ],
+  "oppose": [
+   "IEA",
+   "OPEC"
+  ],
+  "regions": [
+   "中国",
+   "国際"
+  ],
+  "claims": [
+   "cnpc-etri2025-2040-global-oil-demand-peak",
+   "iea-weo2025-2050-cps-oil-demand-113mbd",
+   "opec-woo2026-2050-oil-demand-124mbd-no-peak"
+  ]
+ },
+ {
+  "trend_key": "oil-demand-peak",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "polar-arctic",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "DCDC",
+   "IPCC"
+  ],
+  "support": [
+   "DCDC",
+   "IPCC"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "欧州"
+  ],
+  "claims": [
+   "ipcc-ar6-2050-arctic-sea-ice-free-september",
+   "uk-gst2055-2048-antarctic-protocol-review"
+  ]
+ },
+ {
+  "trend_key": "polar-arctic",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "pollution",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 3,
+  "publishers": [
+   "OECD",
+   "World Bank",
+   "中共中央・国务院"
+  ],
+  "support": [
+   "OECD",
+   "World Bank"
+  ],
+  "oppose": [
+   "中共中央・国务院"
+  ],
+  "regions": [
+   "中国",
+   "国際"
+  ],
+  "claims": [
+   "cn-beautiful-china-2050-healthy-environment",
+   "oecd-gpo2022-2060-plastics-use-triples-1231mt",
+   "wb-whatawaste3-2050-msw-3-86bt-bau"
+  ]
+ },
+ {
+  "trend_key": "pollution",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "population-decline-developed",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 14,
+  "publishers": [
+   "Census Bureau",
+   "ESPAS",
+   "Eurostat",
+   "IHME",
+   "JCER",
+   "UN DESA",
+   "人口戦略会議",
+   "国务院",
+   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
+   "社人研"
+  ],
+  "support": [
+   "Census Bureau",
+   "ESPAS",
+   "Eurostat",
+   "IHME",
+   "JCER",
+   "UN DESA",
+   "人口戦略会議",
+   "国务院",
+   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
+   "社人研"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "census2023-2100-us-population-zero-immigration",
+   "cn-population-plan-2050-above-1-3-billion",
+   "espas2024-2040-eu-working-age-population-decline",
+   "eurostat-europop2025-2100-eastern-southern-decline",
+   "eurostat-europop2025-2100-eu-population",
+   "ihme-lancet2020-2100-countries-population-halve",
+   "ipss2023-2070-japan-population",
+   "ipss2023-2070-working-age-population",
+   "jcer-ltf2025-2075-japan-gdp-11th",
+   "jinkosenryaku-vision2100-2100-population-80m",
+   "mlit-kokudo2020-2050-uninhabited-areas",
+   "un-wpp2024-2100-china-population",
+   "un-wpp2024-2100-europe-population",
+   "un-wpp2024-2100-japan-population"
+  ]
+ },
+ {
+  "trend_key": "population-decline-developed",
+  "bucket": "2101-2200",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "社人研"
+  ],
+  "support": [
+   "社人研"
+  ],
+  "oppose": [
+   "社人研"
+  ],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "ipss2023-2120-conditional-fertility-2-2",
+   "ipss2023-2120-long-range"
+  ]
+ },
+ {
+  "trend_key": "population-decline-developed",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "population-peak",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 12,
+  "publishers": [
+   "Census Bureau",
+   "IHME",
+   "Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか",
+   "SASS",
+   "UN DESA",
+   "WIC",
+   "ローマクラブの取り組み。Stoknes ほか"
+  ],
+  "support": [
+   "Census Bureau",
+   "IHME",
+   "SASS",
+   "UN DESA",
+   "WIC",
+   "ローマクラブの取り組み。Stoknes ほか"
+  ],
+  "oppose": [
+   "Census Bureau",
+   "IHME",
+   "Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか"
+  ],
+  "regions": [
+   "中国",
+   "国際",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "census2023-2043-us-population-low-immigration-peak",
+   "census2023-2080-us-population-peak",
+   "census2023-2100-us-population-high-immigration",
+   "earth4all2025-2050-giant-leap-population-peak",
+   "gerland-raftery-science2014-2100-population-stabilization-unlikely",
+   "ihme-lancet2020-2064-world-population-peak",
+   "ihme-lancet2020-2100-slower-scenario-population-growth",
+   "ihme-lancet2024-2100-fertility-below-replacement",
+   "iiasa-wic2023-2080-world-population-peak",
+   "sass2024-2083-world-population-peak",
+   "un-wpp2024-2062-india-population-peak",
+   "un-wpp2024-2084-world-population-peak"
+  ]
+ },
+ {
+  "trend_key": "population-peak",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "population-peak",
+  "bucket": "2201-2300",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 3,
+  "publishers": [
+   "UN DESA"
+  ],
+  "support": [
+   "UN DESA"
+  ],
+  "oppose": [
+   "UN DESA"
+  ],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "un-pop2300-2300-high",
+   "un-pop2300-2300-low",
+   "un-pop2300-2300-medium"
+  ]
+ },
+ {
+  "trend_key": "population-peak",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "quantum",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "CSTI"
+  ],
+  "support": [
+   "CSTI"
+  ],
+  "oppose": [],
+  "regions": [
+   "日本"
+  ],
+  "claims": [
+   "moonshot-2050-goal6-quantum-computer"
+  ]
+ },
+ {
+  "trend_key": "quantum",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "radical-life-extension",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet",
+   "S. Jay Olshansky（イリノイ大学シカゴ校）ほか"
+  ],
+  "support": [
+   "Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet"
+  ],
+  "oppose": [
+   "S. Jay Olshansky（イリノイ大学シカゴ校）ほか"
+  ],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "christensen2009-2100-most-babies-reach-100",
+   "olshansky-natureaging2024-2100-radical-life-extension-implausible"
+  ]
+ },
+ {
+  "trend_key": "radical-life-extension",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "resource-scarcity",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 6,
+  "publishers": [
+   "DG GROW",
+   "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
+   "ESPAS",
+   "IAEA",
+   "World Bank",
+   "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
+  ],
+  "support": [
+   "DG GROW",
+   "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
+   "ESPAS",
+   "IAEA",
+   "World Bank",
+   "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "ec-crma-2050-rare-earth-lithium-demand",
+   "espas2024-2040-critical-minerals-scarce",
+   "gpri-2050-phosphorus-scarcity",
+   "ltg1972-2100-growth-limits-reached",
+   "nea-iaea-redbook2024-2080-cumulative-uranium-demand-exceeds-resources",
+   "wb-mineralsclimate2020-2050-graphite-lithium-cobalt-up-500pct"
+  ]
+ },
+ {
+  "trend_key": "resource-scarcity",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "resource-scarcity",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "resource-scarcity",
+  "bucket": "2301-2400",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "国際肥料開発センター（IFDC）、Steven J. Van Kauwenbergh"
+  ],
+  "support": [],
+  "oppose": [
+   "国際肥料開発センター（IFDC）、Steven J. Van Kauwenbergh"
+  ],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "ifdc-2360-phosphate-reserves-300-400-years"
+  ]
+ },
+ {
+  "trend_key": "resource-scarcity",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": false,
+  "n": 9,
+  "publishers": [
+   "DCDC",
+   "IPCC",
+   "JRC",
+   "MNR",
+   "NOAA",
+   "文部科学省・気象庁"
+  ],
+  "support": [
+   "DCDC",
+   "IPCC",
+   "JRC",
+   "MNR",
+   "NOAA",
+   "文部科学省・気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "国際",
+   "日本",
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "ipcc-ar6-2100-extreme-sea-level-annual",
+   "ipcc-ar6-2100-sea-level-ssp1-19",
+   "ipcc-ar6-2100-sea-level-ssp5-85",
+   "jma-ccj2025-2100-sea-level",
+   "jrc-pesetaiv-2100-coastal-flood-damage",
+   "mnr-sealevel2021-2052-china-coastal-rise",
+   "noaa-slr2022-2050-us-coastal-sea-level",
+   "noaa-slr2022-2100-us-sea-level-warming-levels",
+   "uk-gst2055-2055-western-pacific-state-loss"
+  ]
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 5,
+  "publishers": [
+   "NOAA",
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "NOAA",
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "米国"
+  ],
+  "claims": [
+   "ipcc-ar6-wg1-2150-sea-level-high-emissions",
+   "ipcc-ar6-wg1-2150-sea-level-very-low-emissions",
+   "noaa-slr2022-2150-global-sea-level-high-scenario",
+   "noaa-slr2022-2150-global-sea-level-intermediate-scenario",
+   "noaa-slr2022-2150-global-sea-level-low-scenario"
+  ]
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "2201-2300",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "ipcc-ar6-wg1-2300-sea-level-high-emissions",
+   "ipcc-ar6-wg1-2300-sea-level-low-emissions"
+  ]
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "2901-3000",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "sea-level-rise",
+  "bucket": "3001-",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "support": [
+   "気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際"
+  ],
+  "claims": [
+   "ipcc-ar6-wg1-4000-sea-level-5c-warming",
+   "ipcc-ar6-wg1-4000-sea-level-commitment-1p5c"
+  ]
+ },
+ {
+  "trend_key": "secularization",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "Pew Research Center"
+  ],
+  "support": [
+   "Pew Research Center"
+  ],
+  "oppose": [
+   "Pew Research Center"
+  ],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "pew2026-2070-unaffiliated-share-declines",
+   "pew2026-2070-us-christians-below-half"
+  ]
+ },
+ {
+  "trend_key": "secularization",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-economy",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "CASC",
+   "CAST"
+  ],
+  "support": [
+   "CASC",
+   "CAST"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国"
+  ],
+  "claims": [
+   "casc2019-2050-earth-moon-economic-zone",
+   "cast-ssps2022-2050-space-solar-power-2gw"
+  ]
+ },
+ {
+  "trend_key": "space-economy",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "DCDC",
+   "NASA JPL"
+  ],
+  "support": [
+   "DCDC"
+  ],
+  "oppose": [
+   "NASA JPL"
+  ],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "nasa-jpl-2068-apophis-impact-ruled-out",
+   "uk-gst2055-2055-leo-unusable-risk"
+  ]
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "NASA JPL CNEOS"
+  ],
+  "support": [
+   "NASA JPL CNEOS"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "jpl-sentry-2182-bennu"
+  ]
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2201-2300",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "NASA JPL CNEOS",
+   "国際機関間スペースデブリ調整委員会（IADC）、J.-C. Liou ほか"
+  ],
+  "support": [
+   "NASA JPL CNEOS",
+   "国際機関間スペースデブリ調整委員会（IADC）、J.-C. Liou ほか"
+  ],
+  "oppose": [],
+  "regions": [
+   "国際",
+   "米国"
+  ],
+  "claims": [
+   "iadc-2209-leo-debris-growth",
+   "jpl-sentry-2290-bennu-cumulative-impact"
+  ]
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2301-2400",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2701-2800",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2801-2900",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "NASA JPL CNEOS"
+  ],
+  "support": [
+   "NASA JPL CNEOS"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "jpl-sentry-2880-1950-da"
+  ]
+ },
+ {
+  "trend_key": "space-hazards",
+  "bucket": "2901-3000",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-mass-settlement",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": true,
+  "n": 2,
+  "publishers": [
+   "Elon Musk（SpaceX）。論文は学術誌 New Space 5巻2号に掲載、Fortune の報道",
+   "Martin Rees（英国王室天文官、ケンブリッジ大学）、The Spectator"
+  ],
+  "support": [
+   "Elon Musk（SpaceX）。論文は学術誌 New Space 5巻2号に掲載、Fortune の報道"
+  ],
+  "oppose": [
+   "Martin Rees（英国王室天文官、ケンブリッジ大学）、The Spectator"
+  ],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "musk2017-2093-mars-self-sustaining-city",
+   "rees2022-2100-no-mass-emigration-to-mars"
+  ]
+ },
+ {
+  "trend_key": "space-mass-settlement",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-settlement",
+  "bucket": "2040-2100",
+  "label": "合意",
+  "weak_basis": true,
+  "n": 3,
+  "publishers": [
+   "CNSA",
+   "ESA",
+   "Xinhua"
+  ],
+  "support": [
+   "CNSA",
+   "ESA",
+   "Xinhua"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国",
+   "欧州"
+  ],
+  "claims": [
+   "cnsa-ilrs-2045-extended-lunar-station",
+   "esa-terraenovae-2040-europeans-to-mars",
+   "xinhua-ilrs-2050-lunar-station-network"
+  ]
+ },
+ {
+  "trend_key": "space-settlement",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-settlement",
+  "bucket": "2401-2500",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "space-settlement",
+  "bucket": "2501-2600",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "ワイル・コーネル医科大学"
+  ],
+  "support": [
+   "ワイル・コーネル医科大学"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "mason2021-2521-reengineer-life-other-worlds"
+  ]
+ },
+ {
+  "trend_key": "space-settlement",
+  "bucket": "2601-2700",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "storage-batteries",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "NEA"
+  ],
+  "support": [
+   "NEA"
+  ],
+  "oppose": [],
+  "regions": [
+   "中国"
+  ],
+  "claims": [
+   "nea-newpowersystem-2060-seasonal-storage"
+  ]
+ },
+ {
+  "trend_key": "storage-batteries",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "supply-chain-regionalization",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": true,
+  "n": 1,
+  "publishers": [
+   "NIC"
+  ],
+  "support": [
+   "NIC"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "nic-gt2040-2040-separate-silos"
+  ]
+ },
+ {
+  "trend_key": "supply-chain-regionalization",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "urbanization",
+  "bucket": "2040-2100",
+  "label": "分岐",
+  "weak_basis": false,
+  "n": 4,
+  "publishers": [
+   "UN DESA",
+   "日立京大ラボ"
+  ],
+  "support": [
+   "UN DESA",
+   "日立京大ラボ"
+  ],
+  "oppose": [
+   "日立京大ラボ"
+  ],
+  "regions": [
+   "国際",
+   "日本"
+  ],
+  "claims": [
+   "hitachi-kyoto2017-2050-decentralized",
+   "hitachi-kyoto2017-2050-urban-concentration",
+   "un-wup2025-2050-cities-absorb-two-thirds-growth",
+   "un-wup2025-2050-rural-countries-decline"
+  ]
+ },
+ {
+  "trend_key": "urbanization",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "values-shift",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "JRC"
+  ],
+  "support": [],
+  "oppose": [
+   "JRC"
+  ],
+  "regions": [
+   "欧州"
+  ],
+  "claims": [
+   "jrc-refscenarios2023-2040-end-game-growth-over-wellbeing"
+  ]
+ },
+ {
+  "trend_key": "values-shift",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "water-stress",
+  "bucket": "2040-2100",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 2,
+  "publishers": [
+   "DCDC",
+   "WRI"
+  ],
+  "support": [
+   "DCDC",
+   "WRI"
+  ],
+  "oppose": [],
+  "regions": [
+   "欧州",
+   "米国"
+  ],
+  "claims": [
+   "uk-gst2055-2055-water-stress-60pct",
+   "wri-aqueduct2023-2050-extreme-water-stress"
+  ]
+ },
+ {
+  "trend_key": "water-stress",
+  "bucket": "2101-2200",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "work-transformation",
+  "bucket": "2040-2100",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ },
+ {
+  "trend_key": "work-transformation",
+  "bucket": "2101-2200",
+  "label": "孤立",
+  "weak_basis": false,
+  "n": 1,
+  "publishers": [
+   "Katja Grace ほか"
+  ],
+  "support": [
+   "Katja Grace ほか"
+  ],
+  "oppose": [],
+  "regions": [
+   "米国"
+  ],
+  "claims": [
+   "aiimpacts2024-2116-full-automation-of-labor"
+  ]
+ },
+ {
+  "trend_key": "work-transformation",
+  "bucket": "2201-2300",
+  "label": "沈黙",
+  "weak_basis": false,
+  "n": 0,
+  "publishers": [],
+  "support": [],
+  "oppose": [],
+  "regions": [],
+  "claims": []
+ }
+]

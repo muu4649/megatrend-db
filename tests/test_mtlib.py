@@ -1,0 +1,191 @@
+"""mtlib・fix_yaml のテスト. 本物の vocab と、仮の見通しを使う."""
+from __future__ import annotations
+
+import shutil
+import sys
+from pathlib import Path
+
+import pytest
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import fix_yaml  # noqa: E402
+import mtlib  # noqa: E402
+
+
+def make_claim(**over):
+    meta = {
+        "id": "test-src-2050-example",
+        "title": "テストの見通し",
+        "kind": "トレンド",
+        "certainty": "モデル予測",
+        "target_year": 2050,
+        "bucket": "2040-2100",
+        "scope": "世界",
+        "domain": ["社会"],
+        "direction": "増加",
+        "conditions": "無条件",
+        "trend_keys": ["ageing"],
+        "stance": "支持",
+        "needs": ["介護の担い手の確保"],
+        "functions": ["automate-labor", "assist-body"],
+        "tech_domains": ["ロボット・自動化"],
+        "source": {"title": "報告書", "publisher": "テスト機関（TA）", "publisher_type": "国際機関",
+                   "region": "国際", "year": 2024, "url": "https://example.org/", "accessed": "2026-12-10",
+                   "language": "en"},
+        "verification": "確認済み",
+        "collected_by": "intl-a",
+        "updated": "2026-12-10",
+    }
+    src_over = over.pop("source", {})
+    meta.update(over)
+    meta["source"] = {**meta["source"], **src_over}
+    return meta
+
+
+BODY = """# テストの見通し
+
+## 見通し
+高齢者の割合は2050年に上がる。これは仮の文で、検査の文字数を満たすために十分な長さを持たせている。高齢化の流れを例にして書いている。
+
+## 根拠と前提
+人口の年齢構成から推計する。出生率と死亡率の仮定による。前提が崩れれば結果も変わる。仮の説明を続けて文字数を確保する。
+
+## 技術・事業への含意
+介護の人手を補う機器の需要が増えると考えられる。見守りや移乗の支援が例になる。
+"""
+
+
+@pytest.fixture()
+def repo(tmp_path):
+    shutil.copytree(ROOT / "vocab", tmp_path / "vocab")
+    for b in ["2040-2100", "2101-2200", "2201-2300"]:
+        (tmp_path / "claims" / b).mkdir(parents=True)
+    return tmp_path
+
+
+def write(repo: Path, meta: dict, body: str = BODY) -> Path:
+    p = repo / "claims" / meta["bucket"] / f"{meta['id']}.md"
+    p.write_text("---\n" + yaml.safe_dump(meta, allow_unicode=True, sort_keys=False) + "---\n\n" + body, encoding="utf-8")
+    return p
+
+
+def test_bucket_of():
+    v = mtlib.load_vocab(ROOT)
+    assert mtlib.bucket_of(2039, v) is None
+    assert mtlib.bucket_of(2040, v) == "2040-2100"
+    assert mtlib.bucket_of(2100, v) == "2040-2100"
+    assert mtlib.bucket_of(2101, v) == "2101-2200"
+    assert mtlib.bucket_of(3000, v) == "2901-3000"
+    assert mtlib.bucket_of(4000, v) == "3001-"
+
+
+def test_vocab_consistency():
+    v = mtlib.load_vocab(ROOT)
+    for d in v["tech_domains"].values():
+        for f in d["functions"]:
+            assert f in v["functions"], f
+    assert len(v["functions"]) >= 40
+    assert all("statement" in t for t in v["trend_keys"].values())
+
+
+def test_validate_ok(repo):
+    write(repo, make_claim())
+    v = mtlib.load_vocab(repo)
+    claims, perr = mtlib.load_claims(repo)
+    errors, _ = mtlib.validate(claims, v, repo)
+    assert perr == [] and errors == []
+
+
+def test_validate_errors(repo):
+    write(repo, make_claim(id="bad-2150-x", target_year=2150, functions=["no-such"], certainty="シナリオ"))
+    v = mtlib.load_vocab(repo)
+    claims, _ = mtlib.load_claims(repo)
+    errors, _ = mtlib.validate(claims, v, repo)
+    text = "\n".join(errors)
+    assert "bucket が target_year と合いません" in text
+    assert "functions の値が vocab にありません" in text
+    assert "scenario" in text
+
+
+def test_cdm_labels(repo):
+    v = mtlib.load_vocab(repo)
+    for i, (pub, region) in enumerate([("A機関（A）", "米国"), ("B機関（B）", "中国"), ("C機関（C）", "欧州")]):
+        write(repo, make_claim(id=f"s{i}-2050-ageing", source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    t = mtlib.cdm_table(claims, v)
+    assert t[("ageing", "2040-2100")]["label"] == "合意"
+    assert t[("ageing", "2101-2200")]["label"] == "沈黙"
+
+    write(repo, make_claim(id="s9-2060-no-ageing", target_year=2060, stance="反対",
+                           source={"publisher": "D機関（D）", "region": "日本"}))
+    claims, _ = mtlib.load_claims(repo)
+    t = mtlib.cdm_table(claims, v)
+    assert t[("ageing", "2040-2100")]["label"] == "分岐"
+
+
+def test_cdm_weak_basis(repo):
+    v = mtlib.load_vocab(repo)
+    for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
+        write(repo, make_claim(id=f"t{i}-2050-fusion", trend_keys=["fusion"], certainty="計画・目標",
+                               source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("fusion", "2040-2100")]
+    assert e["label"] == "合意" and e["weak_basis"] is True
+
+
+def test_cdm_single_region(repo):
+    v = mtlib.load_vocab(repo)
+    for i in range(3):
+        write(repo, make_claim(id=f"cn{i}-2050-ageing", source={"publisher": f"中国の機関{i}（CN{i}）", "region": "中国"}))
+    claims, _ = mtlib.load_claims(repo)
+    assert mtlib.cdm_table(claims, v)[("ageing", "2040-2100")]["label"] == "地域内合意"
+
+
+def test_timing_dissent(repo):
+    write(repo, make_claim(id="ihme-2064-peak", kind="閾値", direction="頂点", target_year=2064,
+                           trend_keys=["population-peak"], source={"publisher": "IHME"}))
+    write(repo, make_claim(id="un-2084-peak", kind="閾値", direction="頂点", target_year=2084,
+                           trend_keys=["population-peak"], source={"publisher": "UN DESA"}))
+    claims, _ = mtlib.load_claims(repo)
+    t = mtlib.timing_dissent(claims)
+    assert t and t[0]["spread"] == 20
+
+
+def test_ipc_and_text():
+    v = mtlib.load_vocab(ROOT)
+    assert mtlib.ipc_to_domains(["H01M10/052"], v) == ["蓄電・電池・水素"]
+    assert mtlib.ipc_to_domains(["C08G59"], v) == ["材料・化学"]
+    assert "energy-store" in mtlib.text_to_functions("全固体電池の蓄電", v)
+
+
+def test_forecast_and_psim(repo):
+    v = mtlib.load_vocab(repo)
+    for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
+        write(repo, make_claim(id=f"s{i}-2050-care", source={"publisher": pub, "region": region}))
+    write(repo, make_claim(id="far-2150-care", target_year=2150, bucket="2101-2200", certainty="推測"))
+    claims, _ = mtlib.load_claims(repo)
+    seed = {"name": "見守りロボット", "functions": ["automate-labor"], "tech_status": {"automate-labor": "空白U"}}
+    table = mtlib.cdm_table(claims, v)
+    res = mtlib.forecast(claims, v, seed, table)
+    rows = {r["bucket"]: r for r in res["rows"]}
+    assert rows["2040-2100"]["n"] == 3 and rows["2101-2200"]["n"] == 1
+    assert res["first_bucket"] == "2040-2100"
+    assert res["psim"][0]["reading"].startswith("★")
+    md = mtlib.render_forecast(res, v, table)
+    assert "年代ごとの需要の見通し" in md
+
+
+def test_publisher_normalize():
+    assert mtlib.normalize_publisher("国連経済社会局 人口部（UN DESA）") == "UN DESA"
+    assert mtlib.normalize_publisher("Goldman Sachs") == "Goldman Sachs"
+
+
+def test_fix_yaml():
+    text = "---\nid: x\ntitle: 世界: 人口のピーク\nneeds: [介護: 人手, 見守り]\n---\n本文\n"
+    fixed = fix_yaml.fix_text(text)
+    assert fixed is not None
+    meta = yaml.safe_load(fixed.split("---\n")[1])
+    assert meta["title"] == "世界: 人口のピーク"
+    assert meta["needs"] == ["介護: 人手", "見守り"]

@@ -1,0 +1,249 @@
+# 流れ（トレンド）の見出し。statement は「主流の見方」を一文で書いたもの。
+# 見通しはこの一文に対して stance（支持 / 反対 / 条件付き）を付ける。反対があると「分岐」になる。
+# 当てはまる見出しが無いときは、見通しの trend_keys_proposed に「key: 一文」で提案する。
+trend_keys:
+  # --- 社会 ---
+  - key: population-peak
+    domain: 社会
+    statement: 世界人口は今世紀中にピークに達し、その後は減少に転じる
+  - key: ageing
+    domain: 社会
+    statement: 世界的に高齢化が進み、高齢者の割合が上がり続ける
+  - key: population-decline-developed
+    domain: 社会
+    statement: 東アジア・欧州などで人口が大きく減る
+  - key: africa-population-growth
+    domain: 社会
+    statement: アフリカの人口が増え続け、世界人口に占める割合が高まる
+  - key: urbanization
+    domain: 社会
+    statement: 都市に住む人の割合が上がり続ける
+  - key: migration
+    domain: 社会
+    statement: 国境を越える人の移動（気候による移動を含む）が増える
+  - key: inequality
+    domain: 社会
+    statement: 国内の所得・資産の格差が拡大する
+  - key: health-longevity
+    domain: 社会
+    statement: 平均寿命と健康寿命が延び続ける
+  - key: pandemic-risk
+    domain: 社会
+    statement: 世界規模の感染症の流行が再び起きる
+  - key: work-transformation
+    domain: 社会
+    statement: 自動化と AI により、仕事の中身と雇用の構造が大きく変わる
+  - key: education-skills
+    domain: 社会
+    statement: 求められる技能が変わり、学び直しと技能継承の需要が増える
+  - key: values-shift
+    domain: 価値観
+    statement: 価値観と生き方が多様になり、物の豊かさより幸福・健康・意味を重んじる方向へ移る
+  - key: labor-shortage
+    domain: 社会
+    statement: 人口の減少と高齢化により、働き手の不足が長く続く
+  - key: long-run-depopulation
+    domain: 社会
+    statement: 世界人口は頂点の後も減り続け、22 世紀以降に大きく縮む
+  - key: education-attainment-rise
+    domain: 社会
+    statement: 中等・高等教育を終えた人の割合が上がり続ける
+  - key: secularization
+    domain: 価値観
+    statement: 宗教を持たない人の割合が上がる
+  - key: chronic-disease-burden
+    domain: 社会
+    statement: 認知症・糖尿病・がんなど慢性の病気を抱える人が大きく増える
+  - key: antimicrobial-resistance
+    domain: 社会
+    statement: 薬剤耐性の感染症による死亡が増える
+  - key: long-term-thinking
+    domain: 価値観
+    statement: 数百年〜千年先を見すえた文化事業・記録・制度が営まれる
+  # --- 技術 ---
+  - key: ai-diffusion
+    domain: 技術
+    statement: AI が社会と産業の大部分に浸透する
+  - key: agi
+    domain: 技術
+    statement: 人と同等以上の汎用的な知能を持つ AI が実現する
+  - key: automation-robotics
+    domain: 技術
+    statement: ロボットと自動化が人の作業を大きく代わる
+  - key: quantum
+    domain: 技術
+    statement: 量子計算・量子通信・量子計測が実用になる
+  - key: computing-limits
+    domain: 技術
+    statement: 半導体の微細化が物理の限界に近づき、新しい計算の原理が求められる
+  - key: connectivity
+    domain: 技術
+    statement: 通信がさらに速く、どこでもつながるようになる
+  - key: biotech-genomics
+    domain: 技術
+    statement: 生命工学とゲノム技術が医療・農業・ものづくりを大きく変える
+  - key: human-enhancement
+    domain: 技術
+    statement: 脳と機械の接続や、身体の機能の拡張が広がる
+  - key: materials-revolution
+    domain: 技術
+    statement: 新しい材料（ナノ材料・機能性材料・自己修復材料など）が産業の基盤を変える
+  - key: energy-transition
+    domain: 技術
+    statement: エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る
+  - key: fusion
+    domain: 技術
+    statement: 核融合が発電に使われるようになる
+  - key: hydrogen
+    domain: 技術
+    statement: 水素と合成燃料がエネルギーの体系の一角を担う
+  - key: nuclear-fission
+    domain: 技術
+    statement: 原子力（核分裂）による発電が増える
+  - key: storage-batteries
+    domain: 技術
+    statement: 蓄電・蓄エネルギーの量が大きく増える
+  - key: space-economy
+    domain: 宇宙・地球
+    statement: 宇宙の利用（通信・観測・輸送・資源）が経済の柱の一つになる
+  - key: space-settlement
+    domain: 宇宙・地球
+    statement: 月や火星などに人が続けて滞在・居住するようになる
+  - key: interstellar
+    domain: 宇宙・地球
+    statement: 人類は太陽系の外（恒星間空間・他の恒星系）へ探査機を送る
+  - key: digital-time-limits
+    domain: 技術
+    statement: 時刻・暦・符号の上限により、情報システムの改修が必要になる
+  - key: radical-life-extension
+    domain: 技術
+    statement: 寿命が大きく延び、多くの人が 100 歳を超えて生きるようになる
+  - key: compute-demand-growth
+    domain: 技術
+    statement: 計算とデータの需要が増え続け、データセンターの電力と資源の需要が大きく増える
+  - key: electricity-demand-growth
+    domain: 技術
+    statement: 電化が進み、電力の需要は今世紀半ばまで増え続ける
+  - key: mobility-transformation
+    domain: 技術
+    statement: 人と物の移動が電動化・自動化し、交通の基盤が作り替えられる
+  - key: long-term-archiving
+    domain: 技術
+    statement: 記録を数百年〜千年残す需要が増え、そのための媒体と仕組みが広がる
+  - key: space-mass-settlement
+    domain: 宇宙・地球
+    statement: 地球の外に、地球から自立した大規模な居住地ができる
+  # --- 経済 ---
+  - key: economic-power-shift
+    domain: 経済
+    statement: 世界経済の重心がアジア・アフリカなどの新興国へ移る
+  - key: china-trajectory
+    domain: 経済
+    statement: 中国が世界最大級の経済・技術の大国であり続ける
+  - key: growth-slowdown
+    domain: 経済
+    statement: 世界の経済成長率は長い目で見て下がる
+  - key: debt
+    domain: 経済
+    statement: 政府の債務が増え、財政の制約が強まる
+  - key: circular-economy
+    domain: 経済
+    statement: 資源を循環させて使うことが経済の前提になる
+  - key: resource-scarcity
+    domain: 経済
+    statement: 鉱物・リン・ヘリウムなどの資源の制約が強まる
+  - key: food-system
+    domain: 経済
+    statement: 需要の増加と気候の変化により、食料のつくり方と流れ方の転換が迫られる
+  - key: water-stress
+    domain: 環境
+    statement: 水不足に直面する人と地域が増える
+  - key: supply-chain-regionalization
+    domain: 経済
+    statement: 供給網が地域・陣営ごとに分かれる
+  - key: consumption
+    domain: 経済
+    statement: 世界の中間層と消費が拡大する
+  - key: china-overtakes-us
+    domain: 経済
+    statement: 中国の経済規模（実質 GDP）が今世紀中に米国を上回る
+  - key: oil-demand-peak
+    domain: 経済
+    statement: 世界の石油需要は 2030 年代までに頭打ちになり、その後は減る
+  - key: material-use-growth
+    domain: 経済
+    statement: 世界の資源の採掘量と使用量は増え続ける
+  - key: housing-surplus
+    domain: 経済
+    statement: 人口と世帯の減少で住宅が余り、新築が減って既存住宅の改修と空き家の処理が中心になる
+  # --- 環境 ---
+  - key: climate-warming
+    domain: 環境
+    statement: 世界の平均気温は上がり続ける
+  - key: sea-level-rise
+    domain: 環境
+    statement: 海面は上がり続ける
+  - key: extreme-weather
+    domain: 環境
+    statement: 熱波・豪雨・干ばつなどの極端な気象が増える
+  - key: climate-tipping
+    domain: 環境
+    statement: 気候の転換点（氷床・海洋の循環・永久凍土など）を越える
+  - key: biodiversity-loss
+    domain: 環境
+    statement: 生物多様性の損失が続く
+  - key: ocean-change
+    domain: 環境
+    statement: 海の酸性化と水温の上昇が進む
+  - key: carbon-neutrality
+    domain: 環境
+    statement: 温室効果ガスの排出が実質ゼロに近づく
+  - key: pollution
+    domain: 環境
+    statement: 大気・プラスチック・化学物質による汚染の負荷が続く
+  - key: geologic-hazards
+    domain: 宇宙・地球
+    statement: 巨大地震や大規模な噴火が起きる
+  - key: space-hazards
+    domain: 宇宙・地球
+    statement: 小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる
+  - key: nuclear-waste
+    domain: 環境
+    statement: 放射性廃棄物の超長期の管理と処分が続く
+  - key: carbon-dioxide-removal
+    domain: 環境
+    statement: 今世紀後半に、大気から二酸化炭素を除く技術が年に数十億トンの規模で使われる
+  - key: cooling-demand
+    domain: 環境
+    statement: 暑さと所得の上昇により、冷房のエネルギー需要が世界で大きく増える
+  # --- 政治・安全保障 ---
+  - key: multipolarity
+    domain: 政治
+    statement: 世界は多極化し、大国どうしの競争が強まる
+  - key: conflict-war
+    domain: 政治
+    statement: 大国を含む武力紛争の危険が高まる
+  - key: democracy-governance
+    domain: 政治
+    statement: 民主主義と統治のあり方が揺らぎ、変わる
+  - key: global-governance
+    domain: 政治
+    statement: 地球規模の課題に対する国際協調が機能する
+  - key: cyber-security
+    domain: 政治
+    statement: サイバー空間と情報の領域が安全保障の主な舞台になる
+  - key: polar-arctic
+    domain: 宇宙・地球
+    statement: 北極・南極の利用（航路・資源・研究）が進む
+  - key: existential-risk
+    domain: 価値観
+    statement: 人類の存続を脅かす危険が、無視できない大きさになる
+  - key: long-term-civilization
+    domain: 価値観
+    statement: 人類文明は利用するエネルギーの規模を広げ続ける
+  - key: astronomical-events
+    domain: 宇宙・地球
+    statement: 天体の周期で決まる事象が起きる
+  - key: calendar-time
+    domain: 技術
+    statement: 暦と時刻の基準を長い目で見て調整する必要が出る
