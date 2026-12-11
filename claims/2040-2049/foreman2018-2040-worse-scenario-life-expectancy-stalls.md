@@ -26,12 +26,12 @@ functions: [treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
 source:
   title: "Forecasting life expectancy, years of life lost, and all-cause and cause-specific mortality for 250 causes of death: reference and alternative scenarios for 2016-40 for 195 countries and territories"
-  publisher: Foreman ほか（保健指標評価研究所（IHME））、The Lancet
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2018
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（Foreman ほか、The Lancet）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6227505/
   accessed: 2026-12-10
   language: en

@@ -8,19 +8,19 @@
 
 | 機能 | 重み | 特異度 | 理由 |
 |---|---|---|---|
-| 宇宙の危険から守る（`space-protect`） | 1.0 | 1.3 | 明示、分野:宇宙、語:宇宙ごみ |
-| 宇宙で活動する（`space-operate`） | 0.7 | 0.98 | 明示、分野:宇宙、語:ロケット |
-| 情報を伝える（`communicate`） | 0.25 | 1.01 | 分野:宇宙 |
-| 感知・計測する（`sense-measure`） | 0.25 | 0.7 | 分野:宇宙 |
+| 宇宙の危険から守る（`space-protect`） | 1.0 | 1.41 | 明示、分野:宇宙、語:宇宙ごみ |
+| 宇宙で活動する（`space-operate`） | 0.7 | 1.09 | 明示、分野:宇宙、語:ロケット |
+| 情報を伝える（`communicate`） | 0.25 | 1.12 | 分野:宇宙 |
+| 感知・計測する（`sense-measure`） | 0.25 | 0.68 | 分野:宇宙 |
 
 ## 突き合わせに使った流れ
 
 | 流れ | 主流の見方 | 一致した見通し |
 |---|---|---|
 | `space-hazards` | 小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる | 9 |
-| `space-economy` | 宇宙の利用（通信・観測・輸送・資源）が経済の柱の一つになる | 20 |
+| `space-economy` | 宇宙の利用（通信・観測・輸送・資源）が経済の柱の一つになる | 23 |
 
-合う見通しは 33 件。需要が 2 件以上の見通しで示される最初の年代: 2040年代。
+合う見通しは 42 件。需要が 2 件以上の見通しで示される最初の年代: 2040年代。
 
 ## 年代ごとの需要の見通し
 
@@ -28,73 +28,87 @@
 
 | 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
 |---|---|---|---|---|---|---|
-| 2040年代 | 13 | 7.02 | 12 | 0 | 1 | その他5、米国3、中国3、日本2 |
-| 2050年代 | 10 | 6.23 | 4 | 3 | 3 | 中国4、日本3、欧州2、米国1 |
-| 2060年代 | 2 | 2.16 | 0 | 0 | 2 | 米国2 |
-| 2080〜2100年 | 1 | 1.55 | 0 | 0 | 1 | 米国1 |
-| 22世紀（2101〜2200年） | 3 | 1.75 | 0 | 0 | 3 | 米国2、欧州1 |
-| 23世紀（2201〜2300年） | 2 | 2.83 | 0 | 0 | 2 | 国際1、米国1 |
-| 25世紀（2401〜2500年） | 1 | 0.18 | 0 | 0 | 1 | 米国1 |
-| 29世紀（2801〜2900年） | 1 | 1.3 | 0 | 0 | 1 | 米国1 |
+| 2040年代 | 15 | 8.37 | 14 | 0 | 1 | その他5、中国4、米国3、日本2、欧州1 |
+| 2050年代 | 12 | 7.35 | 6 | 3 | 3 | 日本4、中国4、欧州3、米国1 |
+| 2060年代 | 2 | 2.27 | 0 | 0 | 2 | 米国2 |
+| 2080〜2100年 | 2 | 1.81 | 0 | 1 | 1 | 米国1、欧州1 |
+| 22世紀（2101〜2200年） | 4 | 2.21 | 0 | 0 | 4 | 米国3、欧州1 |
+| 23世紀（2201〜2300年） | 2 | 2.97 | 0 | 0 | 2 | 国際1、米国1 |
+| 25世紀（2401〜2500年） | 1 | 0.19 | 0 | 0 | 1 | 米国1 |
+| 26世紀（2501〜2600年） | 2 | 0.29 | 0 | 0 | 2 | 米国1、欧州1 |
+| 29世紀（2801〜2900年） | 1 | 1.35 | 0 | 0 | 1 | 米国1 |
+| 3000年より先（参考） | 1 | 0.14 | 0 | 0 | 1 | 米国1 |
 
-合う見通しが無い年代（沈黙）: 2070年代、24世紀（2301〜2400年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、30世紀（2901〜3000年）、3000年より先（参考）
+合う見通しが無い年代（沈黙）: 2070年代、24世紀（2301〜2400年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、30世紀（2901〜3000年）
 
 ## 2040年代: 上位の見通し
 
-- [合意] 植物の栽培・動物や昆虫の飼育・滅菌・重力の生成などの技術を備えた自給自足型のスペースコロニーは、日本で2048年ごろに社会的に実現すると専門家はみる（2048年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.734 — 機能 space-operate, space-protect — `nistep12-2048-self-sufficient-space-colony`
-- [孤立／通し分岐] 韓国は2040年までに太陽嵐や宇宙物体の衝突・落下から宇宙の資産を守る能動的な防護システムを築き、衛星による災害の監視のサービスを世界へ広げる目標を掲げる（2040年・計画・目標・韓国 科学技術情報通信部（MSIT）・その他） 得点 0.672 — 機能 space-protect, sense-measure／流れ space-hazards — `kr-spaceplan4-2040-active-space-protection`
-- [合意] 宇宙太陽光発電システムは日本で2043年ごろに社会的に実現すると都市・国土分野の専門家はみる（エネルギー分野の見立てより10年早い）（2043年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.622 — 機能 space-operate／流れ space-economy — `nistep12-2043-space-solar-power-land-use`
-- [合意] 届け出られた衛星群がすべて実現すれば、2040年までに約56万基の衛星が運用され、宇宙望遠鏡の画像の4割〜9割超に衛星の軌跡が写る（2040年・シナリオ・Alejandro S. Borlaff・Pamela M. Marcum・Steve B. Howell、Nature・米国） 得点 0.609 — 機能 space-operate, communicate, sense-measure／流れ space-economy — `borlaff-nature2025-2040-560k-satellites-telescope-trails`
-- [合意] 韓国は2032年に月へ着陸し、2035年に火星の周回探査、2045年までに火星への着陸と表面の任務を行う目標を掲げる（2045年・計画・目標・韓国 科学技術情報通信部（MSIT）・その他） 得点 0.585 — 機能 space-operate, communicate／流れ space-economy — `kr-spaceplan4-2045-mars-landing`
-- [合意] 韓国の宇宙航空庁は、2045年に世界の宇宙航空市場の10%（420兆ウォン超）を取り、雇用を50万人以上にすることを目標とする（2045年・計画・目標・韓国宇宙航空庁（KASA）・その他） 得点 0.574 — 機能 space-operate, communicate, sense-measure／流れ space-economy — `kasa-vision-2045-aerospace-market-share-10pct`
-- [合意] 中国航天科技集団の宇宙輸送の路線図は、2040年前後に次の世代のロケットを使い始め、宇宙輸送の系統で長期間に何度も惑星の間を往復できるようにする目標を掲げる（2040年・計画・目標・中国航天科技集団（CASC）・中国） 得点 0.554 — 機能 space-operate／流れ space-economy — `casc-stsroadmap2017-2040-interplanetary-round-trips`
-- [合意] インドは独自の宇宙ステーションを築き、2040年までにインドの宇宙飛行士を月へ送ることを国の構想とする（2040年・計画・目標・インド宇宙研究機関（ISRO）・その他） 得点 0.546 — 機能 space-operate, communicate／流れ space-economy — `isro-vision2047-2040-crewed-moon-landing`
+- [合意] 植物の栽培・動物や昆虫の飼育・滅菌・重力の生成などの技術を備えた自給自足型のスペースコロニーは、日本で2048年ごろに社会的に実現すると専門家はみる（2048年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.79 — 機能 space-operate, space-protect — `nistep12-2048-self-sufficient-space-colony`
+- [孤立／通し分岐] 韓国は2040年までに太陽嵐や宇宙物体の衝突・落下から宇宙の資産を守る能動的な防護システムを築き、衛星による災害の監視のサービスを世界へ広げる目標を掲げる（2040年・計画・目標・韓国 科学技術情報通信部（MSIT）・その他） 得点 0.697 — 機能 space-protect, sense-measure／流れ space-hazards — `kr-spaceplan4-2040-active-space-protection`
+- [合意] 宇宙太陽光発電システムは日本で2043年ごろに社会的に実現すると都市・国土分野の専門家はみる（エネルギー分野の見立てより10年早い）（2043年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.648 — 機能 space-operate／流れ space-economy — `nistep12-2043-space-solar-power-land-use`
+- [合意] 届け出られた衛星群がすべて実現すれば、2040年までに約56万基の衛星が運用され、宇宙望遠鏡の画像の4割〜9割超に衛星の軌跡が写る（2040年・シナリオ・Alejandro S. Borlaff・Pamela M. Marcum・Steve B. Howell、Nature・米国） 得点 0.635 — 機能 space-operate, communicate, sense-measure／流れ space-economy — `borlaff-nature2025-2040-560k-satellites-telescope-trails`
+- [合意] 韓国は2032年に月へ着陸し、2035年に火星の周回探査、2045年までに火星への着陸と表面の任務を行う目標を掲げる（2045年・計画・目標・韓国 科学技術情報通信部（MSIT）・その他） 得点 0.613 — 機能 space-operate, communicate／流れ space-economy — `kr-spaceplan4-2045-mars-landing`
+- [合意] 韓国の宇宙航空庁は、2045年に世界の宇宙航空市場の10%（420兆ウォン超）を取り、雇用を50万人以上にすることを目標とする（2045年・計画・目標・韓国宇宙航空庁（KASA）・その他） 得点 0.597 — 機能 space-operate, communicate, sense-measure／流れ space-economy — `kasa-vision-2045-aerospace-market-share-10pct`
+- [合意] 中国航天科技集団の宇宙輸送の路線図は、2040年前後に次の世代のロケットを使い始め、宇宙輸送の系統で長期間に何度も惑星の間を往復できるようにする目標を掲げる（2040年・計画・目標・中国航天科技集団（CASC）・中国） 得点 0.579 — 機能 space-operate／流れ space-economy — `casc-stsroadmap2017-2040-interplanetary-round-trips`
+- [合意] インドは独自の宇宙ステーションを築き、2040年までにインドの宇宙飛行士を月へ送ることを国の構想とする（2040年・計画・目標・インド宇宙研究機関（ISRO）・その他） 得点 0.579 — 機能 space-operate, communicate／流れ space-economy — `isro-vision2047-2040-crewed-moon-landing`
 
 ## 2050年代: 上位の見通し
 
-- [孤立／通し分岐] 2055年までの30年で宇宙は混雑と競争が進み、事故や意図的な行為で低軌道が使えなくなるおそれが高まる（2055年・専門家予測・英国国防省 開発・概念・ドクトリンセンター（DCDC）・欧州） 得点 1.048 — 機能 space-protect, sense-measure, communicate／流れ space-hazards, space-economy — `uk-gst2055-2055-leo-unusable-risk`
-- [合意] 宇宙の利用のためのインフラを設計・施工し、維持管理する技術は、技術的には2043年ごろにできるが、日本で社会に広がるのは2053年ごろになると専門家はみる（2053年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 1.01 — 機能 space-operate, space-protect／流れ space-economy — `nistep12-2053-space-infrastructure-maintenance`
-- [孤立／通し合意] 長期の視点で宇宙空間や月・火星に居住の空間を築き、生きられる環境を保つ技術は、日本で2051年ごろに社会的に実現すると専門家はみる（2051年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.838 — 機能 space-operate, space-protect — `nistep12-2051-lunar-mars-habitat`
-- [合意] 宇宙で太陽光から発電して地上へ電力を送る宇宙太陽発電システムは、日本で2053年ごろに社会的に実現するとエネルギー分野の専門家はみる（2053年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.634 — 機能 space-operate／流れ space-economy — `nistep12-2053-space-solar-power-energy`
-- [孤立／通し合意] 国際月面科学研究ステーション（ILRS）は2050年頃までに、月周回ステーションを中枢とし南極の基地と赤道・裏側の拠点を結ぶ網に拡張される計画である（2050年・計画・目標・新華社（Xinhua）・中国） 得点 0.522 — 機能 space-operate, communicate／流れ space-economy — `xinhua-ilrs-2050-lunar-station-network`
-- [分岐] 中国は2036〜2050年に30件余りの宇宙科学ミッションを実施し、2050年に重要な分野で世界の先頭に立つことを目標とする（2050年・計画・目標・中国科学院（CAS）・中国） 得点 0.506 — 機能 space-operate, sense-measure, communicate／流れ space-economy — `cn-spacesci-plan2024-2050-30-missions-world-leading`
-- [合意] 中国は2050年頃に地球と月の間の宇宙に経済圏を築き、年10兆ドル規模の経済を生む構想を掲げる（2050年・計画・目標・中国航天科技集団（CASC）・中国） 得点 0.494 — 機能 space-operate／流れ space-economy — `casc2019-2050-earth-moon-economic-zone`
-- [合意] 中国は2050年に出力2GWの宇宙太陽光発電所を商業運転する計画を描く（2050年・計画・目標・中国空間技術研究院（CAST）・中国） 得点 0.494 — 機能 space-operate／流れ space-economy — `cast-ssps2022-2050-space-solar-power-2gw`
+- [孤立／通し分岐] 2055年までの30年で宇宙は混雑と競争が進み、事故や意図的な行為で低軌道が使えなくなるおそれが高まる（2055年・専門家予測・英国国防省 開発・概念・ドクトリンセンター（DCDC）・欧州） 得点 1.094 — 機能 space-protect, sense-measure, communicate／流れ space-hazards, space-economy — `uk-gst2055-2055-leo-unusable-risk`
+- [合意] 宇宙の利用のためのインフラを設計・施工し、維持管理する技術は、技術的には2043年ごろにできるが、日本で社会に広がるのは2053年ごろになると専門家はみる（2053年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 1.066 — 機能 space-operate, space-protect／流れ space-economy — `nistep12-2053-space-infrastructure-maintenance`
+- [孤立／通し合意] 長期の視点で宇宙空間や月・火星に居住の空間を築き、生きられる環境を保つ技術は、日本で2051年ごろに社会的に実現すると専門家はみる（2051年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.903 — 機能 space-operate, space-protect — `nistep12-2051-lunar-mars-habitat`
+- [合意] 宇宙で太陽光から発電して地上へ電力を送る宇宙太陽発電システムは、日本で2053年ごろに社会的に実現するとエネルギー分野の専門家はみる（2053年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.66 — 機能 space-operate／流れ space-economy — `nistep12-2053-space-solar-power-energy`
+- [孤立／通し合意] 国際月面科学研究ステーション（ILRS）は2050年頃までに、月周回ステーションを中枢とし南極の基地と赤道・裏側の拠点を結ぶ網に拡張される計画である（2050年・計画・目標・新華社（Xinhua）・中国） 得点 0.551 — 機能 space-operate, communicate／流れ space-economy — `xinhua-ilrs-2050-lunar-station-network`
+- [分岐†] 中国は2036〜2050年に30件余りの宇宙科学ミッションを実施し、2050年に重要な分野で世界の先頭に立つことを目標とする（2050年・計画・目標・中国科学院（CAS）・中国） 得点 0.533 — 機能 space-operate, sense-measure, communicate／流れ space-economy — `cn-spacesci-plan2024-2050-30-missions-world-leading`
+- [合意] 中国は2050年頃に地球と月の間の宇宙に経済圏を築き、年10兆ドル規模の経済を生む構想を掲げる（2050年・計画・目標・中国航天科技集団（CASC）・中国） 得点 0.514 — 機能 space-operate／流れ space-economy — `casc2019-2050-earth-moon-economic-zone`
+- [合意] 中国は2050年に出力2GWの宇宙太陽光発電所を商業運転する計画を描く（2050年・計画・目標・中国空間技術研究院（CAST）・中国） 得点 0.514 — 機能 space-operate／流れ space-economy — `cast-ssps2022-2050-space-solar-power-2gw`
 
 ## 2060年代: 上位の見通し
 
-- [孤立／通し分岐] 小惑星アポフィスの2068年の地球衝突は否定され、少なくとも今後100年は衝突の危険が無い（2068年・確定・航空宇宙局 ジェット推進研究所（NASA JPL）・米国） 得点 1.743 — 機能 sense-measure, space-protect／流れ space-hazards — `nasa-jpl-2068-apophis-impact-ruled-out`
-- [孤立] 光の帆で押す小型の探査機を一世代のうちに打ち上げ、約20年でアルファ・ケンタウリを通過させる（2060年・計画・目標・ブレークスルー・イニシアチブ（Breakthrough Initiatives）・米国） 得点 0.419 — 機能 space-operate, communicate — `starshot2016-2060-alpha-centauri-flyby`
+- [孤立／通し分岐] 小惑星アポフィスの2068年の地球衝突は否定され、少なくとも今後100年は衝突の危険が無い（2068年・確定・航空宇宙局 ジェット推進研究所（NASA JPL）・米国） 得点 1.817 — 機能 sense-measure, space-protect／流れ space-hazards — `nasa-jpl-2068-apophis-impact-ruled-out`
+- [孤立] 光の帆で押す小型の探査機を一世代のうちに打ち上げ、約20年でアルファ・ケンタウリを通過させる（2060年・計画・目標・ブレークスルー・イニシアチブ（Breakthrough Initiatives）・米国） 得点 0.452 — 機能 space-operate, communicate — `starshot2016-2060-alpha-centauri-flyby`
 
 ## 2080〜2100年: 上位の見通し
 
-- [孤立／通し分岐] 温室効果ガスで熱圏が冷え、2100年には低軌道に安全に置ける衛星の数が50〜66%減る（2100年・モデル予測・マサチューセッツ工科大学（MIT）・米国） 得点 1.547 — 機能 space-protect, space-operate, communicate／流れ space-hazards, space-economy — `parker-natsustain2025-2100-leo-carrying-capacity-minus-50-66pct`
+- [孤立／通し分岐] 温室効果ガスで熱圏が冷え、2100年には低軌道に安全に置ける衛星の数が50〜66%減る（2100年・モデル予測・マサチューセッツ工科大学（MIT）・米国） 得点 1.64 — 機能 space-protect, space-operate, communicate／流れ space-hazards, space-economy — `parker-natsustain2025-2100-leo-carrying-capacity-minus-50-66pct`
+- [分岐] 2100年には火星への片道の旅を引き受ける志願者は出ても、地球からの大量の移住は起きない（2100年・推測・Martin Rees（英国王室天文官、ケンブリッジ大学）、The Spectator・欧州） 得点 0.168 — 機能 space-operate — `rees2022-2100-no-mass-emigration-to-mars`
 
 ## 22世紀（2101〜2200年）: 上位の見通し
 
-- [孤立] 小惑星ベンヌが2182年9月24日に地球に衝突する確率は約2,700分の1（0.037%）と見積もられている（2182年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.292 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2182-bennu`
-- [孤立] 小惑星や巨大噴火など自然由来の存亡の危険は、合わせても1世紀（2120年ごろまで）に約1万分の1にすぎない（2120年・推測・Toby Ord（オックスフォード大学）・欧州） 得点 0.283 — 機能 space-protect, sense-measure／流れ space-hazards — `ord2020-2120-natural-risk-one-in-10000`
-- [孤立] エネルギーの伸びから見て、恒星間への移住船を打ち上げられるのは早くても2200年ごろ（2200年・推測・Marc G. Millis（第61回国際宇宙会議での発表）・米国） 得点 0.179 — 機能 space-operate — `millis2010-2200-colony-ship-earliest-launch`
+- [孤立] 小惑星ベンヌが2182年9月24日に地球に衝突する確率は約2,700分の1（0.037%）と見積もられている（2182年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.348 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2182-bennu`
+- [孤立] 人が太陽系の外の恒星へ旅する能力を、今後100年のうち（2112年ごろまで）に実現させる（2112年・計画・目標・100 Year Starship（ドロシー・ジェミソン財団）・米国） 得点 0.369 — 機能 space-operate — `100yss-2112-human-interstellar-capability`
+- [孤立] 小惑星や巨大噴火など自然由来の存亡の危険は、合わせても1世紀（2120年ごろまで）に約1万分の1にすぎない（2120年・推測・Toby Ord（オックスフォード大学）・欧州） 得点 0.296 — 機能 space-protect, sense-measure／流れ space-hazards — `ord2020-2120-natural-risk-one-in-10000`
+- [孤立] エネルギーの伸びから見て、恒星間への移住船を打ち上げられるのは早くても2200年ごろ（2200年・推測・Marc G. Millis（第61回国際宇宙会議での発表）・米国） 得点 0.192 — 機能 space-operate — `millis2010-2200-colony-ship-earliest-launch`
 
 ## 23世紀（2201〜2300年）: 上位の見通し
 
-- [孤立] 今の宇宙ごみの対策を9割守っても、低軌道の宇宙ごみの数は200年後（2200年代初め）までに平均約30%増える（2209年・モデル予測・国際機関間スペースデブリ調整委員会（IADC）、J.-C. Liou ほか・国際） 得点 1.528 — 機能 space-protect, space-operate, sense-measure／流れ space-hazards, space-economy — `iadc-2209-leo-debris-growth`
-- [孤立] 小惑星ベンヌが2290年までに地球に衝突する累積の確率は約1,750分の1（0.057%）と見積もられている（2290年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.307 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2290-bennu-cumulative-impact`
+- [孤立] 今の宇宙ごみの対策を9割守っても、低軌道の宇宙ごみの数は200年後（2200年代初め）までに平均約30%増える（2209年・モデル予測・国際機関間スペースデブリ調整委員会（IADC）、J.-C. Liou ほか・国際） 得点 1.607 — 機能 space-protect, space-operate, sense-measure／流れ space-hazards, space-economy — `iadc-2209-leo-debris-growth`
+- [孤立] 小惑星ベンヌが2290年までに地球に衝突する累積の確率は約1,750分の1（0.057%）と見積もられている（2290年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.363 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2290-bennu-cumulative-impact`
 
 ## 25世紀（2401〜2500年）: 上位の見通し
 
-- [孤立] 75年でアルファ・ケンタウリに着く1万 kg の探査機を打ち上げられるのは2500年ごろ（2500年・推測・Marc G. Millis（第61回国際宇宙会議での発表）・米国） 得点 0.176 — 機能 space-operate — `millis2010-2500-interstellar-probe-earliest-launch`
+- [孤立] 75年でアルファ・ケンタウリに着く1万 kg の探査機を打ち上げられるのは2500年ごろ（2500年・推測・Marc G. Millis（第61回国際宇宙会議での発表）・米国） 得点 0.19 — 機能 space-operate — `millis2010-2500-interstellar-probe-earliest-launch`
+
+## 26世紀（2501〜2600年）: 上位の見通し
+
+- [孤立] 10段階・500年（2520年ごろまで）の計画で、ほかの天体で生きられるよう生物の仕組みを設計し直す（2521年・推測・Christopher E. Mason（ワイル・コーネル医科大学）・米国） 得点 0.145 — 機能 space-operate — `mason2021-2521-reengineer-life-other-worlds`
+- [孤立] 人口とエネルギー消費の伸びが続けば、600年以内（2600年ごろ）に地球は住めないほど熱くなる（2600年・推測・Stephen Hawking・欧州） 得点 0.145 — 機能 space-operate — `hawking2017-2600-earth-overheating`
 
 ## 29世紀（2801〜2900年）: 上位の見通し
 
-- [孤立] 直径約1.3kmの小惑星1950 DAが2880年3月16日に地球に衝突する確率は約3,000分の1（0.033%）と見積もられている（2880年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.3 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2880-1950-da`
+- [孤立] 直径約1.3kmの小惑星1950 DAが2880年3月16日に地球に衝突する確率は約3,000分の1（0.033%）と見積もられている（2880年・モデル予測・航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）・米国） 得点 1.355 — 機能 space-protect, sense-measure／流れ space-hazards — `jpl-sentry-2880-1950-da`
+
+## 3000年より先（参考）: 上位の見通し
+
+- [孤立] 人類が恒星のエネルギーを使うタイプ II 文明に達するのは数千年後（5000年ごろ）、タイプ III は10万〜100万年後（5000年・推測・加来道雄（ニューヨーク市立大学）・米国） 得点 0.145 — 機能 space-operate — `kaku2010-5000-kardashev-type2`
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
 - **space-hazards**（21世紀後半（2040〜2100年））: 主流「小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる」 — 支持 DCDC, MIT, MSIT ／ 反対 NASA JPL
 - **china-trajectory**（21世紀後半（2040〜2100年））: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, CAS, ESPAS, RAND Corporation, 中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院 ／ 反対 CASS, RAND Corporation, SASS
 - **global-governance**（21世紀後半（2040〜2100年））: 主流「地球規模の課題に対する国際協調が機能する」 — 支持 DCDC, JRC, NIC ／ 反対 DCDC, JRC, NIC
-- **conflict-war**（21世紀後半（2040〜2100年））: 主流「大国を含む武力紛争の危険が高まる」 — 支持 DCDC, George Friedman ／ 反対 DCDC, NIC
+- **conflict-war**（21世紀後半（2040〜2100年））: 主流「大国を含む武力紛争の危険が高まる」 — 支持 DCDC, George Friedman ／ 反対 DCDC, NIC, PRIO
+- **space-mass-settlement**（21世紀後半（2040〜2100年））: 主流「地球の外に、地球から自立した大規模な居住地ができる」 — 支持 SpaceX ／ 反対 英国王室天文官、ケンブリッジ大学
 
 ## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）
 
@@ -105,9 +119,9 @@
 | 地域 | 支持 | 反対 | 条件付き |
 |---|---|---|---|
 | 米国 | 6 | 1 | 0 |
-| 中国 | 5 | 0 | 2 |
-| 欧州 | 2 | 0 | 0 |
-| 日本 | 5 | 0 | 0 |
+| 中国 | 6 | 0 | 2 |
+| 欧州 | 4 | 1 | 0 |
+| 日本 | 6 | 0 | 0 |
 | その他 | 5 | 0 | 0 |
 
 ## 二重型付け（見通しの型 × 技術の状態）
@@ -120,5 +134,6 @@
 
 - 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。
 - 見通しの前の［ ］は合意・分岐の判定。2080 年までは 10 年ごとに判定し、2040〜2100 年をまとめた判定と違うときは「／通し」に添える（例:［孤立／通し合意］は、その 10 年を述べる発行元は少ないが、21 世紀後半を通すと合意）。分岐は 21 世紀後半を通して拾う。
+- 「分岐†」は、反対がどれも支持と同じ発行元の別のシナリオ（低位・高位など）で、発行元どうしは割れていないもの。前提しだいで向きが変わることを出典自身が示している。
 - 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。
 - 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。

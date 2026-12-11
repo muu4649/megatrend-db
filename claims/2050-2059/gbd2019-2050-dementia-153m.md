@@ -26,12 +26,12 @@ functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ, ロボット・自動化]
 source:
   title: "Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the Global Burden of Disease Study 2019"
-  publisher: 世界疾病負荷研究 2019 認知症予測共同研究者（GBD 2019 Dementia Forecasting Collaborators）、The Lancet Public Health
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2022
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2019 Dementia Forecasting Collaborators、The Lancet Public Health）'
   url: https://pubmed.ncbi.nlm.nih.gov/34998485/
   accessed: 2026-12-10
   language: en

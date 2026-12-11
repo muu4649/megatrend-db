@@ -42,7 +42,8 @@ def _cdm_cell(e) -> str:
     if e["label"] == "沈黙":
         return "黙"
     star = "*" if e.get("weak_basis") and e["label"] in ("合意", "地域内合意", "逆の合意") else ""
-    return f"{mtlib.CDM_SHORT[e['label']]}{star}{e['n']}"
+    dagger = "†" if e.get("within_source") else ""
+    return f"{mtlib.CDM_SHORT[e['label']]}{star}{dagger}{e['n']}"
 
 
 def build_index(claims, vocab, table, proposals, ptable=None) -> str:
@@ -103,6 +104,7 @@ def build_index(claims, vocab, table, proposals, ptable=None) -> str:
     lines += ["", "## 流れ × 年代（合意・分岐・孤立・沈黙）", "",
               "記号: 合＝合意、域＝地域内合意、逆＝逆の合意（主流の見方に反対する見通しどうしが合う）、分＝分岐、孤＝孤立、黙＝沈黙。数字は見通しの件数。"
               "「*」は、合意の根拠が計画・目標・シナリオ・推測だけで、予測（確定・準確定・モデル予測・専門家予測）が無いもの。"
+              "「†」は、分岐のうち反対がどれも支持と同じ発行元の別のシナリオで、発行元どうしは割れていないもの。"
               "判定は見通しの最初の流れの見出しで行う。2080 年までは 10 年ごと（2040s＝2040 年代）に判定し、"
               "「通し」は 2040〜2100 年をまとめた判定。10 年ごとの孤立・沈黙は、その 10 年を述べる出典が少ないことを表し、"
               "方向の合意は「通し」で見る。", "",
@@ -131,7 +133,9 @@ def build_index(claims, vocab, table, proposals, ptable=None) -> str:
         lines.append("（まだありません）")
     for k, b, e in sorted(dis, key=lambda x: (porder.index(x[1]), x[0])):
         st = vocab["trend_keys"].get(k, {}).get("statement", "")
-        lines += [f"### `{k}` — {mtlib.bucket_label(vocab, b)}", "", f"主流の見方: {st}", ""]
+        lines += [f"### `{k}` — {mtlib.bucket_label(vocab, b)}{'†' if e.get('within_source') else ''}", "", f"主流の見方: {st}", ""]
+        if e.get("within_source"):
+            lines += ["反対はどれも、支持と同じ発行元の別のシナリオ（発行元どうしは割れていない）。", ""]
         lines += [f"- {cl(cid)}" for cid in e["claims"]]
         lines.append("")
 
@@ -279,9 +283,11 @@ def main() -> int:
                    + [{"level": "period", "trend_key": k, "period": p, **e} for (k, p), e in sorted(ptable.items())])
         (ROOT / "dist/cdm.json").write_text(json.dumps(cdm_out, ensure_ascii=False, indent=1), encoding="utf-8")
         labels = Counter(e["label"] for e in table.values())
-        print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+        print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS)
+              + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in table.values() if e.get('within_source'))}）")
         plabels = Counter(e["label"] for e in ptable.values())
-        print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+        print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS)
+              + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in ptable.values() if e.get('within_source'))}）")
         print(f"INDEX.md・docs/buckets/（{len(mtlib.bucket_keys(vocab))} 件）・dist/（3 件）を作りました")
     return 1 if errors else 0
 

@@ -50,10 +50,12 @@ def cmd_stats(args) -> int:
         print(f"{mtlib.bucket_label(vocab, b)}: {len(cs)} 件  地域 " + " ".join(f"{k}{v}" for k, v in reg.most_common())
               + "  確度 " + " ".join(f"{k}{v}" for k, v in cert.most_common()))
     labels = Counter(e["label"] for e in table.values())
-    print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+    print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS)
+          + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in table.values() if e.get('within_source'))}）")
     ptable = mtlib.cdm_table(claims, vocab, level="period")
     plabels = Counter(e["label"] for e in ptable.values())
-    print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+    print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS)
+          + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in ptable.values() if e.get('within_source'))}）")
     return 0
 
 

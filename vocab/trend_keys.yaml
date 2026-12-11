@@ -20,6 +20,9 @@ trend_keys:
   - key: urbanization
     domain: 社会
     statement: 都市に住む人の割合が上がり続ける
+  - key: single-person-households
+    domain: 社会
+    statement: 一人で暮らす人と小さな世帯が増え、世帯の人数は減り続ける
   - key: migration
     domain: 社会
     statement: 国境を越える人の移動（気候による移動を含む）が増える
@@ -60,6 +63,9 @@ trend_keys:
   - key: antimicrobial-resistance
     domain: 社会
     statement: 薬剤耐性の感染症による死亡が増える
+  - key: vector-borne-disease-spread
+    domain: 社会
+    statement: 気温の上昇で、蚊が媒介する感染症（マラリア・デング熱など）の流行に適した地域と季節が広がる
   - key: long-term-thinking
     domain: 価値観
     statement: 数百年〜千年先を見すえた文化事業・記録・制度が営まれる
@@ -167,6 +173,9 @@ trend_keys:
   - key: debt
     domain: 経済
     statement: 政府の債務が増え、財政の制約が強まる
+  - key: health-spending-growth
+    domain: 経済
+    statement: 高齢化と医療の高度化により、医療・介護の費用が経済の伸びを上回って増える
   - key: circular-economy
     domain: 経済
     statement: 資源を循環させて使うことが経済の前提になる
@@ -214,6 +223,9 @@ trend_keys:
   - key: housing-surplus
     domain: 経済
     statement: 人口と世帯の減少で住宅が余り、新築が減って既存住宅の改修と空き家の処理が中心になる
+  - key: infrastructure-renewal
+    domain: 経済
+    statement: 老朽化と人口の減少で、水道・道路・橋などのインフラの更新と縮小が避けられなくなる
   # --- 環境 ---
   - key: climate-warming
     domain: 環境
@@ -221,15 +233,24 @@ trend_keys:
   - key: sea-level-rise
     domain: 環境
     statement: 海面は上がり続ける
+  - key: glacier-loss
+    domain: 環境
+    statement: 山岳の氷河が縮み続け、多くの地域で今世紀中に消える
   - key: extreme-weather
     domain: 環境
     statement: 熱波・豪雨・干ばつなどの極端な気象が増える
+  - key: heat-exposure
+    domain: 環境
+    statement: 人の暮らす土地の暑さが増し、健康を損なうほどの暑さにさらされる人が大きく増える
   - key: climate-tipping
     domain: 環境
     statement: 気候の転換点（氷床・海洋の循環・永久凍土など）を越える
   - key: biodiversity-loss
     domain: 環境
     statement: 生物多様性の損失が続く
+  - key: soil-degradation
+    domain: 環境
+    statement: 侵食・塩類化・有機物の減少などで土壌の劣化が進み、農地の生産力と水質が損なわれる
   - key: ocean-change
     domain: 環境
     statement: 海の酸性化と水温の上昇が進む
@@ -240,6 +261,10 @@ trend_keys:
   - key: pollution
     domain: 環境
     statement: 大気・プラスチック・化学物質による汚染の負荷が続く
+  - key: ozone-layer-recovery
+    domain: 環境
+    statement: オゾン層は規制の効果で今世紀半ばから後半にかけて 1980 年の水準まで回復する
+    timing_event: true
   - key: geologic-hazards
     domain: 宇宙・地球
     statement: 巨大地震や大規模な噴火が起きる

@@ -26,12 +26,12 @@ functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
 source:
   title: "The global, regional, and national burden of cancer, 1990-2023, with forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2023"
-  publisher: 世界疾病負荷研究 2023 がん共同研究者（GBD 2023 Cancer Collaborators）、The Lancet
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2025
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2023 Cancer Collaborators、The Lancet）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12687902/
   accessed: 2026-12-10
   language: en

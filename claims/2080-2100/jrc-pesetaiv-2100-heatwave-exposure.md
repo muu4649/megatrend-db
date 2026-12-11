@@ -18,7 +18,7 @@ quantity:
   baseline: 現在の気候で年約1,000万人
 conditions: 1 億人超は 2100 年に世界の気温上昇が 1.5℃ で安定した場合、約 3 億人は緩和をしない場合（2100 年に 3℃）
 scenario: null
-trend_keys: [extreme-weather, climate-warming]
+trend_keys: [heat-exposure, extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑さから人を守る冷房と建物の断熱, 熱波の早期の警報, 高齢者などの熱中症の予防]

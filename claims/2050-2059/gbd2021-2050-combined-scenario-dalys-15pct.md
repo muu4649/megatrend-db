@@ -26,12 +26,12 @@ functions: [treat-prevent, diagnose, extend-healthspan]
 tech_domains: [医薬・バイオ, 医療機器・診断]
 source:
   title: "Burden of disease scenarios for 204 countries and territories, 2022-2050: a forecasting analysis for the Global Burden of Disease Study 2021"
-  publisher: 世界疾病負荷研究 2021 予測共同研究者（GBD 2021 Forecasting Collaborators）、The Lancet
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2024
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2021 Forecasting Collaborators、The Lancet）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11121021/
   accessed: 2026-12-10
   language: en

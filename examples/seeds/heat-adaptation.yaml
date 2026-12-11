@@ -7,7 +7,7 @@ needs: [熱波への適応, 冷房の電力の削減]
 # 機能は一覧（すべて重み 1.0）か、{機能: 重み} で書く。副次的な機能は重みを下げる
 functions: {climate-adapt: 1.0, heat-manage: 1.0, energy-efficiency: 0.5}
 # 関係する流れの見出し（vocab/trend_keys.yaml）。その流れの見通しも突き合わせに入る。無ければ省く
-trend_keys: [climate-warming, extreme-weather, cooling-demand]
+trend_keys: [heat-exposure, climate-warming, extreme-weather, cooling-demand]
 ipc: [C09D, E04D, F24F]
 tech_status:
   climate-adapt: 単発

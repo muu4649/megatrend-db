@@ -26,12 +26,12 @@ functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
 source:
   title: Thousands of AI Authors on the Future of AI
-  publisher: AI Impacts（Katja Grace ほか）
+  publisher: AI インパクツ（AI Impacts）
   publisher_type: シンクタンク
   region: 米国
   country: null
   year: 2024
-  series: Expert Survey on Progress in AI
+  series: Expert Survey on Progress in AI（Katja Grace ほか）
   url: https://arxiv.org/html/2401.02843v3
   accessed: 2026-12-10
   language: en

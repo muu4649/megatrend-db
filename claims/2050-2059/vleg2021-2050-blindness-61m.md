@@ -26,12 +26,12 @@ functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 光・フォトニクス, 計算・AI・ソフトウェア]
 source:
   title: "Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study"
-  publisher: 世界疾病負荷研究 2019 視覚障害共同研究者・視覚喪失専門家グループ（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group）、The Lancet Global Health
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 欧州
   country: 英国
   year: 2021
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group、The Lancet Global Health）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7820390/
   accessed: 2026-12-10
   language: en

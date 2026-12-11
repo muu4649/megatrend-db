@@ -26,12 +26,12 @@ functions: [treat-prevent]
 tech_domains: [医薬・バイオ]
 source:
   title: "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050"
-  publisher: 世界疾病負荷研究 2021 薬剤耐性共同研究者（GBD 2021 Antimicrobial Resistance Collaborators）、The Lancet
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2024
-  series: Global Research on Antimicrobial Resistance (GRAM)
+  series: 'Global Research on Antimicrobial Resistance (GRAM)（GBD 2021 Antimicrobial Resistance Collaborators、The Lancet）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/
   accessed: 2026-12-10
   language: en

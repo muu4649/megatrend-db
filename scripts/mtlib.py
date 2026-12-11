@@ -172,10 +172,21 @@ class Claim:
             return 0
 
 
+_PUBLISHER_NOTE_RE = re.compile(r"^(.*[）)])\s*[、,][^（(）)]*$")
+_PUBLISHER_ABBR_RE = re.compile(r"[（(]([^（(）)]+)[）)][）)]*\s*$")
+
+
 def normalize_publisher(name: str) -> str:
-    """発行元の名前をそろえる. 括弧の中に略称があれば略称を使う."""
+    """発行元の名前をそろえる. 括弧の中に略称があれば略称を使う.
+
+    略称のあとの「、The Lancet」「、日本語訳は気象庁」のような注記は落とす。
+    括弧が入れ子のとき（「Foreman ほか（保健指標評価研究所（IHME））」）は内側の略称を使う。
+    """
     name = name.strip()
-    m = re.search(r"[（(]([^）)]+)[）)]\s*$", name)
+    m = _PUBLISHER_NOTE_RE.match(name)
+    if m:
+        name = m.group(1).strip()
+    m = _PUBLISHER_ABBR_RE.search(name)
     if m and len(m.group(1)) <= 24:
         return m.group(1).strip()
     return name
@@ -398,6 +409,8 @@ def cdm_table(claims: list[Claim], vocab: dict[str, Any], level: str = "bucket")
         table[key] = {
             "label": label,
             "weak_basis": weak,
+            # 分岐のうち、反対がどれも支持と同じ発行元の別のシナリオで、発行元どうしは割れていないもの
+            "within_source": label == "分岐" and oppose <= support,
             "n": len(cs),
             "publishers": sorted(publishers),
             "support": sorted(support),
@@ -415,7 +428,8 @@ def cdm_table(claims: list[Claim], vocab: dict[str, Any], level: str = "bucket")
             prev_b = order[i - 1] if i > 0 else None
             next_b = order[i + 1] if i + 1 < len(order) else None
             if (prev_b in present) or (next_b in present):
-                table[(tk, b)] = {"label": "沈黙", "weak_basis": False, "n": 0, "publishers": [], "support": [],
+                table[(tk, b)] = {"label": "沈黙", "weak_basis": False, "within_source": False, "n": 0,
+                                  "publishers": [], "support": [],
                                   "oppose": [], "regions": [], "claims": []}
     return table
 
@@ -758,7 +772,8 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
 
 def _label_text(e: dict[str, Any]) -> str:
     lab = e.get("label", "孤立")
-    return lab + ("*" if e.get("weak_basis") and lab in ("合意", "地域内合意", "逆の合意") else "")
+    return lab + ("*" if e.get("weak_basis") and lab in ("合意", "地域内合意", "逆の合意") else "") \
+        + ("†" if e.get("within_source") else "")
 
 
 def _claim_line(r: dict[str, Any], table: dict[tuple[str, str], dict[str, Any]],
@@ -845,6 +860,8 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
               "- 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。",
               "- 見通しの前の［ ］は合意・分岐の判定。2080 年までは 10 年ごとに判定し、2040〜2100 年をまとめた判定と違うときは「／通し」に添える"
               "（例:［孤立／通し合意］は、その 10 年を述べる発行元は少ないが、21 世紀後半を通すと合意）。分岐は 21 世紀後半を通して拾う。",
+              "- 「分岐†」は、反対がどれも支持と同じ発行元の別のシナリオ（低位・高位など）で、発行元どうしは割れていないもの。"
+              "前提しだいで向きが変わることを出典自身が示している。",
               "- 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。",
               "- 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。"]
     return "\n".join(lines) + "\n"

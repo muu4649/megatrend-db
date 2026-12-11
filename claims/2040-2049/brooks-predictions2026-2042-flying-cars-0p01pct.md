@@ -26,7 +26,7 @@ functions: [move-transport]
 tech_domains: [輸送機器・モビリティ]
 source:
   title: Predictions Scorecard, 2026 January 01
-  publisher: Rodney Brooks（ロボット研究者、マサチューセッツ工科大学の名誉教授）
+  publisher: ロドニー・ブルックス（Rodney Brooks）
   publisher_type: 未来学者・個人
   region: 米国
   country: null

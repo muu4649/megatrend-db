@@ -138,6 +138,22 @@ def test_cdm_same_institution_counts_once(repo):
     assert mtlib.cdm_table(claims, v, level="period")[("ageing", "2040-2100")]["label"] == "孤立"
 
 
+def test_cdm_within_source_dissent(repo):
+    v = mtlib.load_vocab(repo)
+    # 同じ発行元の中位（支持）と高位（反対）だけなら、分岐だが発行元どうしは割れていない
+    write(repo, make_claim(id="insee-mid-2070-ageing", target_year=2070, source={"publisher": "フランス国立統計経済研究所（INSEE）"}))
+    write(repo, make_claim(id="insee-high-2070-ageing", target_year=2070, stance="反対",
+                           source={"publisher": "フランス国立統計経済研究所（INSEE）"}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2070-2079")]
+    assert e["label"] == "分岐" and e["within_source"] is True
+    # 別の発行元が反対すれば、発行元どうしの分岐
+    write(repo, make_claim(id="other-2070-ageing", target_year=2070, stance="反対", source={"publisher": "Other（OTH）"}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2070-2079")]
+    assert e["label"] == "分岐" and e["within_source"] is False
+
+
 def test_period_helpers():
     assert mtlib.period_of(V, "2050-2059") == "2040-2100"
     assert mtlib.period_of(V, "2080-2100") == "2040-2100"
@@ -248,6 +264,15 @@ def test_forecast_and_psim(repo):
 def test_publisher_normalize():
     assert mtlib.normalize_publisher("国連経済社会局 人口部（UN DESA）") == "UN DESA"
     assert mtlib.normalize_publisher("Goldman Sachs") == "Goldman Sachs"
+    # 略称のあとの注記（掲載誌・訳者）は落とす
+    assert mtlib.normalize_publisher("気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁") == "IPCC"
+    assert mtlib.normalize_publisher("国際糖尿病連合（IDF）、The Lancet Diabetes & Endocrinology") == "IDF"
+    # 入れ子の括弧は内側の略称
+    assert mtlib.normalize_publisher("Foreman ほか（保健指標評価研究所（IHME））、The Lancet") == "IHME"
+    # 共同の発行元・括弧の中の「、」はそのまま
+    assert mtlib.normalize_publisher("ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ") == \
+        "ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ"
+    assert mtlib.normalize_publisher("国際エネルギー機関（IEA、2023）") == "IEA、2023"
 
 
 def test_fix_yaml():

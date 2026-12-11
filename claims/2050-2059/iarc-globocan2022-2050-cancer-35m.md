@@ -26,7 +26,7 @@ functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
 source:
   title: Global cancer burden growing, amidst mounting need for services
-  publisher: 国際がん研究機関（IARC）、世界保健機関（WHO）
+  publisher: 国際がん研究機関（IARC）
   publisher_type: 国際機関
   region: 国際
   country: null

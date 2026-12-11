@@ -26,12 +26,12 @@ functions: [assist-body, treat-prevent, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
 source:
   title: "Global, regional, and national burden of low back pain, 1990-2020, its attributable risk factors, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021"
-  publisher: 世界疾病負荷研究 2021 腰痛共同研究者（GBD 2021 Low Back Pain Collaborators）、The Lancet Rheumatology
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2023
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2021 Low Back Pain Collaborators、The Lancet Rheumatology）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10234592/
   accessed: 2026-12-10
   language: en

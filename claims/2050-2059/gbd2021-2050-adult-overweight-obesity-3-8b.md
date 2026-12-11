@@ -26,12 +26,12 @@ functions: [treat-prevent, diagnose, extend-healthspan]
 tech_domains: [医薬・バイオ, 医療機器・診断, 農業・食品]
 source:
   title: "Global, regional, and national prevalence of adult overweight and obesity, 1990-2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021"
-  publisher: 世界疾病負荷研究 2021 成人 BMI 共同研究者（GBD 2021 Adult BMI Collaborators）、The Lancet
+  publisher: ワシントン大学 保健指標評価研究所（IHME）
   publisher_type: 学術
   region: 米国
   country: null
   year: 2025
-  series: Global Burden of Disease Study
+  series: 'Global Burden of Disease Study（GBD 2021 Adult BMI Collaborators、The Lancet）'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11920007/
   accessed: 2026-12-10
   language: en

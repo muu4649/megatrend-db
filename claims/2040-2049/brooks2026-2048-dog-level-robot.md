@@ -21,7 +21,7 @@ functions: [automate-labor, decide-autonomy, sense-measure]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
 source:
   title: Predictions Scorecard, 2026 January 01
-  publisher: Rodney Brooks（マサチューセッツ工科大学（MIT）名誉教授、ロボット研究者）
+  publisher: ロドニー・ブルックス（Rodney Brooks）
   publisher_type: 未来学者・個人
   region: 米国
   country: null
