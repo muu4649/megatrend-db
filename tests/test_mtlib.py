@@ -14,6 +14,8 @@ import fix_yaml  # noqa: E402
 import mtlib  # noqa: E402
 import retag  # noqa: E402
 
+V = mtlib.load_vocab(ROOT)
+
 
 def make_claim(**over):
     meta = {
@@ -22,7 +24,7 @@ def make_claim(**over):
         "kind": "トレンド",
         "certainty": "モデル予測",
         "target_year": 2050,
-        "bucket": "2040-2100",
+        "bucket": "2050-2059",
         "scope": "世界",
         "domain": ["社会"],
         "direction": "増加",
@@ -41,6 +43,8 @@ def make_claim(**over):
     }
     src_over = over.pop("source", {})
     meta.update(over)
+    if "bucket" not in over:  # 年代は target_year から決める（食い違いを試すときだけ bucket を渡す）
+        meta["bucket"] = mtlib.bucket_of(meta["target_year"], V)
     meta["source"] = {**meta["source"], **src_over}
     return meta
 
@@ -61,7 +65,7 @@ BODY = """# テストの見通し
 @pytest.fixture()
 def repo(tmp_path):
     shutil.copytree(ROOT / "vocab", tmp_path / "vocab")
-    for b in ["2040-2100", "2101-2200", "2201-2300"]:
+    for b in mtlib.bucket_keys(V):
         (tmp_path / "claims" / b).mkdir(parents=True)
     return tmp_path
 
@@ -75,8 +79,12 @@ def write(repo: Path, meta: dict, body: str = BODY) -> Path:
 def test_bucket_of():
     v = mtlib.load_vocab(ROOT)
     assert mtlib.bucket_of(2039, v) is None
-    assert mtlib.bucket_of(2040, v) == "2040-2100"
-    assert mtlib.bucket_of(2100, v) == "2040-2100"
+    assert mtlib.bucket_of(2040, v) == "2040-2049"
+    assert mtlib.bucket_of(2049, v) == "2040-2049"
+    assert mtlib.bucket_of(2050, v) == "2050-2059"
+    assert mtlib.bucket_of(2079, v) == "2070-2079"
+    assert mtlib.bucket_of(2080, v) == "2080-2100"
+    assert mtlib.bucket_of(2100, v) == "2080-2100"
     assert mtlib.bucket_of(2101, v) == "2101-2200"
     assert mtlib.bucket_of(3000, v) == "2901-3000"
     assert mtlib.bucket_of(4000, v) == "3001-"
@@ -100,7 +108,7 @@ def test_validate_ok(repo):
 
 
 def test_validate_errors(repo):
-    write(repo, make_claim(id="bad-2150-x", target_year=2150, functions=["no-such"], certainty="シナリオ"))
+    write(repo, make_claim(id="bad-2150-x", target_year=2150, bucket="2050-2059", functions=["no-such"], certainty="シナリオ"))
     v = mtlib.load_vocab(repo)
     claims, _ = mtlib.load_claims(repo)
     errors, _ = mtlib.validate(claims, v, repo)
@@ -126,7 +134,34 @@ def test_cdm_same_institution_counts_once(repo):
         write(repo, make_claim(id=f"cae{i}-2050-ageing", source={"publisher": "中国工程院（CAE）", "region": region}))
     claims, _ = mtlib.load_claims(repo)
     t = mtlib.cdm_table(claims, v)
-    assert t[("ageing", "2040-2100")]["label"] == "孤立"
+    assert t[("ageing", "2050-2059")]["label"] == "孤立"
+    assert mtlib.cdm_table(claims, v, level="period")[("ageing", "2040-2100")]["label"] == "孤立"
+
+
+def test_period_helpers():
+    assert mtlib.period_of(V, "2050-2059") == "2040-2100"
+    assert mtlib.period_of(V, "2080-2100") == "2040-2100"
+    assert mtlib.period_of(V, "2101-2200") == "2101-2200"
+    assert mtlib.period_keys(V)[:2] == ["2040-2100", "2101-2200"] and len(mtlib.period_keys(V)) == 11
+    assert mtlib.buckets_in(V, "2040-2100") == ["2040-2049", "2050-2059", "2060-2069", "2070-2079", "2080-2100"]
+    assert mtlib.buckets_in(V, "2060-2069") == ["2060-2069"]
+    assert mtlib.bucket_label(V, "2040-2100") == "21世紀後半（2040〜2100年）"
+    assert mtlib.bucket_label(V, "2060-2069") == "2060年代"
+
+
+def test_cdm_period_rollup(repo):
+    """方向が同じでも、出典の年が別々の 10 年に散ると 10 年ごとは孤立、通すと合意になる."""
+    v = mtlib.load_vocab(repo)
+    for i, (year, pub, region) in enumerate([(2045, "A（A）", "米国"), (2055, "B（B）", "中国"), (2065, "C（C）", "欧州")]):
+        write(repo, make_claim(id=f"r{i}-{year}-ageing", target_year=year, source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    t = mtlib.cdm_table(claims, v)
+    assert {t[("ageing", b)]["label"] for b in ["2040-2049", "2050-2059", "2060-2069"]} == {"孤立"}
+    assert t[("ageing", "2070-2079")]["label"] == "沈黙"
+    pt = mtlib.cdm_table(claims, v, level="period")
+    assert pt[("ageing", "2040-2100")]["label"] == "合意" and pt[("ageing", "2040-2100")]["n"] == 3
+    views = mtlib.region_views(claims, "2040-2100", v)
+    assert sum(views["ageing"][r]["支持"] for r in ["米国", "中国", "欧州"]) == 3
 
 
 def test_cdm_labels(repo):
@@ -135,14 +170,19 @@ def test_cdm_labels(repo):
         write(repo, make_claim(id=f"s{i}-2050-ageing", source={"publisher": pub, "region": region}))
     claims, _ = mtlib.load_claims(repo)
     t = mtlib.cdm_table(claims, v)
-    assert t[("ageing", "2040-2100")]["label"] == "合意"
-    assert t[("ageing", "2101-2200")]["label"] == "沈黙"
+    assert t[("ageing", "2050-2059")]["label"] == "合意"
+    assert t[("ageing", "2060-2069")]["label"] == "沈黙"
+    pt = mtlib.cdm_table(claims, v, level="period")
+    assert pt[("ageing", "2040-2100")]["label"] == "合意"
+    assert pt[("ageing", "2101-2200")]["label"] == "沈黙"
 
     write(repo, make_claim(id="s9-2060-no-ageing", target_year=2060, stance="反対",
                            source={"publisher": "D機関（D）", "region": "日本"}))
     claims, _ = mtlib.load_claims(repo)
     t = mtlib.cdm_table(claims, v)
-    assert t[("ageing", "2040-2100")]["label"] == "分岐"
+    assert t[("ageing", "2050-2059")]["label"] == "合意"
+    assert t[("ageing", "2060-2069")]["label"] == "孤立"
+    assert mtlib.cdm_table(claims, v, level="period")[("ageing", "2040-2100")]["label"] == "分岐"
 
 
 def test_cdm_weak_basis(repo):
@@ -151,7 +191,7 @@ def test_cdm_weak_basis(repo):
         write(repo, make_claim(id=f"t{i}-2050-fusion", trend_keys=["fusion"], certainty="計画・目標",
                                source={"publisher": pub, "region": region}))
     claims, _ = mtlib.load_claims(repo)
-    e = mtlib.cdm_table(claims, v)[("fusion", "2040-2100")]
+    e = mtlib.cdm_table(claims, v)[("fusion", "2050-2059")]
     assert e["label"] == "合意" and e["weak_basis"] is True
 
 
@@ -160,7 +200,7 @@ def test_cdm_single_region(repo):
     for i in range(3):
         write(repo, make_claim(id=f"cn{i}-2050-ageing", source={"publisher": f"中国の機関{i}（CN{i}）", "region": "中国"}))
     claims, _ = mtlib.load_claims(repo)
-    assert mtlib.cdm_table(claims, v)[("ageing", "2040-2100")]["label"] == "地域内合意"
+    assert mtlib.cdm_table(claims, v)[("ageing", "2050-2059")]["label"] == "地域内合意"
 
 
 def test_timing_dissent(repo):
@@ -184,17 +224,25 @@ def test_forecast_and_psim(repo):
     v = mtlib.load_vocab(repo)
     for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
         write(repo, make_claim(id=f"s{i}-2050-care", source={"publisher": pub, "region": region}))
-    write(repo, make_claim(id="far-2150-care", target_year=2150, bucket="2101-2200", certainty="推測"))
-    claims, _ = mtlib.load_claims(repo)
+    write(repo, make_claim(id="far-2150-care", target_year=2150, certainty="推測"))
     seed = {"name": "見守りロボット", "functions": ["automate-labor"], "tech_status": {"automate-labor": "空白U"}}
+    claims, _ = mtlib.load_claims(repo)
+    res = mtlib.forecast(claims, v, seed, mtlib.cdm_table(claims, v))
+    assert res["psim"][0]["reading"].startswith("★")
+    assert res["dissent"] == []
+
+    write(repo, make_claim(id="d0-2065-no-care", target_year=2065, stance="反対", source={"publisher": "D（D）", "region": "日本"}))
+    claims, _ = mtlib.load_claims(repo)
     table = mtlib.cdm_table(claims, v)
     res = mtlib.forecast(claims, v, seed, table)
+    assert res["psim"][0]["reading"] == "分岐×空白U"  # 型は 21 世紀後半を通した判定で付ける
     rows = {r["bucket"]: r for r in res["rows"]}
-    assert rows["2040-2100"]["n"] == 3 and rows["2101-2200"]["n"] == 1
-    assert res["first_bucket"] == "2040-2100"
-    assert res["psim"][0]["reading"].startswith("★")
+    assert rows["2050-2059"]["n"] == 3 and rows["2060-2069"]["n"] == 1 and rows["2101-2200"]["n"] == 1
+    assert res["first_bucket"] == "2050-2059"
+    # 分岐は 21 世紀後半を通して拾う（支持は 2050 年代、反対は 2060 年代）
+    assert [d["bucket"] for d in res["dissent"]] == ["2040-2100"]
     md = mtlib.render_forecast(res, v, table)
-    assert "年代ごとの需要の見通し" in md
+    assert "年代ごとの需要の見通し" in md and "| 2050年代 | 3 |" in md and "／通し分岐" in md
 
 
 def test_publisher_normalize():

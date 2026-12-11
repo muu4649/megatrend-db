@@ -60,7 +60,9 @@ def _load_yaml(path: Path) -> Any:
 def load_vocab(root: Path = ROOT) -> dict[str, Any]:
     """vocab/ の 5 ファイルを読み込む."""
     v: dict[str, Any] = {}
-    v["buckets"] = _load_yaml(root / "vocab/buckets.yaml")["buckets"]
+    bk = _load_yaml(root / "vocab/buckets.yaml")
+    v["buckets"] = bk["buckets"]
+    v["periods"] = bk.get("periods") or []
     v["certainty"] = {c["key"]: c for c in _load_yaml(root / "vocab/certainty.yaml")["certainty"]}
     v["functions"] = {f["key"]: f for f in _load_yaml(root / "vocab/functions.yaml")["functions"]}
     v["trend_keys"] = {t["key"]: t for t in _load_yaml(root / "vocab/trend_keys.yaml")["trend_keys"]}
@@ -73,10 +75,37 @@ def bucket_keys(vocab: dict[str, Any]) -> list[str]:
 
 
 def bucket_label(vocab: dict[str, Any], key: str) -> str:
+    """年代か時代の key から表示名を返す."""
     for b in vocab["buckets"]:
         if b["key"] == key:
             return b["label"]
+    for pr in vocab.get("periods", []):
+        if pr["key"] == key:
+            return pr["label"]
     return key
+
+
+def period_of(vocab: dict[str, Any], bucket: str) -> str:
+    """年代の key から時代の key を返す. 100 年単位の年代は、そのまま 1 つの時代."""
+    for b in vocab["buckets"]:
+        if b["key"] == bucket:
+            return str(b.get("period") or b["key"])
+    return bucket
+
+
+def period_keys(vocab: dict[str, Any]) -> list[str]:
+    """時代の key を年代の順に返す."""
+    out: list[str] = []
+    for b in vocab["buckets"]:
+        k = str(b.get("period") or b["key"])
+        if k not in out:
+            out.append(k)
+    return out
+
+
+def buckets_in(vocab: dict[str, Any], key: str) -> list[str]:
+    """年代か時代の key に入る年代の key を返す."""
+    return [b["key"] for b in vocab["buckets"] if b["key"] == key or b.get("period") == key]
 
 
 def bucket_of(year: int, vocab: dict[str, Any]) -> str | None:
@@ -337,12 +366,18 @@ def validate(claims: list[Claim], vocab: dict[str, Any], root: Path = ROOT) -> t
 # 合意・分岐・孤立・沈黙
 # ---------------------------------------------------------------------------
 
-def cdm_table(claims: list[Claim], vocab: dict[str, Any]) -> dict[tuple[str, str], dict[str, Any]]:
-    """流れの見出し（最初の trend_keys）と年代の組ごとに判定する."""
+def cdm_table(claims: list[Claim], vocab: dict[str, Any], level: str = "bucket") -> dict[tuple[str, str], dict[str, Any]]:
+    """流れの見出し（最初の trend_keys）と年代の組ごとに判定する.
+
+    level="bucket" は年代（2080 年までは 10 年単位）ごと、level="period" は時代（21 世紀後半をまとめる）ごと。
+    """
+    if level not in ("bucket", "period"):
+        raise ValueError(f"level は bucket か period: {level}")
+    unit = (lambda c: c.bucket) if level == "bucket" else (lambda c: period_of(vocab, c.bucket))
     groups: dict[tuple[str, str], list[Claim]] = defaultdict(list)
     for c in claims:
         if c.primary_key and c.bucket:
-            groups[(c.primary_key, c.bucket)].append(c)
+            groups[(c.primary_key, unit(c))].append(c)
     table: dict[tuple[str, str], dict[str, Any]] = {}
     for key, cs in groups.items():
         support = {c.publisher for c in cs if c.stance in ("支持", "条件付き")}
@@ -371,7 +406,7 @@ def cdm_table(claims: list[Claim], vocab: dict[str, Any]) -> dict[tuple[str, str
             "claims": sorted(c.id for c in cs),
         }
     # 沈黙: その年代に無いが、前後の年代にある
-    order = bucket_keys(vocab)
+    order = bucket_keys(vocab) if level == "bucket" else period_keys(vocab)
     for tk in {k for k, _ in groups}:
         present = {b for (k, b) in groups if k == tk}
         for i, b in enumerate(order):
@@ -408,11 +443,13 @@ def timing_dissent(claims: list[Claim], min_spread: int = 20,
     return sorted(out, key=lambda d: -d["spread"])
 
 
-def region_views(claims: list[Claim], bucket: str) -> dict[str, dict[str, Counter]]:
-    """年代を 1 つ決め、流れごとに出典の地域別の立場を数える."""
+def region_views(claims: list[Claim], bucket: str, vocab: dict[str, Any] | None = None) -> dict[str, dict[str, Counter]]:
+    """年代か時代を 1 つ決め、流れごとに出典の地域別の立場を数える."""
+    vocab = vocab if vocab is not None else load_vocab(ROOT)
+    keys = set(buckets_in(vocab, bucket))
     views: dict[str, dict[str, Counter]] = defaultdict(lambda: defaultdict(Counter))
     for c in claims:
-        if c.bucket == bucket and c.primary_key:
+        if c.bucket in keys and c.primary_key:
             views[c.primary_key][c.region][c.stance] += 1
     return views
 
@@ -431,17 +468,25 @@ def _plain(v: Any) -> Any:
     return v
 
 
-def claim_record(c: Claim, table: dict[tuple[str, str], dict[str, Any]] | None = None) -> dict[str, Any]:
+def claim_record(c: Claim, table: dict[tuple[str, str], dict[str, Any]] | None = None,
+                 ptable: dict[tuple[str, str], dict[str, Any]] | None = None,
+                 vocab: dict[str, Any] | None = None) -> dict[str, Any]:
+    """配布用の 1 件. cdm は年代ごとの判定、cdm_period は時代ごとの判定."""
     rec = _plain(dict(c.meta))
     rec["path"] = c.path.relative_to(c.path.parents[2]).as_posix()
     rec["body"] = c.body.strip()
+    if vocab is not None:
+        rec["period"] = period_of(vocab, c.bucket)
     if table is not None and c.primary_key:
         rec["cdm"] = table.get((c.primary_key, c.bucket), {}).get("label")
+    if ptable is not None and vocab is not None and c.primary_key:
+        rec["cdm_period"] = ptable.get((c.primary_key, period_of(vocab, c.bucket)), {}).get("label")
     return rec
 
 
 CSV_COLUMNS = [
-    "id", "bucket", "target_year", "title", "kind", "certainty", "direction", "stance", "cdm", "scope",
+    "id", "bucket", "period", "target_year", "title", "kind", "certainty", "direction", "stance", "cdm", "cdm_period",
+    "scope",
     "domain", "trend_keys", "functions", "needs", "tech_domains", "publisher", "publisher_type",
     "source_region", "source_year", "url", "verification", "collected_by",
 ]
@@ -454,7 +499,8 @@ def to_csv(records: list[dict[str, Any]]) -> str:
     for r in records:
         s = r.get("source") or {}
         w.writerow({
-            "id": r.get("id"), "bucket": r.get("bucket"), "target_year": r.get("target_year"),
+            "id": r.get("id"), "bucket": r.get("bucket"), "period": r.get("period"),
+            "target_year": r.get("target_year"), "cdm_period": r.get("cdm_period"),
             "title": r.get("title"), "kind": r.get("kind"), "certainty": r.get("certainty"),
             "direction": r.get("direction"), "stance": r.get("stance"), "cdm": r.get("cdm"),
             "scope": r.get("scope"), "domain": "|".join(_as_list(r.get("domain"))),
@@ -631,6 +677,7 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
              table: dict[tuple[str, str], dict[str, Any]] | None = None, top: int = 8) -> dict[str, Any]:
     """シーズから、年代ごとの需要の見通し・分岐・地域の見方・PSIM の型を組み立てる."""
     table = table if table is not None else cdm_table(claims, vocab)
+    ptable = cdm_table(claims, vocab, level="period")
     fns = seed_functions(seed, vocab)
     spec = function_specificity(claims, vocab)
     scored = score_claims(claims, vocab, seed, fns, spec)
@@ -653,31 +700,32 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
                      "demand": round(sum(r["score"] for r in rs), 2), "cdm": dict(labels),
                      "regions": dict(regions), "certainty": dict(certs), "top": rs[:top]})
 
-    decades = Counter()
-    for r in by_bucket.get("2040-2100", []):
-        decades[(r["claim"].year // 10) * 10] += r["score"]
-
+    # 分岐は時代ごとの判定で拾う（10 年ごとに分けると、支持と反対が別の年代に分かれて見えなくなる）
     dissent = []
     seen_keys = set()
     for r in scored:
         c = r["claim"]
-        key = (c.primary_key, c.bucket)
+        pk = period_of(vocab, c.bucket)
+        key = (c.primary_key, pk)
         if key in seen_keys:
             continue
-        entry = table.get(key)
+        entry = ptable.get(key)
         if entry and entry["label"] == "分岐":
             seen_keys.add(key)
-            dissent.append({"trend_key": c.primary_key, "bucket": c.bucket,
+            dissent.append({"trend_key": c.primary_key, "bucket": pk,
                             "statement": vocab["trend_keys"].get(c.primary_key, {}).get("statement", ""),
                             "support": entry["support"], "oppose": entry["oppose"]})
 
     matched_keys = {r["claim"].primary_key for r in scored}
     timing = [t for t in timing_dissent(claims, vocab=vocab) if t["trend_key"] in matched_keys]
 
+    first_period = period_keys(vocab)[0]
+    in_first = set(buckets_in(vocab, first_period))
     region_view: dict[str, Counter] = defaultdict(Counter)
-    for r in by_bucket.get("2040-2100", []):
+    for r in scored:
         c = r["claim"]
-        region_view[c.region][c.stance] += 1
+        if c.bucket in in_first:
+            region_view[c.region][c.stance] += 1
 
     psim = []
     status = seed.get("tech_status") or {}
@@ -687,8 +735,9 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
                 continue
             cs = [r for r in scored if f in r["claim"].functions]
             cell_counts = Counter()
-            for r in cs:
-                lab = table.get((r["claim"].primary_key, r["claim"].bucket), {}).get("label", "孤立")
+            for r in cs:  # 型は時代ごとの判定で付ける（方向の合意を見るため）
+                c = r["claim"]
+                lab = ptable.get((c.primary_key, period_of(vocab, c.bucket)), {}).get("label", "孤立")
                 cell_counts[(lab, st)] += 1
             if not cs:
                 cell = "◆技術押し（技術はあるが、見通しが語らない）" if st == "定着" else "判定不能（見通しにも技術にも無い）"
@@ -702,15 +751,27 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
     seed_keys = [k for k in _as_list(seed.get("trend_keys")) if k in vocab["trend_keys"]]
     key_counts = Counter(k for r in scored for k in r["keys"])
     return {"seed": seed, "functions": fns, "specificity": spec, "seed_keys": seed_keys, "key_counts": dict(key_counts),
-            "rows": rows, "decades": dict(sorted(decades.items())),
+            "rows": rows, "period_table": ptable, "region_period": first_period,
             "dissent": dissent, "timing": timing, "region_view": {k: dict(v) for k, v in region_view.items()},
             "psim": psim, "first_bucket": first, "n_matched": len(scored)}
 
 
-def _claim_line(r: dict[str, Any], table: dict[tuple[str, str], dict[str, Any]]) -> str:
+def _label_text(e: dict[str, Any]) -> str:
+    lab = e.get("label", "孤立")
+    return lab + ("*" if e.get("weak_basis") and lab in ("合意", "地域内合意", "逆の合意") else "")
+
+
+def _claim_line(r: dict[str, Any], table: dict[tuple[str, str], dict[str, Any]],
+                ptable: dict[tuple[str, str], dict[str, Any]] | None = None,
+                vocab: dict[str, Any] | None = None) -> str:
     c = r["claim"]
     e = table.get((c.primary_key, c.bucket), {})
-    lab = e.get("label", "孤立") + ("*" if e.get("weak_basis") and e.get("label") in ("合意", "地域内合意", "逆の合意") else "")
+    lab = _label_text(e)
+    if ptable is not None and vocab is not None:
+        pk = period_of(vocab, c.bucket)
+        pe = ptable.get((c.primary_key, pk), {})
+        if pk != c.bucket and pe and pe.get("label") != e.get("label", "孤立"):
+            lab += f"／通し{_label_text(pe)}"
     pub = c.source.get("publisher", "")
     via = ", ".join(r["matched"]) or "なし"
     if r.get("keys"):
@@ -753,16 +814,11 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
     if empty:
         lines += ["", f"合う見通しが無い年代（沈黙）: {'、'.join(empty)}"]
 
-    if result["decades"]:
-        lines += ["", "### 21 世紀後半の 10 年ごと", "", "| 10 年 | 得点の合計 |", "|---|---|"]
-        for d, s in result["decades"].items():
-            lines.append(f"| {d}年代 | {round(s, 2)} |")
-
     for row in result["rows"]:
         if not row["top"]:
             continue
         lines += ["", f"## {row['label']}: 上位の見通し", ""]
-        lines += [_claim_line(r, table) for r in row["top"]]
+        lines += [_claim_line(r, table, result.get("period_table"), vocab) for r in row["top"]]
 
     if result["dissent"]:
         lines += ["", "## 分岐している論点（不確実性。ここが signpost の候補）", ""]
@@ -775,7 +831,7 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
             lines.append(f"- **{t['trend_key']}**（{t['scope']}・{t['direction']}）: 早い {t['earliest'][0]}年（{t['earliest'][2]}）"
                          f"〜 遅い {t['latest'][0]}年（{t['latest'][2]}）、差 {t['spread']} 年")
     if result["region_view"]:
-        lines += ["", "## 出典の地域ごとの見方（21 世紀後半）", "", "| 地域 | 支持 | 反対 | 条件付き |", "|---|---|---|---|"]
+        lines += ["", f"## 出典の地域ごとの見方（{bucket_label(vocab, result['region_period'])}）", "", "| 地域 | 支持 | 反対 | 条件付き |", "|---|---|---|---|"]
         for region in MAIN_REGIONS + ["その他"]:
             v = result["region_view"].get(region)
             if v:
@@ -787,6 +843,8 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
             lines.append(f"| {vocab['functions'][p['function']]['label']} | {p['status']} | {cells} | {p['reading']} |")
     lines += ["", "## 読み方の注意", "",
               "- 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。",
+              "- 見通しの前の［ ］は合意・分岐の判定。2080 年までは 10 年ごとに判定し、2040〜2100 年をまとめた判定と違うときは「／通し」に添える"
+              "（例:［孤立／通し合意］は、その 10 年を述べる発行元は少ないが、21 世紀後半を通すと合意）。分岐は 21 世紀後半を通して拾う。",
               "- 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。",
               "- 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。"]
     return "\n".join(lines) + "\n"

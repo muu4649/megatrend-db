@@ -362,6 +362,156 @@
 
 `functions` は move-transport・automate-labor・decide-autonomy・energy-efficiency を中心に。担当しない・既にある: 航空の旅客と機材（airbus-gmf2026、boeing-cmo2026、comac-mf2026、eurocontrol の 2 件、iata-fnz2021）、ESCAP の旅客と貨物、中国の交通強国の全体の目標（cn-transport-power-2050、cn-3d-transport-network-2050）、自動運転車の保有（vtpi-avip2026）、中国の新エネルギー車・自動運転（csae-tr3-2040）。
 
+# 第 4 陣: 2080 年までの 10 年ごと
+
+2080 年までを 10 年単位に分けた。10 年ごとに見ると、2060 年代（31 件・発行元 18。中国の 2060 年の炭素中立に偏り、日本は 0 件）と 2070 年代（26 件・発行元 12。半分が日本の人口推計）が薄い。2040 年代と 2050 年代も、気候・人口・社会の流れに穴がある。10 年ごとに 2 つの担当を置く（a は社会・経済・健康・政治、b は技術・エネルギー・環境・資源・交通・宇宙）。
+
+この陣の決まり（共通の指示に加えて）:
+
+- **担当の 10 年に `target_year` が入る見通しだけを書く**（例: dec-2060 は 2060〜2069 年）。同じ出典に別の 10 年の値があっても、その 10 年の担当の分なので書かない。年の幅が 2 つの 10 年にまたがるとき（例: 2055〜2065 年）は、出典が中心に置く年、無ければ幅の終わりの年を `target_year` にする
+- 書く前に `docs/buckets/<担当の年代>.md`（その 10 年にもう入っている見通しの一覧）を Read し、同じ出典の同じ内容を書かない
+- 1 つの出典から 4 件まで。同じ流れを国ごとに並べるより、別の流れを取る
+- 時系列の推計（人口・財政・エネルギー・気候）は、担当の 10 年の値を 1 件にする。前後の年の値は本文の「根拠と前提」に書いてよい。表から読むときは、表の年をそのまま `target_year` にする
+- 優先する流れは、担当の 10 年に発行元が 0〜2 の流れ（各節の「穴」）。地域は、その 10 年に薄い地域を先にする
+- 低位・高位のシナリオや異論（人口が減らない、排出が減らない、など）は反対・条件付きとして別の 1 件にする。その 10 年の分岐が取れる
+- 起点の出典は候補。URL が書いてないものは名前で探す。開けなければ同じ資料の公式の別ページ・報道発表を探す
+
+## dec-2040-a 2040 年代・社会と経済
+
+対象: 人口・高齢化・労働・移民・都市・教育・健康と病気・財政と年金・経済の規模と勢力・格差・政治と安全保障・価値観
+
+穴（2040 年代に発行元が 0）: ageing・africa-population-growth・urbanization・migration・inequality・chronic-disease-burden・antimicrobial-resistance・work-transformation・education-skills・education-attainment-rise・secularization・debt・consumption・cyber-security
+
+薄い（1〜2）: population-peak・population-decline-developed・health-longevity・pandemic-risk・values-shift・labor-shortage・economic-power-shift・growth-slowdown・china-overtakes-us・housing-surplus・multipolarity・conflict-war・democracy-governance・global-governance・supply-chain-regionalization
+
+地域: 欧州（17 件）と国際機関（11 件）が薄い
+
+起点の出典の候補:
+- 国立社会保障・人口問題研究所（IPSS）「日本の将来推計人口（令和 5 年推計）」の 2040 年の値（高齢化率・生産年齢人口・出生） https://www.ipss.go.jp/pp-zenkoku/j/zenkoku2023/pp_zenkoku2023.asp
+- 欧州委員会「2024 Ageing Report」の 2040 年代の値 https://economy-finance.ec.europa.eu/publications/2024-ageing-report-economic-and-budgetary-projections-eu-member-states-2022-2070_en
+- 国際糖尿病連合（IDF）「Diabetes Atlas」の 2045 年の糖尿病の人数 https://diabetesatlas.org/
+- 国際がん研究機関（IARC）「Cancer Tomorrow」の 2040 年代のがんの新規患者 https://gco.iarc.who.int/tomorrow/
+- ウィトゲンシュタイン・センター（IIASA ほか）の教育の到達度の推計（2040 年代） http://dataexplorer.wittgensteincentre.org/
+- 野村総合研究所の空き家の予測（2040 年代）、韓国 統計庁の将来人口推計（2040 年代）、インド政府「Viksit Bharat 2047」（計画・目標）
+
+## dec-2040-b 2040 年代・技術と環境
+
+対象: エネルギー・電力・脱炭素・水素・原子力と核融合・気候と海面・生態系・水・食料・資源と材料・循環・交通と物流・情報通信と AI・ロボット・医療の技術・宇宙
+
+穴（2040 年代に発行元が 0）: climate-warming・sea-level-rise・extreme-weather・climate-tipping・ocean-change・water-stress・cooling-demand・material-use-growth・renewable-carbon-feedstock・shipping-fuel-transition
+
+薄い（1〜2）: electricity-demand-growth・oil-demand-peak・hydrogen・fusion・storage-batteries・heavy-industry-decarbonization・carbon-dioxide-removal・polar-arctic・biodiversity-loss・pollution・food-system・critical-mineral-demand・ocean-economy・nuclear-waste・rail-modal-shift・urban-air-mobility・ai-diffusion・automation-robotics・computing-limits・connectivity・biotech-genomics・brain-science-medicine・materials-revolution
+
+地域: 欧州と国際機関が薄い
+
+起点の出典の候補:
+- 世界資源研究所（WRI）の 2040 年の国ごとの水ストレス https://www.wri.org/insights/ranking-worlds-most-water-stressed-countries-2040
+- 国連環境計画（UNEP）のサンゴの白化の予測（毎年の深刻な白化が始まる年） https://www.unep.org/resources/report/projections-future-coral-bleaching-conditions
+- 気温が 2℃ を超える時期の研究（2040 年代とするもの。主流と異なれば反対・条件付き）
+- 石油輸出国機構（OPEC）「World Oil Outlook」の 2045 年の石油の需要（石油の需要の頂点に反対の側）
+- マッキンゼー「The economic potential of generative AI」（仕事の活動の自動化の中間の時期） https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier
+- 英国原子力公社（UKAEA）の STEP（2040 年の核融合の試作炉） https://step.ukaea.uk/
+- 経済産業省「第 7 次エネルギー基本計画」の 2040 年度の電力需要（既にある電源構成とは別の流れ） https://www.enecho.meti.go.jp/category/others/basic_plan/
+
+## dec-2050-a 2050 年代・社会と経済
+
+対象: dec-2040-a と同じ
+
+穴（2050 年代に発行元が 0）: africa-population-growth・pandemic-risk・work-transformation・education-skills・values-shift・secularization・debt・consumption・housing-surplus・democracy-governance・cyber-security
+
+薄い（1〜2）: population-peak・population-decline-developed・urbanization・migration・inequality・antimicrobial-resistance・education-attainment-rise・labor-shortage・economic-power-shift・growth-slowdown・china-overtakes-us・multipolarity・conflict-war・global-governance・supply-chain-regionalization
+
+地域: 2050 年代はいちばん厚い（211 件）。地域より、穴の流れを優先する
+
+起点の出典の候補:
+- 国連「World Population Prospects 2024」のアフリカ・サハラ以南の 2050 年代の人口 https://population.un.org/wpp/
+- ピュー・リサーチ・センター「The Future of World Religions」（2050 年の宗教の構成） https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/
+- 米議会予算局（CBO）「The Long-Term Budget Outlook」（2055 年の債務）
+- PwC「The World in 2050」（経済の規模の順位） https://www.pwc.com/gx/en/research-insights/economy/the-world-in-2050.html
+- 国立社会保障・人口問題研究所（総人口が 1 億人を下回る年）、ウィトゲンシュタイン・センターの 2050 年代の教育
+
+## dec-2050-b 2050 年代・技術と環境
+
+対象: dec-2040-b と同じ
+
+穴（2050 年代に発行元が 0）: storage-batteries・carbon-dioxide-removal・climate-warming・climate-tipping・ocean-change・critical-mineral-demand・nuclear-waste・urban-air-mobility・ai-diffusion・agi・computing-limits・connectivity・biotech-genomics・materials-revolution
+
+薄い（1〜2）: electricity-demand-growth・oil-demand-peak・renewable-carbon-feedstock・extreme-weather・polar-arctic・biodiversity-loss・pollution・water-stress・cooling-demand・material-use-growth・ocean-economy・rail-modal-shift・automation-robotics・brain-science-medicine・human-enhancement・space-settlement・space-hazards・geologic-hazards
+
+起点の出典の候補:
+- 気候変動に関する政府間パネル（IPCC）第 6 次評価報告書 第 1 作業部会の政策決定者向け要約（中期 2041〜2060 年の気温、北極の海氷） https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/
+- 大西洋の南北の循環（AMOC）の崩壊の時期の推計（Ditlevsen・Ditlevsen 2023、Nature Communications） https://doi.org/10.1038/s41467-023-39810-w 。IPCC の「今世紀中の急な崩壊は起こりにくい」は反対の側
+- 「The State of Carbon Dioxide Removal」（2050 年に要る二酸化炭素の除去の量） https://www.stateofcdr.org/
+- 世界銀行「Minerals for Climate Action」（2050 年の鉱物の生産） https://www.worldbank.org/en/topic/extractiveindustries/brief/climate-smart-mining-minerals-for-climate-action
+- AI の研究者の調査（Grace ほか 2024） https://arxiv.org/abs/2401.02843
+- スイスの放射性廃棄物の地層処分の計画（Nagra。処分の開始の時期）
+
+## dec-2060-a 2060 年代・社会と経済
+
+対象: dec-2040-a と同じ
+
+穴: ほとんど全部。発行元が 1〜2 なのは population-peak・growth-slowdown・china-trajectory だけ
+
+地域: 日本 0 件、欧州 3 件、米国 4 件。日本・欧州・米国を先にする
+
+起点の出典の候補:
+- 国立社会保障・人口問題研究所（IPSS）「日本の将来推計人口（令和 5 年推計）」の 2060 年代の値（総人口・高齢化率・生産年齢人口・外国人） https://www.ipss.go.jp/pp-zenkoku/j/zenkoku2023/pp_zenkoku2023.asp
+- まち・ひと・しごと創生長期ビジョン（2060 年に 1 億人程度。計画・目標）
+- 財政制度等審議会の長期推計（2060 年度の債務）、日本経済研究センター（JCER）の 2060 年までの長期予測
+- 欧州委員会「2024 Ageing Report」の 2060 年代の値 https://economy-finance.ec.europa.eu/publications/2024-ageing-report-economic-and-budgetary-projections-eu-member-states-2022-2070_en
+- 経済協力開発機構（OECD）「Looking to 2060」（2012）・「The Long View: Scenarios for the World Economy to 2060」（2018）・「Policy Challenges for the Next 50 Years」（2014、格差）・「The Long Game: Fiscal Outlooks to 2060」（2021）
+- 米国勢調査局の 2023 年の人口推計（2060 年代） https://www.census.gov/newsroom/press-releases/2023/population-projections.html
+- 米社会保障信託基金の理事会報告（2060 年代の費用・扶養の比） https://www.ssa.gov/oact/TR/2025/
+- 米疾病対策センター（CDC）のアルツハイマー病の 2060 年の推計 https://www.cdc.gov/media/releases/2018/p0920-alzheimers-burden-double-2060.html
+- ピュー・リサーチ・センター「The Changing Global Religious Landscape」（2060 年の宗教の構成） https://www.pewresearch.org/religion/2017/04/05/the-changing-global-religious-landscape/
+- 国連 WPP 2024（インドの人口のピーク、アフリカ）、韓国 統計庁の将来人口推計（2060 年代）
+
+## dec-2060-b 2060 年代・技術と環境
+
+対象: dec-2040-b と同じ
+
+穴: ほとんど全部。発行元が 1〜2 なのは carbon-neutrality・electricity-demand-growth・hydrogen・nuclear-fission・fusion・storage-batteries・pollution・material-use-growth・circular-economy・mobility-transformation・compute-demand-growth・space-hazards
+
+地域: 中国 18 件（2060 年の炭素中立）に偏る。中国以外を先にする
+
+起点の出典の候補:
+- 経済協力開発機構（OECD）「Global Material Resources Outlook to 2060」（2019） https://www.oecd.org/en/publications/global-material-resources-outlook-to-2060_9789264307452-en.html
+- OECD「Global Plastics Outlook: Policy Scenarios to 2060」（2022）
+- OECD「The Economic Consequences of Climate Change」（2015、2060 年の経済の損失）・「The Economic Consequences of Outdoor Air Pollution」（2016、2060 年の早死）
+- 国連環境計画 国際資源パネル（UNEP IRP）「Global Resources Outlook 2024」（2060 年の資源の採取） https://www.unep.org/resources/Global-Resource-Outlook-2024
+- インドネシア・サウジアラビア・ロシア・ナイジェリアなどの 2060 年の実質ゼロの目標、タイの 2065 年の目標（計画・目標）
+- マッキンゼー「The economic potential of generative AI」の自動化の遅い場合（2060 年代）
+- 北極の夏の海氷が消える時期の研究、氷河の消失の推計（2060 年代）
+
+## dec-2070-a 2070 年代・社会と経済
+
+対象: dec-2040-a と同じ
+
+穴: ほとんど全部。発行元が 1〜2 なのは ageing・population-decline-developed・africa-population-growth・migration・health-longevity・secularization・growth-slowdown・china-overtakes-us・china-trajectory・debt
+
+地域: 中国 1 件、国際機関 1 件、その他 0 件。日本は 13 件あり、人口推計に偏る
+
+起点の出典の候補:
+- ゴールドマン・サックス「The Path to 2075」（2075 年の経済の規模の順位と世界の成長率） https://www.goldmansachs.com/insights/articles/the-global-economy-in-2075-growth-slows-as-asia-rises
+- 欧州委員会「2024 Ageing Report」の 2070 年の値（既にある平均寿命とは別の指標） https://economy-finance.ec.europa.eu/publications/2024-ageing-report-economic-and-budgetary-projections-eu-member-states-2022-2070_en
+- 韓国 統計庁「将来人口推計 2022〜2072 年」（2072 年の総人口・高齢化率）
+- 国連 WPP 2024（2070 年代の世界・中国・インド・アフリカ） https://population.un.org/wpp/
+- ピュー・リサーチ・センター（ムスリムとキリスト教徒の数が並ぶ時期） https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/
+- 米社会保障信託基金の理事会報告（2070 年代）
+
+## dec-2070-b 2070 年代・技術と環境
+
+対象: dec-2040-b と同じ
+
+穴: ほとんど全部。発行元が 1〜2 なのは carbon-neutrality・agi・automation-robotics・geologic-hazards だけ
+
+起点の出典の候補:
+- インド政府の 2070 年の実質ゼロ（長期の低排出発展戦略）と、経路の研究（エネルギー・環境・水評議会（CEEW）2021） https://www.ceew.in/publications/implications-of-net-zero-target-for-indias-sectoral-energy-transitions-and-climate-policy
+- Xu ほか（2020、PNAS）「Future of the human climate niche」（2070 年に人の住む気候の範囲の外に出る人の数） https://doi.org/10.1073/pnas.1910114117
+- Colón-González ほか（2021、Lancet Planetary Health）（2070 年代のマラリア・デング熱の危険にさらされる人口） https://doi.org/10.1016/S2542-5196(21)00132-7
+- シェル「Energy Security Scenarios」（2070 年代の排出・エネルギー構成）、気候に関する金融当局ネットワーク（NGFS）のシナリオ（2070 年代）
+- 海面上昇・氷河・作物の収量の 2070 年代の推計、核融合・宇宙の 2070 年代の見通し
+
 # 残っている穴（次に集めるとき）
 
 探しても 2040 年以降の年つきの見通しが見つからなかった分野も、ここに書く（沈黙。それ自体が情報）。

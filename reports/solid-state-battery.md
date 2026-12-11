@@ -20,7 +20,7 @@
 | `mobility-transformation` | 人と物の移動が電動化・自動化し、交通の基盤が作り替えられる | 24 |
 | `critical-mineral-demand` | 電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える | 6 |
 
-合う見通しは 88 件。需要が 2 件以上の見通しで示される最初の年代: 21世紀後半（2040〜2100年）。
+合う見通しは 88 件。需要が 2 件以上の見通しで示される最初の年代: 2040年代。
 
 ## 年代ごとの需要の見通し
 
@@ -28,31 +28,51 @@
 
 | 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
 |---|---|---|---|---|---|---|
-| 21世紀後半（2040〜2100年） | 86 | 46.89 | 13 | 65 | 8 | 中国27、その他20、国際12、欧州11、米国9、日本7 |
+| 2040年代 | 28 | 14.56 | 17 | 1 | 10 | その他7、国際7、中国6、米国4、日本3、欧州1 |
+| 2050年代 | 43 | 22.58 | 8 | 35 | 0 | その他12、欧州9、中国9、米国5、国際4、日本4 |
+| 2060年代 | 14 | 9.32 | 8 | 0 | 6 | 中国12、欧州1、その他1 |
+| 2080〜2100年 | 1 | 0.43 | 0 | 1 | 0 | 国際1 |
 | 22世紀（2101〜2200年） | 1 | 0.15 | 0 | 0 | 1 | 米国1 |
 | 24世紀（2301〜2400年） | 1 | 0.29 | 0 | 0 | 1 | 米国1 |
 
-合う見通しが無い年代（沈黙）: 23世紀（2201〜2300年）、25世紀（2401〜2500年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、29世紀（2801〜2900年）、30世紀（2901〜3000年）、3000年より先（参考）
+合う見通しが無い年代（沈黙）: 2070年代、23世紀（2201〜2300年）、25世紀（2401〜2500年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、29世紀（2801〜2900年）、30世紀（2901〜3000年）、3000年より先（参考）
 
-### 21 世紀後半の 10 年ごと
+## 2040年代: 上位の見通し
 
-| 10 年 | 得点の合計 |
-|---|---|
-| 2040年代 | 14.56 |
-| 2050年代 | 22.58 |
-| 2060年代 | 9.32 |
-| 2100年代 | 0.43 |
+- [合意／通し分岐] 2040年には世界の乗用車・バン・トラックの新車の3分の2超が電動車になる（2040年・モデル予測・ブルームバーグNEF（BloombergNEF、BNEF）・米国） 得点 0.943 — 機能 energy-store, energy-transmit／流れ mobility-transformation — `bnef-evo2026-2040-two-thirds-vehicle-sales-electric`
+- [合意／通し分岐] 韓国政府の長期科学技術戦略は、再生可能エネルギーの比率を2045年までに30%へ引き上げ、長期に宇宙太陽光発電とすべての輸送の水素化を目指す（2045年・計画・目標・韓国 科学技術情報通信部（MSIT）・その他） 得点 0.858 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `innovatekorea2045-2045-renewables-30pct-space-solar`
+- [合意／通し分岐] 世界の道路を走る電動の乗用車は2047年にエンジン車を上回るが、2050年にも排ガスを出す乗用車が6億4,500万台残る（2047年・モデル予測・ブルームバーグNEF（BloombergNEF、BNEF）・米国） 得点 0.856 — 機能 energy-store／流れ mobility-transformation — `bnef-evo2026-2047-ev-fleet-overtakes-combustion`
+- [合意／通し分岐] 日本政府は第7次エネルギー基本計画で、2040年度に再生可能エネルギーを電源構成の4〜5割程度とし、最大の電源にする見通しを示す（2040年・計画・目標・資源エネルギー庁（経済産業省）・日本） 得点 0.853 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `enecho-plan7-2040-renewables-share`
+- [孤立／通し合意] 韓国は水素の供給を2018年の13万トンから2040年に年526万トン以上へ増やし、価格を1kg当たり3,000ウォン以下に下げることを目標とする（2040年・計画・目標・産業通商資源部（MOTIE）・その他） 得点 0.72 — 機能 energy-store, energy-transmit, energy-generate／流れ energy-transition — `motie-h2roadmap2019-2040-hydrogen-supply-5-26mt`
+- [合意／通し分岐] 台湾は2040年までに乗用車とスクーター（機車）の新車販売をすべて電動車にする計画を示す（2040年・計画・目標・台湾 行政院 国家発展委員会（NDC）・その他） 得点 0.687 — 機能 energy-store, energy-transmit／流れ mobility-transformation — `tw-netzero2050-2040-car-scooter-sales-100pct-electric`
+- [合意／通し分岐] カリフォルニア州は、州内の中・大型車の運行を、可能な範囲で2045年までにすべて排出ゼロにすることを目指す（2045年・計画・目標・カリフォルニア州知事室（Office of the Governor of California）・米国） 得点 0.673 — 機能 energy-store, energy-transmit／流れ mobility-transformation — `ca-eo-n79-20-2045-trucks-zero-emission-operations`
+- [合意／通し分岐] シンガポールは2040年までにすべての車両をクリーンエネルギー車にする構想を掲げ、水素燃料電池は高出力・長距離の車両に限って役割を持つと見る（2040年・計画・目標・シンガポール貿易産業省（MTI）・その他） 得点 0.651 — 機能 energy-store／流れ mobility-transformation — `sg-nhs2022-2040-cleaner-energy-vehicles-100pct`
 
-## 21世紀後半（2040〜2100年）: 上位の見通し
+## 2050年代: 上位の見通し
 
-- [分岐] 2060年には太陽光が世界の電力の46%、風力が31%を供給し、石炭の需要は82%減って30EJになる（2060年・モデル予測・DNV・欧州） 得点 1.17 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `dnv-eto2026-2060-solar-wind-electricity`
 - [分岐] シンガポールの太陽光の技術的な導入の上限は約8.6GWpで、2050年に予想される電力需要の約10%にとどまる（2050年・モデル予測・シンガポール貿易産業省（MTI）・その他） 得点 1.163 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `sg-nhs2022-2050-solar-potential-10pct-of-demand`
 - [分岐] 米国の発電に占める太陽光・風力・天然ガスの合計は、2050年に約8割へ上がり、石炭はほぼ使われなくなる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 1.151 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-solar-wind-gas-generation-share`
 - [分岐] 米国の小型車の保有台数に占める電気自動車の割合は、2050年に排出基準が残れば40〜46%、なくなれば約18%にとどまる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 0.981 — 機能 energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-ev-share-light-duty-stock`
-- [分岐] 2040年には世界の乗用車・バン・トラックの新車の3分の2超が電動車になる（2040年・モデル予測・ブルームバーグNEF（BloombergNEF、BNEF）・米国） 得点 0.943 — 機能 energy-store, energy-transmit／流れ mobility-transformation — `bnef-evo2026-2040-two-thirds-vehicle-sales-electric`
-- [分岐] 中国のエネルギー消費は2035〜2040年に頭打ちになり、2060年には標準炭53億トンまで減る（国網能源研究院の2023年の見通し）（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.92 — 機能 energy-store, energy-generate／流れ energy-transition — `sgeri2023-2060-china-primary-energy-5p3-billion-tce`
-- [分岐] 中国の電力需要は2060年に2025年の2倍の20兆kWh超となり、最終エネルギーの電化率は62%に達する（2060年・モデル予測・中国石油経済技術研究院（CNPC ETRI）・中国） 得点 0.899 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `cnpc-etri2025-2060-china-electricity-20-trillion-kwh`
-- [分岐] 中国の電力需要は2060年に21.8兆kWhに達し、西部・北部の再生可能エネルギーを遠くへ送る構図が続く（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.894 — 機能 energy-transmit, energy-generate, energy-store／流れ energy-transition — `sgeri2025-2060-china-electricity-21p8-trillion-kwh`
+- [分岐] 台湾は2050年の電力を排出ゼロにし、発電の60〜70%を再生可能エネルギー、9〜12%を水素、20〜27%を二酸化炭素回収付きのガス火力でまかなう計画を示す（2050年・計画・目標・台湾 行政院 国家発展委員会（NDC）・その他） 得点 0.774 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `tw-netzero2050-2050-power-renewables-60-70pct`
+- [分岐] EU の加盟国は 2050 年までに洋上風力を合計 355〜366 GW に増やすことを目標にしている（2050年・計画・目標・欧州委員会 エネルギー総局（DG ENER）・欧州） 得点 0.762 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `ec-offshorere-2050-offshore-wind-capacity`
+- [合意*] EU は 2050 年に再生可能エネルギー由来の水素でエネルギー需要の約 1 割を賄うことを目指す（2050年・計画・目標・欧州委員会 エネルギー総局（DG ENER）・欧州） 得点 0.738 — 機能 energy-store, energy-transmit, energy-generate／流れ energy-transition — `ec-hydrogen-2050-renewable-hydrogen-10pct`
+- [合意*] シンガポール政府は、低炭素の水素が2050年に予想される電力需要の最大50%をまかないうると見る（2050年・計画・目標・シンガポール貿易産業省（MTI）・その他） 得点 0.715 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `sg-nhs2022-2050-hydrogen-half-of-power`
+- [分岐] 1.5℃シナリオでは2050年に世界の電力の91%を再生可能エネルギーが供給し、電気が最終エネルギー消費の52%を占める（2050年・シナリオ・国際再生可能エネルギー機関（IRENA）・国際） 得点 0.713 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `irena-weto2024-2050-renewables-91pct-electricity`
+
+## 2060年代: 上位の見通し
+
+- [合意／通し分岐] 2060年には太陽光が世界の電力の46%、風力が31%を供給し、石炭の需要は82%減って30EJになる（2060年・モデル予測・DNV・欧州） 得点 1.17 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `dnv-eto2026-2060-solar-wind-electricity`
+- [合意／通し分岐] 中国のエネルギー消費は2035〜2040年に頭打ちになり、2060年には標準炭53億トンまで減る（国網能源研究院の2023年の見通し）（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.92 — 機能 energy-store, energy-generate／流れ energy-transition — `sgeri2023-2060-china-primary-energy-5p3-billion-tce`
+- [孤立／通し分岐] 中国の電力需要は2060年に2025年の2倍の20兆kWh超となり、最終エネルギーの電化率は62%に達する（2060年・モデル予測・中国石油経済技術研究院（CNPC ETRI）・中国） 得点 0.899 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `cnpc-etri2025-2060-china-electricity-20-trillion-kwh`
+- [孤立／通し分岐] 中国の電力需要は2060年に21.8兆kWhに達し、西部・北部の再生可能エネルギーを遠くへ送る構図が続く（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.894 — 機能 energy-transmit, energy-generate, energy-store／流れ energy-transition — `sgeri2025-2060-china-electricity-21p8-trillion-kwh`
+- [孤立／通し合意] 2060年に中国の西部・北部の再生可能エネルギーの電気のうち4兆kWh超が水電解で水素に変えられる（2060年・モデル予測・国網能源研究院（SGERI）・中国） 得点 0.867 — 機能 energy-store, energy-transmit, energy-generate／流れ energy-transition — `sgeri2025-2060-electrolysis-hydrogen-4-trillion-kwh`
+- [合意／通し分岐] 中国は2060年までにエネルギー消費に占める非化石エネルギーの比率を80%以上にすることを目指す（2060年・計画・目標・中国共産党中央委員会・国務院（中共中央・国务院）・中国） 得点 0.862 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `cn-dualcarbon-2060-non-fossil-80pct`
+- [合意／通し分岐] 中国の風力・太陽光の設備は2060年に約10,000GWとなり、発電量の最大94%を担う（2060年・シナリオ・国家発展改革委員会 エネルギー研究所（NDRC ERI）・中国） 得点 0.69 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `eri-ceto2024-2060-wind-solar-10000gw`
+- [合意／通し分岐] 中国の最終エネルギー消費に占める電気の割合は2060年に79〜84%に達し、グリーン水素の利用は標準炭3.4億〜4.2億トンになる（2060年・シナリオ・国家発展改革委員会 エネルギー研究所（NDRC ERI）・中国） 得点 0.6 — 機能 energy-store, energy-transmit／流れ energy-transition — `eri-ceto2024-2060-end-use-electricity-79-84pct`
+
+## 2080〜2100年: 上位の見通し
+
+- [分岐] ネットゼロ排出シナリオでは2050年に排出が実質ゼロとなり、数十年1.5℃を超えたあと2100年までに1.5℃未満へ戻る（2100年・シナリオ・国際エネルギー機関（IEA）・国際） 得点 0.427 — 機能 energy-generate, energy-store — `iea-weo2025-2100-nze-warming-back-below-1-5c`
 
 ## 22世紀（2101〜2200年）: 上位の見通し
 
@@ -76,7 +96,7 @@
 
 - **carbon-neutrality**（世界・到達）: 早い 2045年（IEA）〜 遅い 2080年（Shell plc）、差 35 年
 
-## 出典の地域ごとの見方（21 世紀後半）
+## 出典の地域ごとの見方（21世紀後半（2040〜2100年））
 
 | 地域 | 支持 | 反対 | 条件付き |
 |---|---|---|---|
@@ -96,5 +116,6 @@
 ## 読み方の注意
 
 - 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。
+- 見通しの前の［ ］は合意・分岐の判定。2080 年までは 10 年ごとに判定し、2040〜2100 年をまとめた判定と違うときは「／通し」に添える（例:［孤立／通し合意］は、その 10 年を述べる発行元は少ないが、21 世紀後半を通すと合意）。分岐は 21 世紀後半を通して拾う。
 - 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。
 - 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。

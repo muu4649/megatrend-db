@@ -6,7 +6,8 @@
     .venv/bin/python scripts/mtdb.py stats
     .venv/bin/python scripts/mtdb.py functions
     .venv/bin/python scripts/mtdb.py match --functions energy-store,heat-manage --top 15
-    .venv/bin/python scripts/mtdb.py match --ipc H01M10,C08G59 --bucket 2040-2100
+    .venv/bin/python scripts/mtdb.py match --ipc H01M10,C08G59 --bucket 2060-2069
+    .venv/bin/python scripts/mtdb.py match --ipc H01M10,C08G59 --bucket 2040-2100   # 21 世紀後半のすべての 10 年
     .venv/bin/python scripts/mtdb.py match --text "介護の人手不足を補う見守りロボット"
     .venv/bin/python scripts/mtdb.py forecast --seed examples/seeds/care-robot.yaml --out reports/care-robot.md
     .venv/bin/python scripts/mtdb.py show un-wpp2024-2084-world-population-peak
@@ -49,7 +50,10 @@ def cmd_stats(args) -> int:
         print(f"{mtlib.bucket_label(vocab, b)}: {len(cs)} 件  地域 " + " ".join(f"{k}{v}" for k, v in reg.most_common())
               + "  確度 " + " ".join(f"{k}{v}" for k, v in cert.most_common()))
     labels = Counter(e["label"] for e in table.values())
-    print("判定: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+    print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+    ptable = mtlib.cdm_table(claims, vocab, level="period")
+    plabels = Counter(e["label"] for e in ptable.values())
+    print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS))
     return 0
 
 
@@ -75,9 +79,15 @@ def cmd_match(args) -> int:
     fns = mtlib.seed_functions(seed, vocab)
     print("使う機能: " + "、".join(f"{k}({d['weight']})" for k, d in sorted(fns.items(), key=lambda x: -x[1]["weight"])))
     table = mtlib.cdm_table(claims, vocab)
+    ptable = mtlib.cdm_table(claims, vocab, level="period")
     scored = mtlib.score_claims(claims, vocab, seed, fns)
     if args.bucket:
-        scored = [r for r in scored if r["claim"].bucket == args.bucket]
+        allowed_b = set(mtlib.buckets_in(vocab, args.bucket))
+        if not allowed_b:
+            print(f"年代が見つかりません: {args.bucket}（{', '.join(mtlib.bucket_keys(vocab))}、"
+                  f"または {', '.join(mtlib.period_keys(vocab)[:1])}）", file=sys.stderr)
+            return 2
+        scored = [r for r in scored if r["claim"].bucket in allowed_b]
     if args.region:
         scored = [r for r in scored if r["claim"].region == args.region]
     if args.certainty:
@@ -87,6 +97,10 @@ def cmd_match(args) -> int:
     for r in scored[: args.top]:
         c = r["claim"]
         lab = table.get((c.primary_key, c.bucket), {}).get("label", "孤立")
+        pk = mtlib.period_of(vocab, c.bucket)
+        plab = ptable.get((c.primary_key, pk), {}).get("label", "孤立")
+        if pk != c.bucket and plab != lab:
+            lab += f"／通し{plab}"
         print(f"{r['score']:6.3f}  {c.year}  [{lab}] {c.meta.get('title')}  "
               f"（{c.certainty}・{c.publisher}・{c.region}）  {c.id}")
     return 0
@@ -128,7 +142,7 @@ def main() -> int:
     m.add_argument("--ipc", help="IPC・CPC の先頭をカンマ区切りで（例: H01M10,C08G59）")
     m.add_argument("--domains", help="技術分野の key をカンマ区切りで")
     m.add_argument("--text", help="シーズ・技術・ニーズの説明（自由文）")
-    m.add_argument("--bucket", help="年代を絞る（例: 2040-2100）")
+    m.add_argument("--bucket", help="年代を絞る（例: 2060-2069。2040-2100 なら 21 世紀後半のすべての 10 年）")
     m.add_argument("--region", help="出典の地域を絞る（米国・中国・欧州・日本・国際）")
     m.add_argument("--certainty", help="確度を絞る（カンマ区切り）")
     m.add_argument("--top", type=int, default=20)

@@ -19,15 +19,33 @@ ROOT = mtlib.ROOT
 
 
 def _table_counts(claims, vocab, col_values, getter):
+    """年代ごとの行. 複数の年代をまとめる時代には、最後の年代の後ろに小計の行を足す（key は時代、太字で出す）."""
     rows = []
-    for b in mtlib.bucket_keys(vocab):
+    order = mtlib.bucket_keys(vocab)
+    for i, b in enumerate(order):
         cs = [c for c in claims if c.bucket == b]
         cnt = Counter(getter(c) for c in cs)
-        rows.append((b, [cnt.get(v, 0) for v in col_values], len(cs)))
+        rows.append((b, [cnt.get(v, 0) for v in col_values], len(cs), {c.publisher for c in cs}, False))
+        pk = mtlib.period_of(vocab, b)
+        nxt = order[i + 1] if i + 1 < len(order) else None
+        if pk != b and (nxt is None or mtlib.period_of(vocab, nxt) != pk):
+            inside = set(mtlib.buckets_in(vocab, pk))
+            cs = [c for c in claims if c.bucket in inside]
+            cnt = Counter(getter(c) for c in cs)
+            rows.append((pk, [cnt.get(v, 0) for v in col_values], len(cs), {c.publisher for c in cs}, True))
     return rows
 
 
-def build_index(claims, vocab, table, proposals) -> str:
+def _cdm_cell(e) -> str:
+    if not e:
+        return ""
+    if e["label"] == "沈黙":
+        return "黙"
+    star = "*" if e.get("weak_basis") and e["label"] in ("合意", "地域内合意", "逆の合意") else ""
+    return f"{mtlib.CDM_SHORT[e['label']]}{star}{e['n']}"
+
+
+def build_index(claims, vocab, table, proposals, ptable=None) -> str:
     """INDEX.md の本文を作る."""
     n = len(claims)
     ver = Counter(c.meta.get("verification") for c in claims)
@@ -41,16 +59,20 @@ def build_index(claims, vocab, table, proposals) -> str:
         "",
         "## 年代 × 出典の地域",
         "",
-        "| 年代 | " + " | ".join(mtlib.SOURCE_REGIONS) + " | 計 |",
-        "|---|" + "---|" * (len(mtlib.SOURCE_REGIONS) + 1),
+        "2080 年までは 10 年ごと、その先は 100 年ごと。太字の行は 21 世紀後半（2040〜2100 年）の小計。",
+        "",
+        "| 年代 | " + " | ".join(mtlib.SOURCE_REGIONS) + " | 計 | 発行元 |",
+        "|---|" + "---|" * (len(mtlib.SOURCE_REGIONS) + 2),
     ]
-    for b, vals, tot in _table_counts(claims, vocab, mtlib.SOURCE_REGIONS, lambda c: c.region):
-        lines.append(f"| [{mtlib.bucket_label(vocab, b)}](docs/buckets/{b}.md) | " + " | ".join(map(str, vals)) + f" | {tot} |")
+    for b, vals, tot, pubs, sub in _table_counts(claims, vocab, mtlib.SOURCE_REGIONS, lambda c: c.region):
+        name = f"**{mtlib.bucket_label(vocab, b)} 計**" if sub else f"[{mtlib.bucket_label(vocab, b)}](docs/buckets/{b}.md)"
+        lines.append(f"| {name} | " + " | ".join(map(str, vals)) + f" | {tot} | {len(pubs)} |")
 
     certs = list(vocab["certainty"].keys())
     lines += ["", "## 年代 × 確度", "", "| 年代 | " + " | ".join(certs) + " | 計 |", "|---|" + "---|" * (len(certs) + 1)]
-    for b, vals, tot in _table_counts(claims, vocab, certs, lambda c: c.certainty):
-        lines.append(f"| {mtlib.bucket_label(vocab, b)} | " + " | ".join(map(str, vals)) + f" | {tot} |")
+    for b, vals, tot, _pubs, sub in _table_counts(claims, vocab, certs, lambda c: c.certainty):
+        name = f"**{mtlib.bucket_label(vocab, b)} 計**" if sub else mtlib.bucket_label(vocab, b)
+        lines.append(f"| {name} | " + " | ".join(map(str, vals)) + f" | {tot} |")
 
     pt = Counter(c.source.get("publisher_type") for c in claims)
     lines += ["", "## 発行元の種類", "", "| 種類 | 件数 |", "|---|---|"]
@@ -59,26 +81,38 @@ def build_index(claims, vocab, table, proposals) -> str:
             lines.append(f"| {k} | {pt[k]} |")
 
     # 流れ × 年代
+    ptable = ptable if ptable is not None else mtlib.cdm_table(claims, vocab, level="period")
     order = mtlib.bucket_keys(vocab)
+    porder = mtlib.period_keys(vocab)
+    cols: list[tuple[str, str]] = []  # (bucket|period, key)。複数の年代をまとめる時代は、最後の年代の後ろに「通し」の列を置く
+    for i, b in enumerate(order):
+        cols.append(("bucket", b))
+        pk = mtlib.period_of(vocab, b)
+        nxt = order[i + 1] if i + 1 < len(order) else None
+        if pk != b and (nxt is None or mtlib.period_of(vocab, nxt) != pk):
+            cols.append(("period", pk))
+    spans = {bk["key"]: (bk["from"], bk["to"]) for bk in vocab["buckets"]}
+
+    def short(kind: str, key: str) -> str:
+        if kind == "period":
+            return "**通し**"
+        lo, hi = spans[key]
+        return f"{lo}s" if hi - lo == 9 else f"{lo}〜"  # 10 年の区分は「2040s」、それ以外は始まりの年
+
+    head = [short(kind, key) for kind, key in cols]
     lines += ["", "## 流れ × 年代（合意・分岐・孤立・沈黙）", "",
               "記号: 合＝合意、域＝地域内合意、逆＝逆の合意（主流の見方に反対する見通しどうしが合う）、分＝分岐、孤＝孤立、黙＝沈黙。数字は見通しの件数。"
               "「*」は、合意の根拠が計画・目標・シナリオ・推測だけで、予測（確定・準確定・モデル予測・専門家予測）が無いもの。"
-              "判定は見通しの最初の流れの見出しで行う。", "",
-              "| 流れ | 主流の見方 | " + " | ".join(b.split("-")[0] + "〜" for b in order) + " |",
-              "|---|---|" + "---|" * len(order)]
-    keys_present = sorted({k for (k, _b) in table}, key=lambda k: list(vocab["trend_keys"]).index(k)
-                          if k in vocab["trend_keys"] else 999)
+              "判定は見通しの最初の流れの見出しで行う。2080 年までは 10 年ごと（2040s＝2040 年代）に判定し、"
+              "「通し」は 2040〜2100 年をまとめた判定。10 年ごとの孤立・沈黙は、その 10 年を述べる出典が少ないことを表し、"
+              "方向の合意は「通し」で見る。", "",
+              "| 流れ | 主流の見方 | " + " | ".join(head) + " |",
+              "|---|---|" + "---|" * len(cols)]
+    keys_present = sorted({k for (k, _b) in table} | {k for (k, _p) in ptable},
+                          key=lambda k: list(vocab["trend_keys"]).index(k) if k in vocab["trend_keys"] else 999)
     for k in keys_present:
-        cells = []
-        for b in order:
-            e = table.get((k, b))
-            if not e:
-                cells.append("")
-            elif e["label"] == "沈黙":
-                cells.append("黙")
-            else:
-                star = "*" if e.get("weak_basis") and e["label"] in ("合意", "地域内合意", "逆の合意") else ""
-                cells.append(f"{mtlib.CDM_SHORT[e['label']]}{star}{e['n']}")
+        cells = [_cdm_cell(table.get((k, key)) if kind == "bucket" else ptable.get((k, key))) for kind, key in cols]
+        cells = [f"**{x}**" if kind == "period" and x else x for x, (kind, _key) in zip(cells, cols)]
         st = vocab["trend_keys"].get(k, {}).get("statement", "")
         lines.append(f"| `{k}` | {st} | " + " | ".join(cells) + " |")
     unused = [k for k in vocab["trend_keys"] if k not in keys_present]
@@ -91,11 +125,11 @@ def build_index(claims, vocab, table, proposals) -> str:
         c = by_id[cid]
         return f"[{c.meta.get('title')}](claims/{c.bucket}/{c.id}.md)（{c.year}年・{c.certainty}・{c.publisher}・{c.region}・{c.stance}）"
 
-    dis = [(k, b, e) for (k, b), e in table.items() if e["label"] == "分岐"]
-    lines += ["", "## 分岐している見通し", ""]
+    dis = [(k, b, e) for (k, b), e in ptable.items() if e["label"] == "分岐"]
+    lines += ["", "## 分岐している見通し", "", "21 世紀後半は 2040〜2100 年を通して判定する（支持と反対が別の 10 年に分かれていても拾う）。", ""]
     if not dis:
         lines.append("（まだありません）")
-    for k, b, e in sorted(dis, key=lambda x: (order.index(x[1]), x[0])):
+    for k, b, e in sorted(dis, key=lambda x: (porder.index(x[1]), x[0])):
         st = vocab["trend_keys"].get(k, {}).get("statement", "")
         lines += [f"### `{k}` — {mtlib.bucket_label(vocab, b)}", "", f"主流の見方: {st}", ""]
         lines += [f"- {cl(cid)}" for cid in e["claims"]]
@@ -109,14 +143,16 @@ def build_index(claims, vocab, table, proposals) -> str:
         lines.append(f"- `{t['trend_key']}`（{t['scope']}・{t['direction']}、{t['n']} 件）: 早い {t['earliest'][0]}年（{t['earliest'][2]}） 〜 "
                      f"遅い {t['latest'][0]}年（{t['latest'][2]}）、差 {t['spread']} 年")
 
-    iso = [(k, b, e) for (k, b), e in table.items() if e["label"] == "孤立"]
-    lines += ["", "## 孤立した見通し（ワイルドカードの候補）", "", "発行元が 1〜2 つしか述べていない流れ。", ""]
-    for k, b, e in sorted(iso, key=lambda x: (order.index(x[1]), x[0])):
+    iso = [(k, b, e) for (k, b), e in ptable.items() if e["label"] == "孤立"]
+    lines += ["", "## 孤立した見通し（ワイルドカードの候補）", "",
+              "発行元が 1〜2 つしか述べていない流れ。21 世紀後半は 2040〜2100 年を通して数える。", ""]
+    for k, b, e in sorted(iso, key=lambda x: (porder.index(x[1]), x[0])):
         lines.append(f"- `{k}` — {mtlib.bucket_label(vocab, b)}: " + "；".join(cl(cid) for cid in e["claims"][:3])
                      + (" ほか" if len(e["claims"]) > 3 else ""))
 
     sil = [(k, b) for (k, b), e in table.items() if e["label"] == "沈黙"]
-    lines += ["", "## 沈黙（前後の年代にはあるのに、その年代には無い）", ""]
+    lines += ["", "## 沈黙（前後の年代にはあるのに、その年代には無い）", "",
+              "2080 年までは 10 年ごとに見る。次に集めるときの穴の候補。", ""]
     by_b = defaultdict(list)
     for k, b in sil:
         by_b[b].append(k)
@@ -124,8 +160,8 @@ def build_index(claims, vocab, table, proposals) -> str:
         if by_b.get(b):
             lines.append(f"- {mtlib.bucket_label(vocab, b)}: " + "、".join(f"`{k}`" for k in sorted(by_b[b])))
 
-    views = mtlib.region_views(claims, "2040-2100")
-    lines += ["", "## 出典の地域ごとの見方（21 世紀後半）", "",
+    views = mtlib.region_views(claims, porder[0], vocab)
+    lines += ["", f"## 出典の地域ごとの見方（{mtlib.bucket_label(vocab, porder[0])}）", "",
               "流れごとに、出典の地域別に 支持／反対／条件付き の件数。地域によって見方が違う流れを探すのに使う。", "",
               "| 流れ | " + " | ".join(mtlib.MAIN_REGIONS) + " |", "|---|" + "---|" * len(mtlib.MAIN_REGIONS)]
     for k in keys_present:
@@ -161,10 +197,13 @@ def build_index(claims, vocab, table, proposals) -> str:
     return "\n".join(lines) + "\n"
 
 
-def build_bucket_doc(claims, vocab, table, bucket) -> str:
+def build_bucket_doc(claims, vocab, table, bucket, ptable=None) -> str:
     cs = [c for c in claims if c.bucket == bucket]
     label = mtlib.bucket_label(vocab, bucket)
-    lines = [f"# {label}", "", f"{len(cs)} 件。`scripts/check.py --index` が作る。", ""]
+    pk = mtlib.period_of(vocab, bucket)
+    lines = [f"# {label}", "", f"{len(cs)} 件、発行元 {len({c.publisher for c in cs})}。`scripts/check.py --index` が作る。", ""]
+    if pk != bucket:
+        lines += [f"［ ］は合意・分岐の判定。この 10 年の判定と、{mtlib.bucket_label(vocab, pk)}を通した判定が違うときは「／通し」に添える。", ""]
     if not cs:
         lines.append("この年代の見通しはまだありません。")
         return "\n".join(lines) + "\n"
@@ -182,6 +221,10 @@ def build_bucket_doc(claims, vocab, table, bucket) -> str:
         lines += [f"## {dom}", ""]
         for c in sorted(by_dom[dom], key=lambda x: (x.year, x.id)):
             lab = table.get((c.primary_key, c.bucket), {}).get("label", "")
+            if ptable is not None and pk != bucket:
+                plab = ptable.get((c.primary_key, pk), {}).get("label", "")
+                if plab and plab != lab:
+                    lab = f"{lab}／通し{plab}"
             mark = f"［{lab}］" if lab else ""
             lines.append(f"- {mark}**{c.meta.get('title')}** — {c.year}年・{c.certainty}・"
                          f"{c.source.get('publisher')}・{c.region}（[本文](../../claims/{bucket}/{c.id}.md)）")
@@ -208,6 +251,8 @@ def main() -> int:
     by_bucket = Counter(c.bucket for c in claims)
     print(f"見通し {len(claims)} 件、読めないファイル {len(parse_errors)} 件、誤り {len(errors)} 件、注意 {len(warnings)} 件")
     print("年代別: " + "、".join(f"{b} {by_bucket.get(b, 0)}" for b in mtlib.bucket_keys(vocab)))
+    by_period = Counter(mtlib.period_of(vocab, c.bucket) for c in claims)
+    print("時代別: " + "、".join(f"{p} {by_period.get(p, 0)}" for p in mtlib.period_keys(vocab)))
     for msg in errors:
         print("誤り: " + msg)
     if not args.quiet:
@@ -217,18 +262,26 @@ def main() -> int:
     if args.index:
         ok = [c for c in claims]
         table = mtlib.cdm_table(ok, vocab)
-        (ROOT / "INDEX.md").write_text(build_index(ok, vocab, table, proposals), encoding="utf-8")
+        ptable = mtlib.cdm_table(ok, vocab, level="period")
+        (ROOT / "INDEX.md").write_text(build_index(ok, vocab, table, proposals, ptable), encoding="utf-8")
         (ROOT / "docs/buckets").mkdir(parents=True, exist_ok=True)
+        keys = set(mtlib.bucket_keys(vocab))
+        for old in (ROOT / "docs/buckets").glob("*.md"):  # 区分を変えたあとに残る古い一覧を消す
+            if old.stem not in keys:
+                old.unlink()
         for b in mtlib.bucket_keys(vocab):
-            (ROOT / f"docs/buckets/{b}.md").write_text(build_bucket_doc(ok, vocab, table, b), encoding="utf-8")
-        records = [mtlib.claim_record(c, table) for c in sorted(ok, key=lambda c: (c.year, c.id))]
+            (ROOT / f"docs/buckets/{b}.md").write_text(build_bucket_doc(ok, vocab, table, b, ptable), encoding="utf-8")
+        records = [mtlib.claim_record(c, table, ptable, vocab) for c in sorted(ok, key=lambda c: (c.year, c.id))]
         (ROOT / "dist").mkdir(exist_ok=True)
         (ROOT / "dist/claims.jsonl").write_text(mtlib.to_jsonl(records), encoding="utf-8")
         (ROOT / "dist/claims.csv").write_text(mtlib.to_csv(records), encoding="utf-8-sig")
-        cdm_out = [{"trend_key": k, "bucket": b, **e} for (k, b), e in sorted(table.items())]
+        cdm_out = ([{"level": "bucket", "trend_key": k, "bucket": b, **e} for (k, b), e in sorted(table.items())]
+                   + [{"level": "period", "trend_key": k, "period": p, **e} for (k, p), e in sorted(ptable.items())])
         (ROOT / "dist/cdm.json").write_text(json.dumps(cdm_out, ensure_ascii=False, indent=1), encoding="utf-8")
         labels = Counter(e["label"] for e in table.values())
-        print("判定: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+        print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS))
+        plabels = Counter(e["label"] for e in ptable.values())
+        print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS))
         print(f"INDEX.md・docs/buckets/（{len(mtlib.bucket_keys(vocab))} 件）・dist/（3 件）を作りました")
     return 1 if errors else 0
 

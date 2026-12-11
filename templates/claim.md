@@ -6,7 +6,7 @@ kind: トレンド
 certainty: モデル予測
 target_year: 2050
 year_range: null
-bucket: 2040-2100
+bucket: 2050-2059
 scope: 世界
 domain: [社会]
 direction: 増加
