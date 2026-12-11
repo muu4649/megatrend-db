@@ -3,7 +3,7 @@ id: oecd-shiftinggear2014-2060-non-oecd-share-exceeds-oecd
 title: 2060年には世界の GDP に占める今の非 OECD 諸国の割合が OECD 加盟国を大きく上回り、中国の1人当たり GDP は今の米国並みになる
 title_en: By 2060 the share of today's non-OECD countries in world GDP significantly exceeds that of current OECD members, and China's GDP per capita becomes comparable to current US levels
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: [2010, 2060]
 bucket: 2060-2069

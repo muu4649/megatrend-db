@@ -3,7 +3,7 @@ id: iea-cement2018-2050-production-emissions-rts
 title: 各国の公約の範囲の対策では、2050年の世界のセメント生産は12%増え、直接排出も4%増える
 title_en: Under the Reference Technology Scenario, global cement production grows 12% and direct CO2 emissions rise 4% by 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059

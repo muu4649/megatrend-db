@@ -3,7 +3,7 @@ id: iea-gcmo2025-2040-copper-demand
 title: 世界の銅の需要は現行政策のもとで2040年までに約30%増え、送電網と産業の電化が押し上げる
 title_en: Under stated policies, global copper demand rises by about 30% to 2040, driven by grids and industrial electrification
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

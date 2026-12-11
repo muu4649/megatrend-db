@@ -3,7 +3,7 @@ id: iea-weo2025-2100-steps-warming-2-5c
 title: 公表政策シナリオでは排出は2050年に30ギガトンを下回るが実質ゼロには届かず、2100年の気温上昇は2.5℃になる
 title_en: Under the IEA Stated Policies Scenario, emissions fall below 30 Gt by mid-century but not to net zero, leading to 2.5°C of warming in 2100
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2100
 year_range: [2050, 2100]
 bucket: 2080-2100

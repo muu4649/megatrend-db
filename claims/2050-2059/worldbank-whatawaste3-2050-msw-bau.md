@@ -3,7 +3,7 @@ id: worldbank-whatawaste3-2050-msw-bau
 title: これまでどおりなら、世界の都市ごみは2050年に年38.6億トンと2022年から約5割増える
 title_en: Under business as usual, global municipal solid waste grows by about 50% from 2022 to 3.86 billion tonnes a year by 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059

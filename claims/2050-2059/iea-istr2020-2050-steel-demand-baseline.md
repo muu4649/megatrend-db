@@ -3,7 +3,7 @@ id: iea-istr2020-2050-steel-demand-baseline
 title: 対策を強めない場合、世界の鉄鋼需要は2050年までに3分の1超増え、鉄鋼の直接排出は年27億トンに増える
 title_en: Without stronger action, global steel demand rises by more than a third to 2050 and direct CO2 emissions reach 2.7 Gt per year
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059

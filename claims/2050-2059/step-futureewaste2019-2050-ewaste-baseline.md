@@ -3,7 +3,7 @@ id: step-futureewaste2019-2050-ewaste-baseline
 title: 電子機器の生産と消費がこれまでどおり伸びれば、世界の電子ごみは2050年に年約1億1100万トンと2倍超になる
 title_en: Under a baseline of continued linear growth, global e-waste more than doubles to about 111 million tonnes per year by 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059

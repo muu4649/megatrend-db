@@ -3,7 +3,7 @@ id: pew-plasticwave2020-2040-plastic-generation
 title: 対策を強めない場合、世界のプラスチックごみの発生は2040年に約2倍になり、現在の約束では流れはほとんど変わらない
 title_en: Under business as usual, plastic waste generation roughly doubles by 2040, and current commitments barely change the trajectory
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

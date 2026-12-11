@@ -3,7 +3,7 @@ id: iea-rcm2021-2040-mineral-demand-steps
 title: 現行の政策が続く場合、クリーンエネルギー技術向けの鉱物需要は2040年に2020年の約2倍にとどまる
 title_en: Under stated policies, mineral demand from clean energy technologies roughly doubles by 2040 from 2020
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

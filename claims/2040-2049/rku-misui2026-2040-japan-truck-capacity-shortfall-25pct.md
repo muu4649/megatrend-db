@@ -3,7 +3,7 @@ id: rku-misui2026-2040-japan-truck-capacity-shortfall-25pct
 title: 荷待ち・荷役の時間が今のままなら、日本の営業用トラックの輸送力は2040年度に需要の25.2%（5.8億トン）、2050年度に41.6%（8.9億トン）足りなくなる
 title_en: If waiting and loading times stay as they are, Japan's commercial trucking capacity falls 25.2% (580 million tonnes) short of demand in FY2040 and 41.6% (890 million tonnes) short in FY2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: [2030, 2050]
 bucket: 2040-2049

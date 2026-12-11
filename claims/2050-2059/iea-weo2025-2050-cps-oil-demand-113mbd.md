@@ -3,7 +3,7 @@ id: iea-weo2025-2050-cps-oil-demand-113mbd
 title: 現行政策シナリオでは世界の石油需要は2050年まで増え続け、日量1億1300万バレルに達する
 title_en: Under the IEA Current Policies Scenario, global oil demand keeps growing to 113 mb/d in 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059

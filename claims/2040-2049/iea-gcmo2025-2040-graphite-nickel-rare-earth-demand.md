@@ -3,7 +3,7 @@ id: iea-gcmo2025-2040-graphite-nickel-rare-earth-demand
 title: 黒鉛とニッケルの需要は2040年までに約2倍、コバルトとレアアースは5〜6割増える
 title_en: By 2040, demand for graphite and nickel doubles and demand for cobalt and rare earth elements rises by 50-60% under stated policies
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

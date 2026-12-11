@@ -3,7 +3,7 @@ id: iea-etp2017-2060-rts-electricity-share-26pct
 title: 各国の今の約束を織り込んだ基準のシナリオでは、2060年でも最終エネルギーに占める電気の割合は26%にとどまり、気候の目標に届かない
 title_en: In the Reference Technology Scenario reflecting current commitments, electricity reaches only 26% of final energy by 2060, a path inconsistent with climate goals
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: null
 bucket: 2060-2069

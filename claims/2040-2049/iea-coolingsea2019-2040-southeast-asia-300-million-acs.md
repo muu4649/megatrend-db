@@ -3,7 +3,7 @@ id: iea-coolingsea2019-2040-southeast-asia-300-million-acs
 title: 東南アジアのエアコンは2040年に3億台へ増え、冷房が地域の電力需要の山の最大3割を占めうる
 title_en: Air conditioners in Southeast Asia rise to 300 million units in 2040, and cooling could account for up to 30% of the region's peak electricity demand
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

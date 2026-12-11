@@ -3,7 +3,7 @@ id: ieej-outlook2026-2050-lng-demand-growth
 title: レファレンスシナリオでは、世界の液化天然ガス（LNG）の需要は2050年まで増え続けて7億トンを超え、既存と建設中の供給だけでは足りなくなる
 title_en: In the Reference Scenario, global LNG demand keeps rising to over 700 million tonnes by 2050, outstripping existing and under-construction supply
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2023, 2050]
 bucket: 2050-2059

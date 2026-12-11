@@ -3,7 +3,7 @@ id: cao-lt2024-2060-baseline-growth-0p2pct
 title: 現状投影シナリオでは、日本の実質成長率は2025〜2060年度の平均で0.2%程度にとどまり、2060年の1人当たり実質GDPは先進国で最も低い水準になるおそれがある
 title_en: Under the baseline projection, Japan's real growth averages only about 0.2% a year over FY2025-2060, leaving its 2060 per-capita real GDP among the lowest of advanced economies
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: [2025, 2060]
 bucket: 2060-2069

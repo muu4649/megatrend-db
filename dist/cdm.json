@@ -3033,7 +3033,7 @@
   "trend_key": "cooling-demand",
   "bucket": "2050-2059",
   "label": "孤立",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 1,
   "publishers": [
@@ -3573,7 +3573,7 @@
   "trend_key": "economic-power-shift",
   "bucket": "2060-2069",
   "label": "孤立",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 1,
   "publishers": [
@@ -5584,7 +5584,7 @@
   "trend_key": "inequality",
   "bucket": "2060-2069",
   "label": "孤立",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 1,
   "publishers": [
@@ -7944,7 +7944,7 @@
   "trend_key": "pollution",
   "bucket": "2040-2049",
   "label": "孤立",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 1,
   "publishers": [
@@ -7997,7 +7997,7 @@
   "trend_key": "pollution",
   "bucket": "2060-2069",
   "label": "孤立",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 2,
   "publishers": [
@@ -8412,7 +8412,7 @@
   "trend_key": "population-peak",
   "bucket": "2201-2300",
   "label": "分岐",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": true,
   "n": 3,
   "publishers": [
@@ -13995,7 +13995,7 @@
   "trend_key": "inequality",
   "period": "2040-2100",
   "label": "分岐",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": false,
   "n": 7,
   "publishers": [
@@ -15868,7 +15868,7 @@
   "trend_key": "population-peak",
   "period": "2201-2300",
   "label": "分岐",
-  "weak_basis": true,
+  "weak_basis": false,
   "within_source": true,
   "n": 3,
   "publishers": [

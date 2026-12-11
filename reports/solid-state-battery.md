@@ -28,9 +28,9 @@
 
 | 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
 |---|---|---|---|---|---|---|
-| 2040年代 | 35 | 17.76 | 24 | 2 | 9 | その他7、国際7、欧州6、中国6、米国5、日本4 |
-| 2050年代 | 50 | 26.4 | 9 | 37 | 4 | 欧州15、その他12、中国10、米国5、国際4、日本4 |
-| 2060年代 | 18 | 11.37 | 0 | 11 | 7 | 中国12、国際4、欧州1、その他1 |
+| 2040年代 | 35 | 18.49 | 24 | 2 | 9 | その他7、国際7、欧州6、中国6、米国5、日本4 |
+| 2050年代 | 50 | 26.74 | 9 | 37 | 4 | 欧州15、その他12、中国10、米国5、日本4、国際4 |
+| 2060年代 | 18 | 11.5 | 0 | 11 | 7 | 中国12、国際4、欧州1、その他1 |
 | 2070年代 | 4 | 2.16 | 0 | 0 | 4 | その他3、国際1 |
 | 2080〜2100年 | 1 | 0.44 | 0 | 1 | 0 | 国際1 |
 | 22世紀（2101〜2200年） | 1 | 0.15 | 0 | 0 | 1 | 米国1 |
@@ -55,10 +55,10 @@
 - [分岐] 米国の発電に占める太陽光・風力・天然ガスの合計は、2050年に約8割へ上がり、石炭はほぼ使われなくなる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 1.173 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-solar-wind-gas-generation-share`
 - [合意／通し分岐] 世界の電力の需要は2050年までに80%増え、増える分の半分を運輸・AIとデータセンター・グリーン燃料の製造が占める（2050年・モデル予測・DNV・欧州） 得点 1.074 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `dnv-eto2026-2050-electricity-demand-up-80pct`
 - [分岐] 米国の小型車の保有台数に占める電気自動車の割合は、2050年に排出基準が残れば40〜46%、なくなれば約18%にとどまる（2050年・モデル予測・米国エネルギー情報局（EIA）・米国） 得点 0.994 — 機能 energy-store, energy-transmit／流れ energy-transition — `eia-aeo2026-2050-us-ev-share-light-duty-stock`
+- [分岐] レファレンスシナリオでは、世界の液化天然ガス（LNG）の需要は2050年まで増え続けて7億トンを超え、既存と建設中の供給だけでは足りなくなる（2050年・モデル予測・日本エネルギー経済研究所（IEEJ）・日本） 得点 0.864 — 機能 energy-store／流れ energy-transition — `ieej-outlook2026-2050-lng-demand-growth`
 - [分岐] 台湾は2050年の電力を排出ゼロにし、発電の60〜70%を再生可能エネルギー、9〜12%を水素、20〜27%を二酸化炭素回収付きのガス火力でまかなう計画を示す（2050年・計画・目標・台湾 行政院 国家発展委員会（NDC）・その他） 得点 0.788 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `tw-netzero2050-2050-power-renewables-60-70pct`
 - [分岐] EU の加盟国は 2050 年までに洋上風力を合計 355〜366 GW に増やすことを目標にしている（2050年・計画・目標・欧州委員会 エネルギー総局（DG ENER）・欧州） 得点 0.778 — 機能 energy-generate, energy-transmit, energy-store／流れ energy-transition — `ec-offshorere-2050-offshore-wind-capacity`
 - [合意*] EU は 2050 年に再生可能エネルギー由来の水素でエネルギー需要の約 1 割を賄うことを目指す（2050年・計画・目標・欧州委員会 エネルギー総局（DG ENER）・欧州） 得点 0.755 — 機能 energy-store, energy-transmit, energy-generate／流れ energy-transition — `ec-hydrogen-2050-renewable-hydrogen-10pct`
-- [合意*] シンガポール政府は、低炭素の水素が2050年に予想される電力需要の最大50%をまかないうると見る（2050年・計画・目標・シンガポール貿易産業省（MTI）・その他） 得点 0.731 — 機能 energy-generate, energy-store, energy-transmit／流れ energy-transition — `sg-nhs2022-2050-hydrogen-half-of-power`
 
 ## 2060年代: 上位の見通し
 

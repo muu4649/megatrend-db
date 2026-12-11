@@ -3,7 +3,7 @@ id: iea-weo2025-2100-cps-warming-near-3c
 title: 現行政策シナリオでは排出が横ばいのまま2050年を迎え、2100年の気温上昇はほぼ3℃になる
 title_en: Under the IEA Current Policies Scenario, emissions stay flat to 2050 and warming reaches almost 3°C in 2100
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2100
 year_range: [2050, 2100]
 bucket: 2080-2100

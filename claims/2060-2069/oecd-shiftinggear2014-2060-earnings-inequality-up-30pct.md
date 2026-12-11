@@ -3,7 +3,7 @@ id: oecd-shiftinggear2014-2060-earnings-inequality-up-30pct
 title: 再分配の政策が今のままなら、OECD の平均的な国の税引き前の賃金格差は2060年までに30%広がり、今の米国とほぼ同じ水準になる
 title_en: With unchanged redistributive policies, pre-tax earnings inequality in the average OECD country rises by 30% by 2060, reaching almost the level seen in the United States today
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: [2010, 2060]
 bucket: 2060-2069
@@ -15,7 +15,7 @@ quantity:
   unit: "%（OECD の平均的な国の税・移転の前の賃金格差の上昇。上位10%の境の賃金を下位10%の境の賃金で割った比）"
   low: null
   high: null
-  baseline: 2010年の各国の水準
+  baseline: 2010年の OECD の平均の比
 conditions: 再分配の政策を変えず、技能に偏った技術進歩と高い技能への需要の高まりが、これまでの傾向のまま2060年まで続く場合。OECD はこれを予測ではなく、傾向を延ばしたときの姿だとしている
 scenario: OECD「Shifting Gear」の基準の姿（これまでの傾向が2060年まで続く場合）
 trend_keys: [inequality, education-skills]

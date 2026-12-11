@@ -3,7 +3,7 @@ id: iea-gcmo2025-2040-lithium-demand
 title: 世界のリチウム需要は現行政策のもとで2040年までに現在の約5倍に増える
 title_en: Under stated policies, global lithium demand grows about fivefold from today to 2040
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

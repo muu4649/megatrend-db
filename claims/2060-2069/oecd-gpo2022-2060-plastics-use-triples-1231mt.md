@@ -3,7 +3,7 @@ id: oecd-gpo2022-2060-plastics-use-triples-1231mt
 title: これまでどおりなら世界のプラスチックの使用量は2060年に12億3100万トンとほぼ3倍になり、廃棄物も3倍に増えて半分は埋め立てられる
 title_en: Under business as usual, global plastics use almost triples to 1,231 Mt by 2060, plastic waste also triples and half is still landfilled
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: [2019, 2060]
 bucket: 2060-2069

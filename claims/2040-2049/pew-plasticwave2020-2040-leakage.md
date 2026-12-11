@@ -3,7 +3,7 @@ id: pew-plasticwave2020-2040-leakage
 title: 対策を強めない場合、海へ流れ込むプラスチックは2040年に年2900万トンと2016年の約3倍になる
 title_en: Under business as usual, annual plastic flows into the ocean nearly triple to 29 million tonnes by 2040
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: null
 bucket: 2040-2049

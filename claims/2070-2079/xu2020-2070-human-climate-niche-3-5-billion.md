@@ -1,9 +1,9 @@
 ---
 id: xu2020-2070-human-climate-niche-3-5-billion
-title: 排出が多いままなら、2070年には約35億人（世界人口の約3分の1）が年平均気温29℃以上の土地に暮らすことになる
-title_en: Under high emissions, about 3.5 billion people (one third of humanity) would live where mean annual temperature exceeds 29°C by 2070
+title: 排出が多く、人が移住しないままなら、2070年には約35億人（世界人口の約3分の1）が年平均気温29℃以上の土地に暮らすことになる
+title_en: Under high emissions and absent migration, about 3.5 billion people (one third of humanity) would live where mean annual temperature exceeds 29°C by 2070
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2070
 year_range: null
 bucket: 2070-2079
@@ -40,13 +40,13 @@ collected_by: dec-2070-b
 updated: 2026-12-11
 ---
 
-# 排出が多いままなら、2070年には約35億人（世界人口の約3分の1）が年平均気温29℃以上の土地に暮らすことになる
+# 排出が多く、人が移住しないままなら、2070年には約35億人（世界人口の約3分の1）が年平均気温29℃以上の土地に暮らすことになる
 
 ## 見通し
 人は数千年にわたり年平均気温11〜15℃前後の狭い気候の範囲に集まって暮らしてきた。排出が多い経路では、この範囲が今後50年で過去6,000年より大きく動き、人が移住しなければ2070年には約35億人、世界人口の約3分の1が年平均気温29℃以上の土地に暮らすと推計された。29℃以上の土地は現在は陸地の0.8%だが、2070年には19%に広がる。
 
 ## 根拠と前提
-Chi Xu・Timothy A. Kohler・Timothy M. Lenton・Jens-Christian Svenning・Marten Scheffer による論文（米国科学アカデミー紀要（PNAS）、2020年5月）。責任著者の Scheffer はワーゲニンゲン大学に所属し、中国の南京大学、米国のワシントン州立大学、英国のエクセター大学、デンマークのオーフス大学の研究者が加わった。過去の人口と気温の分布から人の気候の範囲を求め、温室効果ガスの排出が多い経路（RCP8.5）と人口が地域で分断される経路（SSP3）で将来を当てはめた。移住が無い前提であり、排出が抑えられれば人数は大きく減る（別の件）。温暖化が1℃進むごとに約10億人がこの範囲の外に出るとも述べている。
+Chi Xu・Timothy A. Kohler・Timothy M. Lenton・Jens-Christian Svenning・Marten Scheffer による論文（米国科学アカデミー紀要（PNAS）、2020年5月）。責任著者は第 1 著者の Chi Xu（南京大学）と Marten Scheffer（ワーゲニンゲン大学）の 2 人で、米国のワシントン州立大学、英国のエクセター大学、デンマークのオーフス大学の研究者が加わった。過去の人口と気温の分布から人の気候の範囲を求め、温室効果ガスの排出が多い経路（RCP8.5）と人口が地域で分断される経路（SSP3）で将来を当てはめた。移住が無い前提であり、排出が抑えられれば人数は大きく減る（別の件）。温暖化が1℃進むごとに約10億人がこの範囲の外に出るとも述べている。
 
 ## 技術・事業への含意
 この見通しが本当なら、暑い地域での住まいの冷房と断熱、暑さの下での農業と屋外の作業、気候による移住の受け入れの需要が大きく増えると考えられる。出典に書かれていない推論である。

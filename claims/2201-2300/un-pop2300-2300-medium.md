@@ -3,7 +3,7 @@ id: un-pop2300-2300-medium
 title: 世界人口は2300年に約90億人で横ばいになる（国連の超長期推計・中位シナリオ）
 title_en: World population levels off at about 9 billion in 2300 under the UN medium long-range scenario
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2300
 year_range: null
 bucket: 2201-2300

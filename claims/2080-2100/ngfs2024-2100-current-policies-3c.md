@@ -3,7 +3,7 @@ id: ngfs2024-2100-current-policies-3c
 title: 現行政策シナリオでは今世紀末の気温上昇は3.0℃に達し、物理的リスクが最も高い「温室世界」になる
 title_en: Under the NGFS Current Policies scenario, warming reaches 3.0°C by the end of the century, a hot house world with the highest physical risk
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2100
 year_range: null
 bucket: 2080-2100

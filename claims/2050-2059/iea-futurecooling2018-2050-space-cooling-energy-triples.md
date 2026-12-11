@@ -3,7 +3,7 @@ id: iea-futurecooling2018-2050-space-cooling-energy-triples
 title: 効率の改善策が無ければ、冷房のエネルギー需要は2050年までに3倍を超え、世界の世帯の約3分の2が冷房を持つ
 title_en: Without efficiency action, energy demand for space cooling more than triples by 2050, when around two-thirds of the world's households could have an air conditioner
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2016, 2050]
 bucket: 2050-2059
