@@ -322,3 +322,26 @@ def test_seed_weights_and_keys(repo):
     res = {r["claim"].id: r for r in mtlib.score_claims(claims, v, seed)}
     assert "aa-2050-heat" in res and res["aa-2050-heat"]["keys"] == ["climate-warming"]
     assert "bb-2050-plane" not in res
+
+
+def test_same_institution_aliases():
+    """同じ組織の部局・会議・取り組みは、vocab/publishers.yaml で 1 つの略称にまとめる."""
+    assert mtlib.normalize_publisher("欧州委員会 エネルギー総局（DG ENER）") == "EC"
+    assert mtlib.normalize_publisher("欧州委員会 共同研究センター（JRC）") == "EC"
+    assert mtlib.normalize_publisher("Earth4All（ローマクラブ）") == "Earth4All"
+    assert mtlib.normalize_publisher("アース・フォー・オール（Earth4All）") == "Earth4All"
+    assert mtlib.normalize_publisher("航空宇宙局 ジェット推進研究所（NASA JPL）") == "NASA"
+    # 共同の発行と、大学の中の別々の研究班はまとめない
+    assert mtlib.normalize_publisher("中国共産党中央委員会・国務院（中共中央・国务院）") == "中共中央・国务院"
+    assert mtlib.normalize_publisher("北京大学（PKU）") == "PKU"
+    assert mtlib.normalize_publisher("北京大学・ランセット 中国の健康な高齢化委員会（PKU-Lancet Commission）") == "PKU-Lancet Commission"
+
+
+def test_alias_file_has_no_chains_and_all_used():
+    """まとめ先がさらにまとめられる連鎖が無く、どの略称も見通しで使われている."""
+    vocab = mtlib.load_vocab()
+    claims, _ = mtlib.load_claims()
+    errors, warnings = mtlib.validate(claims, vocab)
+    assert not [m for m in errors if "publishers.yaml" in m]
+    assert not [m for m in warnings if "publishers.yaml" in m]
+

@@ -104,9 +104,9 @@
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **space-hazards**（21世紀後半（2040〜2100年））: 主流「小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる」 — 支持 DCDC, MIT, MSIT ／ 反対 NASA JPL
+- **space-hazards**（21世紀後半（2040〜2100年））: 主流「小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる」 — 支持 DCDC, MIT, MSIT ／ 反対 NASA
 - **china-trajectory**（21世紀後半（2040〜2100年））: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, CAS, ESPAS, RAND Corporation, 中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院 ／ 反対 CASS, RAND Corporation, SASS
-- **global-governance**（21世紀後半（2040〜2100年））: 主流「地球規模の課題に対する国際協調が機能する」 — 支持 DCDC, JRC, NIC ／ 反対 DCDC, JRC, NIC
+- **global-governance**（21世紀後半（2040〜2100年））: 主流「地球規模の課題に対する国際協調が機能する」 — 支持 DCDC, EC, NIC ／ 反対 DCDC, EC, NIC
 - **conflict-war**（21世紀後半（2040〜2100年））: 主流「大国を含む武力紛争の危険が高まる」 — 支持 DCDC, George Friedman ／ 反対 DCDC, NIC, PRIO
 - **space-mass-settlement**（21世紀後半（2040〜2100年））: 主流「地球の外に、地球から自立した大規模な居住地ができる」 — 支持 SpaceX ／ 反対 英国王室天文官、ケンブリッジ大学
 

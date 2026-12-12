@@ -134,11 +134,11 @@
   "n": 2,
   "publishers": [
    "CAO",
-   "DG ECFIN"
+   "EC"
   ],
   "support": [
    "CAO",
-   "DG ECFIN"
+   "EC"
   ],
   "oppose": [],
   "regions": [
@@ -629,10 +629,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -665,10 +665,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -715,10 +715,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -737,10 +737,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -759,10 +759,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -821,11 +821,11 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "CSTI",
+   "CAO",
    "スイスの金融機関"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "スイスの金融機関"
   ],
   "oppose": [],
@@ -1226,10 +1226,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -1424,6 +1424,7 @@
   "publishers": [
    "DNV",
    "DfT",
+   "EC",
    "EIA",
    "EU",
    "IATA、航空会社の業界団体",
@@ -1431,15 +1432,14 @@
    "ICCSD",
    "IMO",
    "ITU-T",
-   "JRC",
+   "MLIT",
    "MOTIE",
    "MPA",
    "Microsoft",
    "NGFS",
    "NYK Line",
    "RITE",
-   "内閣官房・環境省・経済産業省",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "内閣官房・環境省・経済産業省"
   ],
   "support": [
    "DNV",
@@ -1460,12 +1460,12 @@
   ],
   "oppose": [
    "DNV",
+   "EC",
    "EIA",
    "ICCSD",
    "IMO",
-   "JRC",
-   "RITE",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "MLIT",
+   "RITE"
   ],
   "regions": [
    "その他",
@@ -2148,12 +2148,12 @@
   "within_source": false,
   "n": 3,
   "publishers": [
-   "IRP",
    "OECD",
+   "UNEP",
    "中共中央・国务院"
   ],
   "support": [
-   "IRP",
+   "UNEP",
    "中共中央・国务院"
   ],
   "oppose": [
@@ -2449,24 +2449,24 @@
   "n": 13,
   "publishers": [
    "DNV",
+   "Earth4All",
    "IPCC",
    "MEE",
    "Shell plc",
-   "ローマクラブ",
    "文部科学省・気象庁"
   ],
   "support": [
    "DNV",
+   "Earth4All",
    "IPCC",
    "MEE",
    "Shell plc",
-   "ローマクラブ",
    "文部科学省・気象庁"
   ],
   "oppose": [
+   "Earth4All",
    "IPCC",
-   "Shell plc",
-   "ローマクラブ"
+   "Shell plc"
   ],
   "regions": [
    "中国",
@@ -3140,15 +3140,15 @@
   "within_source": true,
   "n": 3,
   "publishers": [
-   "DG ECFIN",
+   "EC",
    "MHLW"
   ],
   "support": [
-   "DG ECFIN",
+   "EC",
    "MHLW"
   ],
   "oppose": [
-   "DG ECFIN"
+   "EC"
   ],
   "regions": [
    "日本",
@@ -3214,12 +3214,12 @@
   "n": 5,
   "publishers": [
    "BMF",
-   "DG ECFIN",
+   "EC",
    "NABO"
   ],
   "support": [
    "BMF",
-   "DG ECFIN",
+   "EC",
    "NABO"
   ],
   "oppose": [],
@@ -3738,13 +3738,13 @@
   "n": 2,
   "publishers": [
    "CCC",
-   "NEA"
+   "NDRC"
   ],
   "support": [
    "CCC"
   ],
   "oppose": [
-   "NEA"
+   "NDRC"
   ],
   "regions": [
    "中国",
@@ -3833,15 +3833,15 @@
   "n": 4,
   "publishers": [
    "CNPC ETRI",
+   "METI",
    "MSIT",
-   "NISTEP",
-   "経済産業省"
+   "NISTEP"
   ],
   "support": [
    "CNPC ETRI",
+   "METI",
    "MSIT",
-   "NISTEP",
-   "経済産業省"
+   "NISTEP"
   ],
   "oppose": [],
   "regions": [
@@ -3867,7 +3867,6 @@
   "publishers": [
    "CNPC ETRI",
    "DCDC",
-   "DG ENER",
    "EC",
    "EIA",
    "ExxonMobil",
@@ -3877,13 +3876,12 @@
    "IRENA",
    "MTI",
    "NDC",
-   "NDRC・NEA",
+   "NDRC",
    "大韓民国 2050 炭素中立委員会"
   ],
   "support": [
    "CNPC ETRI",
    "DCDC",
-   "DG ENER",
    "EC",
    "EIA",
    "ICCSD",
@@ -3891,7 +3889,7 @@
    "IRENA",
    "MTI",
    "NDC",
-   "NDRC・NEA",
+   "NDRC",
    "大韓民国 2050 炭素中立委員会"
   ],
   "oppose": [
@@ -3939,16 +3937,14 @@
   "publishers": [
    "DNV",
    "IEA",
-   "NDRC ERI",
-   "NEA",
+   "NDRC",
    "SGERI",
    "中共中央・国务院"
   ],
   "support": [
    "DNV",
    "IEA",
-   "NDRC ERI",
-   "NEA",
+   "NDRC",
    "SGERI",
    "中共中央・国务院"
   ],
@@ -4166,11 +4162,11 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "CSTI",
+   "CAO",
    "NOAA"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "NOAA"
   ],
   "oppose": [],
@@ -4228,14 +4224,14 @@
   "within_source": false,
   "n": 6,
   "publishers": [
+   "EC",
    "IPCC",
-   "JRC",
    "MEE",
    "文部科学省・気象庁"
   ],
   "support": [
+   "EC",
    "IPCC",
-   "JRC",
    "MEE",
    "文部科学省・気象庁"
   ],
@@ -4420,12 +4416,12 @@
   "within_source": false,
   "n": 3,
   "publishers": [
-   "CSTI",
+   "CAO",
    "NISTEP",
    "SWIP"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "NISTEP",
    "SWIP"
   ],
@@ -4449,10 +4445,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NEA"
+   "NDRC"
   ],
   "support": [
-   "NEA"
+   "NDRC"
   ],
   "oppose": [],
   "regions": [
@@ -4568,10 +4564,10 @@
   "within_source": false,
   "n": 3,
   "publishers": [
-   "地震本部"
+   "HERP"
   ],
   "support": [
-   "地震本部"
+   "HERP"
   ],
   "oppose": [],
   "regions": [
@@ -4678,15 +4674,15 @@
   "within_source": true,
   "n": 4,
   "publishers": [
-   "JRC",
+   "EC",
    "NIC"
   ],
   "support": [
-   "JRC",
+   "EC",
    "NIC"
   ],
   "oppose": [
-   "JRC",
+   "EC",
    "NIC"
   ],
   "regions": [
@@ -4827,10 +4823,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "DG ECFIN"
+   "EC"
   ],
   "support": [
-   "DG ECFIN"
+   "EC"
   ],
   "oppose": [],
   "regions": [
@@ -4885,11 +4881,11 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "IHME",
-   "健康・医療戦略推進本部決定"
+   "CAO",
+   "IHME"
   ],
   "support": [
-   "健康・医療戦略推進本部決定"
+   "CAO"
   ],
   "oppose": [
    "IHME"
@@ -4969,14 +4965,14 @@
   "within_source": false,
   "n": 5,
   "publishers": [
-   "DG ECFIN",
+   "EC",
    "IBGE",
    "KOSTAT",
    "PKU",
    "社人研"
   ],
   "support": [
-   "DG ECFIN",
+   "EC",
    "IBGE",
    "KOSTAT",
    "PKU",
@@ -5161,10 +5157,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "JRC"
+   "EC"
   ],
   "support": [
-   "JRC"
+   "EC"
   ],
   "oppose": [],
   "regions": [
@@ -5367,10 +5363,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "CSTI"
+   "CAO"
   ],
   "support": [
-   "CSTI"
+   "CAO"
   ],
   "oppose": [],
   "regions": [
@@ -5438,15 +5434,15 @@
   "within_source": false,
   "n": 7,
   "publishers": [
-   "DG ENER",
    "DOE",
+   "EC",
    "MOTIE",
    "MTI",
    "中国氢能联盟"
   ],
   "support": [
-   "DG ENER",
    "DOE",
+   "EC",
    "MOTIE",
    "MTI",
    "中国氢能联盟"
@@ -5477,11 +5473,11 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "NEA",
+   "NDRC",
    "SGERI"
   ],
   "support": [
-   "NEA",
+   "NDRC",
    "SGERI"
   ],
   "oppose": [],
@@ -5624,13 +5620,13 @@
   "within_source": true,
   "n": 2,
   "publishers": [
-   "ローマクラブ"
+   "Earth4All"
   ],
   "support": [
-   "ローマクラブ"
+   "Earth4All"
   ],
   "oppose": [
-   "ローマクラブ"
+   "Earth4All"
   ],
   "regions": [
    "欧州"
@@ -6512,12 +6508,12 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "IRP",
-   "OECD"
+   "OECD",
+   "UNEP"
   ],
   "support": [
-   "IRP",
-   "OECD"
+   "OECD",
+   "UNEP"
   ],
   "oppose": [],
   "regions": [
@@ -6755,7 +6751,7 @@
    "CAE",
    "CALSTART",
    "China SAE",
-   "DG CLIMA",
+   "EC",
    "MSIT",
    "MTI",
    "NDC",
@@ -6767,7 +6763,7 @@
    "CAE",
    "CALSTART",
    "China SAE",
-   "DG CLIMA",
+   "EC",
    "MSIT",
    "MTI",
    "NDC",
@@ -6809,8 +6805,8 @@
   "n": 7,
   "publishers": [
    "CAE",
-   "DG MOVE",
    "Deutsche Post DHL",
+   "EC",
    "EUROCONTROL",
    "MOTIE",
    "中共中央・国务院",
@@ -6818,8 +6814,8 @@
   ],
   "support": [
    "CAE",
-   "DG MOVE",
    "Deutsche Post DHL",
+   "EC",
    "MOTIE",
    "中共中央・国务院",
    "国铁集团"
@@ -6913,10 +6909,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "JRC"
+   "EC"
   ],
   "support": [
-   "JRC"
+   "EC"
   ],
   "oppose": [],
   "regions": [
@@ -6972,17 +6968,17 @@
   "n": 5,
   "publishers": [
    "CNEA",
+   "METI",
    "NISTEP",
    "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
-   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
-   "経済産業省"
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）"
   ],
   "support": [
    "CNEA",
+   "METI",
    "NISTEP",
    "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
-   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
-   "経済産業省"
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）"
   ],
   "oppose": [],
   "regions": [
@@ -8067,13 +8063,13 @@
   "within_source": false,
   "n": 3,
   "publishers": [
+   "MLIT",
    "国务院",
-   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
    "社人研"
   ],
   "support": [
+   "MLIT",
    "国务院",
-   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
    "社人研"
   ],
   "oppose": [],
@@ -8271,12 +8267,12 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "IHME",
-   "ローマクラブ"
+   "Earth4All",
+   "IHME"
   ],
   "support": [
-   "IHME",
-   "ローマクラブ"
+   "Earth4All",
+   "IHME"
   ],
   "oppose": [],
   "regions": [
@@ -8487,12 +8483,12 @@
   "within_source": false,
   "n": 3,
   "publishers": [
-   "CSTI",
+   "CAO",
    "GRI",
    "NISTEP"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "GRI",
    "NISTEP"
   ],
@@ -8585,10 +8581,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "DG MOVE"
+   "EC"
   ],
   "support": [
-   "DG MOVE"
+   "EC"
   ],
   "oppose": [],
   "regions": [
@@ -8674,12 +8670,10 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "nova-Institut",
-   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+   "nova-Institut"
   ],
   "support": [
-   "nova-Institut",
-   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+   "nova-Institut"
   ],
   "oppose": [],
   "regions": [
@@ -8743,12 +8737,12 @@
   "within_source": false,
   "n": 3,
   "publishers": [
-   "DG GROW",
+   "EC",
    "World Bank",
    "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
   ],
   "support": [
-   "DG GROW",
+   "EC",
    "World Bank",
    "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
   ],
@@ -8978,14 +8972,14 @@
   "within_source": false,
   "n": 6,
   "publishers": [
+   "EC",
    "IPCC",
-   "JRC",
    "NOAA",
    "文部科学省・気象庁"
   ],
   "support": [
+   "EC",
    "IPCC",
-   "JRC",
    "NOAA",
    "文部科学省・気象庁"
   ],
@@ -9229,12 +9223,12 @@
   "n": 3,
   "publishers": [
    "CCC",
-   "DG MOVE",
+   "EC",
    "Maersk"
   ],
   "support": [
    "CCC",
-   "DG MOVE",
+   "EC",
    "Maersk"
   ],
   "oppose": [],
@@ -9256,19 +9250,19 @@
   "within_source": false,
   "n": 8,
   "publishers": [
-   "DG MOVE",
    "DNV",
+   "EC",
    "EIA",
    "IRENA",
-   "MPA",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "MLIT",
+   "MPA"
   ],
   "support": [
-   "DG MOVE",
    "DNV",
+   "EC",
    "IRENA",
-   "MPA",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "MLIT",
+   "MPA"
   ],
   "oppose": [
    "EIA"
@@ -9531,11 +9525,11 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA JPL"
+   "NASA"
   ],
   "support": [],
   "oppose": [
-   "NASA JPL"
+   "NASA"
   ],
   "regions": [
    "米国"
@@ -9589,10 +9583,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -9612,11 +9606,11 @@
   "n": 2,
   "publishers": [
    "IADC",
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
    "IADC",
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -9665,10 +9659,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -9931,10 +9925,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NEA"
+   "NDRC"
   ],
   "support": [
-   "NEA"
+   "NDRC"
   ],
   "oppose": [],
   "regions": [
@@ -10249,11 +10243,11 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "JRC"
+   "EC"
   ],
   "support": [],
   "oppose": [
-   "JRC"
+   "EC"
   ],
   "regions": [
    "欧州"
@@ -10271,10 +10265,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "CSTI"
+   "CAO"
   ],
   "support": [
-   "CSTI"
+   "CAO"
   ],
   "oppose": [],
   "regions": [
@@ -10614,7 +10608,7 @@
    "ABS",
    "CAO",
    "Census Bureau",
-   "DG ECFIN",
+   "EC",
    "Eurostat",
    "IBGE",
    "KOSTAT",
@@ -10632,7 +10626,7 @@
    "ABS",
    "CAO",
    "Census Bureau",
-   "DG ECFIN",
+   "EC",
    "Eurostat",
    "IBGE",
    "KOSTAT",
@@ -10885,10 +10879,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -10921,10 +10915,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -10971,10 +10965,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -10993,10 +10987,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -11015,10 +11009,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -11052,14 +11046,14 @@
   "n": 5,
   "publishers": [
    "CAE",
-   "CSTI",
+   "CAO",
    "MRI",
    "NISTEP",
    "スイスの金融機関"
   ],
   "support": [
    "CAE",
-   "CSTI",
+   "CAO",
    "MRI",
    "NISTEP",
    "スイスの金融機関"
@@ -11340,10 +11334,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA GSFC"
+   "NASA"
   ],
   "support": [
-   "NASA GSFC"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -11424,6 +11418,7 @@
    "Bundesregierung",
    "DNV",
    "DfT",
+   "EC",
    "EIA",
    "ESPAS",
    "EU",
@@ -11437,7 +11432,7 @@
    "IPCC",
    "ITU-T",
    "JCER",
-   "JRC",
+   "MLIT",
    "MOTIE",
    "MPA",
    "Microsoft",
@@ -11452,7 +11447,6 @@
    "Shell plc",
    "中共中央・国务院",
    "内閣官房・環境省・経済産業省",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト",
    "環境省"
   ],
   "support": [
@@ -11487,16 +11481,16 @@
   ],
   "oppose": [
    "DNV",
+   "EC",
    "EIA",
    "ESPAS",
    "ICCSD",
    "IEA",
    "IMO",
-   "JRC",
+   "MLIT",
    "NGFS",
    "RITE",
-   "RTE",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "RTE"
   ],
   "regions": [
    "その他",
@@ -11808,7 +11802,6 @@
    "CAE",
    "IAI",
    "IEA",
-   "IRP",
    "MSIT",
    "OECD",
    "UNEP",
@@ -11821,7 +11814,6 @@
    "CAE",
    "IAI",
    "IEA",
-   "IRP",
    "MSIT",
    "UNEP",
    "World Bank",
@@ -11977,31 +11969,31 @@
   "publishers": [
    "Carbon Brief",
    "DNV",
+   "Earth4All",
    "IPCC",
    "MEE",
    "Met Office",
    "OECD",
    "Shell plc",
    "World Bank",
-   "ローマクラブ",
    "文部科学省・気象庁"
   ],
   "support": [
    "Carbon Brief",
    "DNV",
+   "Earth4All",
    "IPCC",
    "MEE",
    "Met Office",
    "OECD",
    "Shell plc",
    "World Bank",
-   "ローマクラブ",
    "文部科学省・気象庁"
   ],
   "oppose": [
+   "Earth4All",
    "IPCC",
-   "Shell plc",
-   "ローマクラブ"
+   "Shell plc"
   ],
   "regions": [
    "中国",
@@ -12574,7 +12566,7 @@
   "publishers": [
    "BMF",
    "CAO",
-   "DG ECFIN",
+   "EC",
    "GAO",
    "MHLW",
    "NABO",
@@ -12583,14 +12575,14 @@
   "support": [
    "BMF",
    "CAO",
-   "DG ECFIN",
+   "EC",
    "GAO",
    "MHLW",
    "NABO",
    "Treasury"
   ],
   "oppose": [
-   "DG ECFIN"
+   "EC"
   ],
   "regions": [
    "その他",
@@ -12933,7 +12925,7 @@
    "CNPC ETRI",
    "DNV",
    "IEEJ",
-   "NEA",
+   "NDRC",
    "RTE",
    "SGERI"
   ],
@@ -12946,7 +12938,7 @@
    "SGERI"
   ],
   "oppose": [
-   "NEA"
+   "NDRC"
   ],
   "regions": [
    "中国",
@@ -12989,7 +12981,6 @@
    "CEEW",
    "CNPC ETRI",
    "DCDC",
-   "DG ENER",
    "DNV",
    "EC",
    "EIA",
@@ -12998,40 +12989,35 @@
    "IEA",
    "IEEJ",
    "IRENA",
+   "METI",
    "MSIT",
    "MTI",
    "NDC",
-   "NDRC ERI",
-   "NDRC・NEA",
-   "NEA",
+   "NDRC",
    "NISTEP",
    "SGERI",
    "中共中央・国务院",
-   "大韓民国 2050 炭素中立委員会",
-   "経済産業省"
+   "大韓民国 2050 炭素中立委員会"
   ],
   "support": [
    "CEEW",
    "CNPC ETRI",
    "DCDC",
-   "DG ENER",
    "DNV",
    "EC",
    "EIA",
    "ICCSD",
    "IEA",
    "IRENA",
+   "METI",
    "MSIT",
    "MTI",
    "NDC",
-   "NDRC ERI",
-   "NDRC・NEA",
-   "NEA",
+   "NDRC",
    "NISTEP",
    "SGERI",
    "中共中央・国务院",
-   "大韓民国 2050 炭素中立委員会",
-   "経済産業省"
+   "大韓民国 2050 炭素中立委員会"
   ],
   "oppose": [
    "EIA",
@@ -13218,18 +13204,18 @@
   "within_source": false,
   "n": 10,
   "publishers": [
-   "CSTI",
+   "CAO",
+   "EC",
    "IPCC",
-   "JRC",
    "MEE",
    "Met Office",
    "NOAA",
    "文部科学省・気象庁"
   ],
   "support": [
-   "CSTI",
+   "CAO",
+   "EC",
    "IPCC",
-   "JRC",
    "MEE",
    "Met Office",
    "NOAA",
@@ -13330,18 +13316,18 @@
   "within_source": false,
   "n": 7,
   "publishers": [
-   "CSTI",
+   "CAO",
    "DESNZ",
    "ICL",
-   "NEA",
+   "NDRC",
    "NISTEP",
    "SWIP"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "DESNZ",
    "ICL",
-   "NEA",
+   "NDRC",
    "NISTEP",
    "SWIP"
   ],
@@ -13387,15 +13373,13 @@
    "HERP",
    "IPCC",
    "NISTEP",
-   "USGS",
-   "地震本部"
+   "USGS"
   ],
   "support": [
    "HERP",
    "IPCC",
    "NISTEP",
-   "USGS",
-   "地震本部"
+   "USGS"
   ],
   "oppose": [],
   "regions": [
@@ -13473,17 +13457,17 @@
   "n": 6,
   "publishers": [
    "DCDC",
-   "JRC",
+   "EC",
    "NIC"
   ],
   "support": [
    "DCDC",
-   "JRC",
+   "EC",
    "NIC"
   ],
   "oppose": [
    "DCDC",
-   "JRC",
+   "EC",
    "NIC"
   ],
   "regions": [
@@ -13524,7 +13508,7 @@
   "publishers": [
    "BOK",
    "CAO",
-   "DG ECFIN",
+   "EC",
    "IMF",
    "JCER",
    "MRI",
@@ -13533,7 +13517,7 @@
   "support": [
    "BOK",
    "CAO",
-   "DG ECFIN",
+   "EC",
    "IMF",
    "JCER",
    "MRI",
@@ -13582,27 +13566,27 @@
   "within_source": true,
   "n": 13,
   "publishers": [
+   "CAO",
    "Census Bureau",
-   "DG ECFIN",
+   "EC",
    "IBGE",
    "IHME",
    "KOSTAT",
    "MRI",
    "PKU",
    "中共中央・国务院",
-   "健康・医療戦略推進本部決定",
    "社人研"
   ],
   "support": [
+   "CAO",
    "Census Bureau",
-   "DG ECFIN",
+   "EC",
    "IBGE",
    "IHME",
    "KOSTAT",
    "MRI",
    "PKU",
    "中共中央・国务院",
-   "健康・医療戦略推進本部決定",
    "社人研"
   ],
   "oppose": [
@@ -13726,12 +13710,12 @@
   "within_source": false,
   "n": 4,
   "publishers": [
-   "JRC",
+   "EC",
    "WUR",
    "筑波大"
   ],
   "support": [
-   "JRC",
+   "EC",
    "WUR",
    "筑波大"
   ],
@@ -13872,13 +13856,13 @@
   "within_source": false,
   "n": 6,
   "publishers": [
-   "CSTI",
+   "CAO",
    "MSIT",
    "NISTEP",
    "Viking 刊"
   ],
   "support": [
-   "CSTI",
+   "CAO",
    "MSIT",
    "NISTEP",
    "Viking 刊"
@@ -13923,28 +13907,28 @@
   "publishers": [
    "CEEW",
    "China SAE",
-   "DG ENER",
    "DNV",
    "DOE",
+   "EC",
    "ENTSO-E・ENTSOG",
    "IEA",
    "MOTIE",
    "MTI",
-   "NEA",
+   "NDRC",
    "SGERI",
    "中国氢能联盟"
   ],
   "support": [
    "CEEW",
    "China SAE",
-   "DG ENER",
    "DNV",
    "DOE",
+   "EC",
    "ENTSO-E・ENTSOG",
    "IEA",
    "MOTIE",
    "MTI",
-   "NEA",
+   "NDRC",
    "SGERI",
    "中国氢能联盟"
   ],
@@ -13999,20 +13983,20 @@
   "within_source": false,
   "n": 7,
   "publishers": [
+   "Earth4All",
    "OECD",
    "Pew Research Center",
    "World Inequality Lab",
-   "ローマクラブ",
    "中共中央"
   ],
   "support": [
+   "Earth4All",
    "OECD",
    "Pew Research Center",
-   "World Inequality Lab",
-   "ローマクラブ"
+   "World Inequality Lab"
   ],
   "oppose": [
-   "ローマクラブ",
+   "Earth4All",
    "中共中央"
   ],
   "regions": [
@@ -14753,15 +14737,15 @@
   "n": 5,
   "publishers": [
    "IAI",
-   "IRP",
    "LBNL",
-   "OECD"
+   "OECD",
+   "UNEP"
   ],
   "support": [
    "IAI",
-   "IRP",
    "LBNL",
-   "OECD"
+   "OECD",
+   "UNEP"
   ],
   "oppose": [],
   "regions": [
@@ -14902,9 +14886,8 @@
    "CALSTART",
    "CEEW",
    "China SAE",
-   "DG CLIMA",
-   "DG MOVE",
    "Deutsche Post DHL",
+   "EC",
    "EUROCONTROL",
    "IEA",
    "MOTIE",
@@ -14923,9 +14906,8 @@
    "CALSTART",
    "CEEW",
    "China SAE",
-   "DG CLIMA",
-   "DG MOVE",
    "Deutsche Post DHL",
+   "EC",
    "IEA",
    "MOTIE",
    "MSIT",
@@ -14997,11 +14979,11 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "JRC",
+   "EC",
    "中共中央"
   ],
   "support": [
-   "JRC",
+   "EC",
    "中共中央"
   ],
   "oppose": [],
@@ -15043,12 +15025,12 @@
    "DNV",
    "EIA",
    "IAEA",
+   "METI",
    "NISTEP",
    "RTE",
    "White House",
    "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
-   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
-   "経済産業省"
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）"
   ],
   "support": [
    "CEEW",
@@ -15056,12 +15038,12 @@
    "CNEA",
    "DNV",
    "IAEA",
+   "METI",
    "NISTEP",
    "RTE",
    "White House",
    "インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）",
-   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）",
-   "経済産業省"
+   "インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）"
   ],
   "oppose": [
    "EIA",
@@ -15679,11 +15661,11 @@
    "ISTAT",
    "JCER",
    "KOSTAT",
+   "MLIT",
    "PKU",
    "UN DESA",
    "人口戦略会議",
    "国务院",
-   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
    "社人研"
   ],
   "support": [
@@ -15696,11 +15678,11 @@
    "ISTAT",
    "JCER",
    "KOSTAT",
+   "MLIT",
    "PKU",
    "UN DESA",
    "人口戦略会議",
    "国务院",
-   "国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会",
    "社人研"
   ],
   "oppose": [
@@ -15797,8 +15779,7 @@
    "Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか",
    "SASS",
    "UN DESA",
-   "WIC",
-   "ローマクラブ"
+   "WIC"
   ],
   "support": [
    "ABS",
@@ -15809,8 +15790,7 @@
    "INSEE",
    "SASS",
    "UN DESA",
-   "WIC",
-   "ローマクラブ"
+   "WIC"
   ],
   "oppose": [
    "ABS",
@@ -15913,13 +15893,13 @@
   "n": 7,
   "publishers": [
    "BCG",
-   "CSTI",
+   "CAO",
    "GRI",
    "NISTEP"
   ],
   "support": [
    "BCG",
-   "CSTI",
+   "CAO",
    "GRI",
    "NISTEP"
   ],
@@ -16003,12 +15983,12 @@
   "within_source": false,
   "n": 6,
   "publishers": [
-   "DG MOVE",
+   "EC",
    "ECA",
    "IEA"
   ],
   "support": [
-   "DG MOVE",
+   "EC",
    "IEA"
   ],
   "oppose": [
@@ -16046,19 +16026,17 @@
   "level": "period",
   "trend_key": "renewable-carbon-feedstock",
   "period": "2040-2100",
-  "label": "合意",
+  "label": "孤立",
   "weak_basis": true,
   "within_source": false,
   "n": 3,
   "publishers": [
    "OSTP",
-   "nova-Institut",
-   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+   "nova-Institut"
   ],
   "support": [
    "OSTP",
-   "nova-Institut",
-   "ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）"
+   "nova-Institut"
   ],
   "oppose": [],
   "regions": [
@@ -16094,8 +16072,8 @@
   "within_source": false,
   "n": 8,
   "publishers": [
-   "DG GROW",
    "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
+   "EC",
    "ESPAS",
    "IAEA",
    "NISTEP",
@@ -16104,8 +16082,8 @@
    "世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）"
   ],
   "support": [
-   "DG GROW",
    "Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）",
+   "EC",
    "ESPAS",
    "IAEA",
    "NISTEP",
@@ -16206,8 +16184,8 @@
   "publishers": [
    "DCDC",
    "EA",
+   "EC",
    "IPCC",
-   "JRC",
    "MNR",
    "NOAA",
    "NOC",
@@ -16216,8 +16194,8 @@
   "support": [
    "DCDC",
    "EA",
+   "EC",
    "IPCC",
-   "JRC",
    "MNR",
    "NOAA",
    "NOC",
@@ -16402,22 +16380,22 @@
   "n": 11,
   "publishers": [
    "CCC",
-   "DG MOVE",
    "DNV",
+   "EC",
    "EIA",
    "IRENA",
+   "MLIT",
    "MPA",
-   "Maersk",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "Maersk"
   ],
   "support": [
    "CCC",
-   "DG MOVE",
    "DNV",
+   "EC",
    "IRENA",
+   "MLIT",
    "MPA",
-   "Maersk",
-   "国土交通省・国際海運GHGゼロエミッションプロジェクト"
+   "Maersk"
   ],
   "oppose": [
    "EIA"
@@ -16604,7 +16582,7 @@
    "DCDC",
    "MIT",
    "MSIT",
-   "NASA JPL"
+   "NASA"
   ],
   "support": [
    "DCDC",
@@ -16612,7 +16590,7 @@
    "MSIT"
   ],
   "oppose": [
-   "NASA JPL"
+   "NASA"
   ],
   "regions": [
    "その他",
@@ -16635,10 +16613,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -16658,11 +16636,11 @@
   "n": 2,
   "publishers": [
    "IADC",
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
    "IADC",
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -16711,10 +16689,10 @@
   "within_source": false,
   "n": 1,
   "publishers": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "support": [
-   "NASA JPL CNEOS"
+   "NASA"
   ],
   "oppose": [],
   "regions": [
@@ -16899,12 +16877,12 @@
   "publishers": [
    "CAE",
    "EASE",
-   "NEA"
+   "NDRC"
   ],
   "support": [
    "CAE",
    "EASE",
-   "NEA"
+   "NDRC"
   ],
   "oppose": [],
   "regions": [
@@ -17152,14 +17130,14 @@
   "within_source": false,
   "n": 2,
   "publishers": [
-   "CSTI",
-   "JRC"
+   "CAO",
+   "EC"
   ],
   "support": [
-   "CSTI"
+   "CAO"
   ],
   "oppose": [
-   "JRC"
+   "EC"
   ],
   "regions": [
    "日本",

@@ -115,7 +115,7 @@
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CEEW, CGN, CNEA, DNV, IAEA, NISTEP, RTE, White House, インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）, インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）, 経済産業省 ／ 反対 EIA, RTE
+- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CEEW, CGN, CNEA, DNV, IAEA, METI, NISTEP, RTE, White House, インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）, インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表） ／ 反対 EIA, RTE
 
 ## 出典の地域ごとの見方（21世紀後半（2040〜2100年））
 

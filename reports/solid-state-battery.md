@@ -92,12 +92,12 @@
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CEEW, CNPC ETRI, DCDC, DG ENER, DNV, EC, EIA, ICCSD, IEA, IRENA, MSIT, MTI, NDC, NDRC ERI, NDRC・NEA, NEA, NISTEP, SGERI, 中共中央・国务院, 大韓民国 2050 炭素中立委員会, 経済産業省 ／ 反対 EIA, ExxonMobil, IEA, IEEJ
-- **electricity-demand-growth**（21世紀後半（2040〜2100年））: 主流「電化が進み、電力の需要は今世紀半ばまで増え続ける」 — 支持 CCC, CNPC ETRI, DNV, IEEJ, RTE, SGERI ／ 反対 NEA
-- **mobility-transformation**（21世紀後半（2040〜2100年））: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BloombergNEF、BNEF, CAE, CALSTART, CEEW, China SAE, DG CLIMA, DG MOVE, Deutsche Post DHL, IEA, MOTIE, MSIT, MTI, NDC, NISTEP, VTPI, カリフォルニア州知事室（Office of the Governor of California）, 中共中央・国务院, 国铁集团 ／ 反対 EUROCONTROL
-- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CEEW, CGN, CNEA, DNV, IAEA, NISTEP, RTE, White House, インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）, インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）, 経済産業省 ／ 反対 EIA, RTE
-- **shipping-fuel-transition**（21世紀後半（2040〜2100年））: 主流「船の燃料は重油から、アンモニア・メタノール・水素・合成メタン・バイオ燃料・電気など、一生を通じて排出の少ないエネルギーへ今世紀半ばまでに移る」 — 支持 CCC, DG MOVE, DNV, IRENA, MPA, Maersk, 国土交通省・国際海運GHGゼロエミッションプロジェクト ／ 反対 EIA
-- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 Bundesregierung, DNV, DfT, EU, FGN, IATA、航空会社の業界団体, ICAO, ICCSD, IEA, IEEJ, IMO, IPCC, ITU-T, JCER, MOTIE, MPA, Microsoft, MoEFCC, NGFS, NISTEP, NYK Line, RITE, RTG, SGI, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 環境省 ／ 反対 DNV, EIA, ESPAS, ICCSD, IEA, IMO, JRC, NGFS, RITE, RTE, 国土交通省・国際海運GHGゼロエミッションプロジェクト
+- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CEEW, CNPC ETRI, DCDC, DNV, EC, EIA, ICCSD, IEA, IRENA, METI, MSIT, MTI, NDC, NDRC, NISTEP, SGERI, 中共中央・国务院, 大韓民国 2050 炭素中立委員会 ／ 反対 EIA, ExxonMobil, IEA, IEEJ
+- **electricity-demand-growth**（21世紀後半（2040〜2100年））: 主流「電化が進み、電力の需要は今世紀半ばまで増え続ける」 — 支持 CCC, CNPC ETRI, DNV, IEEJ, RTE, SGERI ／ 反対 NDRC
+- **mobility-transformation**（21世紀後半（2040〜2100年））: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BloombergNEF、BNEF, CAE, CALSTART, CEEW, China SAE, Deutsche Post DHL, EC, IEA, MOTIE, MSIT, MTI, NDC, NISTEP, VTPI, カリフォルニア州知事室（Office of the Governor of California）, 中共中央・国务院, 国铁集团 ／ 反対 EUROCONTROL
+- **nuclear-fission**（21世紀後半（2040〜2100年））: 主流「原子力（核分裂）による発電が増える」 — 支持 CEEW, CGN, CNEA, DNV, IAEA, METI, NISTEP, RTE, White House, インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）, インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表） ／ 反対 EIA, RTE
+- **shipping-fuel-transition**（21世紀後半（2040〜2100年））: 主流「船の燃料は重油から、アンモニア・メタノール・水素・合成メタン・バイオ燃料・電気など、一生を通じて排出の少ないエネルギーへ今世紀半ばまでに移る」 — 支持 CCC, DNV, EC, IRENA, MLIT, MPA, Maersk ／ 反対 EIA
+- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 Bundesregierung, DNV, DfT, EU, FGN, IATA、航空会社の業界団体, ICAO, ICCSD, IEA, IEEJ, IMO, IPCC, ITU-T, JCER, MOTIE, MPA, Microsoft, MoEFCC, NGFS, NISTEP, NYK Line, RITE, RTG, SGI, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 環境省 ／ 反対 DNV, EC, EIA, ESPAS, ICCSD, IEA, IMO, MLIT, NGFS, RITE, RTE
 - **heavy-industry-decarbonization**（21世紀後半（2040〜2100年））: 主流「鉄鋼・セメント・化学の製造工程が、水素還元・電炉・CCUS（二酸化炭素の回収・利用・貯留）などの低排出の技術へ置き換わる」 — 支持 CAE, CCC, IEA, MOTIE, NDC, 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ ／ 反対 IEA, 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ
 - **conflict-war**（21世紀後半（2040〜2100年））: 主流「大国を含む武力紛争の危険が高まる」 — 支持 DCDC, George Friedman ／ 反対 DCDC, NIC, PRIO
 - **urban-air-mobility**（21世紀後半（2040〜2100年））: 主流「電動の垂直離着陸機（空飛ぶクルマ）が都市の旅客の移動の一角を担う」 — 支持 Roland Berger ／ 反対 Rodney Brooks, Valour Consultancy

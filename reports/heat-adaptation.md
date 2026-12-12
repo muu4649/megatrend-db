@@ -137,16 +137,16 @@
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **climate-warming**（21世紀後半（2040〜2100年））: 主流「世界の平均気温は上がり続ける」 — 支持 Carbon Brief, DNV, IPCC, MEE, Met Office, OECD, Shell plc, World Bank, ローマクラブ, 文部科学省・気象庁 ／ 反対 IPCC, Shell plc, ローマクラブ
-- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CEEW, CNPC ETRI, DCDC, DG ENER, DNV, EC, EIA, ICCSD, IEA, IRENA, MSIT, MTI, NDC, NDRC ERI, NDRC・NEA, NEA, NISTEP, SGERI, 中共中央・国务院, 大韓民国 2050 炭素中立委員会, 経済産業省 ／ 反対 EIA, ExxonMobil, IEA, IEEJ
-- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 Bundesregierung, DNV, DfT, EU, FGN, IATA、航空会社の業界団体, ICAO, ICCSD, IEA, IEEJ, IMO, IPCC, ITU-T, JCER, MOTIE, MPA, Microsoft, MoEFCC, NGFS, NISTEP, NYK Line, RITE, RTG, SGI, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 環境省 ／ 反対 DNV, EIA, ESPAS, ICCSD, IEA, IMO, JRC, NGFS, RITE, RTE, 国土交通省・国際海運GHGゼロエミッションプロジェクト
+- **climate-warming**（21世紀後半（2040〜2100年））: 主流「世界の平均気温は上がり続ける」 — 支持 Carbon Brief, DNV, Earth4All, IPCC, MEE, Met Office, OECD, Shell plc, World Bank, 文部科学省・気象庁 ／ 反対 Earth4All, IPCC, Shell plc
+- **energy-transition**（21世紀後半（2040〜2100年））: 主流「エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る」 — 支持 CEEW, CNPC ETRI, DCDC, DNV, EC, EIA, ICCSD, IEA, IRENA, METI, MSIT, MTI, NDC, NDRC, NISTEP, SGERI, 中共中央・国务院, 大韓民国 2050 炭素中立委員会 ／ 反対 EIA, ExxonMobil, IEA, IEEJ
+- **carbon-neutrality**（21世紀後半（2040〜2100年））: 主流「温室効果ガスの排出が実質ゼロに近づく」 — 支持 Bundesregierung, DNV, DfT, EU, FGN, IATA、航空会社の業界団体, ICAO, ICCSD, IEA, IEEJ, IMO, IPCC, ITU-T, JCER, MOTIE, MPA, Microsoft, MoEFCC, NGFS, NISTEP, NYK Line, RITE, RTG, SGI, Shell plc, 中共中央・国务院, 内閣官房・環境省・経済産業省, 環境省 ／ 反対 DNV, EC, EIA, ESPAS, ICCSD, IEA, IMO, MLIT, NGFS, RITE, RTE
 - **climate-tipping**（21世紀後半（2040〜2100年））: 主流「気候の転換点（氷床・海洋の循環・永久凍土など）を越える」 — 支持 Flores et al., UCPH ／ 反対 IPCC
 - **migration**（21世紀後半（2040〜2100年））: 主流「国境を越える人の移動（気候による移動を含む）が増える」 — 支持 Census Bureau, IEP, ONS, Pew Research Center, World Bank ／ 反対 OECD
 - **heavy-industry-decarbonization**（21世紀後半（2040〜2100年））: 主流「鉄鋼・セメント・化学の製造工程が、水素還元・電炉・CCUS（二酸化炭素の回収・利用・貯留）などの低排出の技術へ置き換わる」 — 支持 CAE, CCC, IEA, MOTIE, NDC, 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ ／ 反対 IEA, 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ
 - **biodiversity-loss**（21世紀後半（2040〜2100年））: 主流「生物多様性の損失が続く」 — 支持 ESPAS, IPBES, UA ／ 反対 EU, IIASA
 - **china-trajectory**（21世紀後半（2040〜2100年））: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, CAS, ESPAS, RAND Corporation, 中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院 ／ 反対 CASS, RAND Corporation, SASS
 - **urbanization**（21世紀後半（2040〜2100年））: 主流「都市に住む人の割合が上がり続ける」 — 支持 ADB, UN DESA, 日立京大ラボ ／ 反対 日立京大ラボ
-- **mobility-transformation**（21世紀後半（2040〜2100年））: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BloombergNEF、BNEF, CAE, CALSTART, CEEW, China SAE, DG CLIMA, DG MOVE, Deutsche Post DHL, IEA, MOTIE, MSIT, MTI, NDC, NISTEP, VTPI, カリフォルニア州知事室（Office of the Governor of California）, 中共中央・国务院, 国铁集团 ／ 反対 EUROCONTROL
+- **mobility-transformation**（21世紀後半（2040〜2100年））: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BloombergNEF、BNEF, CAE, CALSTART, CEEW, China SAE, Deutsche Post DHL, EC, IEA, MOTIE, MSIT, MTI, NDC, NISTEP, VTPI, カリフォルニア州知事室（Office of the Governor of California）, 中共中央・国务院, 国铁集团 ／ 反対 EUROCONTROL
 
 ## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）
 

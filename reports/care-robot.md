@@ -116,14 +116,14 @@
 
 ## 分岐している論点（不確実性。ここが signpost の候補）
 
-- **ageing**（21世紀後半（2040〜2100年））: 主流「世界的に高齢化が進み、高齢者の割合が上がり続ける」 — 支持 ABS, CAO, Census Bureau, DG ECFIN, Eurostat, IBGE, KOSTAT, Medicare Trustees, ONS, PKU, PKU-Lancet Commission, UN DESA, WHO, 中共中央・国务院, 社人研 ／ 反対 人口戦略会議
-- **population-peak**（21世紀後半（2040〜2100年））: 主流「世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる」 — 支持 ABS, Census Bureau, Earth4All, IBGE, IHME, INSEE, SASS, UN DESA, WIC, ローマクラブ ／ 反対 ABS, Census Bureau, IHME, INSEE, Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
+- **ageing**（21世紀後半（2040〜2100年））: 主流「世界的に高齢化が進み、高齢者の割合が上がり続ける」 — 支持 ABS, CAO, Census Bureau, EC, Eurostat, IBGE, KOSTAT, Medicare Trustees, ONS, PKU, PKU-Lancet Commission, UN DESA, WHO, 中共中央・国务院, 社人研 ／ 反対 人口戦略会議
+- **population-peak**（21世紀後半（2040〜2100年））: 主流「世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる」 — 支持 ABS, Census Bureau, Earth4All, IBGE, IHME, INSEE, SASS, UN DESA, WIC ／ 反対 ABS, Census Bureau, IHME, INSEE, Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
 - **labor-shortage**（21世紀後半（2040〜2100年））: 主流「人口の減少と高齢化により、働き手の不足が長く続く」 — 支持 Destatis, IAB, リクルートワークス研究所, 味水佑毅, 社人研 ／ 反対 METI
 - **china-trajectory**（21世紀後半（2040〜2100年））: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, CAS, ESPAS, RAND Corporation, 中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院 ／ 反対 CASS, RAND Corporation, SASS
 - **migration**（21世紀後半（2040〜2100年））: 主流「国境を越える人の移動（気候による移動を含む）が増える」 — 支持 Census Bureau, IEP, ONS, Pew Research Center, World Bank ／ 反対 OECD
-- **population-decline-developed**（21世紀後半（2040〜2100年））: 主流「東アジア・欧州などで人口が大きく減る」 — 支持 Census Bureau, Destatis, ESPAS, Eurostat, IHME, IIASA, ISTAT, JCER, KOSTAT, PKU, UN DESA, 人口戦略会議, 国务院, 国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会, 社人研 ／ 反対 Destatis
-- **debt**（21世紀後半（2040〜2100年））: 主流「政府の債務が増え、財政の制約が強まる」 — 支持 BMF, CAO, DG ECFIN, GAO, MHLW, NABO, Treasury ／ 反対 DG ECFIN
-- **health-longevity**（21世紀後半（2040〜2100年））: 主流「平均寿命と健康寿命が延び続ける」 — 支持 Census Bureau, DG ECFIN, IBGE, IHME, KOSTAT, MRI, PKU, 中共中央・国务院, 健康・医療戦略推進本部決定, 社人研 ／ 反対 IHME
+- **population-decline-developed**（21世紀後半（2040〜2100年））: 主流「東アジア・欧州などで人口が大きく減る」 — 支持 Census Bureau, Destatis, ESPAS, Eurostat, IHME, IIASA, ISTAT, JCER, KOSTAT, MLIT, PKU, UN DESA, 人口戦略会議, 国务院, 社人研 ／ 反対 Destatis
+- **debt**（21世紀後半（2040〜2100年））: 主流「政府の債務が増え、財政の制約が強まる」 — 支持 BMF, CAO, EC, GAO, MHLW, NABO, Treasury ／ 反対 EC
+- **health-longevity**（21世紀後半（2040〜2100年））: 主流「平均寿命と健康寿命が延び続ける」 — 支持 CAO, Census Bureau, EC, IBGE, IHME, KOSTAT, MRI, PKU, 中共中央・国务院, 社人研 ／ 反対 IHME
 - **radical-life-extension**（21世紀後半（2040〜2100年））: 主流「寿命が大きく延び、多くの人が 100 歳を超えて生きるようになる」 — 支持 Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか） ／ 反対 S. Jay Olshansky（イリノイ大学シカゴ校）ほか
 - **population-decline-developed**（22世紀（2101〜2200年））: 主流「東アジア・欧州などで人口が大きく減る」 — 支持 社人研 ／ 反対 社人研
 

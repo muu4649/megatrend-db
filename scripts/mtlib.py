@@ -176,12 +176,30 @@ _PUBLISHER_NOTE_RE = re.compile(r"^(.*[）)])\s*[、,][^（(）)]*$")
 _PUBLISHER_ABBR_RE = re.compile(r"[（(]([^（(）)]+)[）)][）)]*\s*$")
 
 
-def normalize_publisher(name: str) -> str:
-    """発行元の名前をそろえる. 括弧の中に略称があれば略称を使う.
+_ALIAS_CACHE: dict[str, Any] = {}
 
-    略称のあとの「、The Lancet」「、日本語訳は気象庁」のような注記は落とす。
-    括弧が入れ子のとき（「Foreman ほか（保健指標評価研究所（IHME））」）は内側の略称を使う。
+
+def publisher_aliases(root: Path | None = None) -> dict[str, str]:
+    """同じ機関として 1 つと数える発行元の対応を返す（vocab/publishers.yaml の same_institution）.
+
+    ファイルが変わると読み直す。ファイルが無ければ空。
     """
+    path = Path(root or ROOT) / "vocab" / "publishers.yaml"
+    try:
+        mtime = path.stat().st_mtime_ns
+    except FileNotFoundError:
+        return {}
+    if _ALIAS_CACHE.get("path") != path or _ALIAS_CACHE.get("mtime") != mtime:
+        data = _load_yaml(path) or {}
+        mapping = data.get("same_institution") or {}
+        _ALIAS_CACHE.clear()
+        _ALIAS_CACHE.update(path=path, mtime=mtime,
+                            map={str(k).strip(): str(v).strip() for k, v in mapping.items()})
+    return _ALIAS_CACHE["map"]
+
+
+def _publisher_abbr(name: str) -> str:
+    """発行元の名前から略称を取る（同じ機関のまとめは掛けない）."""
     name = name.strip()
     m = _PUBLISHER_NOTE_RE.match(name)
     if m:
@@ -190,6 +208,18 @@ def normalize_publisher(name: str) -> str:
     if m and len(m.group(1)) <= 24:
         return m.group(1).strip()
     return name
+
+
+def normalize_publisher(name: str) -> str:
+    """発行元の名前をそろえる. 括弧の中に略称があれば略称を使う.
+
+    略称のあとの「、The Lancet」「、日本語訳は気象庁」のような注記は落とす。
+    括弧が入れ子のとき（「Foreman ほか（保健指標評価研究所（IHME））」）は内側の略称を使う。
+    同じ組織の部局・研究所・会議は、vocab/publishers.yaml の対応で 1 つの略称にまとめる
+    （例:「欧州委員会 エネルギー総局（DG ENER）」は EC）。
+    """
+    abbr = _publisher_abbr(name)
+    return publisher_aliases().get(abbr, abbr)
 
 
 def split_front_matter(text: str) -> tuple[dict[str, Any] | None, str, str | None]:
@@ -370,6 +400,14 @@ def validate(claims: list[Claim], vocab: dict[str, Any], root: Path = ROOT) -> t
         n = len(re.sub(r"\s", "", body))
         if n < 150:
             w(f"本文が短すぎます（{n} 字）")
+    # 同じ機関のまとめ（vocab/publishers.yaml）: 使われていない略称と、まとめ先がさらにまとめられる連鎖
+    aliases = publisher_aliases(root)
+    used = {_publisher_abbr(str(c.source.get("publisher") or "")) for c in claims}
+    for src, dst in sorted(aliases.items()):
+        if src not in used:
+            warnings.append(f"vocab/publishers.yaml: {src} を使う見通しがありません（{src} → {dst}）")
+        if dst in aliases:
+            errors.append(f"vocab/publishers.yaml: まとめ先 {dst} がさらにまとめられています（{src} → {dst} → {aliases[dst]}）")
     return errors, warnings
 
 
