@@ -83,7 +83,7 @@ MCP（Model Context Protocol）のサーバーを入れてあります。Claude 
 
 ### 準備（最初の 1 回）
 
-Python 3.10 以上と Git が要ります。
+Python 3.10 以上と Git が要ります。`python3 --version` が 3.10 より古いときは、`python3.12 -m venv .venv` のように新しい Python で仮想環境を作ります。
 
 ```bash
 git clone https://github.com/muu4649/megatrend-db.git
