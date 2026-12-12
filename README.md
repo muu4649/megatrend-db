@@ -8,6 +8,7 @@
 - 年代別の一覧: [docs/buckets/](docs/buckets/)
 - 使い方の考え方: [docs/method.md](docs/method.md)
 - 書式: [SCHEMA.md](SCHEMA.md)
+- Claude から使う（MCP）: [MCP で使う](#mcp-で使うclaude-から引く)
 
 ## 年代の区分
 
@@ -55,7 +56,7 @@ verification: 確認済み
 ## 使い方
 
 ```bash
-uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python pyyaml pytest
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt pytest
 
 .venv/bin/python scripts/check.py --index        # 検査して一覧を作り直す
 .venv/bin/python scripts/mtdb.py stats           # 年代・地域・確度の件数
@@ -75,6 +76,70 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python pyyaml p
 シーズの記述（`examples/seeds/*.yaml`）には、名前・説明・ニーズ・機能（重みもつけられる）・特許分類（IPC）・需要を直接生む流れの見出しと、機能ごとの技術の状態（定着／単発／空白U／空白IK）を書きます。報告には、年代ごとの需要の得点、上位の見通し、分岐している論点、時期の分岐、出典の地域ごとの見方、見通しの型と技術の状態の組み合わせ（二重型付け）が出ます。報告の例は [reports/](reports/) にあります。
 
 `dist/` に全件の JSON Lines（`claims.jsonl`）、CSV（`claims.csv`。表計算ソフトで文字化けしないよう BOM（バイト順マーク）つき）、合意・分岐の判定（`cdm.json`）を置いています。
+
+## MCP で使う（Claude から引く）
+
+MCP（Model Context Protocol）のサーバーを入れてあります。Claude Code や Claude Desktop に登録すると、会話の中で見通しを探し、シーズと突き合わせられます。サーバーは手元のパソコンで動き、ネットにはつなぎません。
+
+### 準備（最初の 1 回）
+
+Python 3.10 以上と Git が要ります。
+
+```bash
+git clone https://github.com/muu4649/megatrend-db.git
+cd megatrend-db
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python scripts/mcp_server.py --check
+```
+
+最後の行で「見通し …… 件」「道具 8 個を登録できました」と出れば準備できています。Windows では `python3` を `py`、`.venv/bin/` を `.venv\Scripts\` に読み替えます。
+
+### Claude Code に登録する
+
+リポジトリのフォルダで次を実行し、Claude Code を開き直します。`--scope user` を付けると、どのフォルダで開いても使えます。`/mcp` で `megatrend-db` がつながっていれば使えます。
+
+```bash
+claude mcp add --scope user megatrend-db -- "$PWD/.venv/bin/python" "$PWD/scripts/mcp_server.py"
+```
+
+### Claude Desktop に登録する
+
+設定ファイル（macOS は `~/Library/Application Support/Claude/claude_desktop_config.json`、Windows は `%APPDATA%\Claude\claude_desktop_config.json`）の `mcpServers` に足し、Claude Desktop を開き直します。`/絶対パス/` は、このリポジトリを置いた場所に置き換えます（Windows は `.venv\\Scripts\\python.exe`）。
+
+```json
+{
+  "mcpServers": {
+    "megatrend-db": {
+      "command": "/絶対パス/megatrend-db/.venv/bin/python",
+      "args": ["/絶対パス/megatrend-db/scripts/mcp_server.py"]
+    }
+  }
+}
+```
+
+[uv](https://docs.astral.sh/uv/) を使っているなら、仮想環境を作らずに `uv run --script /絶対パス/megatrend-db/scripts/mcp_server.py` を起動の命令にできます（要るものはファイルの先頭に書いてあります）。
+
+### 道具
+
+| 道具 | すること |
+|---|---|
+| `mt_overview` | 件数・判定の数・シーズの例・使い方の順番。最初に呼ぶ |
+| `mt_match` | 自由文・要求機能・特許分類（IPC）から、結びつく見通しを得点の順に返す |
+| `mt_forecast` | シーズの記述から、年代ごとの報告を Markdown で返す |
+| `mt_search` | 年代・地域・流れの見出し・確度・立場・語で見通しを探す |
+| `mt_get_claim` | 見通し 1 件の全文 |
+| `mt_cdm` | 流れ×年代の合意・分岐の判定 |
+| `mt_timing_dissent` | 時期の分岐（同じ出来事の時期が、出典の間で 20 年以上ずれる組） |
+| `mt_vocab` | 流れの見出し・要求機能・年代・確度・技術分野の key |
+
+どの道具も読むだけで、データを書き換えません。頼み方の例:
+
+- 「メガトレンド DB で、全固体電池に結びつく 2050〜2070 年代の見通しを、分岐しているものから挙げて」
+- 「介護ロボットのシーズで、年代ごとの報告を作って。人の作業を代わる機能は定着、体の働きを補う機能は単発」
+- 「世界人口のピークの時期は、出典の間でどれだけ割れている？」
+
+見通しを新しくするときは `git pull` します。サーバーは次の呼び出しでファイルを読み直します。
 
 ## 読み方の注意
 
