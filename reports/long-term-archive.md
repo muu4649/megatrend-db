@@ -26,7 +26,7 @@
 
 | 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
 |---|---|---|---|---|---|---|
-| 2040年代 | 8 | 7.25 | 5 | 0 | 3 | 米国4、日本3、その他1 |
+| 2040年代 | 8 | 7.26 | 5 | 0 | 3 | 米国4、日本3、その他1 |
 | 2050年代 | 2 | 1.24 | 0 | 0 | 2 | 欧州1、日本1 |
 | 2060年代 | 2 | 1.18 | 1 | 0 | 1 | 欧州1、中国1 |
 | 2070年代 | 2 | 1.69 | 0 | 0 | 2 | 米国1、欧州1 |
@@ -43,10 +43,10 @@
 
 ## 2040年代: 上位の見通し
 
-- [合意] 2040年に見込まれる世界の記憶の需要（約2×10^24ビット）は、DNAに書き込めば約1kgで足りる（2040年・モデル予測・Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials・米国） 得点 1.483 — 機能 data-store, preserve-record／流れ long-term-archiving — `zhirnov2016-2040-dna-1kg-world-storage`
+- [合意] 2040年に見込まれる世界の保存の需要（約2×10^24ビット）は、DNAに書き込めば約1kgで足りる（2040年・モデル予測・Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials・米国） 得点 1.487 — 機能 data-store, preserve-record／流れ long-term-archiving — `zhirnov2016-2040-dna-1kg-world-storage`
 - [孤立] Macの旧来のファイルシステムHFS Plusの日付は2040年2月6日に上限に達する（2040年・確定・アップル（Apple）・米国） 得点 1.211 — 機能 data-store — `apple-tn1150-2040-hfsplus-date-limit`
 - [合意] 生物種のゲノム情報のデータベースから全ゲノムを組み立て直し、生物種を自由に復元する技術は、日本で2042年ごろに社会的に実現すると専門家はみる（2042年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 1.04 — 機能 data-store, preserve-record — `nistep12-2042-species-reconstruction-from-genome`
-- [合意] 世界の記憶の需要は2040年に約3×10^24ビットとなり、フラッシュメモリで蓄えるには予想されるシリコンウェハーの供給の10〜100倍が要る（2040年・モデル予測・Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials・米国） 得点 0.88 — 機能 data-store — `zhirnov2016-2040-memory-demand-exceeds-silicon-supply`
+- [合意] 世界の記憶の需要は2040年に約3×10^24ビットとなり、フラッシュメモリで蓄えるには予想されるシリコンウェハーの供給の10〜100倍が要る（2040年・モデル予測・Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials・米国） 得点 0.885 — 機能 data-store — `zhirnov2016-2040-memory-demand-exceeds-silicon-supply`
 - [合意] 2040年には世界に蓄えたデータを通信で送りきるのに少なくとも20年かかり、記憶の量と通信の能力の差が広がる（2040年・モデル予測・米国半導体工業会（SIA）・半導体研究協会（SRC）・米国） 得点 0.755 — 機能 data-store — `sia-src-ritr2015-2040-stored-data-transfer-20-years`
 - [孤立／通し合意] 複雑な力・熱・水・化学の条件の下で超長期に水を止める材料による放射性廃棄物の地中の最終処分の方法は、日本で2043年ごろに社会的に実現すると専門家はみる（2043年・専門家予測・文部科学省 科学技術・学術政策研究所（NISTEP）・日本） 得点 0.739 — 機能 preserve-record／流れ nuclear-waste — `nistep12-2043-radioactive-waste-disposal-sealing-material`
 - [孤立／通し合意] カナダの使用済み核燃料の地層処分場は2040年代に操業を始め、燃料の搬入が始まる計画である（2045年・計画・目標・カナダ核燃料廃棄物管理機関（NWMO）・その他） 得点 0.671 — 機能 preserve-record／流れ nuclear-waste — `nwmo2026-2045-canada-repository-operations-2040s`
