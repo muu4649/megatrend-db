@@ -154,6 +154,8 @@ claude mcp add --scope user megatrend-db -- "$PWD/.venv/bin/python" "$PWD/script
 
 6 つの区分（米国・中国・欧州・国際機関・超長期・日本）をそれぞれ 2 つの担当に分けて集め、そのあと技術の見通しを 5 つの担当（日本の科学技術予測、アジアの技術予測、病気と医療、資源・材料・循環、計算・通信・ロボット・移動）で足しました。さらに、薄かった 3 つの区分（通信と記憶、中国と韓国の技術予測、海運・鉄道・物流）を、それぞれ 2 つの担当で足し、2080 年までを 10 年ごとに 2 つの担当（社会・経済と、技術・環境）で足しました。分担とまだ薄いところは [collect/segments.md](collect/segments.md)、担当への指示は [templates/_brief.md](templates/_brief.md)、足し方は [collect/README.md](collect/README.md) にあります。
 
+2026 年 12 月からは、毎週 1 回、新しく出た見通しと、まだ薄いところの見通しを足しています。回ごとの記録は [CHANGELOG.md](CHANGELOG.md)、足し方は [collect/README.md](collect/README.md) の「定期収集（毎週）」にあります。
+
 ## ライセンス
 
 - このデータベースが作った部分（`claims/` の要約の文と判定、`vocab/`、`docs/`、`reports/`、`dist/`、文書）は [クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](LICENSE) です。使うときは、名前（megatrend-db）とこのリポジトリの URL を示してください。
