@@ -37,7 +37,10 @@ INSTRUCTIONS = (
     "メガトレンド・データベースは、米国・中国・欧州・国際機関・日本などの公開資料から集めた、2040〜3000 年の未来の見通しです。"
     "1 件は「1 つの出典が述べる 1 つの見通し」で、年代は 2080 年までを 10 年ごと、その先を 100 年ごとに分けています。"
     "見通しごとに、確度（根拠の強さ）、流れの見出しへの立場（支持・反対・条件付き）、要求機能が付いています。"
-    "使い方: mt_overview で全体を見る → いまの技術・シーズ・ニーズから mt_match（自由文・要求機能・特許分類）か "
+    "流れの見出しは 2 段で、メインのメガトレンド（行き先）の下に、行き先を形づくる部品（構成）と関連のサブシナリオがあります。"
+    "メインに届く時期の目安（部品がそろう年代）は、部品のすべてが合意に達する年代で、いちばん遅い部品（ボトルネック）が決めます。"
+    "使い方: mt_overview で全体を見る → mt_tree でメインと部品の木を見る → "
+    "いまの技術・シーズ・ニーズから mt_match（自由文・要求機能・特許分類）か "
     "mt_forecast（シーズの記述から年代ごとの報告）で結びつく見通しを引く → 使う見通しは mt_get_claim で全文を読む → "
     "mt_cdm で流れごとの合意・分岐を確かめる。条件で探すときは mt_search、key は mt_vocab で確かめる。"
     "読み方: 確度の重みと得点は根拠の強さで、起こる確率ではありません。合意は差がつかない前提で、判断に効くのは分岐と、"
@@ -91,6 +94,7 @@ def _db() -> dict[str, Any]:
             table=mtlib.cdm_table(claims, vocab),
             ptable=mtlib.cdm_table(claims, vocab, level="period"),
         )
+        _STATE["rollup"] = mtlib.main_rollup(claims, vocab, _STATE["table"], _STATE["ptable"])
     return _STATE
 
 
@@ -135,6 +139,7 @@ def _summary(c: mtlib.Claim, db: dict[str, Any]) -> dict[str, Any]:
         "certainty": c.certainty,
         "stance": c.stance,
         "trend_keys": list(c.meta.get("trend_keys") or []),
+        "main_trends": mtlib.mains_of(db["vocab"], pk),
         "cdm": _label(db["table"].get((pk, c.bucket))) if pk else None,
         "cdm_period": _label(db["ptable"].get((pk, period))) if pk else None,
         "publisher": c.source.get("publisher"),
@@ -144,6 +149,66 @@ def _summary(c: mtlib.Claim, db: dict[str, Any]) -> dict[str, Any]:
         "url": c.source.get("url"),
         "verification": c.meta.get("verification"),
     })
+
+
+def _when(vocab: dict[str, Any], key: str | None) -> dict[str, str] | None:
+    return {"key": key, "label": mtlib.bucket_label(vocab, key)} if key else None
+
+
+def _main_brief(ru: dict[str, Any], vocab: dict[str, Any]) -> dict[str, Any]:
+    """メイン 1 つの要約（一覧用）."""
+    return {
+        "key": ru["key"],
+        "statement": ru["statement"],
+        "domain": ru["domain"],
+        "parts": [p["key"] for p in ru["parts"]],
+        "related_n": len(ru["related"]),
+        "claims_direct": ru["direct"]["claims"],
+        "claims_parts": ru["claims_parts"],
+        "claims_related": ru["claims_related"],
+        "aligned_bucket": _when(vocab, ru["aligned_bucket"]),
+        "aligned_period": _when(vocab, ru["aligned_period"]),
+        "bottleneck": ru["bottleneck"],
+        "contested": ru["contested"],
+        "gaps_n": len(ru["gaps"]),
+    }
+
+
+def _part_detail(p: dict[str, Any], vocab: dict[str, Any]) -> dict[str, Any]:
+    """部品か関連のサブシナリオ 1 つの詳細."""
+    return {
+        "key": p["key"],
+        "statement": p["statement"],
+        "claims": p["claims"],
+        "claims_any": p["claims_any"],
+        "publishers": p["publishers"],
+        "regions": p["regions"],
+        "missing_regions": p["missing_regions"],
+        "first_consensus": _when(vocab, p["first_consensus"]),
+        "first_consensus_period": _when(vocab, p["first_consensus_period"]),
+        "split_periods": p["split_periods"],
+        "reverse_periods": p["reverse_periods"],
+        "cdm_by_bucket": p["buckets"],
+        "cdm_by_period": p["periods"],
+    }
+
+
+def _main_hits(scored: list[dict[str, Any]], db: dict[str, Any], top: int = 5) -> list[dict[str, Any]]:
+    """合う見通しを、最初の流れの見出しが属するメインごとに数える."""
+    vocab = db["vocab"]
+    hits: dict[str, Counter] = {}
+    for r in scored:
+        for mm in mtlib.mains_of(vocab, r["claim"].primary_key):
+            hits.setdefault(mm["main"], Counter())[mm["role"]] += 1
+    rows = []
+    for m, cnt in hits.items():
+        ru = db["rollup"].get(m)
+        if not ru:
+            continue
+        rows.append({"main": m, "statement": ru["statement"], "hits": dict(cnt),
+                     "aligned_bucket": _when(vocab, ru["aligned_bucket"]), "bottleneck": ru["bottleneck"]})
+    rows.sort(key=lambda x: (-(x["hits"].get("メイン", 0) + x["hits"].get("構成", 0)), -sum(x["hits"].values()), x["main"]))
+    return rows[:top]
 
 
 # ---------------------------------------------------------------------------
@@ -177,9 +242,11 @@ def mt_overview() -> dict[str, Any]:
         "cdm_by_bucket": labels(db["table"]),
         "cdm_by_period": labels(db["ptable"]),
         "trend_keys": len(vocab["trend_keys"]),
+        "main_trends": [_main_brief(ru, vocab) for ru in db["rollup"].values()],
         "functions": len(vocab["functions"]),
         "seed_examples": _seed_examples(),
         "next_steps": [
+            "mt_tree() で、メインのメガトレンド（行き先）と部品のサブシナリオの木を見る（main=… で 1 つを詳しく）",
             "mt_match(text=…, functions=[…], ipc=[…]) で、技術・シーズ・ニーズに結びつく見通しを引く",
             "mt_forecast(seed={…}) か mt_forecast(example=…) で、年代ごとの報告を作る",
             "mt_get_claim(claim_id=…) で、使う見通しの全文を読む",
@@ -195,7 +262,9 @@ VOCAB_KINDS = ("trend_keys", "functions", "buckets", "certainty", "tech_domains"
 def mt_vocab(kind: str = "all") -> dict[str, Any]:
     """語彙（key の一覧）を返す. kind は all・trend_keys・functions・buckets・certainty・tech_domains のどれか.
 
-    trend_keys は流れの見出し（statement は主流の見方の一文、timing_event は 1 つの出来事を表すもの）、
+    trend_keys は流れの見出し（statement は主流の見方の一文、timing_event は 1 つの出来事を表すもの。
+    level が main の見出しはメインのメガトレンド（行き先）で、parts に部品、related に関連のサブシナリオを持つ。
+    level が sub の見出しはサブシナリオで、main_trends にそれを含むメインと役割がある）、
     functions は要求機能、buckets は年代と時代、certainty は確度と重み、
     tech_domains は技術分野と、その分野に当たる特許分類（IPC）の先頭。claims は見通しの件数。
     """
@@ -208,11 +277,17 @@ def mt_vocab(kind: str = "all") -> dict[str, Any]:
     out: dict[str, Any] = {}
     if "trend_keys" in kinds:
         cnt = Counter(k for c in db["claims"] for k in (c.meta.get("trend_keys") or []))
-        out["trend_keys"] = [
-            {"key": k, "domain": t.get("domain"), "statement": t.get("statement"),
-             "timing_event": bool(t.get("timing_event")), "claims": cnt.get(k, 0)}
-            for k, t in vocab["trend_keys"].items()
-        ]
+        rows = []
+        for k, t in vocab["trend_keys"].items():
+            row = {"key": k, "level": "main" if mtlib.is_main(vocab, k) else "sub", "domain": t.get("domain"),
+                   "statement": t.get("statement"), "timing_event": bool(t.get("timing_event")), "claims": cnt.get(k, 0)}
+            if row["level"] == "main":
+                row["parts"] = list(t.get("parts") or [])
+                row["related"] = list(t.get("related") or [])
+            else:
+                row["main_trends"] = mtlib.mains_of(vocab, k)
+            rows.append(row)
+        out["trend_keys"] = rows
     if "functions" in kinds:
         cnt = Counter(f for c in db["claims"] for f in c.functions)
         out["functions"] = [
@@ -349,6 +424,7 @@ def mt_match(text: str = "", functions: list[str] | None = None, ipc: list[str] 
             for r in scored[:n]
         ],
     }
+    out["main_trends"] = _main_hits(scored, db)
     if any(unknown.values()):
         out["unknown_keys"] = {k: v for k, v in unknown.items() if v}
     if not fns and not seed["trend_keys"]:
@@ -435,7 +511,69 @@ def mt_cdm(trend_key: str = "", label: str = "", bucket: str = "", level: str = 
     out: dict[str, Any] = {"level": level, "total": len(rows), "shown": min(n, len(rows)), "rows": rows[:n]}
     if trend_key:
         out["statement"] = vocab["trend_keys"][trend_key].get("statement")
+        if mtlib.is_main(vocab, trend_key):
+            out["key_level"] = "main"
+            out["parts"] = list(vocab["trend_keys"][trend_key].get("parts") or [])
+            out["note"] = "メインの行は、行き先そのものを述べる見通しの判定。部品ごとの判定と部品がそろう年代は mt_tree(main=…) で見る"
+        else:
+            out["key_level"] = "sub"
+            out["main_trends"] = mtlib.mains_of(vocab, trend_key)
     return out
+
+
+def mt_tree(main: str = "", gaps_only: bool = False) -> dict[str, Any]:
+    """メインのメガトレンド（行き先）と、それを形づくる部品のサブシナリオの木を返す.
+
+    main を省くと、メインの一覧（部品・見通しの件数・部品がそろう年代・ボトルネック・見方が割れる部品）を返す。
+    main にメインの key を渡すと、部品（構成）と関連のサブシナリオごとに、見通しの件数・出典の地域・
+    欠けている地域・最初に合意した年代・年代と時代ごとの判定・分岐を返す。
+    サブシナリオの key を渡すと、それを含むメインと役割（構成か関連）を返す。
+    部品がそろう年代（aligned_bucket）は、部品のすべてが合意（発行元 3 つ以上・地域 2 つ以上の支持）に達する年代で、
+    合意にいちばん遅く達する部品（ボトルネック）が決める。合意に達しない部品があれば null。
+    bottleneck の reason は、合意に達しない理由を、発行元が足りない（集め足せば埋まりうる）か、
+    発行元の間で見方が割れている（発行元を足しても合意にならない）かに分けて書く。どちらも、行き先が来ない証拠ではない。
+    gaps_only: true にすると、集め足す候補（見通しが 5 件未満、米国・中国・欧州の出典が欠ける、合意に達しない部品）を返す。
+    """
+    db = _db()
+    vocab, rollup = db["vocab"], db["rollup"]
+    if gaps_only:
+        seen: dict[str, dict[str, Any]] = {}
+        for m, ru in rollup.items():
+            if main and m != main:
+                continue
+            for g in ru["gaps"]:
+                if g["key"] in seen:
+                    seen[g["key"]]["main_trends"].append(m)
+                    continue
+                p = next(x for x in ru["parts"] if x["key"] == g["key"])
+                seen[g["key"]] = {"key": g["key"], "statement": p["statement"], "main_trends": [m], "claims": p["claims"],
+                                  "regions": p["regions"], "reasons": g["reasons"]}
+        rows = sorted(seen.values(), key=lambda x: (x["claims"], x["key"]))
+        return mtlib._plain({"total": len(rows), "gaps": rows})
+    if not main:
+        return mtlib._plain({"total": len(rollup), "main_trends": [_main_brief(ru, vocab) for ru in rollup.values()],
+                             "note": "main=… で 1 つのメインの部品ごとの判定を見る。gaps_only=true で集め足す候補を見る"})
+    if main not in vocab["trend_keys"]:
+        near = difflib.get_close_matches(main, list(vocab["trend_keys"]), n=5, cutoff=0.5)
+        hint = f"。近い key: {', '.join(near)}" if near else "。mt_tree() でメインの一覧を確かめてください"
+        raise InputError(f"流れの見出しが見つかりません: {main}{hint}")
+    if not mtlib.is_main(vocab, main):
+        mains = mtlib.mains_of(vocab, main)
+        return mtlib._plain({
+            "key": main, "key_level": "sub", "statement": vocab["trend_keys"][main].get("statement"),
+            "main_trends": [dict(mm, statement=rollup[mm["main"]]["statement"],
+                                 aligned_bucket=_when(vocab, rollup[mm["main"]]["aligned_bucket"]),
+                                 bottleneck=rollup[mm["main"]]["bottleneck"]) for mm in mains if mm["main"] in rollup],
+        })
+    ru = rollup[main]
+    return mtlib._plain({
+        **_main_brief(ru, vocab),
+        "key_level": "main",
+        "direct": _part_detail(ru["direct"], vocab),
+        "parts": [_part_detail(p, vocab) for p in ru["parts"]],
+        "related": [_part_detail(p, vocab) for p in ru["related"]],
+        "gaps": ru["gaps"],
+    })
 
 
 def mt_timing_dissent(min_spread: int = 20) -> dict[str, Any]:
@@ -462,7 +600,7 @@ def mt_timing_dissent(min_spread: int = 20) -> dict[str, Any]:
     return {"total": len(out), "rows": out}
 
 
-TOOLS = (mt_overview, mt_vocab, mt_search, mt_get_claim, mt_match, mt_forecast, mt_cdm, mt_timing_dissent)
+TOOLS = (mt_overview, mt_tree, mt_vocab, mt_search, mt_get_claim, mt_match, mt_forecast, mt_cdm, mt_timing_dissent)
 
 
 # ---------------------------------------------------------------------------

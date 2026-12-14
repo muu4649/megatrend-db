@@ -18,9 +18,9 @@ quantity:
   baseline: 2025年3月に約1万5,000基
 conditions: 米連邦通信委員会（FCC）と国際電気通信連合（ITU）に届け出られた衛星群の計画がすべて完成する場合。高度400〜800kmを回る4つの宇宙望遠鏡の視野を衛星が横切る頻度を計算。届け出の多くは打ち上げられない可能性がある
 scenario: 届け出られた衛星群の計画がすべて完成する場合（約56万基）
-trend_keys: [space-economy, connectivity]
-stance: 支持
-trend_keys_proposed: ["leo-constellation-growth: 低軌道の通信衛星群は増え続け、衛星の数は数万〜十万の規模になる"]
+trend_keys: [leo-constellation-growth, space-economy, connectivity]
+stance: 条件付き
+trend_keys_proposed: []
 needs: [衛星の反射を抑える設計, 画像から衛星の軌跡を見分けて除く処理, 衛星と望遠鏡の軌道の高さのすみ分けの国際的な調整]
 functions: [space-operate, communicate, sense-measure]
 tech_domains: [宇宙, 通信・ネットワーク, センサ・計測]

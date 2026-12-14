@@ -146,3 +146,26 @@ def test_server_over_mcp():
     assert not res.is_error
     assert res.structured_content["shown"] == 2
     assert bad.is_error
+
+
+def test_tree_lists_mains_parts_and_gaps():
+    vocab = mtlib.load_vocab(ROOT)
+    ov = ms.mt_overview()
+    assert len(ov["main_trends"]) == len(mtlib.main_keys(vocab))
+    assert any("mt_tree" in s for s in ov["next_steps"])
+    tree = ms.mt_tree()
+    first = tree["main_trends"][0]
+    detail = ms.mt_tree(first["key"])
+    assert detail["key_level"] == "main"
+    assert [p["key"] for p in detail["parts"]] == first["parts"]
+    sub = ms.mt_tree(first["parts"][0])
+    assert sub["key_level"] == "sub"
+    assert any(m["main"] == first["key"] and m["role"] == "構成" for m in sub["main_trends"])
+    gaps = ms.mt_tree(gaps_only=True)
+    assert gaps["total"] == len(gaps["gaps"]) and all(g["reasons"] for g in gaps["gaps"])
+    with pytest.raises(ValueError):
+        ms.mt_tree("no-such-key")
+    cdm = ms.mt_cdm(trend_key=first["parts"][0])
+    assert cdm["key_level"] == "sub" and cdm["main_trends"]
+    match = ms.mt_match(text="介護 見守り ロボット")
+    assert match["main_trends"] and "main_trends" in match["claims"][0]

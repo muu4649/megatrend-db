@@ -345,3 +345,97 @@ def test_alias_file_has_no_chains_and_all_used():
     assert not [m for m in errors if "publishers.yaml" in m]
     assert not [m for m in warnings if "publishers.yaml" in m]
 
+
+
+def test_hierarchy_vocab_is_valid():
+    """本物の語彙の木: 形が正しく、サブシナリオはどれも 1 つ以上のメインに入る."""
+    assert mtlib.validate_hierarchy(V) == []
+    mains = mtlib.main_keys(V)
+    assert len(mains) >= 10
+    for k in V["trend_keys"]:
+        if k not in mains:
+            assert mtlib.mains_of(V, k), k
+    assert mtlib.mains_of(V, mains[0]) == [{"main": mains[0], "role": "メイン"}]
+    roles = mtlib.mains_of(V, V["trend_keys"][mains[0]]["parts"][0])
+    assert roles[0] == {"main": mains[0], "role": "構成"}
+
+
+def test_validate_hierarchy_errors():
+    v = {"trend_keys": {
+        "m1": {"key": "m1", "level": "main", "statement": "行き先", "parts": ["a", "zz", "m2"], "related": ["a"]},
+        "m2": {"key": "m2", "level": "main", "statement": "行き先 2", "parts": []},
+        "a": {"key": "a", "statement": "部品 a"},
+        "b": {"key": "b", "statement": "どこにも入らない", "parts": ["a"]},
+        "c": {"key": "c", "level": "sub", "statement": "level の誤り"},
+    }}
+    errs = "\n".join(mtlib.validate_hierarchy(v))
+    assert "zz が語彙にありません" in errs
+    assert "メインの m2 は入れません" in errs
+    assert "parts と related の両方" in errs
+    assert "m2: メインには parts" in errs
+    assert "b: parts・related はメイン" in errs
+    assert "c: level に書けるのは main だけ" in errs
+    assert "b: どのメインの parts にも" in errs
+    # 木を使わない語彙（メインが無い）は、木の形を検査しない
+    assert mtlib.validate_hierarchy({"trend_keys": {"a": {"key": "a", "statement": "x"}}}) == []
+
+
+def test_main_rollup_bottleneck(repo):
+    """部品がそろう年代は、合意にいちばん遅く達する部品が決める. 合意の無い部品があれば決まらない."""
+    v = mtlib.load_vocab(repo)
+    m = "long-life-society"
+    parts = v["trend_keys"][m]["parts"]
+    assert len(parts) == 3
+    pubs = [("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]
+
+    def put(key: str, year: int) -> None:
+        for i, (pub, region) in enumerate(pubs):
+            write(repo, make_claim(id=f"{key}-{i}-{year}", target_year=year, trend_keys=[key],
+                                   source={"publisher": pub, "region": region}))
+
+    put(parts[0], 2045)
+    put(parts[1], 2055)
+    claims, _ = mtlib.load_claims(repo)
+    ru = mtlib.main_rollup(claims, v)[m]
+    assert ru["aligned_bucket"] is None
+    assert [b["key"] for b in ru["bottleneck"]] == [parts[2]]
+    assert ru["bottleneck"][0]["reason"] == "発行元が足りず、合意に達しない"
+
+    put(parts[2], 2065)
+    claims, _ = mtlib.load_claims(repo)
+    ru = mtlib.main_rollup(claims, v)[m]
+    first = {p["key"]: p["first_consensus"] for p in ru["parts"]}
+    assert first == {parts[0]: "2040-2049", parts[1]: "2050-2059", parts[2]: "2060-2069"}
+    assert ru["aligned_bucket"] == "2060-2069" and ru["aligned_period"] == "2040-2100"
+    assert ru["bottleneck"] == [{"key": parts[2], "reason": "合意にいちばん遅く達する"}]
+    assert {g["key"] for g in ru["gaps"]} == set(parts)  # どれも 3 件で 5 件に足りない
+    rec = mtlib.claim_record(claims[0], vocab=v)
+    assert m in rec["main_trends"]
+
+
+def test_main_rollup_reason_split(repo):
+    """合意に達しない理由は、発行元の間の割れと、同じ発行元のシナリオの違いを分けて書く."""
+    v = mtlib.load_vocab(repo)
+    m = "long-life-society"
+    parts = v["trend_keys"][m]["parts"]
+    for key, year in ((parts[0], 2045), (parts[1], 2055)):
+        for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
+            write(repo, make_claim(id=f"{key}-{i}-{year}", target_year=year, trend_keys=[key],
+                                   source={"publisher": pub, "region": region}))
+    for i, pub in enumerate(["D（D）", "E（E）"]):
+        write(repo, make_claim(id=f"{parts[2]}-s{i}", target_year=2065, trend_keys=[parts[2]],
+                               source={"publisher": pub, "region": "米国"}))
+    write(repo, make_claim(id=f"{parts[2]}-o", target_year=2066, trend_keys=[parts[2]], stance="反対",
+                           source={"publisher": "F（F）", "region": "中国"}))
+    claims, _ = mtlib.load_claims(repo)
+    ru = mtlib.main_rollup(claims, v)[m]
+    split = "発行元の間で見方が割れ、合意に達しない"
+    assert ru["bottleneck"] == [{"key": parts[2], "reason": split}]
+    assert split in next(g["reasons"] for g in ru["gaps"] if g["key"] == parts[2])
+
+    # 反対が支持と同じ発行元の別のシナリオなら、発行元どうしは割れていない
+    write(repo, make_claim(id=f"{parts[2]}-o", target_year=2066, trend_keys=[parts[2]], stance="反対",
+                           source={"publisher": "D（D）", "region": "米国"}))
+    claims, _ = mtlib.load_claims(repo)
+    ru = mtlib.main_rollup(claims, v)[m]
+    assert ru["bottleneck"] == [{"key": parts[2], "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"}]

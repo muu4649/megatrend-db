@@ -18,9 +18,9 @@ quantity:
   baseline: null
 conditions: 現行の法律と制度が続く前提。人口は統計庁の2023年12月の将来人口推計、経済は国会予算政策処の長期経済見通し（2024年10月）による
 scenario: null
-trend_keys: [debt, ageing]
+trend_keys: [pension-strain, debt, ageing]
 stance: 支持
-trend_keys_proposed: ["pension-depletion: 公的年金の積立金が今世紀中に尽き、給付の削減か負担の引き上げが避けられなくなる"]
+trend_keys_proposed: []
 needs: [年金の財源の確保と制度の改革, 老後の資産形成の手段, 高齢者が長く働ける仕組み]
 functions: [exchange-value, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]

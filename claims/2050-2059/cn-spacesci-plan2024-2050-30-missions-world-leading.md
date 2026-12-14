@@ -18,9 +18,9 @@ quantity:
   baseline: 2027年までに科学衛星5〜8件を立案、2028〜2035年に約15件を論証・実施
 conditions: 国家空間科学中長期発展規画（2024〜2050 年）の第 3 段階。計画であり実現を約束するものではない
 scenario: null
-trend_keys: [china-trajectory, space-economy]
+trend_keys: [space-exploration-spread, china-trajectory, space-economy]
 stance: 支持
-trend_keys_proposed: ["space-science-expansion: 天文・太陽系・宇宙物理の大型の宇宙科学ミッションが各国で増え、宇宙の観測と探査の能力が大きく伸びる"]
+trend_keys_proposed: []
 needs: [深宇宙の観測と探査の装置, 科学衛星の打ち上げと運用]
 functions: [space-operate, sense-measure, communicate]
 tech_domains: [宇宙, センサ・計測, 光・フォトニクス]

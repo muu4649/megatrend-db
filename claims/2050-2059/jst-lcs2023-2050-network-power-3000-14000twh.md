@@ -18,9 +18,9 @@ quantity:
   baseline: 今の技術のまま省エネをしなければ2050年に400PWh（同じシリーズの前の提案書）
 conditions: 控えめなケース（Modest）は2030年までと同じ改善の速さが続くと置き、楽観的なケース（Optimistic）は光電融合などの効果を大きく見込む。ルータと無線基地局の部品と、網の作り・ソフトウェアの効果を積み上げた推計。2050年は遠い将来で予測の信頼性は高くないと出典が断る
 scenario: null
-trend_keys: [compute-demand-growth, electricity-demand-growth, connectivity]
+trend_keys: [network-energy-growth, compute-demand-growth, electricity-demand-growth]
 stance: 支持
-trend_keys_proposed: ["network-energy-growth: 通信量の増加で通信網（特に無線基地局）の消費電力が大きく増え、省電力の技術が通信の伸びの前提になる"]
+trend_keys_proposed: []
 needs: [無線基地局の省電力化, 光と電子をつなぐ部品の低電力化, 通信の少ない時間に機器を止める制御]
 functions: [energy-efficiency, communicate]
 tech_domains: [通信・ネットワーク, 光・フォトニクス, 半導体・電子部品]

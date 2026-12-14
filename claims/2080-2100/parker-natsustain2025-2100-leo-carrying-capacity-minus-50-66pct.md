@@ -18,9 +18,9 @@ quantity:
   baseline: '温室効果ガスの濃度が2000年の水準のまま変わらない場合の収容力'
 conditions: '温室効果ガスの排出が増え続ける共有社会経済経路（SSP）の場合。二酸化炭素などが熱圏を冷やして縮め、高い高度の大気の密度が下がって宇宙ごみが落ちにくくなる。約11年の太陽の活動の周期とは別の数十年単位の変化'
 scenario: null
-trend_keys: [space-hazards, space-economy, connectivity]
+trend_keys: [space-hazards, leo-constellation-growth, space-economy]
 stance: 支持
-trend_keys_proposed: ["leo-constellation-growth: 低軌道の通信衛星群は増え続け、衛星の数は数万〜十万の規模になる"]
+trend_keys_proposed: []
 needs: ['低軌道の衛星の数の上限の見積もりと管理', '宇宙ごみの除去', '運用を終えた衛星の確実な落下']
 functions: [space-protect, space-operate, communicate]
 tech_domains: [宇宙, 通信・ネットワーク]

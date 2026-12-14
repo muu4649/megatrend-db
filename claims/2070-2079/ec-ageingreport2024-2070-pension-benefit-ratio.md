@@ -18,9 +18,9 @@ quantity:
   baseline: 2022年に43%
 conditions: 制度を変えない前提で、法制化済みの年金改革と給付の物価・賃金への連動の規則を反映。最低年金は賃金に連動し、私的年金の積み立てが公的年金の低下を和らげると想定
 scenario: null
-trend_keys: [debt, ageing]
+trend_keys: [pension-strain, ageing, debt]
 stance: 支持
-trend_keys_proposed: ["pension-adequacy: 高齢化の中で、公的年金の給付の水準（賃金に対する年金の割合）が下がる"]
+trend_keys_proposed: []
 needs: [公的年金を補う私的年金と資産形成, 長く健康に働ける仕組み]
 functions: [exchange-value, extend-healthspan]
 tech_domains: [金融・サービス・ビジネス方法]

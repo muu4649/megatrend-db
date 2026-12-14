@@ -400,6 +400,7 @@ def validate(claims: list[Claim], vocab: dict[str, Any], root: Path = ROOT) -> t
         n = len(re.sub(r"\s", "", body))
         if n < 150:
             w(f"本文が短すぎます（{n} 字）")
+    errors += [f"vocab/trend_keys.yaml: {msg}" for msg in validate_hierarchy(vocab)]
     # 同じ機関のまとめ（vocab/publishers.yaml）: 使われていない略称と、まとめ先がさらにまとめられる連鎖
     aliases = publisher_aliases(root)
     used = {_publisher_abbr(str(c.source.get("publisher") or "")) for c in claims}
@@ -495,6 +496,195 @@ def timing_dissent(claims: list[Claim], min_spread: int = 20,
     return sorted(out, key=lambda d: -d["spread"])
 
 
+# ---------------------------------------------------------------------------
+# メインのメガトレンド（行き先）と部品のサブシナリオ
+# ---------------------------------------------------------------------------
+
+HIERARCHY_FIELDS = {"parts": "構成", "related": "関連"}
+GAP_REGIONS = ["米国", "中国", "欧州"]
+GAP_MIN_CLAIMS = 5
+
+
+def is_main(vocab: dict[str, Any], key: str | None) -> bool:
+    """level: main の見出し（メインのメガトレンド）か."""
+    return bool(key) and vocab["trend_keys"].get(key, {}).get("level") == "main"
+
+
+def main_keys(vocab: dict[str, Any]) -> list[str]:
+    """メインのメガトレンドの key を語彙の順に返す."""
+    return [k for k, t in vocab["trend_keys"].items() if t.get("level") == "main"]
+
+
+def mains_of(vocab: dict[str, Any], key: str | None) -> list[dict[str, str]]:
+    """見出しの key から、それを構成（parts）か関連（related）に持つメインを返す（構成が先）.
+
+    メインの key なら、そのメイン自身を役割「メイン」で返す。
+    """
+    if not key:
+        return []
+    if is_main(vocab, key):
+        return [{"main": key, "role": "メイン"}]
+    out: list[dict[str, str]] = []
+    for m in main_keys(vocab):
+        t = vocab["trend_keys"][m]
+        for field, role in HIERARCHY_FIELDS.items():
+            if key in (t.get(field) or []):
+                out.append({"main": m, "role": role})
+                break
+    out.sort(key=lambda x: 0 if x["role"] == "構成" else 1)
+    return out
+
+
+def validate_hierarchy(vocab: dict[str, Any]) -> list[str]:
+    """メインと部品の木（vocab/trend_keys.yaml の level・parts・related）を検査し、誤りを返す.
+
+    メインが 1 つも無い語彙（木を使わない語彙）は、木の形は検査しない。
+    """
+    tk = vocab["trend_keys"]
+    mains = set(main_keys(vocab))
+    errors: list[str] = []
+    for k, t in tk.items():
+        lv = t.get("level")
+        if lv not in (None, "main"):
+            errors.append(f"{k}: level に書けるのは main だけです（サブシナリオには書かない）: {lv}")
+        if k not in mains and any(t.get(f) for f in HIERARCHY_FIELDS):
+            errors.append(f"{k}: parts・related はメイン（level: main）にだけ書きます")
+    if not mains:
+        return errors
+    used: set[Any] = set()
+    for m in main_keys(vocab):
+        t = tk[m]
+        lists: dict[str, list[Any]] = {}
+        for field in HIERARCHY_FIELDS:
+            v = t.get(field) or []
+            if not isinstance(v, list):
+                errors.append(f"{m}: {field} はリストにします")
+                v = []
+            lists[field] = v
+        if not lists["parts"]:
+            errors.append(f"{m}: メインには parts（部品のサブシナリオ）が 1 つ以上要ります")
+        for field, items in lists.items():
+            seen: set[Any] = set()
+            for s in items:
+                if s in seen:
+                    errors.append(f"{m}: {field} に {s} が 2 回あります")
+                seen.add(s)
+                if s not in tk:
+                    errors.append(f"{m}: {field} の {s} が語彙にありません")
+                elif s in mains:
+                    errors.append(f"{m}: {field} にメインの {s} は入れません（メインの下に置くのはサブシナリオだけ）")
+        both = set(lists["parts"]) & set(lists["related"])
+        if both:
+            errors.append(f"{m}: {', '.join(sorted(map(str, both)))} が parts と related の両方にあります")
+        used |= set(lists["parts"]) | set(lists["related"])
+    for k in tk:
+        if k not in mains and k not in used:
+            errors.append(f"{k}: どのメインの parts にも related にも入っていません（サブシナリオは少なくとも 1 つのメインに入れる）")
+    return errors
+
+
+def main_rollup(claims: list[Claim], vocab: dict[str, Any],
+                table: dict[tuple[str, str], dict[str, Any]] | None = None,
+                ptable: dict[tuple[str, str], dict[str, Any]] | None = None) -> dict[str, dict[str, Any]]:
+    """メインのメガトレンドごとに、部品（parts）のサブシナリオの判定をまとめる.
+
+    部品がそろう年代（aligned_bucket）: 部品のすべてがどこかの年代で合意に達するとき、
+    合意にいちばん遅く達する部品の、最初に合意した年代。合意に達しない部品が 1 つでもあれば None。
+    aligned_period は同じ決め方を、時代ごとの判定（2040〜2100 年の通しなど）で行ったもの。
+    ボトルネック: 合意に達しない部品。すべて達するなら、合意にいちばん遅く達する部品。
+    合意に達しない理由は、発行元が足りないもの（集め足せば埋まりうる）と、見方が割れているもの
+    （分岐。支持と反対の両方があると合意にならないので、発行元を足しても合意にはならない）に分けて書く。
+    見方が割れる部品（contested）: どこかの時代で分岐か逆の合意になる部品。
+    集め足す候補（gaps）: 見通しが GAP_MIN_CLAIMS 件未満か、米国・中国・欧州のどれかの出典が無いか、合意に達しない部品。
+    件数は、その見出しを最初の trend_keys に持つ見通しの数（claims_any は 2 つ目以降も数えたもの）。
+    """
+    table = table if table is not None else cdm_table(claims, vocab)
+    ptable = ptable if ptable is not None else cdm_table(claims, vocab, level="period")
+    border, porder = bucket_keys(vocab), period_keys(vocab)
+    prim: dict[str, list[Claim]] = defaultdict(list)
+    anyk: Counter = Counter()
+    for c in claims:
+        if c.primary_key:
+            prim[c.primary_key].append(c)
+        for k in {str(x) for x in _as_list(c.meta.get("trend_keys"))}:
+            anyk[k] += 1
+
+    def first(key: str, tbl: dict[tuple[str, str], dict[str, Any]], order: list[str]) -> str | None:
+        return next((b for b in order if tbl.get((key, b), {}).get("label") == "合意"), None)
+
+    def info(key: str) -> dict[str, Any]:
+        cs = prim.get(key, [])
+        regions = Counter(c.region for c in cs)
+        return {
+            "key": key,
+            "statement": vocab["trend_keys"].get(key, {}).get("statement", ""),
+            "claims": len(cs),
+            "claims_any": anyk.get(key, 0),
+            "publishers": len({c.publisher for c in cs}),
+            "regions": dict(regions),
+            "missing_regions": [r for r in GAP_REGIONS if not regions.get(r)],
+            "first_consensus": first(key, table, border),
+            "first_consensus_period": first(key, ptable, porder),
+            "split_periods": [p for p in porder if ptable.get((key, p), {}).get("label") == "分岐"],
+            "reverse_periods": [p for p in porder if ptable.get((key, p), {}).get("label") == "逆の合意"],
+            "buckets": {b: _label_text(table[(key, b)]) for b in border if (key, b) in table},
+            "periods": {p: _label_text(ptable[(key, p)]) for p in porder if (key, p) in ptable},
+        }
+
+    def aligned(parts: list[dict[str, Any]], field: str, order: list[str]) -> str | None:
+        if not parts or any(not p[field] for p in parts):
+            return None
+        return max((p[field] for p in parts), key=order.index)
+
+    def no_consensus_reason(p: dict[str, Any]) -> str:
+        """どの年代でも合意に達しない部品の理由. 発行元の不足か、見方の割れかを分ける."""
+        if p["first_consensus_period"]:
+            return "通しでは合意だが、10 年ごとでは合意に届かない"
+        entries = [table[(p["key"], b)] for b in border if (p["key"], b) in table]
+        if any(e["label"] == "分岐" and not e.get("within_source") for e in entries):
+            return "発行元の間で見方が割れ、合意に達しない"
+        if any(e["label"] == "逆の合意" for e in entries):
+            return "反対の向きで合意し、合意に達しない"
+        if any(e["label"] == "分岐" for e in entries):
+            return "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+        return "発行元が足りず、合意に達しない"
+
+    out: dict[str, dict[str, Any]] = {}
+    for m in main_keys(vocab):
+        t = vocab["trend_keys"][m]
+        parts = [info(k) for k in t.get("parts") or []]
+        related = [info(k) for k in t.get("related") or []]
+        ab = aligned(parts, "first_consensus", border)
+        if ab:
+            bottleneck = [{"key": p["key"], "reason": "合意にいちばん遅く達する"}
+                          for p in parts if p["first_consensus"] == ab]
+        else:
+            bottleneck = [{"key": p["key"], "reason": no_consensus_reason(p)}
+                          for p in parts if not p["first_consensus"]]
+        gaps = []
+        for p in parts:
+            why = []
+            if p["claims"] < GAP_MIN_CLAIMS:
+                why.append(f"見通しが {p['claims']} 件")
+            if p["missing_regions"]:
+                why.append(f"{'・'.join(p['missing_regions'])}の出典が無い")
+            if not p["first_consensus"]:
+                why.append(no_consensus_reason(p))
+            if why:
+                gaps.append({"key": p["key"], "reasons": why})
+        out[m] = {
+            "key": m, "statement": t.get("statement", ""), "domain": t.get("domain"),
+            "direct": info(m), "parts": parts, "related": related,
+            "aligned_bucket": ab, "aligned_period": aligned(parts, "first_consensus_period", porder),
+            "bottleneck": bottleneck,
+            "contested": [p["key"] for p in parts if p["split_periods"] or p["reverse_periods"]],
+            "gaps": gaps,
+            "claims_parts": sum(p["claims"] for p in parts),
+            "claims_related": sum(p["claims"] for p in related),
+        }
+    return out
+
+
 def region_views(claims: list[Claim], bucket: str, vocab: dict[str, Any] | None = None) -> dict[str, dict[str, Counter]]:
     """年代か時代を 1 つ決め、流れごとに出典の地域別の立場を数える."""
     vocab = vocab if vocab is not None else load_vocab(ROOT)
@@ -529,6 +719,7 @@ def claim_record(c: Claim, table: dict[tuple[str, str], dict[str, Any]] | None =
     rec["body"] = c.body.strip()
     if vocab is not None:
         rec["period"] = period_of(vocab, c.bucket)
+        rec["main_trends"] = [m["main"] for m in mains_of(vocab, c.primary_key)]
     if table is not None and c.primary_key:
         rec["cdm"] = table.get((c.primary_key, c.bucket), {}).get("label")
     if ptable is not None and vocab is not None and c.primary_key:
@@ -539,7 +730,7 @@ def claim_record(c: Claim, table: dict[tuple[str, str], dict[str, Any]] | None =
 CSV_COLUMNS = [
     "id", "bucket", "period", "target_year", "title", "kind", "certainty", "direction", "stance", "cdm", "cdm_period",
     "scope",
-    "domain", "trend_keys", "functions", "needs", "tech_domains", "publisher", "publisher_type",
+    "domain", "trend_keys", "main_trends", "functions", "needs", "tech_domains", "publisher", "publisher_type",
     "source_region", "source_year", "url", "verification", "collected_by",
 ]
 
@@ -557,6 +748,7 @@ def to_csv(records: list[dict[str, Any]]) -> str:
             "direction": r.get("direction"), "stance": r.get("stance"), "cdm": r.get("cdm"),
             "scope": r.get("scope"), "domain": "|".join(_as_list(r.get("domain"))),
             "trend_keys": "|".join(_as_list(r.get("trend_keys"))),
+            "main_trends": "|".join(_as_list(r.get("main_trends"))),
             "functions": "|".join(_as_list(r.get("functions"))),
             "needs": "|".join(str(x) for x in _as_list(r.get("needs"))),
             "tech_domains": "|".join(_as_list(r.get("tech_domains"))),
@@ -799,13 +991,27 @@ def forecast(claims: list[Claim], vocab: dict[str, Any], seed: dict[str, Any],
             psim.append({"function": f, "status": st, "cells": {f"{a}×{b}": n for (a, b), n in cell_counts.items()},
                          "reading": PSIM_CELLS.get(main, f"{main[0]}×{main[1]}")})
 
+    # 行き先: 合う見通しの最初の見出しが、どのメインの部品（構成）か関連か
+    rollup = main_rollup(claims, vocab, table, ptable)
+    main_hits: dict[str, Counter] = defaultdict(Counter)
+    for r in scored:
+        for mm in mains_of(vocab, r["claim"].primary_key):
+            main_hits[mm["main"]][mm["role"]] += 1
+    mains = []
+    for m, cnt in main_hits.items():
+        ru = rollup.get(m, {})
+        mains.append({"main": m, "statement": ru.get("statement", ""), "hits": dict(cnt),
+                      "aligned_bucket": ru.get("aligned_bucket"), "aligned_period": ru.get("aligned_period"),
+                      "bottleneck": ru.get("bottleneck", []), "contested": ru.get("contested", [])})
+    mains.sort(key=lambda x: (-(x["hits"].get("メイン", 0) + x["hits"].get("構成", 0)), -sum(x["hits"].values()), x["main"]))
+
     first = next((row["bucket"] for row in rows if row["n"] >= 2), None)
     seed_keys = [k for k in _as_list(seed.get("trend_keys")) if k in vocab["trend_keys"]]
     key_counts = Counter(k for r in scored for k in r["keys"])
     return {"seed": seed, "functions": fns, "specificity": spec, "seed_keys": seed_keys, "key_counts": dict(key_counts),
             "rows": rows, "period_table": ptable, "region_period": first_period,
             "dissent": dissent, "timing": timing, "region_view": {k: dict(v) for k, v in region_view.items()},
-            "psim": psim, "first_bucket": first, "n_matched": len(scored)}
+            "psim": psim, "first_bucket": first, "n_matched": len(scored), "mains": mains}
 
 
 def _label_text(e: dict[str, Any]) -> str:
@@ -852,6 +1058,22 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
             lines.append(f"| `{k}` | {vocab['trend_keys'][k]['statement']} | {result['key_counts'].get(k, 0)} |")
     lines += ["", f"合う見通しは {result['n_matched']} 件。"
               f"需要が 2 件以上の見通しで示される最初の年代: {bucket_label(vocab, result['first_bucket']) if result['first_bucket'] else 'なし'}。", ""]
+
+    if result.get("mains"):
+        lines += ["## 行き先（メインのメガトレンド）", "",
+                  "合う見通しの最初の流れの見出しが、どのメインの部品（構成）か関連かを数えた。"
+                  "部品がそろう年代は、部品のサブシナリオがすべて合意に達する年代で、合意にいちばん遅く達する部品（ボトルネック）が決める。"
+                  "合意に達しない部品があれば「—」。", "",
+                  "| メイン | 行き先 | 合う見通し（直接・構成・関連） | 部品がそろう年代 | ボトルネック | 見方が割れる部品 |",
+                  "|---|---|---|---|---|---|"]
+        for mm in result["mains"]:
+            h = mm["hits"]
+            ab = bucket_label(vocab, mm["aligned_bucket"]) if mm["aligned_bucket"] else "—"
+            bn = "、".join(f"`{b['key']}`（{b['reason']}）" for b in mm["bottleneck"]) or "—"
+            ct = "、".join(f"`{k}`" for k in mm["contested"]) or "—"
+            lines.append(f"| `{mm['main']}` | {mm['statement']} | {h.get('メイン', 0)}・{h.get('構成', 0)}・{h.get('関連', 0)} | "
+                         f"{ab} | {bn} | {ct} |")
+        lines.append("")
 
     lines += ["## 年代ごとの需要の見通し", "",
               "得点は「シーズとの関係の強さ × 見通しの根拠の強さ」の合計で、起こる確率ではありません。", "",
@@ -901,5 +1123,7 @@ def render_forecast(result: dict[str, Any], vocab: dict[str, Any],
               "- 「分岐†」は、反対がどれも支持と同じ発行元の別のシナリオ（低位・高位など）で、発行元どうしは割れていないもの。"
               "前提しだいで向きが変わることを出典自身が示している。",
               "- 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。",
+              "- 行き先の「ボトルネック」は、見通しの上でいちばん遅いか、まだ合意のない部品。その部品の要求機能に当たる技術は、"
+              "行き先に届く時期を左右する側に立つ。合意に達しない理由は 2 つあり、ボトルネックの欄に添えた。発行元が足りない部品は、集め足せば埋まりうる。発行元の間で見方が割れている部品は、発行元を足しても合意にならず、割れていること自体が判断の材料になる。どちらも、その変化が遅れる証拠ではない。",
               "- 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。"]
     return "\n".join(lines) + "\n"

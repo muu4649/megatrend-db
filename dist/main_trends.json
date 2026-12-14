@@ -1,0 +1,5880 @@
+[
+ {
+  "key": "carbon-neutrality",
+  "statement": "温室効果ガスの排出が実質ゼロに近づく",
+  "domain": "環境",
+  "direct": {
+   "key": "carbon-neutrality",
+   "statement": "温室効果ガスの排出が実質ゼロに近づく",
+   "claims": 51,
+   "claims_any": 132,
+   "publishers": 31,
+   "regions": {
+    "欧州": 11,
+    "日本": 8,
+    "国際": 20,
+    "米国": 3,
+    "その他": 5,
+    "中国": 4
+   },
+   "missing_regions": [],
+   "first_consensus": "2070-2079",
+   "first_consensus_period": null,
+   "split_periods": [
+    "2040-2100"
+   ],
+   "reverse_periods": [],
+   "buckets": {
+    "2040-2049": "分岐",
+    "2050-2059": "分岐",
+    "2060-2069": "分岐",
+    "2070-2079": "合意*",
+    "2080-2100": "分岐†",
+    "2101-2200": "沈黙"
+   },
+   "periods": {
+    "2040-2100": "分岐",
+    "2101-2200": "沈黙"
+   }
+  },
+  "parts": [
+   {
+    "key": "energy-transition",
+    "statement": "エネルギーの中心が化石燃料から再生可能エネルギーと電化へ移る",
+    "claims": 28,
+    "claims_any": 111,
+    "publishers": 19,
+    "regions": {
+     "中国": 9,
+     "日本": 3,
+     "その他": 6,
+     "欧州": 3,
+     "米国": 3,
+     "国際": 4
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "分岐†",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "mobility-transformation",
+    "statement": "人と物の移動が電動化・自動化し、交通の基盤が作り替えられる",
+    "claims": 25,
+    "claims_any": 40,
+    "publishers": 19,
+    "regions": {
+     "米国": 4,
+     "中国": 6,
+     "欧州": 5,
+     "国際": 2,
+     "その他": 7,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "heavy-industry-decarbonization",
+    "statement": "鉄鋼・セメント・化学の製造工程が、水素還元・電炉・CCUS（二酸化炭素の回収・利用・貯留）などの低排出の技術へ置き換わる",
+    "claims": 14,
+    "claims_any": 21,
+    "publishers": 10,
+    "regions": {
+     "中国": 2,
+     "欧州": 2,
+     "米国": 2,
+     "国際": 4,
+     "その他": 4
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意*",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "shipping-fuel-transition",
+    "statement": "船の燃料は重油から、アンモニア・メタノール・水素・合成メタン・バイオ燃料・電気など、一生を通じて排出の少ないエネルギーへ今世紀半ばまでに移る",
+    "claims": 16,
+    "claims_any": 22,
+    "publishers": 11,
+    "regions": {
+     "欧州": 5,
+     "米国": 1,
+     "国際": 1,
+     "日本": 3,
+     "その他": 2,
+     "中国": 4
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "地域内合意*",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "carbon-dioxide-removal",
+    "statement": "今世紀後半に、大気から二酸化炭素を除く技術が年に数十億トンの規模で使われる",
+    "claims": 9,
+    "claims_any": 19,
+    "publishers": 6,
+    "regions": {
+     "欧州": 2,
+     "日本": 1,
+     "国際": 4,
+     "米国": 1,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意*",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "ccus-scale-up",
+    "statement": "二酸化炭素の回収・利用・貯留（CCUS）が、排出の実質ゼロを達成するのに欠かせない規模で使われる",
+    "claims": 6,
+    "claims_any": 8,
+    "publishers": 5,
+    "regions": {
+     "欧州": 2,
+     "米国": 2,
+     "その他": 1,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意*",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "electricity-demand-growth",
+    "statement": "電化が進み、電力の需要は今世紀半ばまで増え続ける",
+    "claims": 7,
+    "claims_any": 24,
+    "publishers": 7,
+    "regions": {
+     "欧州": 3,
+     "中国": 3,
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国"
+    ],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "hydrogen",
+    "statement": "水素と合成燃料がエネルギーの体系の一角を担う",
+    "claims": 17,
+    "claims_any": 40,
+    "publishers": 12,
+    "regions": {
+     "中国": 4,
+     "欧州": 3,
+     "その他": 8,
+     "米国": 1,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意*",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "hydrogen-trade",
+    "statement": "水素とその運び手（アンモニア・液化水素など）が、国をまたいで大量に取引されるエネルギーの商品になる",
+    "claims": 0,
+    "claims_any": 1,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "nuclear-fission",
+    "statement": "原子力（核分裂）による発電が増える",
+    "claims": 14,
+    "claims_any": 19,
+    "publishers": 12,
+    "regions": {
+     "中国": 3,
+     "日本": 2,
+     "その他": 3,
+     "米国": 2,
+     "国際": 1,
+     "欧州": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "合意",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "fusion",
+    "statement": "核融合が発電に使われるようになる",
+    "claims": 11,
+    "claims_any": 11,
+    "publishers": 10,
+    "regions": {
+     "欧州": 3,
+     "米国": 3,
+     "日本": 3,
+     "中国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "storage-batteries",
+    "statement": "蓄電・蓄エネルギーの量が大きく増える",
+    "claims": 3,
+    "claims_any": 13,
+    "publishers": 3,
+    "regions": {
+     "中国": 2,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意*",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "oil-demand-peak",
+    "statement": "世界の石油需要は 2030 年代までに頭打ちになり、その後は減る",
+    "claims": 4,
+    "claims_any": 6,
+    "publishers": 3,
+    "regions": {
+     "中国": 1,
+     "国際": 3
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "energy-demand-peak",
+    "statement": "主要国のエネルギー消費は今世紀半ばまでに頭打ちになり、その後は減る",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "oil-to-chemicals",
+    "statement": "石油の主な用途は燃料から化学品・素材の原料へ移る",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "energy-self-sufficiency",
+    "statement": "主要国はエネルギーの輸入依存を下げ、自給を高める方向へ進む",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "rail-modal-shift",
+    "statement": "旅客と貨物の輸送の一部が道路・航空から鉄道へ移り、鉄道の分担率が上がる",
+    "claims": 6,
+    "claims_any": 8,
+    "publishers": 3,
+    "regions": {
+     "欧州": 2,
+     "国際": 4
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "renewable-carbon-feedstock",
+    "statement": "化学品・プラスチックの原料が、化石資源からバイオマス・回収した二酸化炭素・再生材へ移る",
+    "claims": 3,
+    "claims_any": 5,
+    "publishers": 2,
+    "regions": {
+     "米国": 1,
+     "欧州": 2
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "transport-demand-growth",
+    "statement": "旅客と貨物の移動の量は今世紀半ばまで増え続ける",
+    "claims": 14,
+    "claims_any": 22,
+    "publishers": 11,
+    "regions": {
+     "欧州": 4,
+     "米国": 3,
+     "中国": 1,
+     "その他": 1,
+     "国際": 4,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "critical-mineral-demand",
+    "statement": "電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える",
+    "claims": 14,
+    "claims_any": 23,
+    "publishers": 8,
+    "regions": {
+     "欧州": 4,
+     "国際": 5,
+     "米国": 1,
+     "中国": 4
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐†",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "urban-air-mobility",
+    "statement": "電動の垂直離着陸機（空飛ぶクルマ）が都市の旅客の移動の一角を担う",
+    "claims": 3,
+    "claims_any": 3,
+    "publishers": 3,
+    "regions": {
+     "米国": 1,
+     "欧州": 2
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "shipping-fuel-transition",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "energy-transition",
+   "mobility-transformation",
+   "heavy-industry-decarbonization",
+   "shipping-fuel-transition",
+   "ccus-scale-up"
+  ],
+  "gaps": [
+   {
+    "key": "shipping-fuel-transition",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 98,
+  "claims_related": 99
+ },
+ {
+  "key": "climate-change-impacts",
+  "statement": "気温の上昇が続き、極端な気象・海面の上昇・暑さが暮らしと産業の前提になる",
+  "domain": "環境",
+  "direct": {
+   "key": "climate-change-impacts",
+   "statement": "気温の上昇が続き、極端な気象・海面の上昇・暑さが暮らしと産業の前提になる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "climate-warming",
+    "statement": "世界の平均気温は上がり続ける",
+    "claims": 27,
+    "claims_any": 77,
+    "publishers": 13,
+    "regions": {
+     "欧州": 9,
+     "国際": 10,
+     "米国": 5,
+     "中国": 1,
+     "日本": 2
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐†",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "分岐†",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    }
+   },
+   {
+    "key": "extreme-weather",
+    "statement": "熱波・豪雨・干ばつなどの極端な気象が増える",
+    "claims": 8,
+    "claims_any": 39,
+    "publishers": 6,
+    "regions": {
+     "欧州": 3,
+     "米国": 1,
+     "中国": 1,
+     "国際": 2,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2080-2100",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "合意",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "sea-level-rise",
+    "statement": "海面は上がり続ける",
+    "claims": 20,
+    "claims_any": 22,
+    "publishers": 8,
+    "regions": {
+     "欧州": 4,
+     "中国": 1,
+     "米国": 5,
+     "国際": 9,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "合意",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    }
+   },
+   {
+    "key": "heat-exposure",
+    "statement": "人の暮らす土地の暑さが増し、健康を損なうほどの暑さにさらされる人が大きく増える",
+    "claims": 8,
+    "claims_any": 8,
+    "publishers": 5,
+    "regions": {
+     "米国": 3,
+     "日本": 1,
+     "欧州": 3,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2080-2100",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "合意",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "climate-tipping",
+    "statement": "気候の転換点（氷床・海洋の循環・永久凍土など）を越える",
+    "claims": 4,
+    "claims_any": 12,
+    "publishers": 4,
+    "regions": {
+     "その他": 1,
+     "欧州": 1,
+     "国際": 1,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    }
+   },
+   {
+    "key": "glacier-loss",
+    "statement": "山岳の氷河が縮み続け、多くの地域で今世紀中に消える",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "ocean-change",
+    "statement": "海の酸性化と水温の上昇が進む",
+    "claims": 8,
+    "claims_any": 10,
+    "publishers": 6,
+    "regions": {
+     "国際": 6,
+     "欧州": 1,
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    }
+   },
+   {
+    "key": "cooling-demand",
+    "statement": "暑さと所得の上昇により、冷房のエネルギー需要が世界で大きく増える",
+    "claims": 4,
+    "claims_any": 5,
+    "publishers": 2,
+    "regions": {
+     "欧州": 1,
+     "国際": 3
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "windstorm-change",
+    "statement": "気候変動で温帯の暴風が強く、多くなる",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "weather-modification",
+    "statement": "人が台風・豪雨などの気象に直接働きかけ、強さや進路を変える技術が実用になる",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "vector-borne-disease-spread",
+    "statement": "気温の上昇で、蚊が媒介する感染症（マラリア・デング熱など）の流行に適した地域と季節が広がる",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "migration",
+    "statement": "国境を越える人の移動（気候による移動を含む）が増える",
+    "claims": 9,
+    "claims_any": 25,
+    "publishers": 6,
+    "regions": {
+     "欧州": 1,
+     "その他": 1,
+     "国際": 3,
+     "米国": 4
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "分岐",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "water-stress",
+    "statement": "水不足に直面する人と地域が増える",
+    "claims": 8,
+    "claims_any": 11,
+    "publishers": 5,
+    "regions": {
+     "米国": 4,
+     "中国": 3,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "subsea-cable-risk",
+    "statement": "海底ケーブルの損傷の危険は気候の変化で場所を変えながら続き、防護と修理の需要が増える",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "climate-warming",
+    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "climate-warming"
+  ],
+  "gaps": [
+   {
+    "key": "climate-warming",
+    "reasons": [
+     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 63,
+  "claims_related": 38
+ },
+ {
+  "key": "nature-and-food",
+  "statement": "生物多様性・水・土壌の損失が進み、食料と水のつくり方と使い方の転換が迫られる",
+  "domain": "環境",
+  "direct": {
+   "key": "nature-and-food",
+   "statement": "生物多様性・水・土壌の損失が進み、食料と水のつくり方と使い方の転換が迫られる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "biodiversity-loss",
+    "statement": "生物多様性の損失が続く",
+    "claims": 8,
+    "claims_any": 19,
+    "publishers": 6,
+    "regions": {
+     "欧州": 3,
+     "中国": 3,
+     "国際": 1,
+     "米国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "water-stress",
+    "statement": "水不足に直面する人と地域が増える",
+    "claims": 8,
+    "claims_any": 11,
+    "publishers": 5,
+    "regions": {
+     "米国": 4,
+     "中国": 3,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "soil-degradation",
+    "statement": "侵食・塩類化・有機物の減少などで土壌の劣化が進み、農地の生産力と水質が損なわれる",
+    "claims": 6,
+    "claims_any": 6,
+    "publishers": 4,
+    "regions": {
+     "中国": 2,
+     "欧州": 3,
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "food-system",
+    "statement": "需要の増加と気候の変化により、食料のつくり方と流れ方の転換が迫られる",
+    "claims": 5,
+    "claims_any": 22,
+    "publishers": 5,
+    "regions": {
+     "日本": 1,
+     "中国": 2,
+     "欧州": 1,
+     "米国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "pollution",
+    "statement": "大気・プラスチック・化学物質による汚染の負荷が続く",
+    "claims": 6,
+    "claims_any": 11,
+    "publishers": 5,
+    "regions": {
+     "米国": 2,
+     "中国": 1,
+     "欧州": 1,
+     "国際": 2
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "ozone-layer-recovery",
+    "statement": "オゾン層は規制の効果で今世紀半ばから後半にかけて 1980 年の水準まで回復する",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "国際": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "ocean-change",
+    "statement": "海の酸性化と水温の上昇が進む",
+    "claims": 8,
+    "claims_any": 10,
+    "publishers": 6,
+    "regions": {
+     "国際": 6,
+     "欧州": 1,
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "biodiversity-loss",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "water-stress",
+    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+   },
+   {
+    "key": "soil-degradation",
+    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "biodiversity-loss",
+   "water-stress",
+   "soil-degradation"
+  ],
+  "gaps": [
+   {
+    "key": "biodiversity-loss",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "water-stress",
+    "reasons": [
+     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    ]
+   },
+   {
+    "key": "soil-degradation",
+    "reasons": [
+     "米国の出典が無い",
+     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 27,
+  "claims_related": 15
+ },
+ {
+  "key": "circular-resource-economy",
+  "statement": "資源の制約が強まり、資源を循環させて使う経済へ移る",
+  "domain": "経済",
+  "direct": {
+   "key": "circular-resource-economy",
+   "statement": "資源の制約が強まり、資源を循環させて使う経済へ移る",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "resource-scarcity",
+    "statement": "鉱物・リン・ヘリウムなどの資源の制約が強まる",
+    "claims": 14,
+    "claims_any": 30,
+    "publishers": 13,
+    "regions": {
+     "欧州": 2,
+     "日本": 1,
+     "米国": 3,
+     "国際": 3,
+     "中国": 5
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐†",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "合意",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    }
+   },
+   {
+    "key": "circular-economy",
+    "statement": "資源を循環させて使うことが経済の前提になる",
+    "claims": 20,
+    "claims_any": 32,
+    "publishers": 15,
+    "regions": {
+     "欧州": 6,
+     "中国": 2,
+     "その他": 1,
+     "米国": 2,
+     "国際": 9
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐†",
+     "2050-2059": "分岐",
+     "2060-2069": "分岐",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "critical-mineral-demand",
+    "statement": "電化と脱炭素により、リチウム・銅・ニッケル・レアアースなど重要鉱物の需要が大きく増える",
+    "claims": 14,
+    "claims_any": 23,
+    "publishers": 8,
+    "regions": {
+     "欧州": 4,
+     "国際": 5,
+     "米国": 1,
+     "中国": 4
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐†",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "material-use-growth",
+    "statement": "世界の資源の採掘量と使用量は増え続ける",
+    "claims": 5,
+    "claims_any": 15,
+    "publishers": 4,
+    "regions": {
+     "国際": 3,
+     "米国": 2
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "renewable-carbon-feedstock",
+    "statement": "化学品・プラスチックの原料が、化石資源からバイオマス・回収した二酸化炭素・再生材へ移る",
+    "claims": 3,
+    "claims_any": 5,
+    "publishers": 2,
+    "regions": {
+     "米国": 1,
+     "欧州": 2
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "e-waste-growth",
+    "statement": "電子ごみ・使用済みの太陽光パネル・電池など、電気電子の廃棄物が大きく増える",
+    "claims": 0,
+    "claims_any": 1,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "ocean-economy",
+    "statement": "海洋の資源・空間の開発と観測が深海まで広がり、経済に占める海洋の比重が高まる",
+    "claims": 4,
+    "claims_any": 5,
+    "publishers": 2,
+    "regions": {
+     "中国": 3,
+     "米国": 1
+    },
+    "missing_regions": [
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "polar-arctic",
+    "statement": "北極・南極の利用（航路・資源・研究）が進む",
+    "claims": 5,
+    "claims_any": 5,
+    "publishers": 4,
+    "regions": {
+     "欧州": 1,
+     "国際": 1,
+     "米国": 1,
+     "中国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "pollution",
+    "statement": "大気・プラスチック・化学物質による汚染の負荷が続く",
+    "claims": 6,
+    "claims_any": 11,
+    "publishers": 5,
+    "regions": {
+     "米国": 2,
+     "中国": 1,
+     "欧州": 1,
+     "国際": 2
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "oil-to-chemicals",
+    "statement": "石油の主な用途は燃料から化学品・素材の原料へ移る",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "circular-economy",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "resource-scarcity",
+   "circular-economy",
+   "critical-mineral-demand"
+  ],
+  "gaps": [
+   {
+    "key": "circular-economy",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 48,
+  "claims_related": 24
+ },
+ {
+  "key": "demographic-transition",
+  "statement": "世界の人口が頂点を越えて減り始め、多くの国が高齢で小さな社会になる",
+  "domain": "社会",
+  "direct": {
+   "key": "demographic-transition",
+   "statement": "世界の人口が頂点を越えて減り始め、多くの国が高齢で小さな社会になる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "population-peak",
+    "statement": "世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる",
+    "claims": 23,
+    "claims_any": 32,
+    "publishers": 10,
+    "regions": {
+     "米国": 8,
+     "欧州": 6,
+     "国際": 5,
+     "その他": 3,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100",
+     "2201-2300"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "分岐†",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "分岐†",
+     "2301-2400": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "分岐†",
+     "2301-2400": "沈黙"
+    }
+   },
+   {
+    "key": "ageing",
+    "statement": "世界的に高齢化が進み、高齢者の割合が上がり続ける",
+    "claims": 19,
+    "claims_any": 118,
+    "publishers": 16,
+    "regions": {
+     "日本": 4,
+     "欧州": 3,
+     "中国": 3,
+     "国際": 2,
+     "米国": 4,
+     "その他": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "合意",
+     "2070-2079": "合意",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "population-decline-developed",
+    "statement": "東アジア・欧州などで人口が大きく減る",
+    "claims": 25,
+    "claims_any": 50,
+    "publishers": 15,
+    "regions": {
+     "欧州": 7,
+     "その他": 2,
+     "中国": 2,
+     "日本": 9,
+     "米国": 2,
+     "国際": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100",
+     "2101-2200"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "分岐†",
+     "2080-2100": "合意",
+     "2101-2200": "分岐†",
+     "2201-2300": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "分岐†",
+     "2201-2300": "沈黙"
+    }
+   },
+   {
+    "key": "long-run-depopulation",
+    "statement": "世界人口は頂点の後も減り続け、22 世紀以降に大きく縮む",
+    "claims": 6,
+    "claims_any": 7,
+    "publishers": 2,
+    "regions": {
+     "欧州": 4,
+     "米国": 2
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2101-2200"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "分岐†",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "分岐†",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "africa-population-growth",
+    "statement": "アフリカの人口が増え続け、世界人口に占める割合が高まる",
+    "claims": 7,
+    "claims_any": 14,
+    "publishers": 3,
+    "regions": {
+     "米国": 5,
+     "国際": 2
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "labor-shortage",
+    "statement": "人口の減少と高齢化により、働き手の不足が長く続く",
+    "claims": 9,
+    "claims_any": 20,
+    "publishers": 6,
+    "regions": {
+     "日本": 6,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "migration",
+    "statement": "国境を越える人の移動（気候による移動を含む）が増える",
+    "claims": 9,
+    "claims_any": 25,
+    "publishers": 6,
+    "regions": {
+     "欧州": 1,
+     "その他": 1,
+     "国際": 3,
+     "米国": 4
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "分岐",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "urbanization",
+    "statement": "都市に住む人の割合が上がり続ける",
+    "claims": 5,
+    "claims_any": 10,
+    "publishers": 3,
+    "regions": {
+     "国際": 3,
+     "日本": 2
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "single-person-households",
+    "statement": "一人で暮らす人と小さな世帯が増え、世帯の人数は減り続ける",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "housing-surplus",
+    "statement": "人口と世帯の減少で住宅が余り、新築が減って既存住宅の改修と空き家の処理が中心になる",
+    "claims": 3,
+    "claims_any": 3,
+    "publishers": 2,
+    "regions": {
+     "日本": 2,
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "infrastructure-renewal",
+    "statement": "老朽化と人口の減少で、水道・道路・橋などのインフラの更新と縮小が避けられなくなる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "education-attainment-rise",
+    "statement": "中等・高等教育を終えた人の割合が上がり続ける",
+    "claims": 2,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1,
+     "国際": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "pension-strain",
+    "statement": "高齢化で公的年金の財政が厳しくなり、給付の水準が下がるか、負担が上がる",
+    "claims": 2,
+    "claims_any": 3,
+    "publishers": 2,
+    "regions": {
+     "欧州": 1,
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "long-run-depopulation",
+    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "population-peak",
+   "ageing",
+   "population-decline-developed",
+   "long-run-depopulation"
+  ],
+  "gaps": [
+   {
+    "key": "long-run-depopulation",
+    "reasons": [
+     "中国の出典が無い",
+     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 73,
+  "claims_related": 39
+ },
+ {
+  "key": "long-life-society",
+  "statement": "寿命が延び、慢性の病気を抱えながら長く暮らす人が大きく増える",
+  "domain": "社会",
+  "direct": {
+   "key": "long-life-society",
+   "statement": "寿命が延び、慢性の病気を抱えながら長く暮らす人が大きく増える",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "health-longevity",
+    "statement": "平均寿命と健康寿命が延び続ける",
+    "claims": 14,
+    "claims_any": 23,
+    "publishers": 11,
+    "regions": {
+     "米国": 4,
+     "日本": 4,
+     "中国": 2,
+     "欧州": 1,
+     "その他": 2,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "合意",
+     "2080-2100": "沈黙",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙"
+    }
+   },
+   {
+    "key": "chronic-disease-burden",
+    "statement": "認知症・糖尿病・がんなど慢性の病気を抱える人が大きく増える",
+    "claims": 22,
+    "claims_any": 23,
+    "publishers": 11,
+    "regions": {
+     "日本": 2,
+     "国際": 6,
+     "米国": 11,
+     "その他": 1,
+     "中国": 1,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "合意",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "health-spending-growth",
+    "statement": "高齢化と医療の高度化により、医療・介護の費用が経済の伸びを上回って増える",
+    "claims": 7,
+    "claims_any": 7,
+    "publishers": 5,
+    "regions": {
+     "米国": 1,
+     "中国": 2,
+     "日本": 1,
+     "欧州": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "分岐†",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "ageing",
+    "statement": "世界的に高齢化が進み、高齢者の割合が上がり続ける",
+    "claims": 19,
+    "claims_any": 118,
+    "publishers": 16,
+    "regions": {
+     "日本": 4,
+     "欧州": 3,
+     "中国": 3,
+     "国際": 2,
+     "米国": 4,
+     "その他": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "合意",
+     "2070-2079": "合意",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "brain-science-medicine",
+    "statement": "脳の仕組みと病態の解明が進み、精神・神経の病気の診断と治療が病態にもとづくものへ変わる",
+    "claims": 4,
+    "claims_any": 4,
+    "publishers": 1,
+    "regions": {
+     "日本": 4
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "biotech-genomics",
+    "statement": "生命工学とゲノム技術が医療・農業・ものづくりを大きく変える",
+    "claims": 5,
+    "claims_any": 12,
+    "publishers": 4,
+    "regions": {
+     "中国": 1,
+     "日本": 2,
+     "米国": 1,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "radical-life-extension",
+    "statement": "寿命が大きく延び、多くの人が 100 歳を超えて生きるようになる",
+    "claims": 2,
+    "claims_any": 2,
+    "publishers": 2,
+    "regions": {
+     "欧州": 1,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "antimicrobial-resistance",
+    "statement": "薬剤耐性の感染症による死亡が増える",
+    "claims": 5,
+    "claims_any": 5,
+    "publishers": 3,
+    "regions": {
+     "欧州": 2,
+     "米国": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "pandemic-risk",
+    "statement": "世界規模の感染症の流行が再び起きる",
+    "claims": 3,
+    "claims_any": 3,
+    "publishers": 3,
+    "regions": {
+     "米国": 2,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "vector-borne-disease-spread",
+    "statement": "気温の上昇で、蚊が媒介する感染症（マラリア・デング熱など）の流行に適した地域と季節が広がる",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "human-enhancement",
+    "statement": "脳と機械の接続や、身体の機能の拡張が広がる",
+    "claims": 6,
+    "claims_any": 7,
+    "publishers": 4,
+    "regions": {
+     "その他": 1,
+     "米国": 1,
+     "日本": 4
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "heat-exposure",
+    "statement": "人の暮らす土地の暑さが増し、健康を損なうほどの暑さにさらされる人が大きく増える",
+    "claims": 8,
+    "claims_any": 8,
+    "publishers": 5,
+    "regions": {
+     "米国": 3,
+     "日本": 1,
+     "欧州": 3,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2080-2100",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "合意",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": "2050-2059",
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "health-longevity",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "chronic-disease-burden",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "health-spending-growth",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [
+   "health-longevity",
+   "health-spending-growth"
+  ],
+  "gaps": [],
+  "claims_parts": 43,
+  "claims_related": 53
+ },
+ {
+  "key": "ai-and-automation",
+  "statement": "AI とロボットが社会と産業の大部分に入り、仕事と働き方が作り替えられる",
+  "domain": "技術",
+  "direct": {
+   "key": "ai-and-automation",
+   "statement": "AI とロボットが社会と産業の大部分に入り、仕事と働き方が作り替えられる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "ai-diffusion",
+    "statement": "AI が社会と産業の大部分に浸透する",
+    "claims": 7,
+    "claims_any": 29,
+    "publishers": 6,
+    "regions": {
+     "中国": 2,
+     "欧州": 3,
+     "米国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "automation-robotics",
+    "statement": "ロボットと自動化が人の作業を大きく代わる",
+    "claims": 9,
+    "claims_any": 26,
+    "publishers": 8,
+    "regions": {
+     "米国": 4,
+     "中国": 1,
+     "日本": 3,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意*",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "work-transformation",
+    "statement": "自動化と AI により、仕事の中身と雇用の構造が大きく変わる",
+    "claims": 7,
+    "claims_any": 16,
+    "publishers": 7,
+    "regions": {
+     "中国": 1,
+     "欧州": 2,
+     "日本": 1,
+     "米国": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "agi",
+    "statement": "人と同等以上の汎用的な知能を持つ AI が実現する",
+    "claims": 8,
+    "claims_any": 13,
+    "publishers": 5,
+    "regions": {
+     "米国": 4,
+     "欧州": 3,
+     "日本": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "labor-shortage",
+    "statement": "人口の減少と高齢化により、働き手の不足が長く続く",
+    "claims": 9,
+    "claims_any": 20,
+    "publishers": 6,
+    "regions": {
+     "日本": 6,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "education-skills",
+    "statement": "求められる技能が変わり、学び直しと技能継承の需要が増える",
+    "claims": 1,
+    "claims_any": 5,
+    "publishers": 1,
+    "regions": {
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "human-enhancement",
+    "statement": "脳と機械の接続や、身体の機能の拡張が広がる",
+    "claims": 6,
+    "claims_any": 7,
+    "publishers": 4,
+    "regions": {
+     "その他": 1,
+     "米国": 1,
+     "日本": 4
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "whole-brain-emulation",
+    "statement": "人の脳を計算機上に写した知能が実用になる",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    }
+   },
+   {
+    "key": "compute-demand-growth",
+    "statement": "計算・通信とデータの需要が増え続け、データセンターと通信網の電力・資源の需要と排出が大きく増える",
+    "claims": 18,
+    "claims_any": 32,
+    "publishers": 12,
+    "regions": {
+     "中国": 5,
+     "米国": 5,
+     "欧州": 7,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "合意",
+     "2070-2079": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    }
+   },
+   {
+    "key": "cyber-security",
+    "statement": "サイバー空間と情報の領域が安全保障の主な舞台になる",
+    "claims": 0,
+    "claims_any": 6,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "tech-realization-acceleration",
+    "statement": "いま構想されている未来技術の大半は、2040年までに技術として実現する",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": "2040-2049",
+  "aligned_period": "2040-2100",
+  "bottleneck": [
+   {
+    "key": "ai-diffusion",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "automation-robotics",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "work-transformation",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [],
+  "gaps": [],
+  "claims_parts": 23,
+  "claims_related": 44
+ },
+ {
+  "key": "digital-infrastructure",
+  "statement": "計算と通信の需要が増え続け、その基盤が電力・資源・物理の限界に合わせて作り替えられる",
+  "domain": "技術",
+  "direct": {
+   "key": "digital-infrastructure",
+   "statement": "計算と通信の需要が増え続け、その基盤が電力・資源・物理の限界に合わせて作り替えられる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "compute-demand-growth",
+    "statement": "計算・通信とデータの需要が増え続け、データセンターと通信網の電力・資源の需要と排出が大きく増える",
+    "claims": 18,
+    "claims_any": 32,
+    "publishers": 12,
+    "regions": {
+     "中国": 5,
+     "米国": 5,
+     "欧州": 7,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "合意",
+     "2070-2079": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    }
+   },
+   {
+    "key": "data-traffic-growth",
+    "statement": "移動・固定の通信の量は2040年以降も増え続け、網の容量と周波数の不足が続く",
+    "claims": 3,
+    "claims_any": 5,
+    "publishers": 3,
+    "regions": {
+     "国際": 1,
+     "欧州": 1,
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "connectivity",
+    "statement": "通信がさらに速く、どこでもつながるようになる",
+    "claims": 5,
+    "claims_any": 12,
+    "publishers": 4,
+    "regions": {
+     "国際": 1,
+     "米国": 1,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "computing-limits",
+    "statement": "半導体の微細化が物理の限界に近づき、新しい計算の原理が求められる",
+    "claims": 3,
+    "claims_any": 10,
+    "publishers": 3,
+    "regions": {
+     "米国": 3
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "quantum",
+    "statement": "量子計算・量子通信・量子計測が実用になる",
+    "claims": 9,
+    "claims_any": 10,
+    "publishers": 6,
+    "regions": {
+     "米国": 1,
+     "欧州": 2,
+     "その他": 2,
+     "日本": 4
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "network-energy-growth",
+    "statement": "通信量の増加で通信網（特に無線基地局）の消費電力が大きく増え、省電力の技術が通信の伸びの前提になる",
+    "claims": 2,
+    "claims_any": 3,
+    "publishers": 1,
+    "regions": {
+     "日本": 2
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "ict-emissions-growth",
+    "statement": "情報通信技術（ICT）の温室効果ガスの排出は増え続け、世界の排出に占める割合が上がる",
+    "claims": 2,
+    "claims_any": 6,
+    "publishers": 2,
+    "regions": {
+     "その他": 1,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "leo-constellation-growth",
+    "statement": "低軌道の通信衛星群は増え続け、衛星の数は数万〜十万の規模になる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "subsea-cable-risk",
+    "statement": "海底ケーブルの損傷の危険は気候の変化で場所を変えながら続き、防護と修理の需要が増える",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "欧州": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "digital-time-limits",
+    "statement": "時刻・暦・符号の上限により、情報システムの改修が必要になる",
+    "claims": 7,
+    "claims_any": 8,
+    "publishers": 6,
+    "regions": {
+     "米国": 4,
+     "国際": 3
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    }
+   },
+   {
+    "key": "cyber-security",
+    "statement": "サイバー空間と情報の領域が安全保障の主な舞台になる",
+    "claims": 0,
+    "claims_any": 6,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "electricity-demand-growth",
+    "statement": "電化が進み、電力の需要は今世紀半ばまで増え続ける",
+    "claims": 7,
+    "claims_any": 24,
+    "publishers": 7,
+    "regions": {
+     "欧州": 3,
+     "中国": 3,
+     "日本": 1
+    },
+    "missing_regions": [
+     "米国"
+    ],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "molecular-data-storage",
+    "statement": "DNA などの分子にデータを書き込む記憶が、長期保存と大容量の記憶の一角を担うようになる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "data-traffic-growth",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
+   },
+   {
+    "key": "connectivity",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
+   },
+   {
+    "key": "computing-limits",
+    "reason": "発行元が足りず、合意に達しない"
+   }
+  ],
+  "contested": [
+   "compute-demand-growth"
+  ],
+  "gaps": [
+   {
+    "key": "data-traffic-growth",
+    "reasons": [
+     "見通しが 3 件",
+     "米国・中国の出典が無い",
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   },
+   {
+    "key": "connectivity",
+    "reasons": [
+     "中国の出典が無い",
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   },
+   {
+    "key": "computing-limits",
+    "reasons": [
+     "見通しが 3 件",
+     "中国・欧州の出典が無い",
+     "発行元が足りず、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 29,
+  "claims_related": 30
+ },
+ {
+  "key": "frontier-science-tech",
+  "statement": "量子・生命工学・新しい材料・核融合などの新しい科学技術が、産業の基盤を作り替える",
+  "domain": "技術",
+  "direct": {
+   "key": "frontier-science-tech",
+   "statement": "量子・生命工学・新しい材料・核融合などの新しい科学技術が、産業の基盤を作り替える",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "quantum",
+    "statement": "量子計算・量子通信・量子計測が実用になる",
+    "claims": 9,
+    "claims_any": 10,
+    "publishers": 6,
+    "regions": {
+     "米国": 1,
+     "欧州": 2,
+     "その他": 2,
+     "日本": 4
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "biotech-genomics",
+    "statement": "生命工学とゲノム技術が医療・農業・ものづくりを大きく変える",
+    "claims": 5,
+    "claims_any": 12,
+    "publishers": 4,
+    "regions": {
+     "中国": 1,
+     "日本": 2,
+     "米国": 1,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "materials-revolution",
+    "statement": "新しい材料（ナノ材料・機能性材料・自己修復材料など）が産業の基盤を変える",
+    "claims": 4,
+    "claims_any": 7,
+    "publishers": 4,
+    "regions": {
+     "中国": 1,
+     "米国": 1,
+     "日本": 1,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "fusion",
+    "statement": "核融合が発電に使われるようになる",
+    "claims": 11,
+    "claims_any": 11,
+    "publishers": 10,
+    "regions": {
+     "欧州": 3,
+     "米国": 3,
+     "日本": 3,
+     "中国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "computing-limits",
+    "statement": "半導体の微細化が物理の限界に近づき、新しい計算の原理が求められる",
+    "claims": 3,
+    "claims_any": 10,
+    "publishers": 3,
+    "regions": {
+     "米国": 3
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙"
+    }
+   },
+   {
+    "key": "brain-science-medicine",
+    "statement": "脳の仕組みと病態の解明が進み、精神・神経の病気の診断と治療が病態にもとづくものへ変わる",
+    "claims": 4,
+    "claims_any": 4,
+    "publishers": 1,
+    "regions": {
+     "日本": 4
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "human-enhancement",
+    "statement": "脳と機械の接続や、身体の機能の拡張が広がる",
+    "claims": 6,
+    "claims_any": 7,
+    "publishers": 4,
+    "regions": {
+     "その他": 1,
+     "米国": 1,
+     "日本": 4
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "tech-realization-acceleration",
+    "statement": "いま構想されている未来技術の大半は、2040年までに技術として実現する",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "molecular-data-storage",
+    "statement": "DNA などの分子にデータを書き込む記憶が、長期保存と大容量の記憶の一角を担うようになる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "supersonic-air-travel",
+    "statement": "超音速の旅客機が再び開発・運航され、長距離の移動時間が縮む",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "agi",
+    "statement": "人と同等以上の汎用的な知能を持つ AI が実現する",
+    "claims": 8,
+    "claims_any": 13,
+    "publishers": 5,
+    "regions": {
+     "米国": 4,
+     "欧州": 3,
+     "日本": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": "2040-2049",
+  "aligned_period": "2040-2100",
+  "bottleneck": [
+   {
+    "key": "quantum",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "biotech-genomics",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "materials-revolution",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "fusion",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [],
+  "gaps": [
+   {
+    "key": "quantum",
+    "reasons": [
+     "中国の出典が無い"
+    ]
+   },
+   {
+    "key": "materials-revolution",
+    "reasons": [
+     "見通しが 4 件"
+    ]
+   }
+  ],
+  "claims_parts": 29,
+  "claims_related": 24
+ },
+ {
+  "key": "geoeconomic-shift",
+  "statement": "世界経済と力の重心がアジアと新興国へ移り、多極化した世界になる",
+  "domain": "経済",
+  "direct": {
+   "key": "geoeconomic-shift",
+   "statement": "世界経済と力の重心がアジアと新興国へ移り、多極化した世界になる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "economic-power-shift",
+    "statement": "世界経済の重心がアジア・アフリカなどの新興国へ移る",
+    "claims": 10,
+    "claims_any": 27,
+    "publishers": 9,
+    "regions": {
+     "欧州": 3,
+     "その他": 1,
+     "中国": 1,
+     "国際": 3,
+     "米国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "multipolarity",
+    "statement": "世界は多極化し、大国どうしの競争が強まる",
+    "claims": 7,
+    "claims_any": 24,
+    "publishers": 7,
+    "regions": {
+     "欧州": 3,
+     "米国": 2,
+     "中国": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "china-trajectory",
+    "statement": "中国が世界最大級の経済・技術の大国であり続ける",
+    "claims": 14,
+    "claims_any": 35,
+    "publishers": 9,
+    "regions": {
+     "中国": 10,
+     "欧州": 1,
+     "米国": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "分岐†",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "china-overtakes-us",
+    "statement": "中国の経済規模（実質 GDP）が今世紀中に米国を上回る",
+    "claims": 9,
+    "claims_any": 12,
+    "publishers": 9,
+    "regions": {
+     "欧州": 2,
+     "日本": 2,
+     "中国": 1,
+     "その他": 1,
+     "米国": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "分岐",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "supply-chain-regionalization",
+    "statement": "供給網が地域・陣営ごとに分かれる",
+    "claims": 4,
+    "claims_any": 14,
+    "publishers": 3,
+    "regions": {
+     "その他": 1,
+     "米国": 1,
+     "欧州": 2
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意*",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "global-governance",
+    "statement": "地球規模の課題に対する国際協調が機能する",
+    "claims": 10,
+    "claims_any": 17,
+    "publishers": 5,
+    "regions": {
+     "欧州": 6,
+     "米国": 3,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "conflict-war",
+    "statement": "大国を含む武力紛争の危険が高まる",
+    "claims": 5,
+    "claims_any": 8,
+    "publishers": 4,
+    "regions": {
+     "米国": 2,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "africa-population-growth",
+    "statement": "アフリカの人口が増え続け、世界人口に占める割合が高まる",
+    "claims": 7,
+    "claims_any": 14,
+    "publishers": 3,
+    "regions": {
+     "米国": 5,
+     "国際": 2
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "consumption",
+    "statement": "世界の中間層と消費が拡大する",
+    "claims": 0,
+    "claims_any": 6,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "energy-self-sufficiency",
+    "statement": "主要国はエネルギーの輸入依存を下げ、自給を高める方向へ進む",
+    "claims": 1,
+    "claims_any": 1,
+    "publishers": 1,
+    "regions": {
+     "中国": 1
+    },
+    "missing_regions": [
+     "米国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": "2040-2049",
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "economic-power-shift",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "multipolarity",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "china-trajectory",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [
+   "multipolarity",
+   "china-trajectory"
+  ],
+  "gaps": [],
+  "claims_parts": 31,
+  "claims_related": 36
+ },
+ {
+  "key": "growth-and-fiscal-limits",
+  "statement": "世界の成長が鈍り、債務と格差が経済と政策の制約になる",
+  "domain": "経済",
+  "direct": {
+   "key": "growth-and-fiscal-limits",
+   "statement": "世界の成長が鈍り、債務と格差が経済と政策の制約になる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "growth-slowdown",
+    "statement": "世界の経済成長率は長い目で見て下がる",
+    "claims": 15,
+    "claims_any": 21,
+    "publishers": 11,
+    "regions": {
+     "中国": 2,
+     "米国": 2,
+     "日本": 4,
+     "その他": 2,
+     "国際": 4,
+     "欧州": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意",
+     "2060-2069": "合意",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "debt",
+    "statement": "政府の債務が増え、財政の制約が強まる",
+    "claims": 13,
+    "claims_any": 20,
+    "publishers": 10,
+    "regions": {
+     "その他": 2,
+     "中国": 1,
+     "欧州": 4,
+     "日本": 3,
+     "米国": 2,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2070-2079",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "分岐†",
+     "2070-2079": "合意",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "inequality",
+    "statement": "国内の所得・資産の格差が拡大する",
+    "claims": 10,
+    "claims_any": 15,
+    "publishers": 7,
+    "regions": {
+     "米国": 2,
+     "中国": 1,
+     "欧州": 6,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "分岐†",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "health-spending-growth",
+    "statement": "高齢化と医療の高度化により、医療・介護の費用が経済の伸びを上回って増える",
+    "claims": 7,
+    "claims_any": 7,
+    "publishers": 5,
+    "regions": {
+     "米国": 1,
+     "中国": 2,
+     "日本": 1,
+     "欧州": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
+     "2070-2079": "分岐†",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "pension-strain",
+    "statement": "高齢化で公的年金の財政が厳しくなり、給付の水準が下がるか、負担が上がる",
+    "claims": 2,
+    "claims_any": 3,
+    "publishers": 2,
+    "regions": {
+     "欧州": 1,
+     "その他": 1
+    },
+    "missing_regions": [
+     "米国",
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "consumption",
+    "statement": "世界の中間層と消費が拡大する",
+    "claims": 0,
+    "claims_any": 6,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "ageing",
+    "statement": "世界的に高齢化が進み、高齢者の割合が上がり続ける",
+    "claims": 19,
+    "claims_any": 118,
+    "publishers": 16,
+    "regions": {
+     "日本": 4,
+     "欧州": 3,
+     "中国": 3,
+     "国際": 2,
+     "米国": 4,
+     "その他": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "合意",
+     "2060-2069": "合意",
+     "2070-2079": "合意",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "inequality",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "growth-slowdown",
+   "debt",
+   "inequality"
+  ],
+  "gaps": [
+   {
+    "key": "inequality",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 38,
+  "claims_related": 28
+ },
+ {
+  "key": "values-and-governance",
+  "statement": "価値観が多様になり、民主主義と国際協調のあり方が問い直される",
+  "domain": "価値観",
+  "direct": {
+   "key": "values-and-governance",
+   "statement": "価値観が多様になり、民主主義と国際協調のあり方が問い直される",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "values-shift",
+    "statement": "価値観と生き方が多様になり、物の豊かさより幸福・健康・意味を重んじる方向へ移る",
+    "claims": 5,
+    "claims_any": 21,
+    "publishers": 5,
+    "regions": {
+     "欧州": 2,
+     "米国": 1,
+     "中国": 1,
+     "日本": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "合意*",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "democracy-governance",
+    "statement": "民主主義と統治のあり方が揺らぎ、変わる",
+    "claims": 6,
+    "claims_any": 11,
+    "publishers": 5,
+    "regions": {
+     "中国": 1,
+     "欧州": 2,
+     "米国": 3
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "global-governance",
+    "statement": "地球規模の課題に対する国際協調が機能する",
+    "claims": 10,
+    "claims_any": 17,
+    "publishers": 5,
+    "regions": {
+     "欧州": 6,
+     "米国": 3,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "分岐†",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "secularization",
+    "statement": "宗教を持たない人の割合が上がる",
+    "claims": 7,
+    "claims_any": 8,
+    "publishers": 1,
+    "regions": {
+     "米国": 7
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐†",
+     "2060-2069": "分岐†",
+     "2070-2079": "分岐†",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "inequality",
+    "statement": "国内の所得・資産の格差が拡大する",
+    "claims": 10,
+    "claims_any": 15,
+    "publishers": 7,
+    "regions": {
+     "米国": 2,
+     "中国": 1,
+     "欧州": 6,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "分岐",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "分岐†",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "migration",
+    "statement": "国境を越える人の移動（気候による移動を含む）が増える",
+    "claims": 9,
+    "claims_any": 25,
+    "publishers": 6,
+    "regions": {
+     "欧州": 1,
+     "その他": 1,
+     "国際": 3,
+     "米国": 4
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "分岐",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "cyber-security",
+    "statement": "サイバー空間と情報の領域が安全保障の主な舞台になる",
+    "claims": 0,
+    "claims_any": 6,
+    "publishers": 0,
+    "regions": {},
+    "missing_regions": [
+     "米国",
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {},
+    "periods": {}
+   },
+   {
+    "key": "conflict-war",
+    "statement": "大国を含む武力紛争の危険が高まる",
+    "claims": 5,
+    "claims_any": 8,
+    "publishers": 4,
+    "regions": {
+     "米国": 2,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "long-term-thinking",
+    "statement": "数百年〜千年先を見すえた文化事業・記録・制度が営まれる",
+    "claims": 4,
+    "claims_any": 4,
+    "publishers": 4,
+    "regions": {
+     "欧州": 3,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "democracy-governance",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "global-governance",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   }
+  ],
+  "contested": [
+   "values-shift",
+   "democracy-governance",
+   "global-governance"
+  ],
+  "gaps": [
+   {
+    "key": "democracy-governance",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "global-governance",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   }
+  ],
+  "claims_parts": 21,
+  "claims_related": 35
+ },
+ {
+  "key": "beyond-earth",
+  "statement": "人の活動と経済が地球の外へ広がる",
+  "domain": "宇宙・地球",
+  "direct": {
+   "key": "beyond-earth",
+   "statement": "人の活動と経済が地球の外へ広がる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "space-economy",
+    "statement": "宇宙の利用（通信・観測・輸送・資源）が経済の柱の一つになる",
+    "claims": 15,
+    "claims_any": 35,
+    "publishers": 10,
+    "regions": {
+     "中国": 4,
+     "米国": 3,
+     "欧州": 3,
+     "その他": 2,
+     "日本": 3
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "space-exploration-spread",
+    "statement": "月・火星の探査や大型の宇宙科学ミッションを行う国が増え、宇宙の探査と観測の能力が大きく伸びる",
+    "claims": 6,
+    "claims_any": 6,
+    "publishers": 6,
+    "regions": {
+     "その他": 2,
+     "米国": 1,
+     "中国": 1,
+     "欧州": 2
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "space-settlement",
+    "statement": "月や火星などに人が続けて滞在・居住するようになる",
+    "claims": 9,
+    "claims_any": 19,
+    "publishers": 7,
+    "regions": {
+     "中国": 3,
+     "欧州": 1,
+     "その他": 1,
+     "日本": 3,
+     "米国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "space-mass-settlement",
+    "statement": "地球の外に、地球から自立した大規模な居住地ができる",
+    "claims": 2,
+    "claims_any": 3,
+    "publishers": 2,
+    "regions": {
+     "米国": 1,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "分岐",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "interstellar",
+    "statement": "人類は太陽系の外（恒星間空間・他の恒星系）へ探査機を送る",
+    "claims": 4,
+    "claims_any": 5,
+    "publishers": 3,
+    "regions": {
+     "米国": 4
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    }
+   },
+   {
+    "key": "space-hazards",
+    "statement": "小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる",
+    "claims": 11,
+    "claims_any": 12,
+    "publishers": 7,
+    "regions": {
+     "その他": 1,
+     "中国": 1,
+     "欧州": 3,
+     "米国": 5,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2201-2300",
+    "first_consensus_period": "2201-2300",
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "合意",
+     "2301-2400": "沈黙",
+     "2701-2800": "沈黙",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "孤立",
+     "2201-2300": "合意",
+     "2301-2400": "沈黙",
+     "2701-2800": "沈黙",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    }
+   },
+   {
+    "key": "leo-constellation-growth",
+    "statement": "低軌道の通信衛星群は増え続け、衛星の数は数万〜十万の規模になる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "long-term-civilization",
+    "statement": "人類文明は利用するエネルギーの規模を広げ続ける",
+    "claims": 4,
+    "claims_any": 7,
+    "publishers": 3,
+    "regions": {
+     "米国": 3,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    }
+   }
+  ],
+  "aligned_bucket": "2040-2049",
+  "aligned_period": "2040-2100",
+  "bottleneck": [
+   {
+    "key": "space-economy",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "space-exploration-spread",
+    "reason": "合意にいちばん遅く達する"
+   },
+   {
+    "key": "space-settlement",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [],
+  "gaps": [],
+  "claims_parts": 30,
+  "claims_related": 22
+ },
+ {
+  "key": "long-term-stewardship",
+  "statement": "数百年〜千年先まで、廃棄物・記録・暦を管理し続ける営みが社会の仕事になる",
+  "domain": "技術",
+  "direct": {
+   "key": "long-term-stewardship",
+   "statement": "数百年〜千年先まで、廃棄物・記録・暦を管理し続ける営みが社会の仕事になる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "nuclear-waste",
+    "statement": "放射性廃棄物の超長期の管理と処分が続く",
+    "claims": 13,
+    "claims_any": 15,
+    "publishers": 11,
+    "regions": {
+     "米国": 4,
+     "日本": 1,
+     "その他": 2,
+     "欧州": 5,
+     "中国": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2040-2049",
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "合意",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "沈黙"
+    }
+   },
+   {
+    "key": "long-term-archiving",
+    "statement": "記録を数百年〜千年残す需要が増え、そのための媒体と仕組みが広がる",
+    "claims": 4,
+    "claims_any": 5,
+    "publishers": 4,
+    "regions": {
+     "米国": 3,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": "3001-",
+    "first_consensus_period": "3001-",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "合意"
+    },
+    "periods": {
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "合意"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "long-term-thinking",
+    "statement": "数百年〜千年先を見すえた文化事業・記録・制度が営まれる",
+    "claims": 4,
+    "claims_any": 4,
+    "publishers": 4,
+    "regions": {
+     "欧州": 3,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "沈黙",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "孤立"
+    }
+   },
+   {
+    "key": "calendar-time",
+    "statement": "暦と時刻の基準を長い目で見て調整する必要が出る",
+    "claims": 3,
+    "claims_any": 4,
+    "publishers": 3,
+    "regions": {
+     "国際": 1,
+     "欧州": 1,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2601-2700": "沈黙",
+     "2701-2800": "孤立",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2601-2700": "沈黙",
+     "2701-2800": "孤立",
+     "2801-2900": "沈黙",
+     "2901-3000": "孤立",
+     "3001-": "沈黙"
+    }
+   },
+   {
+    "key": "digital-time-limits",
+    "statement": "時刻・暦・符号の上限により、情報システムの改修が必要になる",
+    "claims": 7,
+    "claims_any": 8,
+    "publishers": 6,
+    "regions": {
+     "米国": 4,
+     "国際": 3
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "孤立",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    }
+   },
+   {
+    "key": "astronomical-events",
+    "statement": "天体の周期で決まる事象が起きる",
+    "claims": 6,
+    "claims_any": 9,
+    "publishers": 1,
+    "regions": {
+     "米国": 6
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "孤立",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "孤立",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    }
+   },
+   {
+    "key": "molecular-data-storage",
+    "statement": "DNA などの分子にデータを書き込む記憶が、長期保存と大容量の記憶の一角を担うようになる",
+    "claims": 1,
+    "claims_any": 2,
+    "publishers": 1,
+    "regions": {
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "long-term-civilization",
+    "statement": "人類文明は利用するエネルギーの規模を広げ続ける",
+    "claims": 4,
+    "claims_any": 7,
+    "publishers": 3,
+    "regions": {
+     "米国": 3,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    },
+    "periods": {
+     "2040-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "孤立",
+     "2601-2700": "沈黙",
+     "2901-3000": "沈黙",
+     "3001-": "孤立"
+    }
+   }
+  ],
+  "aligned_bucket": "3001-",
+  "aligned_period": "3001-",
+  "bottleneck": [
+   {
+    "key": "long-term-archiving",
+    "reason": "合意にいちばん遅く達する"
+   }
+  ],
+  "contested": [],
+  "gaps": [
+   {
+    "key": "long-term-archiving",
+    "reasons": [
+     "見通しが 4 件",
+     "中国の出典が無い"
+    ]
+   }
+  ],
+  "claims_parts": 17,
+  "claims_related": 25
+ },
+ {
+  "key": "planetary-and-existential-risks",
+  "statement": "地球と宇宙に由来する大きな危険と、人類の存続を脅かす危険への備えが欠かせなくなる",
+  "domain": "宇宙・地球",
+  "direct": {
+   "key": "planetary-and-existential-risks",
+   "statement": "地球と宇宙に由来する大きな危険と、人類の存続を脅かす危険への備えが欠かせなくなる",
+   "claims": 0,
+   "claims_any": 0,
+   "publishers": 0,
+   "regions": {},
+   "missing_regions": [
+    "米国",
+    "中国",
+    "欧州"
+   ],
+   "first_consensus": null,
+   "first_consensus_period": null,
+   "split_periods": [],
+   "reverse_periods": [],
+   "buckets": {},
+   "periods": {}
+  },
+  "parts": [
+   {
+    "key": "existential-risk",
+    "statement": "人類の存続を脅かす危険が、無視できない大きさになる",
+    "claims": 6,
+    "claims_any": 10,
+    "publishers": 3,
+    "regions": {
+     "欧州": 3,
+     "米国": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2070-2079": "沈黙",
+     "2080-2100": "分岐†",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐†",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "沈黙",
+     "2401-2500": "孤立",
+     "2501-2600": "沈黙"
+    }
+   },
+   {
+    "key": "geologic-hazards",
+    "statement": "巨大地震や大規模な噴火が起きる",
+    "claims": 8,
+    "claims_any": 8,
+    "publishers": 5,
+    "regions": {
+     "米国": 1,
+     "日本": 5,
+     "国際": 1,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "孤立",
+     "2080-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙"
+    }
+   },
+   {
+    "key": "space-hazards",
+    "statement": "小惑星・太陽嵐・宇宙ごみなど宇宙由来の危険が現実の課題になる",
+    "claims": 11,
+    "claims_any": 12,
+    "publishers": 7,
+    "regions": {
+     "その他": 1,
+     "中国": 1,
+     "欧州": 3,
+     "米国": 5,
+     "国際": 1
+    },
+    "missing_regions": [],
+    "first_consensus": "2201-2300",
+    "first_consensus_period": "2201-2300",
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "合意",
+     "2301-2400": "沈黙",
+     "2701-2800": "沈黙",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "孤立",
+     "2201-2300": "合意",
+     "2301-2400": "沈黙",
+     "2701-2800": "沈黙",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    }
+   }
+  ],
+  "related": [
+   {
+    "key": "pandemic-risk",
+    "statement": "世界規模の感染症の流行が再び起きる",
+    "claims": 3,
+    "claims_any": 3,
+    "publishers": 3,
+    "regions": {
+     "米国": 2,
+     "欧州": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "climate-tipping",
+    "statement": "気候の転換点（氷床・海洋の循環・永久凍土など）を越える",
+    "claims": 4,
+    "claims_any": 12,
+    "publishers": 4,
+    "regions": {
+     "その他": 1,
+     "欧州": 1,
+     "国際": 1,
+     "米国": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "沈黙",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "孤立",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙"
+    }
+   },
+   {
+    "key": "conflict-war",
+    "statement": "大国を含む武力紛争の危険が高まる",
+    "claims": 5,
+    "claims_any": 8,
+    "publishers": 4,
+    "regions": {
+     "米国": 2,
+     "欧州": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "分岐",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "agi",
+    "statement": "人と同等以上の汎用的な知能を持つ AI が実現する",
+    "claims": 8,
+    "claims_any": 13,
+    "publishers": 5,
+    "regions": {
+     "米国": 4,
+     "欧州": 3,
+     "日本": 1
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [
+     "2040-2100"
+    ],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "分岐",
+     "2050-2059": "孤立",
+     "2060-2069": "孤立",
+     "2070-2079": "孤立",
+     "2080-2100": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "分岐",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "antimicrobial-resistance",
+    "statement": "薬剤耐性の感染症による死亡が増える",
+    "claims": 5,
+    "claims_any": 5,
+    "publishers": 3,
+    "regions": {
+     "欧州": 2,
+     "米国": 3
+    },
+    "missing_regions": [
+     "中国"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "合意",
+     "2101-2200": "沈黙"
+    }
+   },
+   {
+    "key": "astronomical-events",
+    "statement": "天体の周期で決まる事象が起きる",
+    "claims": 6,
+    "claims_any": 9,
+    "publishers": 1,
+    "regions": {
+     "米国": 6
+    },
+    "missing_regions": [
+     "中国",
+     "欧州"
+    ],
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "split_periods": [],
+    "reverse_periods": [],
+    "buckets": {
+     "2050-2059": "沈黙",
+     "2060-2069": "孤立",
+     "2070-2079": "沈黙",
+     "2080-2100": "沈黙",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "孤立",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    },
+    "periods": {
+     "2040-2100": "孤立",
+     "2101-2200": "孤立",
+     "2201-2300": "沈黙",
+     "2301-2400": "孤立",
+     "2401-2500": "沈黙",
+     "2501-2600": "沈黙",
+     "2601-2700": "孤立",
+     "2701-2800": "孤立",
+     "2801-2900": "孤立",
+     "2901-3000": "沈黙"
+    }
+   }
+  ],
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "bottleneck": [
+   {
+    "key": "existential-risk",
+    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+   },
+   {
+    "key": "geologic-hazards",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
+   }
+  ],
+  "contested": [
+   "existential-risk",
+   "space-hazards"
+  ],
+  "gaps": [
+   {
+    "key": "existential-risk",
+    "reasons": [
+     "中国の出典が無い",
+     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    ]
+   },
+   {
+    "key": "geologic-hazards",
+    "reasons": [
+     "中国の出典が無い",
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   }
+  ],
+  "claims_parts": 25,
+  "claims_related": 31
+ }
+]

@@ -18,9 +18,9 @@ quantity:
   baseline: クリーン水素の比率・自給率は2020年に0%・0%、2030年に75%・34%、2050年に100%・60%
 conditions: 2021年11月の「第1次水素経済履行基本計画」の目標。自給率には国内の生産と、韓国の技術・資本で海外につくる生産を含む。グリーン水素は2050年に300万トン・1kg当たり2,500ウォン、ブルー水素は200万トンを国内で生産し、海外に40の水素の供給網を持つ前提
 scenario: null
-trend_keys: [hydrogen, energy-transition]
+trend_keys: [hydrogen, hydrogen-trade, energy-transition]
 stance: 支持
-trend_keys_proposed: ["hydrogen-trade: 水素とその運び手（アンモニア・液化水素など）が、国をまたいで大量に取引されるエネルギーの商品になる"]
+trend_keys_proposed: []
 needs: [再生可能エネルギーと結んだ大規模な水電解, 二酸化炭素の地中貯留と組み合わせたブルー水素の製造, 海外の水素の生産拠点と輸入の船・受け入れの基地]
 functions: [energy-store, carbon-capture, resource-secure, energy-transmit]
 tech_domains: [蓄電・電池・水素, 水処理・環境]

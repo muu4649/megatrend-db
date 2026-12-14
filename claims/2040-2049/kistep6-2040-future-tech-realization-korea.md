@@ -18,9 +18,9 @@ quantity:
   baseline: 2045年までに実現しうる未来技術241件のうち228件
 conditions: 第6回科学技術予測調査（2021年に実施、2回のデルファイ調査）。韓国での実現時期
 scenario: null
-trend_keys: [ai-diffusion, automation-robotics]
+trend_keys: [tech-realization-acceleration, ai-diffusion, automation-robotics]
 stance: 支持
-trend_keys_proposed: ["tech-realization-acceleration: 現在構想されている未来技術の大半は 2040 年までに技術的に実現する"]
+trend_keys_proposed: []
 needs: [未来技術を社会に広げる基盤, AI 半導体と自律作業ロボットの量産]
 functions: [compute, decide-autonomy, automate-labor]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア, ロボット・自動化]

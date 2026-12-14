@@ -18,9 +18,9 @@ quantity:
   baseline: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の航空の分野の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに超音速旅客機の主要技術の攻略と飛行での検証を終えることが前提
 scenario: null
-trend_keys: [china-trajectory]
+trend_keys: [supersonic-air-travel, china-trajectory]
 stance: 支持
-trend_keys_proposed: ["supersonic-air-travel: 超音速の旅客機が再び開発・運航され、長距離の移動時間が縮む"]
+trend_keys_proposed: []
 needs: [長距離の移動時間の短縮, 超音速飛行の騒音と燃料消費の低減, 高温に耐える機体とエンジンの材料]
 functions: [move-transport, heat-manage, lightweight]
 tech_domains: [輸送機器・モビリティ, 材料・化学]

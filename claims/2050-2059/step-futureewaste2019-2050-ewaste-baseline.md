@@ -18,9 +18,9 @@ quantity:
   baseline: 2000年以降に年2000万トンから年5000万トンへ増えた。回収率は平均で約 20%
 conditions: 基準のシナリオ（直線的な成長）。電子機器の革新・生産・消費がこれまでどおり伸び、短命で使い捨ての製品が多いままの前提
 scenario: Future E-waste Scenarios（2019）の基準のシナリオ（business-as-usual の直線的な成長）
-trend_keys: [circular-economy]
+trend_keys: [circular-economy, e-waste-growth]
 stance: 反対
-trend_keys_proposed: ["e-waste-growth: 電子ごみ・使用済みの太陽光パネル・電池など、電気電子の廃棄物が大きく増える"]
+trend_keys_proposed: []
 needs: [電子ごみの回収率の向上, 基板・電池からの金属の回収, 長く使え修理しやすい電子機器]
 functions: [material-recover, repair-disassemble, pollutant-remove]
 tech_domains: [半導体・電子部品, 金属・鉱業, 水処理・環境]

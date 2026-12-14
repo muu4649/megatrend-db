@@ -18,9 +18,9 @@ quantity:
   baseline: 2007年は世界の排出の約1〜1.6%
 conditions: 端末（パソコン・画面・タブレット・スマートフォン）の製造と使用、データセンターと通信網の使用の排出を、これまでの伸びのまま延ばした場合。比べる相手は2016年の世界の排出で固定。著者は指数関数の伸びの場合を最も現実的とみる
 scenario: null
-trend_keys: [compute-demand-growth, climate-warming]
+trend_keys: [ict-emissions-growth, compute-demand-growth, climate-warming]
 stance: 支持
-trend_keys_proposed: ["ict-emissions-growth: 情報通信技術（ICT）の温室効果ガスの排出は増え続け、世界の排出に占める割合が上がる"]
+trend_keys_proposed: []
 needs: [データセンターと通信網の再生可能エネルギーへの切り替え, 端末の長寿命化と製造の排出の削減, 情報通信の排出の計測と開示]
 functions: [energy-efficiency, compute, repair-disassemble]
 tech_domains: [半導体・電子部品, 通信・ネットワーク, 計算・AI・ソフトウェア]

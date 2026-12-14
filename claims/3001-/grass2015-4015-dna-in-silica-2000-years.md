@@ -18,9 +18,9 @@ quantity:
   baseline: 紙やマイクロフィルムの情報は500年を超えて残るが、デジタルの情報を50年を超えて保つのは難しい
 conditions: DNAをシリカ（二酸化ケイ素）に封じ、誤り訂正の符号を組み合わせた場合。70℃で1週間の加速劣化の試験から、温度と分解の速さの関係で中欧の気温での期間に換算
 scenario: null
-trend_keys: [long-term-archiving]
+trend_keys: [long-term-archiving, molecular-data-storage]
 stance: 支持
-trend_keys_proposed: ["molecular-data-storage: DNA などの分子にデータを書き込む記憶が、長期保存と大容量の記憶の一角を担うようになる"]
+trend_keys_proposed: []
 needs: [電力を使わずに数千年保つデジタルの保管, DNAの合成と読み取りの低コスト化]
 functions: [preserve-record, data-store]
 tech_domains: [記録・保存, 医薬・バイオ]

@@ -18,9 +18,9 @@ quantity:
   baseline: 現在は73%
 conditions: low は理想カーボンニュートラル・シナリオ（ICNS）、value と high は基準カーボンニュートラル・シナリオ（BCNS）。2060年の総発電量は21,800〜23,600TWhで、その95%超を非化石が担う
 scenario: 中国エネルギー転換展望2026（CETO 2026）の基準カーボンニュートラル・シナリオ（BCNS）と理想カーボンニュートラル・シナリオ（ICNS）
-trend_keys: [energy-transition, carbon-neutrality]
+trend_keys: [energy-self-sufficiency, energy-transition, carbon-neutrality]
 stance: 支持
-trend_keys_proposed: ["energy-self-sufficiency: 主要国はエネルギーの輸入依存を下げ、自給を高める方向へ進む"]
+trend_keys_proposed: []
 needs: [運輸と産業の電化による石油の置き換え, 電源の調整力の大幅な増強, 省・地域をまたぐ送電の拡大]
 functions: [energy-store, energy-transmit, supply-localize]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス, 輸送機器・モビリティ]

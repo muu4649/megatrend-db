@@ -18,9 +18,9 @@ quantity:
   baseline: 2018年はゼロ、2030年の目標は1,030万トン
 conditions: 2050 炭素中立シナリオ（2021）にもとづく研究開発の目標。同じ表は発電（転換部門）を2,070万トン、輸送を920万トンとする B 案の値を使っている。回収した二酸化炭素の貯留先と利用の技術が確保される前提
 scenario: null
-trend_keys: [carbon-neutrality, heavy-industry-decarbonization]
+trend_keys: [ccus-scale-up, carbon-neutrality, heavy-industry-decarbonization]
 stance: 支持
-trend_keys_proposed: ["ccus-scale-up: 二酸化炭素の回収・利用・貯留（CCUS）が、排出の実質ゼロを達成するのに欠かせない規模で使われる"]
+trend_keys_proposed: []
 needs: [発電所と工場の排ガスからの二酸化炭素の回収, 海底の地層などの貯留地と輸送の網, 回収した二酸化炭素から燃料・化学品をつくる技術]
 functions: [carbon-capture, material-recover]
 tech_domains: [水処理・環境, 材料・化学]

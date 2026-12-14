@@ -81,8 +81,10 @@ def build_index(claims, vocab, table, proposals, ptable=None) -> str:
         if pt.get(k):
             lines.append(f"| {k} | {pt[k]} |")
 
-    # 流れ × 年代
     ptable = ptable if ptable is not None else mtlib.cdm_table(claims, vocab, level="period")
+    lines += build_tree_section(claims, vocab, table, ptable)
+
+    # 流れ × 年代
     order = mtlib.bucket_keys(vocab)
     porder = mtlib.period_keys(vocab)
     cols: list[tuple[str, str]] = []  # (bucket|period, key)。複数の年代をまとめる時代は、最後の年代の後ろに「通し」の列を置く
@@ -201,6 +203,62 @@ def build_index(claims, vocab, table, proposals, ptable=None) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_tree_section(claims, vocab, table, ptable) -> list[str]:
+    """INDEX.md の「メインのメガトレンドと部品のサブシナリオ」と「集め足す候補」の節."""
+    rollup = mtlib.main_rollup(claims, vocab, table, ptable)
+    if not rollup:
+        return []
+
+    def when(key):
+        return mtlib.bucket_label(vocab, key) if key else "—"
+
+    lines = ["", "## メインのメガトレンドと部品のサブシナリオ", "",
+             "流れの見出しは 2 段。メインのメガトレンド（行き先）は、部品のサブシナリオの変化がそろった先にある変化。"
+             "部品（構成）は行き先を形づくる変化、関連は行き先に関わる選択肢・帰結・制約。"
+             "部品がそろう年代は、部品のすべてが合意（発行元 3 つ以上・地域 2 つ以上の支持）に達する年代で、"
+             "合意にいちばん遅く達する部品（ボトルネック）が決める。合意に達しない部品があれば「—」。"
+             "件数は、その見出しを最初の流れの見出しに持つ見通しの数。", "",
+             "| メイン | 行き先 | 部品 | 見通し（直接・部品・関連） | 部品がそろう年代 | 通し | ボトルネック |",
+             "|---|---|---|---|---|---|---|"]
+    for m, ru in rollup.items():
+        bn = "、".join(f"`{b['key']}`" for b in ru["bottleneck"]) or "—"
+        lines.append(f"| [`{m}`](#{m}) | {ru['statement']} | {len(ru['parts'])} | "
+                     f"{ru['direct']['claims']}・{ru['claims_parts']}・{ru['claims_related']} | "
+                     f"{when(ru['aligned_bucket'])} | {when(ru['aligned_period'])} | {bn} |")
+    regions = mtlib.SOURCE_REGIONS
+    for m, ru in rollup.items():
+        lines += ["", f"### {m}", "", f"行き先: {ru['statement']}。"
+                  f"直接の見通し {ru['direct']['claims']} 件。部品がそろう年代: {when(ru['aligned_bucket'])}"
+                  f"（通し: {when(ru['aligned_period'])}）。", "",
+                  "| 部品のサブシナリオ | 主流の見方 | 件数 | " + " | ".join(regions) + " | 最初の合意 | 通しの判定 |",
+                  "|---|---|---|" + "---|" * len(regions) + "---|---|"]
+        for p in ru["parts"]:
+            reg = [str(p["regions"].get(r, 0)) for r in regions]
+            per = "、".join(f"{lab}（{pk}）" for pk, lab in p["periods"].items() if lab != "沈黙") or "—"
+            lines.append(f"| `{p['key']}` | {p['statement']} | {p['claims']} | " + " | ".join(reg)
+                         + f" | {when(p['first_consensus'])} | {per} |")
+        if ru["related"]:
+            lines += ["", "関連: " + "、".join(f"`{r['key']}`（{r['claims']}）" for r in ru["related"])]
+        if ru["contested"]:
+            lines += ["", "見方が割れる部品: " + "、".join(f"`{k}`" for k in ru["contested"])]
+
+    lines += ["", "## 集め足す候補（部品のサブシナリオ）", "",
+              f"部品のうち、見通しが {mtlib.GAP_MIN_CLAIMS} 件未満、米国・中国・欧州のどれかの出典が無い、"
+              "または合意に達しないもの。毎週の収集は、ここから選ぶ。", "",
+              "| 部品のサブシナリオ | メイン | 件数 | 理由 |", "|---|---|---|---|"]
+    seen = {}
+    for m, ru in rollup.items():
+        for g in ru["gaps"]:
+            if g["key"] in seen:
+                seen[g["key"]][0].append(m)
+                continue
+            n = next(p["claims"] for p in ru["parts"] if p["key"] == g["key"])
+            seen[g["key"]] = ([m], n, g["reasons"])
+    for k, (ms, n, why) in sorted(seen.items(), key=lambda x: (x[1][1], x[0])):
+        lines.append(f"| `{k}` | {'、'.join(ms)} | {n} | {'・'.join(why)} |")
+    return lines
+
+
 def build_bucket_doc(claims, vocab, table, bucket, ptable=None) -> str:
     cs = [c for c in claims if c.bucket == bucket]
     label = mtlib.bucket_label(vocab, bucket)
@@ -282,13 +340,15 @@ def main() -> int:
         cdm_out = ([{"level": "bucket", "trend_key": k, "bucket": b, **e} for (k, b), e in sorted(table.items())]
                    + [{"level": "period", "trend_key": k, "period": p, **e} for (k, p), e in sorted(ptable.items())])
         (ROOT / "dist/cdm.json").write_text(json.dumps(cdm_out, ensure_ascii=False, indent=1), encoding="utf-8")
+        tree = list(mtlib.main_rollup(ok, vocab, table, ptable).values())
+        (ROOT / "dist/main_trends.json").write_text(json.dumps(mtlib._plain(tree), ensure_ascii=False, indent=1), encoding="utf-8")
         labels = Counter(e["label"] for e in table.values())
         print("判定（年代）: " + "、".join(f"{k} {labels.get(k, 0)}" for k in mtlib.CDM_LABELS)
               + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in table.values() if e.get('within_source'))}）")
         plabels = Counter(e["label"] for e in ptable.values())
         print("判定（時代）: " + "、".join(f"{k} {plabels.get(k, 0)}" for k in mtlib.CDM_LABELS)
               + f"（分岐のうち同じ発行元の中だけ {sum(1 for e in ptable.values() if e.get('within_source'))}）")
-        print(f"INDEX.md・docs/buckets/（{len(mtlib.bucket_keys(vocab))} 件）・dist/（3 件）を作りました")
+        print(f"INDEX.md・docs/buckets/（{len(mtlib.bucket_keys(vocab))} 件）・dist/（4 件）を作りました")
     return 1 if errors else 0
 
 

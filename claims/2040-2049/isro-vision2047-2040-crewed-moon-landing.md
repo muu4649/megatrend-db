@@ -13,9 +13,9 @@ direction: 到達
 quantity: null
 conditions: 「Viksit Bharat（先進国インド）2047」に向けた国の宇宙の構想。宇宙ステーションの完成の時期はこの出典には書かれていない
 scenario: null
-trend_keys: [space-settlement, space-economy]
+trend_keys: [space-exploration-spread, space-settlement, space-economy]
 stance: 支持
-trend_keys_proposed: ["crewed-lunar-race: 2030〜2040 年代に米国・中国に続いて複数の国が有人の月探査を行う"]
+trend_keys_proposed: []
 needs: [有人宇宙船と生命維持, 大型ロケットと月着陸機, 宇宙ステーションの建設と運用]
 functions: [space-operate, extreme-environment, communicate]
 tech_domains: [宇宙]

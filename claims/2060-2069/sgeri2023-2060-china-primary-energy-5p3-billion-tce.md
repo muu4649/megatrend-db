@@ -18,9 +18,9 @@ quantity:
   baseline: 2035年に64億トン。電力消費は2035年に14.1兆kWh、2060年に16.9兆kWh
 conditions: 2030年の排出のピークと2060年のカーボンニュートラルの達成を前提にした研究院の見通し（シナリオ名の記載なし）
 scenario: null
-trend_keys: [energy-transition, carbon-neutrality]
+trend_keys: [energy-demand-peak, energy-transition, carbon-neutrality]
 stance: 支持
-trend_keys_proposed: ["energy-demand-peak: 主要国のエネルギー消費は今世紀半ばまでに頭打ちになり、その後は減る"]
+trend_keys_proposed: []
 needs: [エネルギーの使い方の効率化, 電化による化石燃料の置き換え, 新しい蓄電設備による再生可能エネルギーの受け入れ]
 functions: [energy-efficiency, energy-store, energy-generate]
 tech_domains: [送配電・パワーエレクトロニクス, 蓄電・電池・水素, 発電・再生可能エネルギー]

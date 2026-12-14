@@ -13,9 +13,9 @@ direction: 到達
 quantity: null
 conditions: 2022年12月の第4次宇宙開発振興基本計画が長期の目標として置いたもの。打ち上げ機・周回機・着陸機は独自に、軌道上の拠点や表面の基地は国際協力で進める前提。実現を約束するものではない
 scenario: null
-trend_keys: [space-economy, space-settlement]
+trend_keys: [space-exploration-spread, space-economy, space-settlement]
 stance: 支持
-trend_keys_proposed: ["deep-space-landing-spread: 2040 年代には米国・中国のほかに、韓国など中堅の宇宙国も月・火星へ探査機を着陸させる"]
+trend_keys_proposed: []
 needs: [深宇宙へ探査機を送る打ち上げ機, 火星の着陸機と表面の探査の機器, 地球と月・火星を結ぶ通信の網]
 functions: [space-operate, communicate, extreme-environment]
 tech_domains: [宇宙, 通信・ネットワーク, ロボット・自動化]

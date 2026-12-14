@@ -3,6 +3,101 @@
 # 見通しはこの一文に対して stance（支持 / 反対 / 条件付き）を付ける。反対があると「分岐」になる。
 # 当てはまる見出しが無いときは、見通しの trend_keys_proposed に「key: 一文」で提案する。
 trend_keys:
+  # --- メイン（行き先）---
+  # level: main の見出しは、メインのメガトレンド（行き先）を表す。parts は行き先を形づくる部品のサブシナリオ、
+  # related は選択肢・帰結・制約として関わるサブシナリオ。メインに届く時期は、parts のうち合意にいちばん遅く達するものが決める。
+  # level の無い見出しはサブシナリオ。サブシナリオは少なくとも 1 つのメインの parts か related に入る。
+  - key: carbon-neutrality
+    level: main
+    domain: 環境
+    statement: 温室効果ガスの排出が実質ゼロに近づく
+    timing_event: true
+    parts: [energy-transition, mobility-transformation, heavy-industry-decarbonization, shipping-fuel-transition, carbon-dioxide-removal, ccus-scale-up]
+    related: [electricity-demand-growth, hydrogen, hydrogen-trade, nuclear-fission, fusion, storage-batteries, oil-demand-peak, energy-demand-peak, oil-to-chemicals, energy-self-sufficiency, rail-modal-shift, renewable-carbon-feedstock, transport-demand-growth, critical-mineral-demand, urban-air-mobility]
+  - key: climate-change-impacts
+    level: main
+    domain: 環境
+    statement: 気温の上昇が続き、極端な気象・海面の上昇・暑さが暮らしと産業の前提になる
+    parts: [climate-warming, extreme-weather, sea-level-rise, heat-exposure]
+    related: [climate-tipping, glacier-loss, ocean-change, cooling-demand, windstorm-change, weather-modification, vector-borne-disease-spread, migration, water-stress, subsea-cable-risk]
+  - key: nature-and-food
+    level: main
+    domain: 環境
+    statement: 生物多様性・水・土壌の損失が進み、食料と水のつくり方と使い方の転換が迫られる
+    parts: [biodiversity-loss, water-stress, soil-degradation, food-system]
+    related: [pollution, ozone-layer-recovery, ocean-change]
+  - key: circular-resource-economy
+    level: main
+    domain: 経済
+    statement: 資源の制約が強まり、資源を循環させて使う経済へ移る
+    parts: [resource-scarcity, circular-economy, critical-mineral-demand]
+    related: [material-use-growth, renewable-carbon-feedstock, e-waste-growth, ocean-economy, polar-arctic, pollution, oil-to-chemicals]
+  - key: demographic-transition
+    level: main
+    domain: 社会
+    statement: 世界の人口が頂点を越えて減り始め、多くの国が高齢で小さな社会になる
+    parts: [population-peak, ageing, population-decline-developed, long-run-depopulation]
+    related: [africa-population-growth, labor-shortage, migration, urbanization, single-person-households, housing-surplus, infrastructure-renewal, education-attainment-rise, pension-strain]
+  - key: long-life-society
+    level: main
+    domain: 社会
+    statement: 寿命が延び、慢性の病気を抱えながら長く暮らす人が大きく増える
+    parts: [health-longevity, chronic-disease-burden, health-spending-growth]
+    related: [ageing, brain-science-medicine, biotech-genomics, radical-life-extension, antimicrobial-resistance, pandemic-risk, vector-borne-disease-spread, human-enhancement, heat-exposure]
+  - key: ai-and-automation
+    level: main
+    domain: 技術
+    statement: AI とロボットが社会と産業の大部分に入り、仕事と働き方が作り替えられる
+    parts: [ai-diffusion, automation-robotics, work-transformation]
+    related: [agi, labor-shortage, education-skills, human-enhancement, whole-brain-emulation, compute-demand-growth, cyber-security, tech-realization-acceleration]
+  - key: digital-infrastructure
+    level: main
+    domain: 技術
+    statement: 計算と通信の需要が増え続け、その基盤が電力・資源・物理の限界に合わせて作り替えられる
+    parts: [compute-demand-growth, data-traffic-growth, connectivity, computing-limits]
+    related: [quantum, network-energy-growth, ict-emissions-growth, leo-constellation-growth, subsea-cable-risk, digital-time-limits, cyber-security, electricity-demand-growth, molecular-data-storage]
+  - key: frontier-science-tech
+    level: main
+    domain: 技術
+    statement: 量子・生命工学・新しい材料・核融合などの新しい科学技術が、産業の基盤を作り替える
+    parts: [quantum, biotech-genomics, materials-revolution, fusion]
+    related: [computing-limits, brain-science-medicine, human-enhancement, tech-realization-acceleration, molecular-data-storage, supersonic-air-travel, agi]
+  - key: geoeconomic-shift
+    level: main
+    domain: 経済
+    statement: 世界経済と力の重心がアジアと新興国へ移り、多極化した世界になる
+    parts: [economic-power-shift, multipolarity, china-trajectory]
+    related: [china-overtakes-us, supply-chain-regionalization, global-governance, conflict-war, africa-population-growth, consumption, energy-self-sufficiency]
+  - key: growth-and-fiscal-limits
+    level: main
+    domain: 経済
+    statement: 世界の成長が鈍り、債務と格差が経済と政策の制約になる
+    parts: [growth-slowdown, debt, inequality]
+    related: [health-spending-growth, pension-strain, consumption, ageing]
+  - key: values-and-governance
+    level: main
+    domain: 価値観
+    statement: 価値観が多様になり、民主主義と国際協調のあり方が問い直される
+    parts: [values-shift, democracy-governance, global-governance]
+    related: [secularization, inequality, migration, cyber-security, conflict-war, long-term-thinking]
+  - key: beyond-earth
+    level: main
+    domain: 宇宙・地球
+    statement: 人の活動と経済が地球の外へ広がる
+    parts: [space-economy, space-exploration-spread, space-settlement]
+    related: [space-mass-settlement, interstellar, space-hazards, leo-constellation-growth, long-term-civilization]
+  - key: long-term-stewardship
+    level: main
+    domain: 技術
+    statement: 数百年〜千年先まで、廃棄物・記録・暦を管理し続ける営みが社会の仕事になる
+    parts: [nuclear-waste, long-term-archiving]
+    related: [long-term-thinking, calendar-time, digital-time-limits, astronomical-events, molecular-data-storage, long-term-civilization]
+  - key: planetary-and-existential-risks
+    level: main
+    domain: 宇宙・地球
+    statement: 地球と宇宙に由来する大きな危険と、人類の存続を脅かす危険への備えが欠かせなくなる
+    parts: [existential-risk, geologic-hazards, space-hazards]
+    related: [pandemic-risk, climate-tipping, conflict-war, agi, antimicrobial-resistance, astronomical-events]
   # --- 社会 ---
   - key: population-peak
     domain: 社会
@@ -254,10 +349,6 @@ trend_keys:
   - key: ocean-change
     domain: 環境
     statement: 海の酸性化と水温の上昇が進む
-  - key: carbon-neutrality
-    domain: 環境
-    statement: 温室効果ガスの排出が実質ゼロに近づく
-    timing_event: true
   - key: pollution
     domain: 環境
     statement: 大気・プラスチック・化学物質による汚染の負荷が続く
@@ -311,3 +402,61 @@ trend_keys:
   - key: calendar-time
     domain: 技術
     statement: 暦と時刻の基準を長い目で見て調整する必要が出る
+  # --- 採った提案（2026-12-14）---
+  - key: ict-emissions-growth
+    domain: 技術
+    statement: 情報通信技術（ICT）の温室効果ガスの排出は増え続け、世界の排出に占める割合が上がる
+  - key: network-energy-growth
+    domain: 技術
+    statement: 通信量の増加で通信網（特に無線基地局）の消費電力が大きく増え、省電力の技術が通信の伸びの前提になる
+  - key: data-traffic-growth
+    domain: 技術
+    statement: 移動・固定の通信の量は2040年以降も増え続け、網の容量と周波数の不足が続く
+  - key: leo-constellation-growth
+    domain: 宇宙・地球
+    statement: 低軌道の通信衛星群は増え続け、衛星の数は数万〜十万の規模になる
+  - key: molecular-data-storage
+    domain: 技術
+    statement: DNA などの分子にデータを書き込む記憶が、長期保存と大容量の記憶の一角を担うようになる
+  - key: ccus-scale-up
+    domain: 環境
+    statement: 二酸化炭素の回収・利用・貯留（CCUS）が、排出の実質ゼロを達成するのに欠かせない規模で使われる
+  - key: hydrogen-trade
+    domain: 経済
+    statement: 水素とその運び手（アンモニア・液化水素など）が、国をまたいで大量に取引されるエネルギーの商品になる
+  - key: energy-demand-peak
+    domain: 経済
+    statement: 主要国のエネルギー消費は今世紀半ばまでに頭打ちになり、その後は減る
+  - key: energy-self-sufficiency
+    domain: 経済
+    statement: 主要国はエネルギーの輸入依存を下げ、自給を高める方向へ進む
+  - key: oil-to-chemicals
+    domain: 経済
+    statement: 石油の主な用途は燃料から化学品・素材の原料へ移る
+  - key: e-waste-growth
+    domain: 環境
+    statement: 電子ごみ・使用済みの太陽光パネル・電池など、電気電子の廃棄物が大きく増える
+  - key: subsea-cable-risk
+    domain: 技術
+    statement: 海底ケーブルの損傷の危険は気候の変化で場所を変えながら続き、防護と修理の需要が増える
+  - key: windstorm-change
+    domain: 環境
+    statement: 気候変動で温帯の暴風が強く、多くなる
+  - key: weather-modification
+    domain: 環境
+    statement: 人が台風・豪雨などの気象に直接働きかけ、強さや進路を変える技術が実用になる
+  - key: pension-strain
+    domain: 経済
+    statement: 高齢化で公的年金の財政が厳しくなり、給付の水準が下がるか、負担が上がる
+  - key: space-exploration-spread
+    domain: 宇宙・地球
+    statement: 月・火星の探査や大型の宇宙科学ミッションを行う国が増え、宇宙の探査と観測の能力が大きく伸びる
+  - key: supersonic-air-travel
+    domain: 技術
+    statement: 超音速の旅客機が再び開発・運航され、長距離の移動時間が縮む
+  - key: whole-brain-emulation
+    domain: 技術
+    statement: 人の脳を計算機上に写した知能が実用になる
+  - key: tech-realization-acceleration
+    domain: 技術
+    statement: いま構想されている未来技術の大半は、2040年までに技術として実現する

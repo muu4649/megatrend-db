@@ -18,9 +18,9 @@ quantity:
   baseline: 世界経済が数週間ごとに倍になる
 conditions: 人の脳を計算機上に写す技術が安く使えるようになり、標準的な経済学の理論がそのまま当てはまると仮定。2116年は刊行年に1世紀を足した担当の換算
 scenario: null
-trend_keys: [agi, work-transformation]
+trend_keys: [whole-brain-emulation, agi, work-transformation]
 stance: 条件付き
-trend_keys_proposed: ["whole-brain-emulation: 人の脳を計算機上に写した知能が実用になる"]
+trend_keys_proposed: []
 needs: [脳を写す計測と計算の技術, 機械の知能が大半の労働を担う社会の制度]
 functions: [compute, automate-labor, heat-manage]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]

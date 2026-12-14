@@ -18,9 +18,9 @@ quantity:
   baseline: null
 conditions: '需要の伸びが低いシナリオと高いシナリオの差による推計の幅（中位の値は報道発表に無い）。固定無線アクセス（FWA）とモノのインターネット（IoT）の通信を含む。第6世代の移動通信（6G）の新しい用途（XR・AI など）が広がるほど高い側になる'
 scenario: null
-trend_keys: [connectivity, compute-demand-growth, ai-diffusion]
+trend_keys: [data-traffic-growth, connectivity, compute-demand-growth]
 stance: 支持
-trend_keys_proposed: ["data-traffic-growth: 移動・固定の通信の量は2040年以降も増え続け、網の容量と周波数の不足が続く"]
+trend_keys_proposed: []
 needs: ['都市部の基地局の容量の拡大', '移動通信の周波数の確保', '上りの通信の増加への対応']
 functions: [communicate, connect-people]
 tech_domains: [通信・ネットワーク]

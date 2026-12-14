@@ -17,6 +17,10 @@ same_institution:
   # 総合科学技術・イノベーション会議は内閣府の会議。ムーンショット目標 7 は健康・医療戦略推進本部の決定で、内閣府の事業
   CSTI: CAO
   健康・医療戦略推進本部決定: CAO
+  # 核融合エネルギー科学諮問委員会はエネルギー省の科学局に置かれた諮問委員会
+  FESAC: DOE
+  # 科学技術政策局は大統領府（ホワイトハウス）の中の局
+  OSTP: White House
   # 航空宇宙局の各センター
   NASA GSFC: NASA
   NASA JPL: NASA
@@ -27,6 +31,7 @@ same_institution:
   DG ENER: EC
   DG GROW: EC
   DG MOVE: EC
+  DG RTD: EC
   JRC: EC
   # 国際資源パネルは国連環境計画が事務局を置くパネルで、報告は国連環境計画が出す
   IRP: UNEP

@@ -18,9 +18,9 @@ quantity:
   baseline: 中国の石油需要全体は2026〜2030年に頭打ち
 conditions: 電気自動車が旅客輸送の燃料を置き換え、石油需要全体が2030年までに頭打ちになる研究院の見通しの中での値（シナリオ名の記載なし）
 scenario: null
-trend_keys: [energy-transition]
+trend_keys: [oil-to-chemicals, energy-transition]
 stance: 支持
-trend_keys_proposed: ["oil-to-chemicals: 石油の主な用途は燃料から化学品・素材の原料へ移る"]
+trend_keys_proposed: []
 needs: [精製設備の化学品向けへの転換, 化学・新素材の原料の確保, 化学品の脱炭素とリサイクル]
 functions: [material-substitute, material-recover, carbon-capture]
 tech_domains: [材料・化学]

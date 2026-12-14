@@ -18,9 +18,9 @@ quantity:
   baseline: 2030年は8〜20TWh（楽観〜控えめ）
 conditions: 通信量の増加が続く前提で、控えめなケース（Modest）は2030年までと同じ改善の速さが続くと置き、楽観的なケース（Optimistic）は光電融合などの効果を大きく見込む。ルータと無線基地局の部品と、網の作り・ソフトウェアの効果を積み上げた推計。2050年は予測の信頼性は高くないと出典が断る
 scenario: null
-trend_keys: [compute-demand-growth, electricity-demand-growth, connectivity]
+trend_keys: [network-energy-growth, compute-demand-growth, electricity-demand-growth]
 stance: 支持
-trend_keys_proposed: ["network-energy-growth: 通信量の増加で通信網（特に無線基地局）の消費電力が大きく増え、省電力の技術が通信の伸びの前提になる"]
+trend_keys_proposed: []
 needs: [無線基地局の省電力化, 通信網の電力を織り込んだ電源の計画, 光と電子をつなぐ部品の低電力化]
 functions: [energy-efficiency, communicate, energy-generate]
 tech_domains: [通信・ネットワーク, 光・フォトニクス, 半導体・電子部品]

@@ -13,9 +13,9 @@ direction: 維持
 quantity: null
 conditions: 暴風に限った見通しで、熱波・河川と沿岸の洪水・干ばつは同じ評価で増えるとされる。暴風の項には年や気温上昇の水準が書かれておらず、2100 年は PESETA IV の他の項目に合わせた代表の年
 scenario: null
-trend_keys: [extreme-weather]
-stance: 条件付き
-trend_keys_proposed: ["windstorm-change: 気候変動で温帯の暴風が強く、多くなる"]
+trend_keys: [windstorm-change, extreme-weather]
+stance: 反対
+trend_keys_proposed: []
 needs: [資産の増加に見合う暴風の保険, 建物とインフラの耐風]
 functions: [exchange-value, structure-durable]
 tech_domains: [金融・サービス・ビジネス方法, 建設・土木・都市]

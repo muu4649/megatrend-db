@@ -81,9 +81,9 @@ updated: 2026-12-10
 | `quantity` | | 数値があるとき。`value`・`unit` と、幅（`low`・`high`）、比べる基準（`baseline`。基準の年の値か、同じ年の基準のシナリオ・中位の推計の値。途中の年の値や別の結果は本文に書く） |
 | `conditions` | ○ | 前提・条件。無条件なら「無条件」 |
 | `scenario` | | シナリオの名前（シナリオ集の名前も）。`certainty` がシナリオのときは必ず書く。モデル予測でも、発行元が名前を付けた推計（公表政策シナリオ（STEPS）など）は書いてよい |
-| `trend_keys` | ○ | `vocab/trend_keys.yaml` の key を 1〜3 個 |
+| `trend_keys` | ○ | `vocab/trend_keys.yaml` の key を 1〜3 個。最初は、その見通しが直接述べるサブシナリオ（行き先そのものを述べる見通しだけメイン） |
 | `stance` | ○ | 最初の `trend_keys` の statement に対して: 支持／反対／条件付き |
-| `trend_keys_proposed` | | 当てはまる見出しが無いとき「key: 主流の見方の一文」で提案 |
+| `trend_keys_proposed` | | 当てはまる見出しが無いとき「key: 主流の見方の一文（メイン: メインの key の構成か関連）」で提案 |
 | `needs` | ○ | この見通しが本当なら生まれる社会・市場のニーズ（短い句を 1〜3 個） |
 | `functions` | ○ | 需要が増える要求機能を `vocab/functions.yaml` の key から 1〜4 個 |
 | `tech_domains` | | `vocab/tech_domains.yaml` の key |
@@ -142,5 +142,33 @@ updated: 2026-12-10
 | 沈黙 | その年代に見通しが無いが、前後の年代にはある |
 
 合意の根拠が計画・目標・シナリオ・推測だけで、予測（確定・準確定・モデル予測・専門家予測）が 1 件も無いときは、一覧で「*」を付けます。政府や企業の目標がそろっていることと、予測がそろっていることは別だからです。
+
+## 流れの見出しの 2 段（メインとサブシナリオ）
+
+`vocab/trend_keys.yaml` の見出しは 2 段です。
+
+| 段 | 書き方 | 意味 |
+|---|---|---|
+| メインのメガトレンド | `level: main` と、`parts`・`related` を書く | 行き先。部品のサブシナリオの変化がそろった先にある変化 |
+| サブシナリオ | `level` を書かない | 行き先を形づくる変化（`parts`、構成）か、行き先に関わる選択肢・帰結・制約（`related`、関連） |
+
+```yaml
+  - key: carbon-neutrality
+    level: main
+    domain: 環境
+    statement: 温室効果ガスの排出が実質ゼロに近づく
+    timing_event: true
+    parts: [energy-transition, mobility-transformation, heavy-industry-decarbonization, shipping-fuel-transition, carbon-dioxide-removal, ccus-scale-up]
+    related: [electricity-demand-growth, hydrogen, nuclear-fission, fusion, storage-batteries]
+```
+
+`scripts/check.py` は次を検査します。
+
+- メインには `parts` を 1 つ以上書く。`parts`・`related` に書けるのはサブシナリオだけで、メインの下にメインは置かない
+- 同じサブシナリオを、1 つのメインの `parts` と `related` の両方に書かない
+- サブシナリオは、少なくとも 1 つのメインの `parts` か `related` に入れる。複数のメインに入ってよい
+- `level` に書けるのは `main` だけ
+
+部品がそろう年代は、メインの部品（`parts`）のすべてがどこかの年代で合意に達するとき、合意にいちばん遅く達する部品が最初に合意した年代です。合意に達しない部品があれば決めません。いちばん遅い部品と合意に達しない部品をボトルネックと呼びます。`INDEX.md` の「メインのメガトレンドと部品のサブシナリオ」と、MCP の `mt_tree` が示します。
 
 あわせて、`kind` が事象・閾値の見通しで `target_year` の幅が 20 年以上に開いているものを「時期の分岐」として示します。方向が合っていても、時期は外れやすいためです。

@@ -18,7 +18,7 @@ quantity:
   baseline: 排出基準が残るケースで40〜46%、除くケースで約18%
 conditions: 環境保護庁（EPA）の2027〜2032年型車の排出基準が残るケースと、それを除くケースの比較。電気自動車と充電設備の税額控除の早期終了は全ケースで反映
 scenario: null
-trend_keys: [energy-transition, storage-batteries]
+trend_keys: [mobility-transformation, energy-transition, storage-batteries]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [車載電池の量産, 充電設備の整備, 運輸部門の電化に伴う電力網の増強]

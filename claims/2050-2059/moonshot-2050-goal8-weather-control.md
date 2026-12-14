@@ -13,9 +13,9 @@ direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。温暖化で台風・豪雨が激甚化・増加していることが前提。気象への介入には社会の合意・倫理・国内外のルールづくりが要る
 scenario: null
-trend_keys: [extreme-weather, climate-warming]
-stance: 条件付き
-trend_keys_proposed: ["weather-modification: 人が台風・豪雨などの気象に直接働きかけ、強さや進路を変える技術が実用になる"]
+trend_keys: [weather-modification, extreme-weather]
+stance: 支持
+trend_keys_proposed: []
 needs: [台風・豪雨による被害の軽減, 気象への介入を管理する国際的なルールと合意]
 functions: [disaster-protect, climate-adapt, sense-measure, govern-trust]
 tech_domains: [防災・気候適応, センサ・計測, 計算・AI・ソフトウェア]

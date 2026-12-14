@@ -18,9 +18,9 @@ quantity:
   baseline: 2021年度の Scope 1+2 の排出は1,270万トン。2025年度は1,000万トン（21.2%減）。2030年度に45%減（計画）、2035年度に60%減・2040年度に70%減（目安）
 conditions: 日本郵船グループの脱炭素の計画（Progress Report 2026、2026年10月）。1.5℃に沿う道筋に合わせた自社の排出の総量の目標で、2050年度に残る排出は二酸化炭素除去のクレジットの購入で相殺する。2035・2040年度は目安（Indicative Checkpoint）
 scenario: null
-trend_keys: [carbon-neutrality, carbon-dioxide-removal, energy-transition]
+trend_keys: [shipping-fuel-transition, carbon-neutrality, carbon-dioxide-removal]
 stance: 条件付き
-trend_keys_proposed: ["shipping-fuel-transition: 国際海運の燃料は重油から、アンモニア・メタノール・水素・バイオ燃料などの低排出の燃料へ今世紀半ばまでに移る"]
+trend_keys_proposed: []
 needs: [複数の燃料を使える船（デュアルフューエル船）への入れ替え, バイオ燃料・合成燃料の調達, 二酸化炭素除去のクレジット]
 functions: [move-transport, energy-efficiency, carbon-capture]
 tech_domains: [輸送機器・モビリティ, 水処理・環境]
