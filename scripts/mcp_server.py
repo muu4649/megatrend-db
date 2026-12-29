@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import importlib.metadata
+import json
 import sys
 from collections import Counter
 from pathlib import Path
@@ -70,8 +71,9 @@ _STATE: dict[str, Any] = {}
 # 読み込み（ファイルが変わったら読み直す）
 # ---------------------------------------------------------------------------
 def _signature() -> tuple[int, int, int]:
-    """出典・見通し・語彙のファイルの数と更新時刻."""
-    files = list(mtlib.claim_paths(ROOT)) + mtlib.source_paths(ROOT) + sorted((ROOT / "vocab").glob("*.yaml"))
+    """出典・見通し・語彙・データの版のファイルの数と更新時刻."""
+    files = (list(mtlib.claim_paths(ROOT)) + mtlib.source_paths(ROOT) + sorted((ROOT / "vocab").glob("*.yaml"))
+             + [ROOT / "datapackage.json"])
     times = []
     for f in files:
         try:
@@ -81,8 +83,26 @@ def _signature() -> tuple[int, int, int]:
     return len(times), max(times, default=0), sum(times)
 
 
+def _data_version() -> str | None:
+    """フォルダのデータの版（datapackage.json の version）. ファイルが無ければ None."""
+    try:
+        return json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8")).get("version")
+    except (FileNotFoundError, ValueError):
+        return None
+
+
 def _db() -> dict[str, Any]:
-    """語彙・見通し・判定の表を返す. 前に読んだときからファイルが変わっていれば読み直す."""
+    """語彙・見通し・判定の表を返す. 前に読んだときからファイルが変わっていれば読み直す.
+
+    git pull でデータの版が変わり、動いているサーバー（読み込んだ道具の版）と食い違うときは、
+    古い道具で新しい形のデータを読んで誤った判定を返さないよう、答えずに再接続を求める。
+    """
+    version = _data_version()
+    if version is not None and version != mtlib.DATA_VERSION:
+        raise InputError(
+            f"データの版（{version}）が、動いているサーバーの版（{mtlib.DATA_VERSION}）と違います。"
+            "git pull で道具とデータの形が変わりました。Claude Code や Claude Desktop を開き直すか、"
+            "/mcp で megatrend-db を再接続してから、もう一度呼んでください")
     sig = _signature()
     if _STATE.get("sig") != sig or _STATE.get("root") != ROOT:
         vocab = mtlib.load_vocab(ROOT)
@@ -251,6 +271,7 @@ def mt_overview() -> dict[str, Any]:
         "sources": len(db["sources"]),
         "scenarios": len({(c.source_id, c.scenario_id) for c in claims}),
         "publishers": len({c.publisher for c in claims}),
+        "data_version": mtlib.DATA_VERSION,
         "rule_version": mtlib.RULE_VERSION,
         "views": {k: per_view.get(k, 0) for k in mtlib.VIEWS},
         "unreadable_files": len(db["errors"]),
@@ -755,7 +776,8 @@ def main() -> int:
     args = ap.parse_args()
     if args.check:
         db = _db()
-        print(f"見通し {len(db['claims'])} 件、発行元 {len({c.publisher for c in db['claims']})}、"
+        print(f"データの版 {mtlib.DATA_VERSION}（判定の規則 {mtlib.RULE_VERSION}）。見通し {len(db['claims'])} 件、"
+              f"出典 {len(db['sources'])} 件、発行元 {len({c.publisher for c in db['claims']})}、"
               f"読めないファイル {len(db['errors'])} 件")
         try:
             version = importlib.metadata.version("mcp")

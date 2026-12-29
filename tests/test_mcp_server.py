@@ -130,6 +130,20 @@ def test_reload_when_files_change(tmp_path, monkeypatch):
     assert ms.mt_overview()["claims"] == 3
 
 
+def test_version_mismatch_asks_to_reconnect(tmp_path, monkeypatch):
+    """git pull でデータの版が変わったら、古い道具で読まずに再接続を求める."""
+    shutil.copytree(ROOT / "vocab", tmp_path / "vocab")
+    shutil.copytree(ROOT / "sources", tmp_path / "sources")
+    (tmp_path / "examples" / "seeds").mkdir(parents=True)
+    monkeypatch.setattr(ms, "ROOT", tmp_path)
+    assert ms.mt_overview()["data_version"] == mtlib.DATA_VERSION
+    (tmp_path / "datapackage.json").write_text('{"version": "99.0.0"}', encoding="utf-8")
+    with pytest.raises(ms.InputError, match="再接続"):
+        ms.mt_overview()
+    (tmp_path / "datapackage.json").write_text(f'{{"version": "{mtlib.DATA_VERSION}"}}', encoding="utf-8")
+    assert ms.mt_overview()["claims"] == 0
+
+
 def test_server_over_mcp():
     pytest.importorskip("mcp")
     from mcp import Client

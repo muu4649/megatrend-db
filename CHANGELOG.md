@@ -15,6 +15,7 @@
 - 配布の形を足した。`dist/` に出典・シナリオ・数値・判定の表（`sources.csv`・`scenarios.csv`・`quantities.csv`・`cdm.csv`）を足し、`datapackage.json`（Data Package v2）で表と列を、`schema/` の JSON Schema で出典と見通しの形を記述する。`CITATION.cff` で引用の形を示す。GitHub Actions で、push とプルリクエストのたびに検査・試験・生成物の一致を確かめる
 - MCP の道具に `mt_sources`（出典とシナリオの一覧）を足した（道具は 10 個）。`mt_cdm` は票・根拠の量・一致の度合い・箱・目標と見込みのずれを返し、箱とずれで絞れる。`mt_search` は見方・シナリオの型・出典で絞れる。`mt_get_claim` は出典のファイルも添える
 - 収集の手引きを新しい形にした（`templates/source.yaml` を足し、`templates/_brief.md`・`collect/README.md` を書き直した）。データの版は 2.0.0（`datapackage.json`・`CITATION.cff`）
+- MCP サーバーは、動いているサーバーの版とデータの版（`datapackage.json` の version）が違うとき、答えずに再接続を求める。2.0.0 より前に起動したサーバーにはこの確かめが無いので、取り込んだら Claude Code や Claude Desktop を開き直す
 
 ## 2026-12-14（流れの 2 段と第 5 陣）
 
