@@ -1,0 +1,20 @@
+id: worldbank-tdth2012
+title: 'Turn Down the Heat: Why a 4°C Warmer World Must Be Avoided'
+publisher: 世界銀行（World Bank）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2012
+series: Turn Down the Heat
+edition: null
+url: https://ca1-clm.edcdn.com/assets/turn_down_the_heat_11-16-12.pdf?v=1679477788
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: pledges-not-met
+  type: ストレス
+  name: Turn Down the Heat（2012）の、各国の排出削減の約束が守られない場合

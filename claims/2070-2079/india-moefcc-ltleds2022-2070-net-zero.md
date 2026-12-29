@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 到達
 quantity: null
 conditions: 国の事情に応じた速さで進め、先進国からの資金・技術の移転と能力の構築の支援を前提とする。移行の費用の見積もりはまだ暫定で、楽観的すぎるおそれがあると戦略自身が述べている
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [送電網の強化を伴う再生可能エネルギーの拡大, 産業の電化と低排出の水素への転換, 移行に要する数兆ドル規模の資金]
 functions: [energy-generate, energy-transmit, carbon-capture, exchange-value]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: India's Long-Term Low-Carbon Development Strategy（国連気候変動枠組条約への提出）
-  publisher: インド 環境・森林・気候変動省（MoEFCC）
-  publisher_type: 政府
-  region: その他
-  country: インド
-  year: 2022
-  series: null
-  url: https://unfccc.int/sites/default/files/resource/India_LTLEDS.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: india-moefcc-ltleds2022
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016〜2018年の平均の成長率。うち人口の要因は1.1ポイント。インドの人口の要因による押し下げは約2.8ポイント
 conditions: 現行の政策が続く基本の推計。世界の人口増加率は2080〜2100年にほぼゼロになる前提
-scenario: null
 trend_keys: [growth-slowdown, ageing, population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が増えない時代の成長の源泉, 新興国での早めの高齢化への備え]
 functions: [automate-labor, extend-healthspan, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 医薬・バイオ]
-source:
-  title: 'World Economic Outlook, April 2025: A Critical Juncture Amid Policy Shifts - Chapter 2（人口の高齢化）'
-  publisher: 国際通貨基金（IMF）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IMF World Economic Outlook
-  url: https://www.imf.org/-/media/files/publications/weo/2025/april/english/ch2.pdf.md
-  accessed: 2026-12-10
-  language: en
+source_id: imf-weo2025apr
+scenario_id: main
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

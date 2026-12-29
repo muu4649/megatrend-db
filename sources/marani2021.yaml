@@ -1,0 +1,20 @@
+id: marani2021
+title: Intensity and frequency of extreme novel epidemics
+publisher: Marani ほか（パドヴァ大学・デューク大学）、米国科学アカデミー紀要（PNAS）
+publisher_type: 学術
+region: 欧州
+country: イタリア
+year: 2021
+series: null
+edition: null
+url: https://doi.org/10.1073/pnas.2105482118
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

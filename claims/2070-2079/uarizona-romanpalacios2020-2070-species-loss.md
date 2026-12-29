@@ -17,24 +17,14 @@ quantity:
   high: 30
   baseline: 移動による逃げ方だけを考えると57〜70%。最も極端な気候モデルでは55%
 conditions: 中程度の排出（RCP4.5）で16%、多い排出（RCP8.5）で30%。種が高い所へ移る速さに加え、暑さへの耐え方（生態的地位）の変化を考えた場合。気候モデルの平均
-scenario: null
 trend_keys: [biodiversity-loss, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑さで消える種の生息地の保全と移動の経路, 種の分布の変化の継続的な観測, 熱帯の動物の保全]
 functions: [ecosystem-restore, sense-measure, climate-adapt]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
-  title: Recent responses to climate change reveal the drivers of species extinction and survival
-  publisher: アリゾナ大学（UA）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7049143/
-  accessed: 2026-12-11
-  language: en
+source_id: uarizona-romanpalacios2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

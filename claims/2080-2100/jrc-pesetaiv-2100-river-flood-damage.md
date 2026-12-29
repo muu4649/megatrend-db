@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在（金額はページに示されていない）
 conditions: 気候変動の緩和も適応もしない場合。温暖化に加え、洪水の起きやすい地域での開発が続く前提。緩和で影響を大きく減らせ、適応でさらに減らせる
-scenario: null
 trend_keys: [extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [堤防・遊水地などの洪水の防護, 洪水の予測と早期の警報, 洪水の危険を踏まえた土地利用]
 functions: [disaster-protect, climate-adapt, sense-measure]
 tech_domains: [建設・土木・都市, 防災・気候適応, センサ・計測]
-source:
-  title: "JRC PESETA IV: Climate change impacts and adaptation in Europe"
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2020
-  series: JRC PESETA
-  url: https://joint-research-centre.ec.europa.eu/peseta-projects/jrc-peseta-iv_en
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-pesetaiv
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

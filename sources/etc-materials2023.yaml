@@ -1,0 +1,24 @@
+id: etc-materials2023
+title: Material and Resource Requirements for the Energy Transition - Copper factsheet
+publisher: エネルギー移行委員会（ETC）
+publisher_type: シンクタンク
+region: 欧州
+country: 英国
+year: 2023
+series: null
+edition: null
+url: https://www.energy-transitions.org/app/uploads/2023/07/ETC_Materials_Factsheets_copper.pdf
+other_urls:
+- https://www.energy-transitions.org/app/uploads/2023/07/ETC_Materials_Factsheet_Lithium.pdf
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bd-mer
+  type: 目標への道筋
+  name: Baseline Decarbonisation（上限）と Maximum Efficiency and Recycling（下限）（ETC Material and Resource Requirements for the Energy Transition）
+- id: mer
+  type: 目標への道筋
+  name: Maximum Efficiency and Recycling（ETC Material and Resource Requirements for the Energy Transition）

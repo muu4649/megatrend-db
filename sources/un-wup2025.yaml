@@ -1,0 +1,21 @@
+id: un-wup2025
+title: 'World Urbanization Prospects 2025 - Summary of Results（UN News「Cities now home to nearly half of humanity: UN report」2025年11月18日）'
+publisher: 国連経済社会局 人口部（UN DESA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: UN World Urbanization Prospects
+edition: null
+url: https://news.un.org/en/story/2025/11/1166395
+other_urls:
+- https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

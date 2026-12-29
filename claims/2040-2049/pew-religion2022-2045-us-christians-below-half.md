@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020 年にキリスト教徒 64%、無宗教 30%、その他の宗教 約 6%
 conditions: 宗教の変化が多い 15〜29 歳でキリスト教を離れる人の割合が、上限を置かずに上がり続けると置いたシナリオ。出生・死亡・移民は各シナリオで同じ
-scenario: Rising disaffiliation without limits（ピュー・リサーチ・センター「Modeling the Future of Religion in America」の 4 つのシナリオの一つ）
 trend_keys: [secularization, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [宗教に頼らない地域のつながりと支え合いの場, 葬儀・儀礼の多様化への対応]
 functions: [connect-people]
 tech_domains: []
-source:
-  title: "Modeling the Future of Religion in America"
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2022
-  series: null
-  url: https://www.pewresearch.org/religion/2022/09/13/modeling-the-future-of-religion-in-america/
-  accessed: 2026-12-11
-  language: en
+source_id: pew-religion2022
+scenario_id: rising-without-limits
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

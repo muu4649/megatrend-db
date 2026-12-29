@@ -1,0 +1,20 @@
+id: gbd2019
+title: 'Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: an analysis for the Global Burden of Disease Study 2019'
+publisher: ワシントン大学 保健指標評価研究所（IHME）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2022
+series: Global Burden of Disease Study（GBD 2019 Dementia Forecasting Collaborators、The Lancet Public Health）
+edition: null
+url: https://pubmed.ncbi.nlm.nih.gov/34998485/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

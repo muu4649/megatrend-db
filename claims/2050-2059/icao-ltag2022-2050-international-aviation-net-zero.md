@@ -12,24 +12,14 @@ domain: [環境, 政治]
 direction: 到達
 quantity: null
 conditions: 国際民間航空機関（ICAO）第41回総会の決議 A41-21 による長期の願望目標（LTAG）。個々の国に特定の義務や約束を課さず、各国はそれぞれの事情と時間軸で貢献する
-scenario: null
 trend_keys: [carbon-neutrality, global-governance]
 stance: 支持
 trend_keys_proposed: []
 needs: [持続可能な航空燃料などの低炭素燃料の大量の供給, 排出の少ない機体と運航の方法]
 functions: [move-transport, energy-efficiency, lightweight]
 tech_domains: [輸送機器・モビリティ, 材料・化学, 蓄電・電池・水素]
-source:
-  title: Long term global aspirational goal (LTAG) for international aviation
-  publisher: 国際民間航空機関（ICAO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: null
-  url: https://www.icao.int/environmental-protection/Pages/LTAG.aspx
-  accessed: 2026-12-10
-  language: en
+source_id: icao-ltag2022
+scenario_id: plan
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

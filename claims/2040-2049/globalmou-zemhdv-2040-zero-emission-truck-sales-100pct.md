@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 途中の目標は2030年に30%
 conditions: 覚書に加わった国・地域の目標で、法的な拘束力は無い。ページの一覧の国・地域は44で、米国・英国・カナダ・ブラジル・メキシコなどを含み、中国と日本は含まない
-scenario: null
 trend_keys: [mobility-transformation, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [排出ゼロのトラックとバス, 大型車の充電と水素の充填の網, 物流の拠点の電力の確保]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Global Memorandum of Understanding on Zero-Emission Medium- and Heavy-Duty Vehicles – National Endorsements
-  publisher: Global Commercial Vehicle Drive to Zero（CALSTART）
-  publisher_type: 財団・市民団体
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://globaldrivetozero.org/mou-nations/
-  accessed: 2026-12-10
-  language: en
+source_id: globalmou-zemhdv
+scenario_id: plan
 verification: 一部未検証
 collected_by: logi-b
 updated: 2026-12-10

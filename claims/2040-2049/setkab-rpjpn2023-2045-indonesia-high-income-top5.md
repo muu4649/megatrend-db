@@ -17,24 +17,14 @@ quantity:
   high: 30300
   baseline: 貧困率は 2023 年の 9.57% から 2045 年に 0.5〜0.8% へ下げる目標
 conditions: 国家長期開発計画（RPJPN）2025〜2045 年の案の発表時の目標。世界 5 位の経済は「なりうる」可能性として示された
-scenario: null
 trend_keys: [economic-power-shift, consumption]
 stance: 支持
 trend_keys_proposed: []
 needs: [新興国の中間層の市場, 社会基盤と産業の投資, 人材の育成]
 functions: [exchange-value, learn-transfer-skill, supply-localize]
 tech_domains: []
-source:
-  title: "President Jokowi Calls for Realizing Indonesia's 2045 Vision"
-  publisher: インドネシア内閣官房（Setkab）
-  publisher_type: 政府
-  region: その他
-  country: インドネシア
-  year: 2023
-  series: null
-  url: https://setkab.go.id/en/president-jokowi-calls-for-realizing-indonesias-2045-vision/
-  accessed: 2026-12-11
-  language: en
+source_id: setkab-rpjpn2023
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

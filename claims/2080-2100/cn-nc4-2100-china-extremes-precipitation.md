@@ -17,24 +17,14 @@ quantity:
   high: 10
   baseline: 極端現象の変化は1995〜2014年の平均との比較（高排出の経路の図）
 conditions: 第6次結合モデル相互比較計画（CMIP6）などの全球・地域の気候モデルによる、排出の経路ごとの予測。極端現象の地図は高排出の経路
-scenario: null
 trend_keys: [extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の大雨・内水氾濫への備え, 熱波の早期警報, 北部の水資源の管理]
 functions: [disaster-protect, climate-adapt, sense-measure]
 tech_domains: [防災・気候適応, 建設・土木・都市, センサ・計測]
-source:
-  title: 中华人民共和国气候变化第四次国家信息通报
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
-  url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-nc4
+scenario_id: main
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

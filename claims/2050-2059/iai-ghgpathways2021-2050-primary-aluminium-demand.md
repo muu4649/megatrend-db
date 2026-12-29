@@ -17,24 +17,14 @@ quantity:
   high: 40
   baseline: 報告書の時点の一次アルミニウムの需要（基準年は紹介ページに記載なし）
 conditions: 業界団体の見通しで、IEA の Beyond 2 Degree Scenario に沿う枠組み。同じ期間に使用済み品のスクラップからの再生アルミニウムは 3 倍超に増える。1.5℃ に沿う削減の道筋は別に描かれている
-scenario: null
 trend_keys: [material-use-growth, heavy-industry-decarbonization]
 stance: 支持
 trend_keys_proposed: []
 needs: [一次アルミニウムの製錬の電力の脱炭素化, ボーキサイトとアルミナの調達, 軽量な部材への置き換え]
 functions: [lightweight, resource-secure, energy-efficiency]
 tech_domains: [金属・鉱業, 輸送機器・モビリティ]
-source:
-  title: Aluminium Sector Greenhouse Gas Pathways to 2050
-  publisher: 国際アルミニウム協会（IAI）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://international-aluminium.org/resource/aluminium-sector-greenhouse-gas-pathways-to-2050-2021/
-  accessed: 2026-12-10
-  language: en
+source_id: iai-ghgpathways2021
+scenario_id: main
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

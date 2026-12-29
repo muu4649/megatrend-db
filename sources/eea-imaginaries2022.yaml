@@ -1,0 +1,20 @@
+id: eea-imaginaries2022
+title: 'Imagining sustainable futures for Europe in 2050: a co-creation project of the EEA and its country network Eionet - Imaginary 4: Ecotopia'
+publisher: 欧州環境機関（EEA）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2022
+series: null
+edition: null
+url: https://www.eea.europa.eu/en/analysis/publications/imagining-sustainable-futures-for-europe/imaginary-4-ecotopia
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: ecotopia
+  type: 目標への道筋
+  name: 2050年の持続可能な欧州の想像図の「エコトピア」（Ecotopia）

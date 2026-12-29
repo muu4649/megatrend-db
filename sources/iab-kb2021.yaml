@@ -1,0 +1,23 @@
+id: iab-kb2021
+title: Projektion des Erwerbspersonenpotenzials bis 2060 – Demografische Entwicklung lässt das Arbeitskräfteangebot stark schrumpfen（IAB-Kurzbericht 25/2021）
+publisher: 労働市場・職業研究所（IAB）
+publisher_type: 公的研究機関
+region: 欧州
+country: ドイツ
+year: 2021
+series: IAB-Kurzbericht
+edition: null
+url: https://doku.iab.de/kurzber/2021/kb2021-25.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: de
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: s4
+  type: 変種
+  name: 労働市場・職業研究所（IAB）「Projektion des Erwerbspersonenpotenzials bis 2060」の Szenario 4（純移入 年40万人）

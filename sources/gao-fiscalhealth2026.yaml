@@ -1,0 +1,20 @@
+id: gao-fiscalhealth2026
+title: 'The Nation''s Fiscal Health: Urgent and Sustained Action Needed to Improve the Fiscal Outlook (GAO-26-108610)'
+publisher: 米国会計検査院（GAO）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2026
+series: GAO The Nation's Fiscal Health
+edition: null
+url: https://www.gao.gov/products/gao-26-108610
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

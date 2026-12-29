@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 基準のシナリオ S1（最先端の正極の技術、今の電池の寿命、今の回収・リサイクルの水準が続く）。電動車と電気バスの普及は論文のモデルの前提による
-scenario: S1（基準）
 trend_keys: [critical-mineral-demand, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [コバルトの一次供給の拡大, コバルトを減らした正極材料, 使用済み電池からのコバルトの回収]
 functions: [resource-secure, material-substitute, material-recover]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 材料・化学]
-source:
-  title: Battery technology and recycling alone will not save the electric mobility transition from future cobalt shortages
-  publisher: 中南大学（CSU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2022
-  series: Nature Communications
-  url: https://www.nature.com/articles/s41467-022-29022-z
-  accessed: 2026-12-14
-  language: en
+source_id: zeng2022
+scenario_id: s1
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

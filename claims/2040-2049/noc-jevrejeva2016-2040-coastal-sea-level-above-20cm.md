@@ -17,24 +17,14 @@ quantity:
   high: 40
   baseline: null
 conditions: 世界の平均気温が2040年までに2℃上がる場合の、沿岸ごとの海面の推計。海洋の流れによる地域の差を含み、地盤沈下は別に効く
-scenario: null
 trend_keys: [sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の堤防と高潮の防護の強化, 地盤沈下の監視と対策, 沿岸の都市と港の浸水の予測]
 functions: [climate-adapt, disaster-protect, sense-measure]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: Coastal cities at risk from rapid sea-level rise with warming above two degrees
-  publisher: 英国国立海洋学センター（NOC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://www.sciencedaily.com/releases/2016/11/161108073152.htm
-  accessed: 2026-12-11
-  language: en
+source_id: noc-jevrejeva2016
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2040-b
 updated: 2026-12-11

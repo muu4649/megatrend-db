@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 推計の時点で約3%
 conditions: 制度や政策の改革が行われない基本の推計（ベースライン）。中国・インドなど大きな新興国の成長の鈍化が主な要因
-scenario: null
 trend_keys: [growth-slowdown, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [低成長のもとでの年金・医療・介護の財源の確保, 労働参加と生産性を高める改革]
 functions: [automate-labor, learn-transfer-skill, exchange-value]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 'The long game: Fiscal outlooks to 2060 underline need for structural reform（OECD Economic Policy Papers）の報道（ORF「OECD: Halbierung des Weltwirtschaftswachstums bis 2060」）'
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: OECD long-term scenarios to 2060
-  url: https://orf.at/stories/3233299/
-  accessed: 2026-12-10
-  language: de
+source_id: oecd-longgame2021
+scenario_id: main
 verification: 一部未検証
 collected_by: intl-b
 updated: 2026-12-10

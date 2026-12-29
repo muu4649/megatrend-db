@@ -1,0 +1,20 @@
+id: iab-ki2025
+title: 'Künstliche Intelligenz: Potenzielle Effekte für den deutschen Arbeitsmarkt（IAB-Forschungsbericht 23/2025）'
+publisher: 労働市場・職業研究所（IAB）
+publisher_type: 公的研究機関
+region: 欧州
+country: ドイツ
+year: 2025
+series: IAB-Forschungsbericht
+edition: null
+url: https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: de
+license: null
+supersedes: null
+scenarios:
+- id: ki
+  type: 変種
+  name: KI-Szenario（AI シナリオ、BIBB-IAB 資格・職業の推計（QuBe）の第8波）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2040年
 conditions: 第12回デルファイ調査の都市・建築・土木・交通分野（国土利用・保全の細目）のトピックの2回目の回答の集計。同じ調査の環境・資源・エネルギー分野の同種のトピックは2053年
-scenario: null
 trend_keys: [space-economy, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [国土の土地を使わない大規模な電源, 宇宙から地上への無線による送電]
 functions: [energy-generate, energy-transmit, space-operate]
 tech_domains: [宇宙, 発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: nistep12
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

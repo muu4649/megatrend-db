@@ -12,24 +12,14 @@ domain: [政治, 経済]
 direction: 到達
 quantity: null
 conditions: 2035年までに社会主義現代化を基本的に実現し、その上でさらに15年取り組む前提
-scenario: null
 trend_keys: [china-trajectory, multipolarity]
 stance: 支持
 trend_keys_proposed: []
 needs: [先端技術と生産設備の国内調達, 統治と行政のデジタル化]
 functions: [supply-localize, compute, govern-trust]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア, 製造・加工]
-source:
-  title: 决胜全面建成小康社会 夺取新时代中国特色社会主义伟大胜利——在中国共产党第十九次全国代表大会上的报告
-  publisher: 中国共産党中央委員会（中共中央）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2017
-  series: 中国共産党全国代表大会報告
-  url: http://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-19cpc
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 100%（節約と消費が釣り合う点）
 conditions: 9つのシナリオ（消費の3つ×節約の3つ）のうち最良の効率的・技術主導（Efficient-TD）。効率的・政策制約は2040年ごろ、効率的・慣性的な発展は2050年に純節約に届く。節約の効率が典型か非効率なら、どの消費のシナリオでも2060年までに届かない。純節約率は2050〜2055年に技術の飽和で約1割下がる
-scenario: 効率的・技術主導（Efficient-TD。9つのシナリオの最良）
 trend_keys: [compute-demand-growth, electricity-demand-growth, ai-diffusion]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [AIによる発電・送配電・需要の運用の最適化, AIの導入の地域の釣り合い, AIの電力消費の効率化]
 functions: [decide-autonomy, energy-efficiency, compute]
 tech_domains: [計算・AI・ソフトウェア, 送配電・パワーエレクトロニクス]
-source:
-  title: Net electricity savings from artificial intelligence depend on deployment efficiency in China's power system
-  publisher: 合肥工業大学（HFUT）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2026
-  series: Communications Sustainability
-  url: https://www.nature.com/articles/s44458-026-00080-4
-  accessed: 2026-12-14
-  language: en
+source_id: hfut-commsustain2026
+scenario_id: efficient-td
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

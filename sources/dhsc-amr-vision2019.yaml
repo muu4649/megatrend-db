@@ -1,0 +1,20 @@
+id: dhsc-amr-vision2019
+title: 'Contained and controlled: The UK''s 20-year vision for antimicrobial resistance'
+publisher: 英国保健社会ケア省（DHSC）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2019
+series: 英国の薬剤耐性の国家行動計画
+edition: null
+url: https://assets.publishing.service.gov.uk/media/5c48896a40f0b616fe901e91/uk-20-year-vision-for-antimicrobial-resistance.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

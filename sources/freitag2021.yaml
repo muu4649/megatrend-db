@@ -1,0 +1,20 @@
+id: freitag2021
+title: 'The real climate and transformative impact of ICT: A critique of estimates, trends, and regulations'
+publisher: Charlotte Freitag・Mike Berners-Lee・Kelly Widdicks・Bran Knowles・Gordon S. Blair・Adrian Friday（ランカスター大学、Small World Consulting）、Patterns
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2021
+series: null
+edition: null
+url: https://doi.org/10.1016/j.patter.2021.100340
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: flat
+  type: 変種
+  name: 情報通信の排出が横ばいの場合（Freitag ほか 2021 の図 6）

@@ -1,0 +1,20 @@
+id: opec-woo2024
+title: World Oil Outlook（2024年版）
+publisher: 石油輸出国機構（OPEC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: OPEC World Oil Outlook
+edition: null
+url: https://www.hellenicshippingnews.com/?p=1057264
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 貧困の解消（2060 年までに極度の貧困をなくす）、教育と保健への大きな投資、食料とエネルギーの安全保障・格差・男女の平等の政策の転換が速く進む前提。出生率は女子の教育、女性の経済的な力、医療の改善で下がる
-scenario: Giant Leap（Earth4All の 2 つのシナリオの一つ。もう一つは Too Little Too Late）
 trend_keys: [population-peak, long-run-depopulation]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口の頂点が早まることに備えた社会の設計, 女子の教育と女性の就業の支援]
 functions: [learn-transfer-skill, assist-body]
 tech_domains: []
-source:
-  title: "People and Planet: 21st Century Sustainable Population Scenarios and Possible Living Standards Within Planetary Boundaries（Earth4All Working Paper #1）"
-  publisher: アース・フォー・オール（Earth4All）
-  publisher_type: 財団・市民団体
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://earth4all.life/wp-content/uploads/2023/04/E4A_People-and-Planet_Report.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: earth4all2023
+scenario_id: giant-leap
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

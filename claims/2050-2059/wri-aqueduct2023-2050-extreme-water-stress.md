@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年に高い水ストレスにさらされる国内総生産は約70兆ドル（世界の31%）。2010年は15兆ドル（24%）
 conditions: 2100年までの気温の上昇を1.3〜2.4℃に抑える楽観的なシナリオでも成り立つとされる。世界の水需要は2050年までに20〜25%増える
-scenario: null
 trend_keys: [water-stress, food-system, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [乾燥地での水の確保, 農業と工業の節水, 水の需給の監視]
 functions: [water-supply, sense-measure, climate-adapt]
 tech_domains: [水処理・環境, 農業・食品, センサ・計測]
-source:
-  title: 25 Countries, Housing One-quarter of the Population, Face Extremely High Water Stress（Aqueduct 4.0）
-  publisher: 世界資源研究所（WRI）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2023
-  series: Aqueduct Water Risk Atlas
-  url: https://www.wri.org/insights/highest-water-stressed-countries
-  accessed: 2026-12-10
-  language: en
+source_id: wri-aqueduct2023
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

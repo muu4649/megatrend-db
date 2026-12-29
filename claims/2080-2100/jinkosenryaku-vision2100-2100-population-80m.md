@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現状の傾向が続く場合（将来推計の中位、合計特殊出生率1.36）は2100年に6300万人。2023年は1億2400万人
 conditions: 合計特殊出生率が2040年ごろまでに1.6、2050年ごろまでに1.8、2060年に2.07に達し、2040年以降は国際人口移動が均衡する場合（Bケース）。若者世代の所得向上や「共働き・共育て」の環境整備などの「定常化戦略」が前提
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [若い世代の所得の向上, 共働き・共育ての環境, 小さい人口でも成長できる社会の仕組み]
 functions: [connect-people, learn-transfer-skill, automate-labor]
 tech_domains: [通信・ネットワーク, ロボット・自動化]
-source:
-  title: 『人口ビジョン2100』―安定的で、成長力のある「8000万人国家」へ―（概要版）
-  publisher: 人口戦略会議
-  publisher_type: 財団・市民団体
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www.hit-north.or.jp/cms/wp-content/uploads/2024/02/02_gaiyo.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jinkosenryaku-vision2100
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

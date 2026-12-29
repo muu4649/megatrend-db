@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2年以内の確率は中央値10%
 conditions: 人並みの機械知能がいずれ実現すると仮定した条件つきの問い。2070年は、50%の年の中央値2040年に30年を足した担当の換算
-scenario: null
 trend_keys: [agi, existential-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [人を大きく上回る AI を制御し検証する仕組み, AI の長期の影響に備える制度]
 functions: [decide-autonomy, govern-trust, secure-info]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Future Progress in Artificial Intelligence: A Survey of Expert Opinion"
-  publisher: Vincent C. Müller・Nick Bostrom（オックスフォード大学 人類の未来研究所（FHI））
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://nickbostrom.com/papers/survey.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: muller-bostrom2016
+scenario_id: expert
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

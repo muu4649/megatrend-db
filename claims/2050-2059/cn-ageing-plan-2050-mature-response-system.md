@@ -12,24 +12,14 @@ domain: [社会]
 direction: 到達
 quantity: null
 conditions: 計画期間は近期2022年・中期2035年・遠期の展望2050年。高齢化が2050年に向けて進み続けることを前提にした計画
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の介護と生活支援, 年金と医療の財源の確保, 高齢者の就労と学び直し]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化, 金融・サービス・ビジネス方法]
-source:
-  title: 国家积极应对人口老龄化中长期规划
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: http://www.gov.cn/zhengce/2019-11/21/content_5454347.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-ageing-plan
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

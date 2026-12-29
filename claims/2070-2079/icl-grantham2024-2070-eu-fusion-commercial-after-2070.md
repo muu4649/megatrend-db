@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 欧州連合が実証炉（DEMO）を2050年までに建てて動かす計画のとおりに進み、実証炉の建設に少なくとも20年かかるという前提。民間が主導する小型の炉など別の道筋は含まない
-scenario: null
 trend_keys: [fusion]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [実証炉の長い建設期間を支える資金と供給網, 2050年までの排出削減を担う核融合以外の低炭素の電源, 早く建てられる小型の核融合炉]
 functions: [energy-generate, extreme-environment]
 tech_domains: [原子力・核融合, 材料・化学]
-source:
-  title: "Fusion Before 2050: A net zero future powered by fusion? New possibilities for realising nuclear fusion before 2050"
-  publisher: インペリアル・カレッジ・ロンドン（ICL）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Grantham Institute Briefing paper
-  url: https://spiral.imperial.ac.uk/server/api/core/bitstreams/81f296d1-d9eb-4583-8aee-ee7bda9847eb/content
-  accessed: 2026-12-11
-  language: en
+source_id: icl-grantham2024
+scenario_id: expert
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2060年の電力需要の総量21.8兆kWh（同じ見通し）
 conditions: 系統だけで大量の再生可能エネルギーを受け止めるのは経済的に非効率になるという前提での研究院の見通し（シナリオ名の記載なし）
-scenario: null
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [大規模な水電解装置, 水素の貯蔵と長距離の輸送, 水素を使う発電]
 functions: [energy-store, energy-transmit, energy-generate]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: Renewable energy supply to grow on robust economy, report says（中国日報の記事。国網能源研究院の中国のエネルギー・電力の発展の展望を報道）
-  publisher: 国網能源研究院（SGERI）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2025
-  series: 中国のエネルギー・電力の発展の展望（国網能源研究院）
-  url: https://www.chinadaily.com.cn/a/202505/28/WS683678dda310a04af22c1f87.html
-  accessed: 2026-12-10
-  language: en
+source_id: sgeri2025
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

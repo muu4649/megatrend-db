@@ -1,0 +1,20 @@
+id: cn-mic2025
+title: 国务院关于印发《中国制造2025》的通知（国发〔2015〕28号）
+publisher: 国務院（国务院）
+publisher_type: 政府
+region: 中国
+country: null
+year: 2015
+series: null
+edition: null
+url: http://www.gov.cn/zhengce/content/2015-05/19/content_9784.htm
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

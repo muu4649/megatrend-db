@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年に多くの国でリサイクルはGDPの0.25%未満、採掘は1%未満
 conditions: 2017年時点の政策のまま新しい政策を足さない基準の道筋（ENV-Linkagesモデル）
-scenario: null
 trend_keys: [circular-economy, material-use-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [再生材の生産の費用の引き下げ, 非鉄金属のスクラップの回収と選別]
 functions: [material-recover, repair-disassemble, automate-labor]
 tech_domains: [金属・鉱業, 水処理・環境, ロボット・自動化]
-source:
-  title: "Global Material Resources Outlook to 2060: Economic Drivers and Environmental Consequences (Highlights)"
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.oecd.org/environment/waste/highlights-global-material-resources-outlook-to-2060.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-gmro2019
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

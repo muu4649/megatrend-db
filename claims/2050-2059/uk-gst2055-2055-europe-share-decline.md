@@ -12,24 +12,14 @@ domain: [経済, 社会]
 direction: 減少
 quantity: null
 conditions: ロシアの侵略の拡大、米国の支援に頼れるかの不確かさ、アフリカ・南西アジア・南コーカサスの不安定、米中対立の激化などの大きな衝撃が起こりうる環境で、気候変動の費用と影響が増す場合
-scenario: null
 trend_keys: [economic-power-shift, ageing, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [縮む労働力を補う自動化, 移民の受け入れと統合, 気候変動への適応]
 functions: [automate-labor, learn-transfer-skill, climate-adapt]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

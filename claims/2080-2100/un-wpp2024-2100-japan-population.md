@@ -15,24 +15,14 @@ quantity:
   unit: 百万人
   baseline: 2024年に約1億2,400万人
 conditions: 中位推計（確率推計の中央値）。人口がすでにピークを越えた国の出生率は2100年に向けて女性1人あたり1.4程度まで緩やかに戻る前提
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の不足を補う省人化, 高齢者の医療と介護, 人口が減る地域のインフラの維持]
 functions: [automate-labor, assist-body, structure-durable]
 tech_domains: [ロボット・自動化, 医療機器・診断, 建設・土木・都市]
-source:
-  title: World Population Prospects 2024 - Summary of Results (advance unedited version)
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
-  url: https://desapublications.un.org/file/20622/download
-  accessed: 2026-12-10
-  language: en
+source_id: un-wpp2024
+scenario_id: main
 verification: 一部未検証
 collected_by: intl-a
 updated: 2026-12-10

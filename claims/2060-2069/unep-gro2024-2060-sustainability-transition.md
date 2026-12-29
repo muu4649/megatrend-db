@@ -15,24 +15,14 @@ quantity:
   unit: "%（2060年の世界の資源の消費量の、これまでの傾向のシナリオに対する減少）"
   baseline: Historical Trends シナリオの2060年
 conditions: 資源への課税、資源効率への投資、炭素の価格づけ、再生可能エネルギーと電化、健康的な食生活と食品ロスの削減、資源と炭素の配当などの政策を組み合わせて実施する前提
-scenario: Global Resources Outlook 2024 の Sustainability Transition（持続可能性への移行）シナリオ
 trend_keys: [circular-economy, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [資源効率の高い住まいと移動, 再生可能エネルギーと電化, 二酸化炭素の除去の早期の導入]
 functions: [material-recover, energy-efficiency, energy-generate, carbon-capture]
 tech_domains: [材料・化学, 発電・再生可能エネルギー, 水処理・環境]
-source:
-  title: Global Resources Outlook 2024 - Bend the Trend, Summary for Policymakers
-  publisher: 国連環境計画（UNEP）国際資源パネル（IRP）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: Global Resources Outlook
-  url: https://www.resourcepanel.org/file/3293/download?token=hqo_WMB6
-  accessed: 2026-12-10
-  language: en
+source_id: unep-gro2024
+scenario_id: sustainability-transition
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

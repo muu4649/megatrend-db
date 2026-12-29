@@ -1,0 +1,20 @@
+id: cags-yan2023
+title: Analysis of Demand and Structural Changes in China's Water Resources over the Next 30 Years
+publisher: 中国地質科学院（CAGS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2023
+series: Water 15(4), 745
+edition: null
+url: https://www.mdpi.com/2073-4441/15/4/745
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

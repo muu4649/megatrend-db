@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025会計年度末は99%
 conditions: 現行の政策が続き、報告書の前提（成長・金利・医療費の伸びなど）どおりに推移した場合の長期財政見通し。今後75年間で債務のGDP比を上げないためには、GDPの平均4.7%に相当する歳出の削減か歳入の増加が要る（財政ギャップ）
-scenario: null
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [年金・医療の費用の伸びの抑制, 行政の効率化, 財政の持続性を測る仕組み]
 functions: [govern-trust, exchange-value]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: Executive Summary to the FY 2025 Financial Report of the United States Government
-  publisher: 米国財務省（Treasury）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: Financial Report of the United States Government
-  url: https://fiscal.treasury.gov/system/files/2026-03/executive-summary-2025.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: treasury-fr2025
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

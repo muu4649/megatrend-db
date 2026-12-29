@@ -1,0 +1,20 @@
+id: github
+title: GitHub Archive Program - The GitHub Arctic Code Vault
+publisher: ギットハブ（GitHub）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2020
+series: GitHub Archive Program
+edition: null
+url: https://archiveprogram.github.com/arctic-vault/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

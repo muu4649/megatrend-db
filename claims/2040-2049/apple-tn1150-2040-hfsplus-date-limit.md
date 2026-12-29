@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1904年1月1日0時（GMT）からの秒を符号なし32ビットで数える
 conditions: HFS Plusの形式で記録された日付の場合
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [古い記録媒体・バックアップの形式の移行, 長期保存のデータの時刻情報の互換性]
 functions: [time-position, data-store]
 tech_domains: [記録・保存, 計算・AI・ソフトウェア]
-source:
-  title: "Technical Note TN1150: HFS Plus Volume Format"
-  publisher: アップル（Apple）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2004
-  series: Apple Developer Documentation Archive
-  url: https://developer.apple.com/library/archive/technotes/tn/tn1150.html
-  accessed: 2026-12-10
-  language: en
+source_id: apple-tn1150
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

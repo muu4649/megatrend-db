@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年に197億トン。2017〜2050年の年平均の伸びは基準の見通しで1.1%、高成長で1.3%、低成長で0.8%
 conditions: 貨物分析枠組み（FAF）第 5 版の基準の見通し。2021〜2050年の米国の経済の見通し（労働力の伸び年0.6%、生産性の伸び年1.9%、鉱工業生産の伸び年1.7%）にもとづく
-scenario: null
 trend_keys: [transport-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [道路と鉄道の貨物の輸送力の増強, 輸出入の港と国境の物流の拠点, 貨物の輸送の低排出化]
 functions: [move-transport, structure-durable, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 建設・土木・都市]
-source:
-  title: "Freight Analysis Framework Commodity Flow Forecast Study (FAF Version 5): Final Forecasting Results (FHWA-HOP-22-037)"
-  publisher: 米国運輸省 連邦道路庁（FHWA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: Freight Analysis Framework
-  url: https://ops.fhwa.dot.gov/publications/fhwahop22037/fhwahop22037.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: fhwa-faf5
+scenario_id: main
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

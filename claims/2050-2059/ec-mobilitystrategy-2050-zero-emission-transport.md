@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 基準年はページに明記なし
 conditions: 欧州委員会の持続可能でスマートなモビリティ戦略の目標。実現を約束するものではない。鉄道貨物の輸送量を倍にし、多様な交通手段をつなぐ欧州横断運輸ネットワーク（TEN-T）を完全に稼働させることも含む
-scenario: null
 trend_keys: [mobility-transformation, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [ゼロ排出の車両, 充電と水素の補給の網, 鉄道貨物の輸送力の増強]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Sustainable and Smart Mobility Strategy
-  publisher: 欧州委員会（EC）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2020
-  series: null
-  url: https://transport.ec.europa.eu/transport-themes/mobility-strategy_en
-  accessed: 2026-12-10
-  language: en
+source_id: ec-mobilitystrategy
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

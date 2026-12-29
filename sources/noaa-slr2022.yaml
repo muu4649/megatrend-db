@@ -1,0 +1,33 @@
+id: noaa-slr2022
+title: Application Guide for the 2022 Sea Level Rise Technical Report（Figure 1）
+publisher: 米国海洋大気庁（NOAA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2022
+series: U.S. Interagency Sea Level Rise Technical Report
+edition: null
+url: https://earth.gov/sealevel/us/internal_resources/784/noaa-nos-techrpt02-global-regional-SLR-scenarios-US-application-guide.pdf
+other_urls:
+- https://earth.gov/sealevel/us/resources/2022-sea-level-rise-technical-report/
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high
+  type: 別の未来像
+  name: High（高位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ
+- id: intermediate
+  type: 別の未来像
+  name: Intermediate（中位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ
+- id: low
+  type: 別の未来像
+  name: Low（低位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ

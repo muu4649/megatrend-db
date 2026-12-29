@@ -12,14 +12,14 @@ domain: [経済]
 direction: 増加
 quantity: {value: 50, unit: '%（米国に対する中国の1人あたりGDP、購買力平価）', low: null, high: null, baseline: 2019年に米国の22.6%（購買力平価）}
 conditions: 2035年までは年5〜6%、2036〜2049年は年3〜4%の成長（成長の潜在力はそれぞれ約8%・約6%）。後発の優位と人的資本が生き、米国の規制が決定的にならない前提
-scenario: null
 trend_keys: [china-overtakes-us, china-trajectory, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [大きな国内市場に向けた先端産業の拡大, 理工系の人材の活用, 高齢者の介護への対応]
 functions: [compute, decide-autonomy, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source: {title: 'China achieving average annual growth of 5-6% before 2035 is attainable: Justin Yifu Lin（環球時報の寄稿）', publisher: 林毅夫（北京大学 新構造経済学研究院）, publisher_type: 学術, region: 中国, country: null, year: 2025, series: null, url: 'https://www.globaltimes.cn/page/202512/1350327.shtml', accessed: 2026-12-10, language: en}
+source_id: pku-inse-lin2025
+scenario_id: view
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

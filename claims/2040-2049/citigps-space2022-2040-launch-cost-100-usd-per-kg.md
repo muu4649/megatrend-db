@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年の水準からさらに約95%の低下。強気のシナリオでは33米ドル／kg
 conditions: 再使用のロケット、量産、材料の費用の低下、費用の安い製法が組み合わさる前提。推計の手法は公開の頁に示されていない
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [再使用のロケットの運用, 大型の衛星群と宇宙の構造物の打ち上げ, 宇宙での物流]
 functions: [space-operate, manufacture-precise, lightweight]
 tech_domains: [宇宙, 製造・加工]
-source:
-  title: "Space: The Dawn of a New Age (Citi GPS: Global Perspectives & Solutions)"
-  publisher: シティグループ（Citi）の Citi GPS
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2022
-  series: Citi GPS
-  url: https://www.citigroup.com/global/insights/citigps/space_20220509
-  accessed: 2026-12-10
-  language: en
+source_id: citigps-space2022
+scenario_id: view
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

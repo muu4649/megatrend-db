@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2014年には1年未満で送れた。2040年の世界の通信の能力は年約10^23ビット（図では年2×10^23ビット）
 conditions: 記憶の量は保守的な推計（2040年に約3×10^24ビット）、通信の能力は Hilbert・López（2011）の推計の伸びの延長とした場合
-scenario: null
 trend_keys: [compute-demand-growth, connectivity]
 stance: 支持
 trend_keys_proposed: []
 needs: [データを生まれた場所で処理して送る量を減らす仕組み, 通信の容量の大幅な拡大, 送らずに保管・選別するデータの管理]
 functions: [communicate, data-store, compute]
 tech_domains: [通信・ネットワーク, 記録・保存]
-source:
-  title: "Rebooting the IT Revolution: A Call to Action"
-  publisher: 米国半導体工業会（SIA）・半導体研究協会（SRC）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: null
-  url: https://www.semiconductors.org/wp-content/uploads/2018/06/RITR-WEB-version-FINAL.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sia-src-ritr2015
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2000年ごろの計算機は約10^10ビットに毎秒約10^10回の演算。差は約40桁
 conditions: 計算の性能が約2年ごとに倍になる伸び（ムーアの法則）がこの先も続くと置いた場合。著者自身はそれをきわめて起こりにくいとみる
-scenario: null
 trend_keys: [computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [エネルギーと物質を余さず計算に使う新しい計算の原理, 量子の状態を制御して計算する技術]
 functions: [compute, data-store]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: Ultimate physical limits to computation
-  publisher: Seth Lloyd（マサチューセッツ工科大学（MIT））、Nature
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2000
-  series: null
-  url: https://doi.org/10.1038/35023282
-  accessed: 2026-12-10
-  language: en
+source_id: lloyd2000
+scenario_id: view
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

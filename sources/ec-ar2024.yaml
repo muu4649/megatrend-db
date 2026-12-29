@@ -1,0 +1,26 @@
+id: ec-ar2024
+title: '2024 Ageing Report: Economic and Budgetary Projections for the EU Member States (2022-2070)'
+publisher: 欧州委員会 経済・財務総局（DG ECFIN）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2024
+series: EU Ageing Report
+edition: null
+url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: baseline
+  type: 中位・基準
+  name: 2024年高齢化報告書の基準の推計
+- id: healthy-ageing
+  type: 変種
+  name: 2024年高齢化報告書の「健康な高齢化」のシナリオ（healthy ageing scenario）

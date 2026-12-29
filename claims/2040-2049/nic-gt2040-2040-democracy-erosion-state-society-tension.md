@@ -12,24 +12,17 @@ domain: [政治]
 direction: 減少
 quantity: null
 conditions: シナリオではなく報告の中心の判断。国民の期待と政府の対応力の差が広がり続ける前提。後退は避けられないものではないとも断る
-scenario: null
 trend_keys: [democracy-governance]
 stance: 支持
 trend_keys_proposed: []
 needs: [行政サービスを速く届ける仕組み, 偽情報への対策と情報の信頼の確保]
 functions: [govern-trust, secure-info]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
+source_id: nic-gt2040
+scenario_id: expert
+locator:
   title: 'Global Trends 2040: A More Contested World - State Dynamics: Tensions, Turbulence, and Transformation'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/state-dynamics
-  accessed: 2026-12-14
-  language: en
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

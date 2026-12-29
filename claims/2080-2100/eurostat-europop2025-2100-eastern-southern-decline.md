@@ -17,24 +17,14 @@ quantity:
   high: 36.4
   baseline: 2025年（増加が最も大きいのはルクセンブルクの +36.4%）
 conditions: EUROPOP2025 の基準の推計（出生・死亡・移民が国の間で部分的に収れんする前提）。国ごとの移民の流出入の想定で大きく変わる
-scenario: null
 trend_keys: [population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が大きく減る国・地域のインフラと公共サービスの再編, 働き手の確保]
 functions: [structure-durable, automate-labor, connect-people]
 tech_domains: [建設・土木・都市, ロボット・自動化, 通信・ネットワーク]
-source:
-  title: Population projections in the EU（Statistics Explained, EUROPOP2025）
-  publisher: 欧州連合統計局（Eurostat）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2026
-  series: EUROPOP（Eurostat の人口推計）
-  url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_projections_in_the_EU
-  accessed: 2026-12-10
-  language: en
+source_id: eurostat-europop2025
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

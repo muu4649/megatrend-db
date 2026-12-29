@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 過去の土地利用の変化で、すでに土壌の炭素の約7%（約140Gt）が失われた
 conditions: 土地の回復の対策を取らず、食料・飼料・繊維・バイオエネルギーの需要の増加による土地利用の変化、気候の変化、今の土地の管理の仕方が続く基準の道筋
-scenario: Baseline（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Restoration と Restoration & Protection）
 trend_keys: [soil-degradation, food-system, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [土の有機物を保つ農地と放牧地の管理, 劣化した土地の回復, 土の健康の測定と監視]
 functions: [ecosystem-restore, food-produce, sense-measure, carbon-capture]
 tech_domains: [農業・食品, センサ・計測]
-source:
-  title: "The global potential for land restoration: Scenarios for the Global Land Outlook 2"
-  publisher: オランダ環境評価庁（PBL）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オランダ
-  year: 2022
-  series: 国連砂漠化対処条約（UNCCD）Global Land Outlook 第2版
-  url: https://www.pbl.nl/downloads/pbl-2022-the-global-potential-for-land-restoration-glo2-4816-0pdf
-  accessed: 2026-12-14
-  language: en
+source_id: pbl-glo2
+scenario_id: baseline
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 出現
 quantity: null
 conditions: 2035年までに月の南極域で基本型を完成させる前提（嫦娥7号・8号がその一部）。参加国・機関の協力が続く前提
-scenario: null
 trend_keys: [space-settlement, space-economy]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [月面での電力供給と通信, 地球と月の間の輸送]
 functions: [space-operate, communicate, energy-generate]
 tech_domains: [宇宙, 通信・ネットワーク, 発電・再生可能エネルギー]
-source:
-  title: 'International Lunar Research Station attracts more partners: CNSA'
-  publisher: 国家航天局（CNSA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2025
-  series: null
-  url: https://english.www.gov.cn/news/202504/24/content_WS680976d7c6d0868f4e8f2045.html
-  accessed: 2026-12-10
-  language: en
+source_id: cnsa-ilrs
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

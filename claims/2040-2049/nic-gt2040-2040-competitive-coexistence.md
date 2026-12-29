@@ -12,24 +12,17 @@ domain: [政治, 経済]
 direction: 維持
 quantity: null
 conditions: 2020年代の米中貿易戦争の後、成長を優先する政策が先進国で戻り、米中の首脳が互いの経済の利益を守ることで合意する。気候変動への対応は先送りされる
-scenario: Competitive Coexistence（競争的共存）。Global Trends 2040 の5つのシナリオの一つ
 trend_keys: [conflict-war, multipolarity, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [再生可能エネルギー・蓄電・二酸化炭素の回収の拡大, 産業スパイ・サイバー攻撃からの情報の保護, 富裕国での気候への適応]
 functions: [energy-store, carbon-capture, secure-info, climate-adapt]
 tech_domains: [蓄電・電池・水素, 水処理・環境, 計算・AI・ソフトウェア]
-source:
+source_id: nic-gt2040
+scenario_id: competitive-coexistence
+locator:
   title: 'Global Trends 2040: A More Contested World - Scenario 3: Competitive Coexistence'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/competitive-coexistence
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

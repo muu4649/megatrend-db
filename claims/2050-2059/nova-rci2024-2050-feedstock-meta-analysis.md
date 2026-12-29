@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 化学品・プラスチックの原料の需要は 2050 年に 2020 年の約 2.4 倍（年平均 2.9%、幅 2〜4%）
 conditions: 実質ゼロの化学産業を描く 9 報告書・16 シナリオの平均。プラスチックに限る 7 報告書・10 シナリオの平均では、バイオマス 21%、二酸化炭素 17%、リサイクル 42%、化石と CCS 19%。化石原料を完全にやめるのは 24 シナリオのうち 10 本
-scenario: Renewable Carbon Initiative の依頼による nova-Institut のメタ分析「Evaluation of Recent Reports on the Future of a Net-Zero Chemical Industry in 2050」の、実質ゼロのシナリオ群の平均
 trend_keys: [renewable-carbon-feedstock, circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [プラスチックの再生材の大量供給, 二酸化炭素を原料にする化学品の製造, バイオマスの化学原料への転換]
 functions: [material-substitute, material-recover, carbon-capture]
 tech_domains: [材料・化学, 医薬・バイオ]
-source:
-  title: "Renewable Carbon Feedstocks: Building a Net-Zero Chemical Industry in 2050（報告書 Evaluation of Recent Reports on the Future of a Net-Zero Chemical Industry in 2050 の発表）"
-  publisher: ノヴァ研究所（nova-Institut）・再生可能炭素イニシアティブ（Renewable Carbon Initiative, RCI）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: ドイツ
-  year: 2024
-  series: null
-  url: https://renewable-carbon.eu/news/?p=154080
-  accessed: 2026-12-10
-  language: en
+source_id: nova-rci2024
+scenario_id: meta-analysis
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

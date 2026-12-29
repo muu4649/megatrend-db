@@ -17,24 +17,14 @@ quantity:
   high: 5.1
   baseline: 冬は0.6〜3.8℃。2070年代の暑い夏の日の気温は3.8〜6.8℃上昇
 conditions: 温室効果ガスの排出が多いシナリオ（RCP8.5）。季節の平均は確率的な予測（25km）の10%と90%の確率の幅を英国全体で平均した値、暑い夏の日は2.2kmの局地の予測の12の計算の値
-scenario: null
 trend_keys: [climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [夏の暑さに耐える建物・鉄道・橋, 冷房を前提としない国の建物の暑さ対策, 夏の水不足と農業への対策]
 functions: [climate-adapt, heat-manage, structure-durable]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: "UK Climate Projections: Headline Findings（Version 4.0, August 2022）"
-  publisher: 英国気象庁（Met Office）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2022
-  series: UK Climate Projections（UKCP18）
-  url: https://www.metoffice.gov.uk/api/assets/file/ukcp18_headline_findings_v4_aug22pdf?prefix=assets
-  accessed: 2026-12-11
-  language: en
+source_id: metoffice-ukcp18
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

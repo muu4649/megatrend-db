@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 対策を取らない場合の2021〜2050年の二酸化炭素の排出は累計で約212億トン
 conditions: 航空会社の業界団体が2050年の実質排出ゼロの約束（2021年10月4日の総会の決議）の前提として示した需要の見込み。推計の手法は公開の頁に示されていない
-scenario: null
 trend_keys: [transport-demand-growth, consumption]
 stance: 支持
 trend_keys_proposed: []
 needs: [空港と航空管制の容量の拡大, 持続可能な航空燃料の大量の供給, 機材の増産]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: Fly Net Zero（Our Commitment to Fly Net Zero by 2050）
-  publisher: 国際航空運送協会（IATA、航空会社の業界団体）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://www.iata.org/en/programs/sustainability/flynetzero/
-  accessed: 2026-12-10
-  language: en
+source_id: iata-fnz2021
+scenario_id: view
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

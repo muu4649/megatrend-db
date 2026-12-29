@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年に4.7ZB/年（2030年は170ZB/年の見込み）
 conditions: 年平均27%の伸びが2050年まで変わらないと置いた外挿。データセンターから利用者へ、データセンターの間、データセンターの中の通信の合計。技術の形の変化や伸びの鈍化は織り込まない
-scenario: null
 trend_keys: [data-traffic-growth, compute-demand-growth, connectivity]
 stance: 支持
 trend_keys_proposed: []
 needs: [大容量の光伝送, データセンターの間と中の光の配線, 通信あたりの電力の削減]
 functions: [communicate, compute, energy-efficiency]
 tech_domains: [通信・ネットワーク, 光・フォトニクス]
-source:
-  title: 情報化社会の進展がエネルギー消費に与える影響（Vol.1）－IT 機器の消費電力の現状と将来予測－（LCS-FY2018-PP-15）
-  publisher: 科学技術振興機構 低炭素社会戦略センター（JST LCS）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2019
-  series: 情報化社会の進展がエネルギー消費に与える影響
-  url: https://www.jst.go.jp/lcs/pdf/fy2018-pp-15.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jst-lcs2019
+scenario_id: main
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

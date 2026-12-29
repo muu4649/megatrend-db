@@ -17,24 +17,14 @@ quantity:
   high: 2513
   baseline: null
 conditions: 推計の期間は2025〜2060年。慣性的な発展（ID）は追加の政策も技術の介入も無い今の延長。技術主導（TD）は計算の需要の伸びと効率の向上を、政策制約（PC）は計算の能力と電力使用効率（PUE）の拡大を政策で強く抑えることを置く。2025年の値と途中の年の総量は本文に示されていない
-scenario: 慣性的な発展（ID。技術主導（TD）・政策制約（PC）と並ぶ3つの消費のシナリオ）
 trend_keys: [compute-demand-growth, electricity-demand-growth, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [AIの計算の電力効率の向上, データセンター向けの電源と送電の増強, 計算の能力の伸びを抑える政策の設計]
 functions: [compute, energy-efficiency, energy-generate]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: Net electricity savings from artificial intelligence depend on deployment efficiency in China's power system
-  publisher: 合肥工業大学（HFUT）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2026
-  series: Communications Sustainability
-  url: https://www.nature.com/articles/s44458-026-00080-4
-  accessed: 2026-12-14
-  language: en
+source_id: hfut-commsustain2026
+scenario_id: id
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

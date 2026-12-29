@@ -29,125 +29,145 @@
 
 ## 行き先（メインのメガトレンド）
 
-合う見通しの最初の流れの見出しが、どのメインの部品（構成）か関連かを数えた。部品がそろう年代は、部品のサブシナリオがすべて合意に達する年代で、合意にいちばん遅く達する部品（ボトルネック）が決める。合意に達しない部品があれば「—」。
+合う見通しの最初の流れの見出しが、どのメインの部品（構成）か関連かを数えた。部品がそろう年代は、部品のサブシナリオがすべて見込みの票で合意に達する年代で、合意にいちばん遅く達する部品（ボトルネック）が決める。合意に達しない部品があれば「—」。「目標も数えると」は、目標とシナリオも票に数えたときの年代。
 
-| メイン | 行き先 | 合う見通し（直接・構成・関連） | 部品がそろう年代 | ボトルネック | 見方が割れる部品 |
-|---|---|---|---|---|---|
-| `demographic-transition` | 世界の人口が頂点を越えて減り始め、多くの国が高齢で小さな社会になる | 0・59・14 | — | `long-run-depopulation`（同じ発行元のシナリオで向きが分かれ、合意に達しない） | `population-peak`、`ageing`、`population-decline-developed`、`long-run-depopulation` |
-| `long-life-society` | 寿命が延び、慢性の病気を抱えながら長く暮らす人が大きく増える | 0・28・27 | 2050年代 | `health-longevity`（合意にいちばん遅く達する）、`chronic-disease-burden`（合意にいちばん遅く達する）、`health-spending-growth`（合意にいちばん遅く達する） | `health-longevity`、`health-spending-growth` |
-| `growth-and-fiscal-limits` | 世界の成長が鈍り、債務と格差が経済と政策の制約になる | 0・16・26 | — | `inequality`（発行元の間で見方が割れ、合意に達しない） | `growth-slowdown`、`debt`、`inequality` |
-| `ai-and-automation` | AI とロボットが社会と産業の大部分に入り、仕事と働き方が作り替えられる | 0・14・20 | 2040年代 | `ai-diffusion`（合意にいちばん遅く達する）、`automation-robotics`（合意にいちばん遅く達する）、`work-transformation`（合意にいちばん遅く達する） | — |
-| `geoeconomic-shift` | 世界経済と力の重心がアジアと新興国へ移り、多極化した世界になる | 0・5・3 | 2040年代 | `economic-power-shift`（合意にいちばん遅く達する）、`multipolarity`（合意にいちばん遅く達する）、`china-trajectory`（合意にいちばん遅く達する） | `multipolarity`、`china-trajectory` |
-| `frontier-science-tech` | 量子・生命工学・新しい材料・核融合などの新しい科学技術が、産業の基盤を作り替える | 0・1・11 | 2040年代 | `quantum`（合意にいちばん遅く達する）、`biotech-genomics`（合意にいちばん遅く達する）、`materials-revolution`（合意にいちばん遅く達する）、`fusion`（合意にいちばん遅く達する） | — |
-| `carbon-neutrality` | 温室効果ガスの排出が実質ゼロに近づく | 0・1・2 | — | `shipping-fuel-transition`（発行元の間で見方が割れ、合意に達しない） | `energy-transition`、`mobility-transformation`、`heavy-industry-decarbonization`、`shipping-fuel-transition`、`ccus-scale-up` |
-| `values-and-governance` | 価値観が多様になり、民主主義と国際協調のあり方が問い直される | 0・1・2 | — | `democracy-governance`（発行元の間で見方が割れ、合意に達しない）、`global-governance`（発行元の間で見方が割れ、合意に達しない） | `values-shift`、`democracy-governance`、`global-governance` |
-| `beyond-earth` | 人の活動と経済が地球の外へ広がる | 0・1・0 | 2040年代 | `space-economy`（合意にいちばん遅く達する）、`space-exploration-spread`（合意にいちばん遅く達する）、`space-settlement`（合意にいちばん遅く達する） | — |
-| `long-term-stewardship` | 数百年〜千年先まで、廃棄物・記録・暦を管理し続ける営みが社会の仕事になる | 0・1・0 | 3000年より先（参考） | `long-term-archiving`（合意にいちばん遅く達する） | — |
-| `planetary-and-existential-risks` | 地球と宇宙に由来する大きな危険と、人類の存続を脅かす危険への備えが欠かせなくなる | 0・0・4 | — | `existential-risk`（同じ発行元のシナリオで向きが分かれ、合意に達しない）、`geologic-hazards`（通しでは合意だが、10 年ごとでは合意に届かない） | `existential-risk`、`space-hazards` |
-| `climate-change-impacts` | 気温の上昇が続き、極端な気象・海面の上昇・暑さが暮らしと産業の前提になる | 0・0・2 | — | `climate-warming`（同じ発行元のシナリオで向きが分かれ、合意に達しない） | `climate-warming` |
+| メイン | 行き先 | 合う見通し（直接・構成・関連） | 部品がそろう年代 | 目標も数えると | ボトルネック | 見方が割れる部品 |
+|---|---|---|---|---|---|---|
+| `demographic-transition` | 世界の人口が頂点を越えて減り始め、多くの国が高齢で小さな社会になる | 0・59・14 | — | — | `population-peak`（発行元の間で見方が割れ、合意に達しない）、`long-run-depopulation`（見通しが目標かシナリオの 1 つだけで、見込みが無い） | `population-peak` |
+| `long-life-society` | 寿命が延び、慢性の病気を抱えながら長く暮らす人が大きく増える | 0・28・27 | 2070年代 | 2050年代 | `health-longevity`（合意にいちばん遅く達する） | — |
+| `growth-and-fiscal-limits` | 世界の成長が鈍り、債務と格差が経済と政策の制約になる | 0・16・26 | 2070年代 | — | `debt`（合意にいちばん遅く達する） | `growth-slowdown`、`debt`、`inequality` |
+| `ai-and-automation` | AI とロボットが社会と産業の大部分に入り、仕事と働き方が作り替えられる | 0・14・20 | — | 2040年代 | `ai-diffusion`（通しでは合意だが、10 年ごとでは合意に届かない）、`work-transformation`（通しでは合意だが、10 年ごとでは合意に届かない） | — |
+| `geoeconomic-shift` | 世界経済と力の重心がアジアと新興国へ移り、多極化した世界になる | 0・5・3 | — | 2040年代 | `multipolarity`（発行元の間で見方が割れ、合意に達しない）、`china-trajectory`（見込みを述べる発行元が足りない（目標はある）） | `multipolarity`、`china-trajectory` |
+| `frontier-science-tech` | 量子・生命工学・新しい材料・核融合などの新しい科学技術が、産業の基盤を作り替える | 0・1・11 | — | 2040年代 | `biotech-genomics`（見込みを述べる発行元が足りない（目標はある））、`materials-revolution`（通しでは合意だが、10 年ごとでは合意に届かない）、`fusion`（見込みを述べる発行元が足りない（目標はある）） | — |
+| `carbon-neutrality` | 温室効果ガスの排出が実質ゼロに近づく | 0・1・2 | — | — | `energy-transition`（発行元の間で見方が割れ、合意に達しない）、`mobility-transformation`（発行元の間で見方が割れ、合意に達しない）、`heavy-industry-decarbonization`（発行元の間で見方が割れ、合意に達しない）、`shipping-fuel-transition`（発行元の間で見方が割れ、合意に達しない）、`carbon-dioxide-removal`（見込みを述べる発行元が足りない（目標はある））、`ccus-scale-up`（見込みを述べる発行元が足りない（目標はある）） | `energy-transition`、`mobility-transformation`、`heavy-industry-decarbonization`、`shipping-fuel-transition` |
+| `values-and-governance` | 価値観が多様になり、民主主義と国際協調のあり方が問い直される | 0・1・2 | — | — | `values-shift`（見込みを述べる発行元が足りない（目標はある））、`democracy-governance`（通しでは合意だが、10 年ごとでは合意に届かない）、`global-governance`（発行元が足りず、合意に達しない） | `global-governance` |
+| `beyond-earth` | 人の活動と経済が地球の外へ広がる | 0・1・0 | — | 2040年代 | `space-exploration-spread`（見込みを述べる発行元が足りない（目標はある））、`space-settlement`（見込みを述べる発行元が足りない（目標はある）） | — |
+| `long-term-stewardship` | 数百年〜千年先まで、廃棄物・記録・暦を管理し続ける営みが社会の仕事になる | 0・1・0 | — | 3000年より先（参考） | `nuclear-waste`（見込みを述べる発行元が足りない（目標はある））、`long-term-archiving`（見込みを述べる発行元が足りない（目標はある）） | — |
+| `planetary-and-existential-risks` | 地球と宇宙に由来する大きな危険と、人類の存続を脅かす危険への備えが欠かせなくなる | 0・0・4 | — | — | `existential-risk`（同じ発行元の中で向きが分かれ、合意に達しない）、`geologic-hazards`（通しでは合意だが、10 年ごとでは合意に届かない） | `existential-risk`、`space-hazards` |
+| `climate-change-impacts` | 気温の上昇が続き、極端な気象・海面の上昇・暑さが暮らしと産業の前提になる | 0・0・2 | — | — | `heat-exposure`（通しでは合意だが、10 年ごとでは合意に届かない） | — |
 
 ## 年代ごとの需要の見通し
 
-得点は「シーズとの関係の強さ × 見通しの根拠の強さ」の合計で、起こる確率ではありません。
+得点は「シーズとの関係の強さ × 見通しの根拠の強さ」の合計で、起こる確率ではありません。目標の見通しも得点に入るので、見方ごとの件数（見込み・幅・目標）を添えます。
 
-| 年代 | 件数 | 得点の合計 | 合意 | 分岐 | 孤立 | 主な出典の地域 |
-|---|---|---|---|---|---|---|
-| 2040年代 | 41 | 26.56 | 21 | 14 | 6 | 日本14、欧州12、米国6、その他5、中国4 |
-| 2050年代 | 36 | 26.02 | 24 | 3 | 9 | 米国9、中国7、欧州6、国際5、日本5、その他4 |
-| 2060年代 | 23 | 17.08 | 9 | 2 | 12 | 日本10、米国6、欧州3、国際2、その他1、中国1 |
-| 2070年代 | 28 | 22.79 | 11 | 12 | 5 | 欧州9、日本7、その他7、中国4、国際1 |
-| 2080〜2100年 | 20 | 15.89 | 6 | 13 | 1 | 米国9、欧州4、国際4、中国2、日本1 |
-| 22世紀（2101〜2200年） | 6 | 3.08 | 0 | 5 | 1 | 欧州3、米国2、日本1 |
-| 23世紀（2201〜2300年） | 2 | 1.22 | 0 | 1 | 1 | 国際2 |
-| 24世紀（2301〜2400年） | 1 | 0.5 | 0 | 0 | 1 | 米国1 |
+| 年代 | 件数 | 見込み・幅・目標 | 得点の合計 | 合意 | 分岐 | 孤立 | 見込みなし | 主な出典の地域 |
+|---|---|---|---|---|---|---|---|---|
+| 2040年代 | 41 | 30・2・9 | 26.82 | 7 | 8 | 25 | 1 | 日本14、欧州12、米国6、その他5、中国4 |
+| 2050年代 | 36 | 27・2・7 | 26.02 | 17 | 2 | 13 | 4 | 米国9、中国7、欧州6、国際5、日本5、その他4 |
+| 2060年代 | 23 | 19・2・2 | 17.08 | 9 | 0 | 14 | 0 | 日本10、米国6、欧州3、国際2、その他1、中国1 |
+| 2070年代 | 28 | 25・3・0 | 23.05 | 17 | 3 | 8 | 0 | 欧州9、日本7、その他7、中国4、国際1 |
+| 2080〜2100年 | 20 | 16・3・1 | 15.89 | 11 | 8 | 0 | 1 | 米国9、欧州4、国際4、中国2、日本1 |
+| 22世紀（2101〜2200年） | 6 | 2・4・0 | 3.08 | 0 | 0 | 2 | 4 | 欧州3、米国2、日本1 |
+| 23世紀（2201〜2300年） | 2 | 1・1・0 | 1.22 | 0 | 0 | 2 | 0 | 国際2 |
+| 24世紀（2301〜2400年） | 1 | 0・1・0 | 0.5 | 0 | 0 | 0 | 1 | 米国1 |
 
 合う見通しが無い年代（沈黙）: 25世紀（2401〜2500年）、26世紀（2501〜2600年）、27世紀（2601〜2700年）、28世紀（2701〜2800年）、29世紀（2801〜2900年）、30世紀（2901〜3000年）、3000年より先（参考）
 
 ## 2040年代: 上位の見通し
 
-- [孤立／通し分岐] 日本の 65 歳以上の人口は 2043 年に 3,953 万人で頂点を迎えて減りはじめるが、高齢化率はその後も上がり続ける（2043年・モデル予測・内閣府（CAO）・日本） 得点 1.166 — 機能 assist-body, automate-labor／流れ ageing — `cao-kourei2025-2043-japan-65plus-peak`
-- [孤立／通し分岐] EU では 2045 年までに、65 歳以上の人 1 人に対する 20〜64 歳の人が 2 人を下回る（2045年・モデル予測・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 1.166 — 機能 assist-body, automate-labor／流れ ageing, labor-shortage — `ec-ar2024-2045-eu-fewer-than-two-workers-per-older-person`
-- [合意／通し分岐] フランスの人口は 2044 年に 6,930 万人でピークを迎え、その後は減りに転じる（2044年・モデル予測・フランス国立統計経済研究所（INSEE）・欧州） 得点 1.143 — 機能 assist-body, automate-labor／流れ ageing — `insee-proj2021-2044-france-population-peak`
-- [分岐] 2040年の日本では介護・ドライバー・建設・販売などの生活維持サービスで、需要の2割以上の働き手が足りなくなる（2040年・モデル予測・リクルートワークス研究所・日本） 得点 1.105 — 機能 assist-body, automate-labor／流れ labor-shortage, ageing — `works-mirai2040-2040-essential-services-shortage`
-- [孤立／通し分岐] 英国では 2049 年までの 25 年間に死亡が出生を 250 万人上回り、人口の増加は国外からの純移入だけが支える（2049年・モデル予測・英国国家統計局（ONS）・欧州） 得点 1.016 — 機能 assist-body, automate-labor／流れ ageing — `ons-npp2024-2049-uk-growth-only-from-migration`
-- [分岐] 日本の社会保障給付費は 2040 年度に GDP の 23.8〜24.0%（188〜190 兆円）へ上がり、公費の負担は GDP 比で約 2 ポイント増える（2040年・モデル予測・厚生労働省（MHLW）・日本） 得点 1.008 — 機能 automate-labor, assist-body／流れ ageing — `mhlw-ss2040-2040-japan-social-security-24pct-gdp`
-- [合意／通し分岐†] 韓国の総人口は 2041 年に約 4,985 万人と 5,000 万人を割り、2072 年には 3,622 万人まで減る（2041年・モデル予測・韓国統計庁（KOSTAT）・その他） 得点 0.999 — 機能 automate-labor, assist-body／流れ ageing — `kostat-proj2023-2041-korea-population-below-50m`
-- [分岐] EU の高齢化に伴う公的支出（年金・医療・介護・教育）は 2045 年までに GDP 比で 1.0 ポイント増え、2070 年までの増加の大半がこの時期に起きる（2045年・モデル予測・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 0.983 — 機能 assist-body, automate-labor／流れ ageing — `ec-ar2024-2045-eu-ageing-costs-rise`
+- [孤立／通し合意] 日本の 65 歳以上の人口は 2043 年に 3,953 万人で頂点を迎えて減りはじめるが、高齢化率はその後も上がり続ける（2043年・モデル予測・見込み・内閣府（CAO）・日本） 得点 1.166 — 機能 assist-body, automate-labor／流れ ageing — `cao-kourei2025-2043-japan-65plus-peak`
+- [孤立／通し合意] EU では 2045 年までに、65 歳以上の人 1 人に対する 20〜64 歳の人が 2 人を下回る（2045年・モデル予測・見込み・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 1.166 — 機能 assist-body, automate-labor／流れ ageing, labor-shortage — `ec-ar2024-2045-eu-fewer-than-two-workers-per-older-person`
+- [孤立／通し分岐] フランスの人口は 2044 年に 6,930 万人でピークを迎え、その後は減りに転じる（2044年・モデル予測・見込み・フランス国立統計経済研究所（INSEE）・欧州） 得点 1.143 — 機能 assist-body, automate-labor／流れ ageing — `insee-proj2021-2044-france-population-peak`
+- [孤立／通し合意] 2040年の日本では介護・ドライバー・建設・販売などの生活維持サービスで、需要の2割以上の働き手が足りなくなる（2040年・モデル予測・見込み・リクルートワークス研究所・日本） 得点 1.105 — 機能 assist-body, automate-labor／流れ labor-shortage, ageing — `works-mirai2040-2040-essential-services-shortage`
+- [孤立／通し合意] 英国では 2049 年までの 25 年間に死亡が出生を 250 万人上回り、人口の増加は国外からの純移入だけが支える（2049年・モデル予測・見込み・英国国家統計局（ONS）・欧州） 得点 1.016 — 機能 assist-body, automate-labor／流れ ageing — `ons-npp2024-2049-uk-growth-only-from-migration`
+- [分岐] 日本の社会保障給付費は 2040 年度に GDP の 23.8〜24.0%（188〜190 兆円）へ上がり、公費の負担は GDP 比で約 2 ポイント増える（2040年・モデル予測・見込み・厚生労働省（MHLW）・日本） 得点 1.008 — 機能 automate-labor, assist-body／流れ ageing — `mhlw-ss2040-2040-japan-social-security-24pct-gdp`
+- [合意] 韓国の総人口は 2041 年に約 4,985 万人と 5,000 万人を割り、2072 年には 3,622 万人まで減る（2041年・モデル予測・見込み・韓国 統計庁（KOSTAT）・その他） 得点 0.999 — 機能 automate-labor, assist-body／流れ ageing — `kostat-proj2023-2041-korea-population-below-50m`
+- [分岐] EU の高齢化に伴う公的支出（年金・医療・介護・教育）は 2045 年までに GDP 比で 1.0 ポイント増え、2070 年までの増加の大半がこの時期に起きる（2045年・モデル予測・見込み・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 0.983 — 機能 assist-body, automate-labor／流れ ageing — `ec-ar2024-2045-eu-ageing-costs-rise`
 
 ## 2050年代: 上位の見通し
 
-- [合意／通し分岐†] 中位の方案では、中国で日常の動作に介助の要る高齢者の世話の現金の費用はGDP比で2000年の0.4%から2050年に3.1%へ上がり、1人あたりの費用が過去の傾向で伸びれば6.8%になる（2050年・モデル予測・北京大学（PKU）・中国） 得点 1.224 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing, single-person-households — `pku-zeng2011-2050-china-elderly-care-cost-3p1pct-gdp`
-- [合意／通し分岐] 中国の65歳以上の人口は2050年に約3.95億人となり、高齢者の扶養比率は2019年の約3倍の0.55に上がる（2050年・準確定・北京大学・ランセット 中国の健康な高齢化委員会（PKU-Lancet Commission）・中国） 得点 1.209 — 機能 assist-body, diagnose／流れ ageing — `pku-lancet2022-2050-china-65plus-395-million`
-- [合意／通し分岐†] 中位の方案では、中国の60歳以上の要介護（失能）の高齢者の長期介護の総費用はGDP比で2025年の1.16%から2050年に1.77%へ上がり、要介護の高齢者は約4,200万人から約9,030万人に増える（2050年・モデル予測・哈爾浜医科大学（HMU）・中国） 得点 1.191 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing — `hmu-zhang2025-2050-china-ltc-cost-1p77pct-gdp`
-- [孤立／通し分岐] 世界の合計特殊出生率は2050年に1.83まで下がり、人口を保てる水準を上回る国・地域は49（24%）だけになる（2050年・モデル予測・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.152 — 機能 automate-labor, assist-body／流れ ageing — `gbd2021fert-2050-global-tfr-1-83`
-- [合意] 腰痛を抱える人は2020年の6億1,900万人から2050年に8億4,300万人へ36.4%増える（2050年・モデル予測・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.127 — 機能 assist-body, treat-prevent, automate-labor／流れ ageing — `gbd2021-2050-low-back-pain-843m`
-- [合意／通し分岐†] 今の歳入・歳出の政策のままなら、米国の連邦政府の医療の支出（メディケア・メディケイドなど）はGDP比で2025年度の6.0%から2040年に7.5%、2056年に8.7%へ上がる（2056年・モデル予測・米国会計検査院（GAO）・米国） 得点 1.052 — 機能 diagnose, treat-prevent, assist-body／流れ health-spending-growth, ageing — `gao-fiscalhealth2026-2056-federal-health-outlays-8p7pct`
-- [合意／通し分岐] 2050年に世界の60歳以上は21億人と2020年の2倍になり、80歳以上は4億2,600万人と3倍になる（2050年・モデル予測・世界保健機関（WHO）・国際） 得点 1.008 — 機能 assist-body, diagnose／流れ ageing — `who-ageing-2050-older-population-double`
-- [合意] 世界の認知症の人は2019年の5,740万人から2050年に1億5,280万人へ約2.7倍に増える（2050年・モデル予測・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 0.986 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `gbd2019-2050-dementia-153m`
+- [合意] 中位の方案では、中国で日常の動作に介助の要る高齢者の世話の現金の費用はGDP比で2000年の0.4%から2050年に3.1%へ上がり、1人あたりの費用が過去の傾向で伸びれば6.8%になる（2050年・モデル予測・見込み・北京大学（PKU）・中国） 得点 1.224 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing, single-person-households — `pku-zeng2011-2050-china-elderly-care-cost-3p1pct-gdp`
+- [孤立／通し合意] 中国の65歳以上の人口は2050年に約3.95億人となり、高齢者の扶養比率は2019年の約3倍の0.55に上がる（2050年・準確定・見込み・北京大学・ランセット 中国の健康な高齢化委員会（PKU-Lancet Commission）・中国） 得点 1.209 — 機能 assist-body, diagnose／流れ ageing — `pku-lancet2022-2050-china-65plus-395-million`
+- [合意] 中位の方案では、中国の60歳以上の要介護（失能）の高齢者の長期介護の総費用はGDP比で2025年の1.16%から2050年に1.77%へ上がり、要介護の高齢者は約4,200万人から約9,030万人に増える（2050年・モデル予測・見込み・哈爾浜医科大学（HMU）・中国） 得点 1.191 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing — `hmu-zhang2025-2050-china-ltc-cost-1p77pct-gdp`
+- [孤立／通し分岐] 世界の合計特殊出生率は2050年に1.83まで下がり、人口を保てる水準を上回る国・地域は49（24%）だけになる（2050年・モデル予測・見込み・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.152 — 機能 automate-labor, assist-body／流れ ageing — `gbd2021fert-2050-global-tfr-1-83`
+- [合意] 腰痛を抱える人は2020年の6億1,900万人から2050年に8億4,300万人へ36.4%増える（2050年・モデル予測・見込み・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.127 — 機能 assist-body, treat-prevent, automate-labor／流れ ageing — `gbd2021-2050-low-back-pain-843m`
+- [合意] 今の歳入・歳出の政策のままなら、米国の連邦政府の医療の支出（メディケア・メディケイドなど）はGDP比で2025年度の6.0%から2040年に7.5%、2056年に8.7%へ上がる（2056年・モデル予測・見込み・米国会計検査院（GAO）・米国） 得点 1.052 — 機能 diagnose, treat-prevent, assist-body／流れ health-spending-growth, ageing — `gao-fiscalhealth2026-2056-federal-health-outlays-8p7pct`
+- [孤立／通し合意] 2050年に世界の60歳以上は21億人と2020年の2倍になり、80歳以上は4億2,600万人と3倍になる（2050年・モデル予測・見込み・世界保健機関（WHO）・国際） 得点 1.008 — 機能 assist-body, diagnose／流れ ageing — `who-ageing-2050-older-population-double`
+- [合意] 世界の認知症の人は2019年の5,740万人から2050年に1億5,280万人へ約2.7倍に増える（2050年・モデル予測・見込み・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 0.986 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `gbd2019-2050-dementia-153m`
 
 ## 2060年代: 上位の見通し
 
-- [合意／通し分岐] 米国の65歳以上は2016年の4,920万人から2060年に9,470万人へほぼ倍増して人口の23%を占め、2034年には高齢者が子どもを上回る（2060年・モデル予測・国勢調査局（Census Bureau）・米国） 得点 1.327 — 機能 assist-body, automate-labor, diagnose／流れ ageing — `census-turningpoints2020-2060-us-65plus-95-million`
-- [合意／通し分岐] 英国の65歳以上の人口は2066年に2,040万人と人口の26%になり、85歳以上は510万人と3倍に増える（2066年・モデル予測・英国国家統計局（ONS）・欧州） 得点 1.191 — 機能 assist-body, automate-labor／流れ ageing — `ons-livinglonger2018-2066-uk-65plus-26pct`
-- [合意／通し分岐] 日本の高齢化率は2065年に38.4%となり、65歳以上の人数が減り始めても割合は上がり続ける（2065年・モデル予測・国立社会保障・人口問題研究所（社人研）・日本） 得点 1.174 — 機能 assist-body, automate-labor／流れ ageing — `ipss2023-2065-ageing-rate-38pct`
-- [孤立／通し分岐] 世界人口は2064年に約97億人でピークを迎え、2100年には約88億人に減る（2064年・モデル予測・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.152 — 機能 automate-labor, assist-body／流れ ageing — `ihme-lancet2020-2064-world-population-peak`
-- [合意] 日本の認知症の高齢者は2060年に645.1万人（有病率17.7%）に増え、軽度認知障害の632.2万人と合わせて約1,277万人になる（2060年・モデル予測・厚生労働省（MHLW）・日本） 得点 1.002 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `mhlw-dementia2024-2060-dementia-mci-12-million`
-- [合意] 米国のアルツハイマー病と関連する認知症の人は2060年に1,390万人と、2014年の約500万人から約2.8倍に増える（2060年・モデル予測・疾病対策センター（CDC）・米国） 得点 0.994 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `cdc-adrd2018-2060-us-dementia-13p9-million`
-- [合意／通し分岐] オーストラリアの経済は、2062〜63年度までの40年間に年平均2.2%と過去より遅いペースで成長する（生産性の伸びを年1.2%と置いた推計）（2062年・モデル予測・オーストラリア連邦財務省（Australian Treasury）・その他） 得点 0.974 — 機能 automate-labor, assist-body／流れ ageing — `au-igr2023-2062-australia-growth-2p2pct`
-- [孤立／通し分岐] ドイツで働ける人の数（労働力の潜在的な供給）は、移民と女性・高齢者の就業の伸びを見込んでも2060年に3,830万人と、2020年の4,742万人から約900万人減る（2060年・モデル予測・労働市場・職業研究所（IAB）・欧州） 得点 0.877 — 機能 automate-labor／流れ labor-shortage — `iab-kb2021-2060-germany-labour-force-38-million`
+- [合意] 米国の65歳以上は2016年の4,920万人から2060年に9,470万人へほぼ倍増して人口の23%を占め、2034年には高齢者が子どもを上回る（2060年・モデル予測・見込み・国勢調査局（Census Bureau）・米国） 得点 1.327 — 機能 assist-body, automate-labor, diagnose／流れ ageing — `census-turningpoints2020-2060-us-65plus-95-million`
+- [合意] 英国の65歳以上の人口は2066年に2,040万人と人口の26%になり、85歳以上は510万人と3倍に増える（2066年・モデル予測・見込み・英国国家統計局（ONS）・欧州） 得点 1.191 — 機能 assist-body, automate-labor／流れ ageing — `ons-livinglonger2018-2066-uk-65plus-26pct`
+- [合意] 日本の高齢化率は2065年に38.4%となり、65歳以上の人数が減り始めても割合は上がり続ける（2065年・モデル予測・見込み・国立社会保障・人口問題研究所（社人研）・日本） 得点 1.174 — 機能 assist-body, automate-labor／流れ ageing — `ipss2023-2065-ageing-rate-38pct`
+- [孤立／通し分岐] 世界人口は2064年に約97億人でピークを迎え、2100年には約88億人に減る（2064年・モデル予測・見込み・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.152 — 機能 automate-labor, assist-body／流れ ageing — `ihme-lancet2020-2064-world-population-peak`
+- [合意] 日本の認知症の高齢者は2060年に645.1万人（有病率17.7%）に増え、軽度認知障害の632.2万人と合わせて約1,277万人になる（2060年・モデル予測・見込み・厚生労働省（MHLW）・日本） 得点 1.002 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `mhlw-dementia2024-2060-dementia-mci-12-million`
+- [合意] 米国のアルツハイマー病と関連する認知症の人は2060年に1,390万人と、2014年の約500万人から約2.8倍に増える（2060年・モデル予測・見込み・疾病対策センター（CDC）・米国） 得点 0.994 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `cdc-adrd2018-2060-us-dementia-13p9-million`
+- [合意／通し分岐] オーストラリアの経済は、2062〜63年度までの40年間に年平均2.2%と過去より遅いペースで成長する（生産性の伸びを年1.2%と置いた推計）（2062年・モデル予測・見込み・オーストラリア連邦財務省（Australian Treasury）・その他） 得点 0.974 — 機能 automate-labor, assist-body／流れ ageing — `au-igr2023-2062-australia-growth-2p2pct`
+- [孤立／通し合意] ドイツで働ける人の数（労働力の潜在的な供給）は、移民と女性・高齢者の就業の伸びを見込んでも2060年に3,830万人と、2020年の4,742万人から約900万人減る（2060年・モデル予測・見込み・労働市場・職業研究所（IAB）・欧州） 得点 0.877 — 機能 automate-labor／流れ labor-shortage — `iab-kb2021-2060-germany-labour-force-38-million`
 
 ## 2070年代: 上位の見通し
 
-- [合意／通し分岐] 日本の高齢化率は2070年に38.7%まで上がり、65歳以上人口は2043年に3,953万人で頂点を迎える（2070年・モデル予測・国立社会保障・人口問題研究所（社人研）・日本） 得点 1.241 — 機能 assist-body, automate-labor／流れ ageing — `ipss2023-2070-ageing-rate`
-- [合意／通し分岐] 韓国の65歳以上の割合は2072年に47.7%となり、働く年齢の人口は全体の半分を下回る（2072年・モデル予測・韓国 統計庁（KOSTAT）・その他） 得点 1.216 — 機能 assist-body, automate-labor／流れ ageing, labor-shortage — `kostat-popproj2023-2072-korea-elderly-share`
-- [合意／通し分岐] 中国の65歳以上の割合は2070年に中位で41.3%となり、働く年齢の人1人がほぼ1人を支える（2070年・モデル予測・北京大学（PKU）・中国） 得点 1.198 — 機能 assist-body, automate-labor, sense-measure／流れ ageing, labor-shortage — `pku-qiao2024-2070-china-ageing-dependency`
-- [分岐†] 今の制度のままの基準の推計では、EU の長期介護の公的支出はGDP比で2022年の1.7%から2070年に2.6%へ48%増え、給付の範囲と費用の水準が EU の平均に近づく危険のシナリオでは2.7ポイント増える（2070年・モデル予測・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 1.191 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing — `ec-ar2024-2070-eu-long-term-care-spending-2p6pct`
-- [合意／通し分岐] 移民で人口が増えても、オーストラリアの65歳以上の割合は2071年に25〜27%へ上がり、85歳以上は2.5〜3倍の割合になる（2071年・モデル予測・オーストラリア統計局（ABS）・その他） 得点 1.174 — 機能 assist-body, automate-labor／流れ ageing — `abs-popproj2023-2071-australia-ageing`
-- [合意／通し分岐] 2070年代後半に世界の65歳以上は22億人となり、18歳未満の子どもの数を上回る（2078年・モデル予測・国連経済社会局 人口部（UN DESA）・国際） 得点 1.097 — 機能 assist-body, automate-labor／流れ ageing — `un-wpp2024-2078-older-persons-outnumber-children`
-- [孤立／通し分岐] 中国では2077年に65歳以上の人口が生産年齢人口を上回る（2077年・モデル予測・上海社会科学院（SASS）・中国） 得点 1.066 — 機能 assist-body, automate-labor／流れ ageing — `sass2024-2077-china-elderly-outnumber-working-age`
-- [孤立／通し合意] 家庭用ヒューマノイドロボットは2075〜2080年ごろに日本の全世帯の約半分に行き渡り、国内の稼働台数は約2400万台になる（2075年・モデル予測・三菱総合研究所（MRI）・日本） 得点 1.014 — 機能 automate-labor, assist-body, decide-autonomy — `mri-humanoid2026-2075-household-humanoid-half`
+- [合意] 日本の高齢化率は2070年に38.7%まで上がり、65歳以上人口は2043年に3,953万人で頂点を迎える（2070年・モデル予測・見込み・国立社会保障・人口問題研究所（社人研）・日本） 得点 1.241 — 機能 assist-body, automate-labor／流れ ageing — `ipss2023-2070-ageing-rate`
+- [合意] 韓国の65歳以上の割合は2072年に47.7%となり、働く年齢の人口は全体の半分を下回る（2072年・モデル予測・見込み・韓国 統計庁（KOSTAT）・その他） 得点 1.216 — 機能 assist-body, automate-labor／流れ ageing, labor-shortage — `kostat-popproj2023-2072-korea-elderly-share`
+- [合意] 中国の65歳以上の割合は2070年に中位で41.3%となり、働く年齢の人1人がほぼ1人を支える（2070年・モデル予測・見込み・北京大学（PKU）・中国） 得点 1.198 — 機能 assist-body, automate-labor, sense-measure／流れ ageing, labor-shortage — `pku-qiao2024-2070-china-ageing-dependency`
+- [孤立／通し合意] 今の制度のままの基準の推計では、EU の長期介護の公的支出はGDP比で2022年の1.7%から2070年に2.6%へ48%増え、給付の範囲と費用の水準が EU の平均に近づく危険のシナリオでは2.7ポイント増える（2070年・モデル予測・見込み・欧州委員会 経済・財務総局（DG ECFIN）・欧州） 得点 1.191 — 機能 assist-body, automate-labor／流れ health-spending-growth, ageing — `ec-ar2024-2070-eu-long-term-care-spending-2p6pct`
+- [合意] 移民で人口が増えても、オーストラリアの65歳以上の割合は2071年に25〜27%へ上がり、85歳以上は2.5〜3倍の割合になる（2071年・モデル予測・見込み・オーストラリア統計局（ABS）・その他） 得点 1.174 — 機能 assist-body, automate-labor／流れ ageing — `abs-popproj2023-2071-australia-ageing`
+- [合意] 2070年代後半に世界の65歳以上は22億人となり、18歳未満の子どもの数を上回る（2078年・モデル予測・見込み・国連経済社会局 人口部（UN DESA）・国際） 得点 1.097 — 機能 assist-body, automate-labor／流れ ageing — `un-wpp2024-2078-older-persons-outnumber-children`
+- [孤立／通し分岐] 中国では2077年に65歳以上の人口が生産年齢人口を上回る（2077年・モデル予測・見込み・上海社会科学院（SASS）・中国） 得点 1.066 — 機能 assist-body, automate-labor／流れ ageing — `sass2024-2077-china-elderly-outnumber-working-age`
+- [孤立／通し合意] 家庭用ヒューマノイドロボットは2075〜2080年ごろに日本の全世帯の約半分に行き渡り、国内の稼働台数は約2400万台になる（2075年・モデル予測・見込み・三菱総合研究所（MRI）・日本） 得点 1.014 — 機能 automate-labor, assist-body, decide-autonomy — `mri-humanoid2026-2075-household-humanoid-half`
 
 ## 2080〜2100年: 上位の見通し
 
-- [分岐] EU の老年人口指数は 2025 年の 34.4% から 2100 年に 61.9% へ上がり、65 歳以上が人口の 3 分の 1 になる（2100年・モデル予測・欧州連合統計局（Eurostat）・欧州） 得点 1.183 — 機能 assist-body, automate-labor／流れ ageing — `eurostat-europop2025-2100-old-age-dependency`
-- [分岐] 米国のメディケア（高齢者医療保険）の支出はGDP比で2024年の3.8%から2049年に6.2%へ上がり、今世紀の終わりの25年は約6.7%で横ばいになる（2099年・モデル予測・メディケア信託基金理事会（Medicare Trustees）・米国） 得点 1.061 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `medicare-tr2025-2099-medicare-cost-share-gdp`
-- [分岐] 世界人口は2080年代半ばに約103億人でピークを迎え、2100年には102億人に減る（2084年・モデル予測・国連経済社会局 人口部（UN DESA）・国際） 得点 1.035 — 機能 automate-labor, assist-body — `un-wpp2024-2084-world-population-peak`
-- [合意／通し分岐†] 中国の人口は2100年に6億3,300万人まで減り、2024年の半分以下になる（2100年・モデル予測・国連経済社会局 人口部（UN DESA）・国際） 得点 1.016 — 機能 automate-labor, assist-body／流れ ageing — `un-wpp2024-2100-china-population`
-- [分岐] 2100年には204の国と地域のうち198で出生率が人口置換水準を下回り、世界の合計特殊出生率は1.59になる（2100年・モデル予測・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.008 — 機能 automate-labor, assist-body／流れ ageing — `ihme-lancet2024-2100-fertility-below-replacement`
-- [分岐] 中国の人口減少が速まるため、世界人口のピークは1年早まって2083年になる（2083年・モデル予測・上海社会科学院（SASS）・中国） 得点 1.002 — 機能 automate-labor, assist-body — `sass2024-2083-world-population-peak`
-- [分岐] 米国の65歳以上の割合は2100年に29.1%、年齢の中央値は47.9歳に上がる（2100年・モデル予測・米国勢調査局（Census Bureau）・米国） 得点 0.975 — 機能 assist-body, diagnose／流れ ageing — `census2023-2100-us-ageing-65plus-share`
-- [分岐] 世界人口は2080年に約101億3,000万人で頂点を迎え、2100年には約98億8,000万人へゆるやかに減る（ウィトゲンシュタイン・センター 2023年版の最も確からしいシナリオ）（2080年・モデル予測・国際応用システム分析研究所（IIASA）・ウィトゲンシュタイン人口・世界人的資本センター（WIC）・欧州） 得点 0.974 — 機能 automate-labor, assist-body／流れ ageing — `iiasa-wic2023-2080-world-population-peak`
+- [合意] EU の老年人口指数は 2025 年の 34.4% から 2100 年に 61.9% へ上がり、65 歳以上が人口の 3 分の 1 になる（2100年・モデル予測・見込み・欧州連合統計局（Eurostat）・欧州） 得点 1.183 — 機能 assist-body, automate-labor／流れ ageing — `eurostat-europop2025-2100-old-age-dependency`
+- [合意] 米国のメディケア（高齢者医療保険）の支出はGDP比で2024年の3.8%から2049年に6.2%へ上がり、今世紀の終わりの25年は約6.7%で横ばいになる（2099年・モデル予測・見込み・メディケア信託基金理事会（Medicare Trustees）・米国） 得点 1.061 — 機能 diagnose, treat-prevent, assist-body／流れ ageing — `medicare-tr2025-2099-medicare-cost-share-gdp`
+- [分岐] 世界人口は2080年代半ばに約103億人でピークを迎え、2100年には102億人に減る（2084年・モデル予測・見込み・国連経済社会局 人口部（UN DESA）・国際） 得点 1.035 — 機能 automate-labor, assist-body — `un-wpp2024-2084-world-population-peak`
+- [合意] 中国の人口は2100年に6億3,300万人まで減り、2024年の半分以下になる（2100年・モデル予測・見込み・国連経済社会局 人口部（UN DESA）・国際） 得点 1.016 — 機能 automate-labor, assist-body／流れ ageing — `un-wpp2024-2100-china-population`
+- [分岐] 2100年には204の国と地域のうち198で出生率が人口置換水準を下回り、世界の合計特殊出生率は1.59になる（2100年・モデル予測・見込み・ワシントン大学 保健指標評価研究所（IHME）・米国） 得点 1.008 — 機能 automate-labor, assist-body／流れ ageing — `ihme-lancet2024-2100-fertility-below-replacement`
+- [分岐] 中国の人口減少が速まるため、世界人口のピークは1年早まって2083年になる（2083年・モデル予測・見込み・上海社会科学院（SASS）・中国） 得点 1.002 — 機能 automate-labor, assist-body — `sass2024-2083-world-population-peak`
+- [合意] 米国の65歳以上の割合は2100年に29.1%、年齢の中央値は47.9歳に上がる（2100年・モデル予測・見込み・米国勢調査局（Census Bureau）・米国） 得点 0.975 — 機能 assist-body, diagnose／流れ ageing — `census2023-2100-us-ageing-65plus-share`
+- [分岐] 世界人口は2080年に約101億3,000万人で頂点を迎え、2100年には約98億8,000万人へゆるやかに減る（ウィトゲンシュタイン・センター 2023年版の最も確からしいシナリオ）（2080年・モデル予測・見込み・国際応用システム分析研究所（IIASA）・ウィトゲンシュタイン人口・世界人的資本センター（WIC）・欧州） 得点 0.974 — 機能 automate-labor, assist-body／流れ ageing — `iiasa-wic2023-2080-world-population-peak`
 
 ## 22世紀（2101〜2200年）: 上位の見通し
 
-- [分岐†] 日本の総人口は2120年に4,973万人と、2020年の4割ほどに減る（長期参考推計）（2120年・モデル予測・国立社会保障・人口問題研究所（社人研）・日本） 得点 0.677 — 機能 automate-labor／流れ ageing — `ipss2023-2120-long-range`
-- [分岐†] 世界の出生率が今の欧州並みの1.5に収束して続けば、世界人口は今世紀半ばの頂点の後も減り続け、寿命が延びても2200年に23億〜29億人になる（シナリオ）（2200年・シナリオ・国際応用システム分析研究所（IIASA）・欧州） 得点 0.676 — 機能 automate-labor, assist-body／流れ ageing — `iiasa-basten2013-2200-world-population-tfr1p5-below-3-billion`
-- [分岐†] 出生率の人口置換水準への回復が2125年に始まれば世界人口は約80億人で落ち着くが、2175年まで遅れると20億〜40億人になる（2125年・シナリオ・テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）・米国） 得点 0.62 — 機能 assist-body, automate-labor／流れ ageing — `spears-pwi2023-2125-fertility-rebound-stationary-population`
-- [孤立] AI 研究者の集計では、人のすべての職業が機械で完全に代われるようになる確率は2116年に50%に達する（2116年・専門家予測・AI インパクツ（AI Impacts）・米国） 得点 0.481 — 機能 automate-labor, decide-autonomy — `aiimpacts2024-2116-full-automation-of-labor`
-- [分岐†] 世界の出生率が2.0に収束して続けば、世界人口は22世紀を通じて約100億〜110億人で保たれ、2200年も約109億人と大きくは縮まない（シナリオ）（2200年・シナリオ・国際応用システム分析研究所（IIASA）・欧州） 得点 0.318 — 機能 assist-body — `iiasa-basten2013-2200-replacement-fertility-near-11-billion`
-- [分岐†] 世界の出生率が中国の大都市並みの0.75まで下がって続けば、世界人口は2050年より前に頂点を迎え、2100年に約36億人、2200年に約1億5,000万人まで縮む（シナリオ）（2200年・シナリオ・国際応用システム分析研究所（IIASA）・欧州） 得点 0.311 — 機能 automate-labor — `iiasa-basten2013-2200-ultra-low-fertility-150-million`
+- [孤立] 日本の総人口は2120年に4,973万人と、2020年の4割ほどに減る（長期参考推計）（2120年・モデル予測・見込み・国立社会保障・人口問題研究所（社人研）・日本） 得点 0.677 — 機能 automate-labor／流れ ageing — `ipss2023-2120-long-range`
+- [見込みなし] 世界の出生率が今の欧州並みの1.5に収束して続けば、世界人口は今世紀半ばの頂点の後も減り続け、寿命が延びても2200年に23億〜29億人になる（シナリオ）（2200年・シナリオ・幅・国際応用システム分析研究所（IIASA）・欧州） 得点 0.676 — 機能 automate-labor, assist-body／流れ ageing — `iiasa-basten2013-2200-world-population-tfr1p5-below-3-billion`
+- [見込みなし] 出生率の人口置換水準への回復が2125年に始まれば世界人口は約80億人で落ち着くが、2175年まで遅れると20億〜40億人になる（2125年・シナリオ・幅・テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI）・米国） 得点 0.62 — 機能 assist-body, automate-labor／流れ ageing — `spears-pwi2023-2125-fertility-rebound-stationary-population`
+- [孤立] AI 研究者の集計では、人のすべての職業が機械で完全に代われるようになる確率は2116年に50%に達する（2116年・専門家予測・見込み・AI インパクツ（AI Impacts）・米国） 得点 0.481 — 機能 automate-labor, decide-autonomy — `aiimpacts2024-2116-full-automation-of-labor`
+- [見込みなし] 世界の出生率が2.0に収束して続けば、世界人口は22世紀を通じて約100億〜110億人で保たれ、2200年も約109億人と大きくは縮まない（シナリオ）（2200年・シナリオ・幅・国際応用システム分析研究所（IIASA）・欧州） 得点 0.318 — 機能 assist-body — `iiasa-basten2013-2200-replacement-fertility-near-11-billion`
+- [見込みなし] 世界の出生率が中国の大都市並みの0.75まで下がって続けば、世界人口は2050年より前に頂点を迎え、2100年に約36億人、2200年に約1億5,000万人まで縮む（シナリオ）（2200年・シナリオ・幅・国際応用システム分析研究所（IIASA）・欧州） 得点 0.311 — 機能 automate-labor — `iiasa-basten2013-2200-ultra-low-fertility-150-million`
 
 ## 23世紀（2201〜2300年）: 上位の見通し
 
-- [孤立] 2300年に世界の平均寿命は95歳を超え、日本は106歳を超える（2300年・モデル予測・国連経済社会局 人口部（UN DESA）・国際） 得点 0.713 — 機能 assist-body／流れ ageing — `un-pop2300-2300-life-expectancy`
-- [分岐†] 出生率が2人の水準を4分の1人下回り続けると、世界人口は2300年に23億人まで減る（国連の超長期推計・低位シナリオ）（2300年・シナリオ・国連経済社会局 人口部（UN DESA）・国際） 得点 0.51 — 機能 automate-labor, assist-body — `un-pop2300-2300-low`
+- [孤立] 2300年に世界の平均寿命は95歳を超え、日本は106歳を超える（2300年・モデル予測・見込み・国連経済社会局 人口部（UN DESA）・国際） 得点 0.713 — 機能 assist-body／流れ ageing — `un-pop2300-2300-life-expectancy`
+- [孤立] 出生率が2人の水準を4分の1人下回り続けると、世界人口は2300年に23億人まで減る（国連の超長期推計・低位シナリオ）（2300年・シナリオ・幅・国連経済社会局 人口部（UN DESA）・国際） 得点 0.51 — 機能 automate-labor, assist-body — `un-pop2300-2300-low`
 
 ## 24世紀（2301〜2400年）: 上位の見通し
 
-- [孤立] 世界の出生率が東アジア並みの1.2に収束すれば、世界人口は2340年に10億人を下回り、2380年には5億人に半減する（2340年・シナリオ・テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）・米国） 得点 0.5 — 機能 automate-labor, assist-body — `spears-pwi2023-2340-world-population-below-1-billion`
+- [見込みなし] 世界の出生率が東アジア並みの1.2に収束すれば、世界人口は2340年に10億人を下回り、2380年には5億人に半減する（2340年・シナリオ・幅・テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI）・米国） 得点 0.5 — 機能 automate-labor, assist-body — `spears-pwi2023-2340-world-population-below-1-billion`
 
-## 分岐している論点（不確実性。ここが signpost の候補）
+## 分岐している論点（不確実性。ここが監視する指標の候補）
 
-- **ageing**（21世紀後半（2040〜2100年））: 主流「世界的に高齢化が進み、高齢者の割合が上がり続ける」 — 支持 ABS, CAO, Census Bureau, EC, Eurostat, IBGE, KOSTAT, Medicare Trustees, ONS, PKU, PKU-Lancet Commission, UN DESA, WHO, 中共中央・国务院, 社人研 ／ 反対 人口戦略会議
-- **health-spending-growth**（21世紀後半（2040〜2100年））: 主流「高齢化と医療の高度化により、医療・介護の費用が経済の伸びを上回って増える」 — 支持 CAO, EC, GAO, HMU, PKU ／ 反対 EC
-- **population-peak**（21世紀後半（2040〜2100年））: 主流「世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる」 — 支持 ABS, Census Bureau, Earth4All, IBGE, IHME, INSEE, SASS, UN DESA, WIC ／ 反対 ABS, Census Bureau, IHME, INSEE, Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
-- **labor-shortage**（21世紀後半（2040〜2100年））: 主流「人口の減少と高齢化により、働き手の不足が長く続く」 — 支持 Destatis, IAB, リクルートワークス研究所, 味水佑毅, 社人研 ／ 反対 METI
-- **china-trajectory**（21世紀後半（2040〜2100年））: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, ESPAS, RAND Corporation, 中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院 ／ 反対 CASS, RAND Corporation, SASS
-- **migration**（21世紀後半（2040〜2100年））: 主流「国境を越える人の移動（気候による移動を含む）が増える」 — 支持 Census Bureau, IEP, ONS, Pew Research Center, World Bank ／ 反対 OECD
-- **population-decline-developed**（21世紀後半（2040〜2100年））: 主流「東アジア・欧州などで人口が大きく減る」 — 支持 Census Bureau, Destatis, ESPAS, Eurostat, IHME, IIASA, ISTAT, JCER, KOSTAT, MLIT, PKU, UN DESA, 人口戦略会議, 国务院, 社人研 ／ 反対 Destatis
-- **debt**（21世紀後半（2040〜2100年））: 主流「政府の債務が増え、財政の制約が強まる」 — 支持 BMF, CAO, CASS, EC, GAO, MHLW, NABO, OECD, Treasury ／ 反対 Australian Treasury, CAO, EC
-- **growth-slowdown**（21世紀後半（2040〜2100年））: 主流「世界の経済成長率は長い目で見て下がる」 — 支持 Australian Treasury, BOK, CAO, CASS, EC, IMF, JCER, MRI, OECD ／ 反対 Chicago Fed, Open Philanthropy
-- **health-longevity**（21世紀後半（2040〜2100年））: 主流「平均寿命と健康寿命が延び続ける」 — 支持 CAO, Census Bureau, EC, IBGE, IHME, KOSTAT, MRI, PKU, 中共中央・国务院, 社人研 ／ 反対 IHME
+支持と反対は見込みの票を出した発行元。箱は根拠の量と一致の度合いで、多い側の向きと一緒に読む。
+
+- **population-peak**（21世紀後半（2040〜2100年））［箱 未決・多い側 支持 0.78］: 主流「世界と多くの国の人口は今世紀中にピークに達し、その後は減少に転じる」 — 支持 Census Bureau, IBGE, IHME, INSEE, SASS, UN DESA, WIC ／ 反対 ABS, Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
+- **china-trajectory**（21世紀後半（2040〜2100年））［箱 未決・多い側 拮抗 0.5］: 主流「中国が世界最大級の経済・技術の大国であり続ける」 — 支持 CAE, ESPAS ／ 反対 CASS, SASS
+- **debt**（21世紀後半（2040〜2100年））［箱 確立・多い側 支持 0.85］: 主流「政府の債務が増え、財政の制約が強まる」 — 支持 BMF, CAO, CASS, GAO, MHLW, NABO, OECD, Treasury ／ 反対 Australian Treasury ／ 混在 EC
+- **growth-slowdown**（21世紀後半（2040〜2100年））［箱 確立・多い側 支持 0.82］: 主流「世界の経済成長率は長い目で見て下がる」 — 支持 Australian Treasury, BOK, CAO, CASS, EC, IMF, JCER, MRI, OECD ／ 反対 Chicago Fed, Open Philanthropy
+- **radical-life-extension**（21世紀後半（2040〜2100年））［箱 決め手なし・多い側 拮抗 0.5］: 主流「寿命が大きく延び、多くの人が 100 歳を超えて生きるようになる」 — 支持 Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか） ／ 反対 S. Jay Olshansky（イリノイ大学シカゴ校）ほか
+- **china-overtakes-us**（21世紀後半（2040〜2100年））［箱 未決・多い側 支持 0.75］: 主流「中国の経済規模（実質 GDP）が今世紀中に米国を上回る」 — 支持 Cebr, Goldman Sachs, IHME, Lowy Institute, MRI, 北京大学 新構造経済学研究院 ／ 反対 George Friedman, JCER
+- **transport-demand-growth**（21世紀後半（2040〜2100年））［箱 確立・多い側 支持 0.89］: 主流「旅客と貨物の移動の量は今世紀半ばまで増え続ける」 — 支持 Airbus, Boeing, COMAC, EUROCONTROL, FHWA, IATA, IEA, 国連アジア太平洋経済社会委員会（ESCAP）事務局 ／ 反対 味水佑毅
+- **agi**（21世紀後半（2040〜2100年））［箱 未決・多い側 支持 0.75］: 主流「人と同等以上の汎用的な知能を持つ AI が実現する」 — 支持 AI Impacts, FHI, Rodney Brooks ／ 反対 AI2
+- **global-governance**（21世紀後半（2040〜2100年））［箱 未決・多い側 拮抗 0.5］: 主流「地球規模の課題に対する国際協調が機能する」 — 支持 DCDC, Yang Jiemian ／ 反対 ESPAS, NIC
+- **mobility-transformation**（21世紀後半（2040〜2100年））［箱 確立・多い側 支持 0.8］: 主流「人と物の移動が電動化・自動化し、交通の基盤が作り替えられる」 — 支持 BNEF, EIA, NISTEP, VTPI ／ 反対 EUROCONTROL
+
+## 目標と見込みのずれ（目標はあるのに、見込みが合意に達していない）
+
+目標を掲げる発行元の数が多い順。差を埋める打ち手（政策の上積み・技術の前倒し）の需要がある場所で、ずれが続けば目標が見直される側に立つ。
+
+見込みの「混在」は、同じ発行元の見込みに支持と反対の両方があるもの。
+
+| 流れ | 時代 | 判定（見込み） | 目標を掲げる発行元 | 見込みの支持 | 見込みの反対 | 混在 |
+|---|---|---|---|---|---|---|
+| `mobility-transformation` | 21世紀後半（2040〜2100年） | 分岐 | 13（CAE, CALSTART, CEEW, China SAE, EC, IEA…） | BNEF, EIA, NISTEP, VTPI | EUROCONTROL | — |
+| `nuclear-waste` | 21世紀後半（2040〜2100年） | 孤立 | 6（BASE, DOE, NWMO, Nagra, SKB, SYSU） | BASE, NISTEP | — | — |
+| `space-settlement` | 21世紀後半（2040〜2100年） | 孤立 | 5（CAE, CNSA, ESA, MSIT, Xinhua） | NISTEP | — | — |
+| `china-trajectory` | 21世紀後半（2040〜2100年） | 分岐 | 4（中共中央, 中共中央・国务院, 交通运输部等九部门, 国务院） | CAE, ESPAS | CASS, SASS | — |
+| `biotech-genomics` | 21世紀後半（2040〜2100年） | 孤立 | 2（CAE, White House） | NISTEP, WBF | — | — |
+| `human-enhancement` | 21世紀後半（2040〜2100年） | 孤立 | 2（CAO, MSIT） | NISTEP, Viking 刊 | — | — |
+| `growth-slowdown` | 21世紀後半（2040〜2100年） | 分岐 | 1（CAO） | Australian Treasury, BOK, CAO, CASS, EC, IMF, JCER, MRI, OECD | Chicago Fed, Open Philanthropy | — |
+| `population-peak` | 21世紀後半（2040〜2100年） | 分岐 | 1（Earth4All） | Census Bureau, IBGE, IHME, INSEE, SASS, UN DESA, WIC | ABS, Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか | — |
+| `transport-demand-growth` | 21世紀後半（2040〜2100年） | 分岐 | 1（MPA） | Airbus, Boeing, COMAC, EUROCONTROL, FHWA, IATA, IEA, 国連アジア太平洋経済社会委員会（ESCAP）事務局 | 味水佑毅 | — |
 
 ## 時期の分岐（向きは同じで、時期が 20 年以上ずれる）
 
@@ -169,14 +189,15 @@
 
 | 機能 | 技術の状態 | 見通しの型ごとの件数 | 読み |
 |---|---|---|---|
-| 人の作業を代わる | 定着 | 分岐×定着 86、合意×定着 18、孤立×定着 4 | 先行投資（見方は割れているが、技術は既に一方へ賭けている） |
-| 体の働きを補う | 単発 | 分岐×単発 70、合意×単発 23、孤立×単発 4 | 分岐×単発 |
+| 人の作業を代わる | 定着 | 合意×定着 57、分岐×定着 39、孤立×定着 8、見込みなし×定着 4 | 主戦場（差別化が難しい） |
+| 体の働きを補う | 単発 | 合意×単発 54、分岐×単発 27、孤立×単発 12、見込みなし×単発 4 | 合意×単発 |
 
 ## 読み方の注意
 
 - 機能（`needs`・`functions`）は収集した担当が見通しから推した候補で、人が見直す前のもの。
 - 見通しの前の［ ］は合意・分岐の判定。2080 年までは 10 年ごとに判定し、2040〜2100 年をまとめた判定と違うときは「／通し」に添える（例:［孤立／通し合意］は、その 10 年を述べる発行元は少ないが、21 世紀後半を通すと合意）。分岐は 21 世紀後半を通して拾う。
-- 「分岐†」は、反対がどれも支持と同じ発行元の別のシナリオ（低位・高位など）で、発行元どうしは割れていないもの。前提しだいで向きが変わることを出典自身が示している。
+- 判定は見込みの見通し（中位・基準・現行政策・専門家の見立てなど）を 1 発行元 1 票で数える。目標（計画・目標への道筋）は票にせず、前提を振った幅のシナリオ（高位・低位・別の未来像）は、同じ発行元の 2 つ以上のシナリオで向きがそろうときだけ 1 票にする。見通しがあっても票が無い升目は「見込みなし」。
+- 「分岐†」は、反対がどれも支持と同じ発行元から出ているもの（対象の地域・範囲の違いなど）で、発行元どうしは割れていない。
 - 合意は「方向のある流れ」では当たりやすく、「出来事の時期」では外れやすい。時期の分岐を必ず見る。
 - 行き先の「ボトルネック」は、見通しの上でいちばん遅いか、まだ合意のない部品。その部品の要求機能に当たる技術は、行き先に届く時期を左右する側に立つ。合意に達しない理由は 2 つあり、ボトルネックの欄に添えた。発行元が足りない部品は、集め足せば埋まりうる。発行元の間で見方が割れている部品は、発行元を足しても合意にならず、割れていること自体が判断の材料になる。どちらも、その変化が遅れる証拠ではない。
 - 2101 年以降の見通しの多くは確定事象か推測で、モデル予測は少ない。年代が遠いほど件数の少なさ自体を情報として読む。

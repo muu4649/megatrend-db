@@ -1,0 +1,20 @@
+id: fhi-gcrsurvey2008
+title: Global Catastrophic Risks Survey（Technical Report 2008/1）
+publisher: オックスフォード大学 人類の未来研究所（FHI）
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2008
+series: FHI Technical Report
+edition: null
+url: https://www.global-catastrophic-risks.com/docs/2008-1.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

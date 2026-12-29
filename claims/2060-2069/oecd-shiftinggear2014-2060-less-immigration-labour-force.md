@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 基準の姿の2060年のユーロ圏の労働力（図から読むと約1億5,000万人）
 conditions: OECD 加盟国と非 OECD 諸国の賃金が少しずつ近づき、働くための移民の誘因が弱まる効果を織り込んだ場合
-scenario: OECD「Shifting Gear」の移民が減るシナリオ（Scenario with less immigration）
 trend_keys: [migration, labor-shortage]
 stance: 反対
 trend_keys_proposed: []
 needs: [移民に頼らない働き手の確保, 高齢者・女性の就業を広げる仕組み, 現場の省人化]
 functions: [automate-labor, learn-transfer-skill]
 tech_domains: [ロボット・自動化]
-source:
-  title: Shifting Gear - Policy Challenges for the next 50 Years（OECD Economics Department Policy Notes No. 24）
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2014
-  series: OECD Economics Department Policy Notes
-  url: https://www.stat.berkeley.edu/~aldous/157/Papers/shifting_gear.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-shiftinggear2014
+scenario_id: less-immigration
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

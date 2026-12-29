@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020 年に 1,930 万人（死亡は 1,000 万人）
 conditions: 2020 年の年齢別の罹患率が変わらないと置き、各国の人口推計（人口の増加と高齢化）に当てはめた基準の推計。喫煙・食事・肥満・運動不足などの危険因子が中低所得国で増えれば上振れする
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [がんの早期発見と検診, 中低所得国のがん医療の体制, 予防の取り組み]
 functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "Latest global cancer data: Cancer burden rises to 19.3 million new cases and 10.0 million cancer deaths in 2020（Press Release N° 292）"
-  publisher: 国際がん研究機関（IARC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: GLOBOCAN
-  url: https://www.iarc.who.int/wp-content/uploads/2020/12/pr292_E.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: iarc-globocan2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

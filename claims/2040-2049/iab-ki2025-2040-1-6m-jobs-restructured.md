@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 参照シナリオ（QuBe の基本の推計。働き口の総数はほぼ同じ）
 conditions: AI の計算の基盤が整い、企業が先行投資を行い、AI が業種ごとに4つの速さで浸透し、AI を使った新しい事業がドイツで育つ前提。新しい事業が育たなければ雇用への効果はかなり悪くなる。暦年の2040年は発行元の文献目録の期間（2023〜2040年）による
-scenario: KI-Szenario（AI シナリオ、BIBB-IAB 資格・職業の推計（QuBe）の第8波）
 trend_keys: [work-transformation, education-skills]
 stance: 支持
 trend_keys_proposed: []
 needs: [業種と職種をまたぐ働き手の移り替わりの支援, 高度な専門職の仕事の作り直しと学び直し, IT・情報サービスの人材の育成]
 functions: [learn-transfer-skill, decide-autonomy]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Künstliche Intelligenz: Potenzielle Effekte für den deutschen Arbeitsmarkt（IAB-Forschungsbericht 23/2025）"
-  publisher: 労働市場・職業研究所（IAB）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: ドイツ
-  year: 2025
-  series: IAB-Forschungsbericht
-  url: https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
-  accessed: 2026-12-14
-  language: de
+source_id: iab-ki2025
+scenario_id: ki
 verification: 一部未検証
 collected_by: hier-ai
 updated: 2026-12-14

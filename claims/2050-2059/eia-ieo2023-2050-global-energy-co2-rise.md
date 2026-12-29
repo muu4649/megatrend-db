@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 増加
 quantity: null
 conditions: International Energy Outlook 2023 の7つのケース（基準・経済成長の高低・石油価格の高低・ゼロ炭素技術の費用の高低）のうち、経済成長が低いケース以外のすべて。エネルギー消費の増加が効率の改善を上回る
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition, climate-warming]
 stance: 反対
 trend_keys_proposed: []
 needs: [排出が続く前提での気候への適応, 発電所・工場での二酸化炭素の回収, 増える電力需要に応える発電の増設]
 functions: [carbon-capture, climate-adapt, energy-generate]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 防災・気候適応]
-source:
-  title: International Energy Outlook 2023（IEO2023）
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: EIA International Energy Outlook
-  url: https://www.eia.gov/outlooks/ieo/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-ieo2023
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

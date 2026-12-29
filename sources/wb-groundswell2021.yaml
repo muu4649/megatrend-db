@@ -1,0 +1,23 @@
+id: wb-groundswell2021
+title: Climate Change Could Force 216 Million People to Migrate Within Their Own Countries by 2050 (Groundswell Part 2 press release)
+publisher: 世界銀行（World Bank）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2021
+series: World Bank Groundswell
+edition: null
+url: https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: climate-friendly
+  type: 目標への道筋
+  name: World Bank Groundswell Part 2（2021）の対策を進める場合のシナリオ
+- id: pessimistic
+  type: 現行政策
+  name: World Bank Groundswell Part 2（2021）の対策を急がない場合の推計（6地域）

@@ -17,24 +17,14 @@ quantity:
   high: 6056
   baseline: 2000年に14億600万人（世界人口の22.9%）。強度近視（-5.00D以下）は2000年1億6,300万人（2.7%）→2050年9億3,800万人（9.8%）
 conditions: 145の研究（210万人）のメタ分析から地域・年齢・都市と農村別の有病率を求め、国連の人口と都市化の推計と、文献から回帰で求めた近視の増え方を当てはめた推計
-scenario: null
 trend_keys: [chronic-disease-burden]
 stance: 支持
 trend_keys_proposed: []
 needs: [子どもの近視の進行を抑える手段, 強度近視の合併症（網膜剥離・近視性黄斑症・緑内障）の早期発見, 屈折矯正の供給]
 functions: [treat-prevent, diagnose, assist-body]
 tech_domains: [医療機器・診断, 光・フォトニクス, 医薬・バイオ]
-source:
-  title: Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050
-  publisher: Holden ほか（ブライアン・ホールデン視覚研究所（Brien Holden Vision Institute））、Ophthalmology（米国眼科学会）
-  publisher_type: 学術
-  region: その他
-  country: オーストラリア
-  year: 2016
-  series: null
-  url: https://pubmed.ncbi.nlm.nih.gov/26875007/
-  accessed: 2026-12-10
-  language: en
+source_id: holden2016
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

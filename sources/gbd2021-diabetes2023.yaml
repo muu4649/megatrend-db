@@ -1,0 +1,22 @@
+id: gbd2021-diabetes2023
+title: 'Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021'
+publisher: ワシントン大学 保健指標評価研究所（IHME）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2023
+series: Global Burden of Disease Study（GBD 2021 Diabetes Collaborators、The Lancet）
+edition: null
+url: https://pubmed.ncbi.nlm.nih.gov/37356446/
+other_urls:
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10234592/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10477960/
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

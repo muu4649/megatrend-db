@@ -1,0 +1,20 @@
+id: idf-atlas11
+title: '11th edition of the IDF Diabetes Atlas: global, regional, and national diabetes prevalence estimates for 2024 and projections for 2050'
+publisher: 国際糖尿病連合（IDF）、The Lancet Diabetes & Endocrinology
+publisher_type: 学術
+region: 国際
+country: null
+year: 2025
+series: IDF Diabetes Atlas
+edition: null
+url: https://pubmed.ncbi.nlm.nih.gov/41412135/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

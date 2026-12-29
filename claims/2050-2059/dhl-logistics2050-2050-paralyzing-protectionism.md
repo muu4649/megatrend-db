@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 21世紀初め
 conditions: 経済の不振をきっかけに強い民族主義と保護主義が広がり、技術の発展が止まり、資源が足りなくなる世界。温室効果ガスを減らす国際的な取り組みは無く、今世紀末までに気温は3.5℃上がる
-scenario: ドイツポスト DHL「Logistik 2050」シナリオ 4「Paralyzing Protectionism（麻痺させる保護主義）」
 trend_keys: [transport-demand-growth, supply-chain-regionalization, multipolarity]
 stance: 反対
 trend_keys_proposed: []
 needs: [地域の貿易圏の中の物流, 通関の手続きの管理と助言, 長く使い修理できる製品]
 functions: [supply-localize, repair-disassemble, resource-secure]
 tech_domains: [輸送機器・モビリティ, 金融・サービス・ビジネス方法]
-source:
-  title: "Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie"
-  publisher: ドイツポスト DHL（Deutsche Post DHL）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2012
-  series: Delivering Tomorrow
-  url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
-  accessed: 2026-12-10
-  language: de
+source_id: dhl-logistics2050
+scenario_id: s4
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

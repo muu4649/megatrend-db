@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2021年に約6,740万人（中央シナリオでは2070年に6,810万人）
 conditions: 出生・寿命・移民の高位の仮定を組み合わせた場合。合計特殊出生率は2.0へ上がり、2070年の平均寿命は中央シナリオより3.5年長く、純移民は年12万人
-scenario: INSEE 人口推計 2021〜2070 年の高位人口シナリオ（population haute）
 trend_keys: [population-peak]
 stance: 反対
 trend_keys_proposed: []
 needs: [増える人口に向けた住宅と社会基盤, 移民の受け入れと定着の支援]
 functions: [structure-durable, learn-transfer-skill]
 tech_domains: [建設・土木・都市]
-source:
-  title: "68,1 millions d'habitants en 2070 : une population un peu plus nombreuse qu'en 2021, mais plus âgée（Insee Première No 1881）"
-  publisher: フランス国立統計経済研究所（INSEE）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2021
-  series: INSEE 人口推計（Projections de population）
-  url: https://www.insee.fr/fr/statistiques/5893969
-  accessed: 2026-12-11
-  language: fr
+source_id: insee-proj2021
+scenario_id: high
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

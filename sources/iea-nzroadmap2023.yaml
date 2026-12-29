@@ -1,0 +1,23 @@
+id: iea-nzroadmap2023
+title: 'Net Zero Roadmap: A Global Pathway to Keep the 1.5 °C Goal in Reach (2023 Update) - Executive Summary'
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2023
+series: IEA Net Zero Roadmap
+edition: null
+url: https://www.iea.org/reports/net-zero-roadmap-a-global-pathway-to-keep-the-15-0c-goal-in-reach/executive-summary
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: delayed-action
+  type: ストレス
+  name: IEA Net Zero Roadmap 2023 Update の遅延対策ケース（Delayed Action Case）
+- id: nze
+  type: 目標への道筋
+  name: IEA Net Zero Roadmap 2023 Update の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）

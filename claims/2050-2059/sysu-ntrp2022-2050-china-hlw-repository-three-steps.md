@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 出現
 quantity: null
 conditions: 国の地層処分の研究開発の指針（3段階の戦略）が予定どおり進むこと
-scenario: null
 trend_keys: [nuclear-waste, nuclear-fission]
 stance: 支持
 trend_keys_proposed: []
 needs: [高レベル放射性廃棄物の処分場の建設と操業, 処分場の長期の監視と安全評価]
 functions: [pollutant-remove, structure-durable, sense-measure]
 tech_domains: [原子力・核融合, 建設・土木・都市, 計算・AI・ソフトウェア]
-source:
-  title: A digital twin framework for construction and operation of the radioactive waste repository（Nuclear Technology and Radiation Protection 37(3)）
-  publisher: 中山大学（SYSU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2022
-  series: Nuclear Technology and Radiation Protection
-  url: https://doi.org/10.2298/NTRP2203181X
-  accessed: 2026-12-14
-  language: en
+source_id: sysu-ntrp2022
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

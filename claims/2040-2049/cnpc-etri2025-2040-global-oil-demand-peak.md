@@ -12,14 +12,17 @@ domain: [技術, 経済]
 direction: 頂点
 quantity: {value: 4.8, unit: 十億トン（世界の石油需要）, low: null, high: null, baseline: 前年版の見通しより量を5.2%引き上げ、時期を10年遅らせた}
 conditions: 想定を上回る消費の伸びとエネルギー安全保障の重視を織り込んだ研究院の見通し（シナリオ名の記載なし）
-scenario: null
 trend_keys: [oil-demand-peak, energy-transition]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [2040年頃までの石油・ガスの安定供給, 移行期の排出削減, ピーク後の設備の転用]
 functions: [resource-secure, carbon-capture, energy-efficiency]
 tech_domains: [材料・化学, 水処理・環境]
-source: {title: 'World and China Energy Outlook 2060（2025年版。財新グローバルの報道「Global Oil Demand to Keep Rising for Another 15 Years, Chinese Report Says」）', publisher: 中国石油経済技術研究院（CNPC ETRI）, publisher_type: 企業, region: 中国, country: null, year: 2025, series: World and China Energy Outlook 2060, url: 'https://www.caixinglobal.com/2025-12-13/global-oil-demand-to-keep-rising-for-another-15-years-chinese-report-says-102392863.html', accessed: 2026-12-10, language: en}
+source_id: cnpc-etri2025
+scenario_id: main
+locator:
+  title: World and China Energy Outlook 2060（2025年版。財新グローバルの報道「Global Oil Demand to Keep Rising for Another 15 Years, Chinese Report Says」）
+  url: https://www.caixinglobal.com/2025-12-13/global-oil-demand-to-keep-rising-for-another-15-years-chinese-report-says-102392863.html
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

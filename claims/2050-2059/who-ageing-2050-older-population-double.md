@@ -15,24 +15,14 @@ quantity:
   unit: 十億人（60歳以上）
   baseline: 2020年に10億人。人口に占める割合は2015年の12%から2050年に22%へ
 conditions: 人口推計に基づく見通し。健康を保てるかどうかで高齢化の影響は大きく変わる
-scenario: null
 trend_keys: [ageing, health-longevity]
 stance: 支持
 trend_keys_proposed: []
 needs: [長期の介護の体制, 高齢者の心身の機能の維持, 低・中所得国の医療と介護の整備]
 functions: [assist-body, extend-healthspan, diagnose]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: Ageing and health（ファクトシート、2025年10月1日）
-  publisher: 世界保健機関（WHO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: WHO Fact sheets
-  url: https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
-  accessed: 2026-12-10
-  language: en
+source_id: who-ageing
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

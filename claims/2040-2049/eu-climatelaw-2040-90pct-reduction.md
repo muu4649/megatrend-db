@@ -17,24 +17,14 @@ quantity:
   high: 90
   baseline: 1990年
 conditions: 域内の削減は 85%。2030〜2040 年の後半に質の高い国際的な炭素クレジットを最大 5% まで算入でき、EU 排出量取引制度で域内の恒久的な炭素除去も使える
-scenario: null
 trend_keys: [carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [電力・産業・運輸の大幅な脱炭素, 恒久的な炭素除去, 国際的な炭素クレジットの質の確保]
 functions: [energy-generate, carbon-capture, energy-efficiency, govern-trust]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 金融・サービス・ビジネス方法]
-source:
-  title: 2040 climate target（European Climate Law の 2026 年改正）
-  publisher: 欧州連合（EU）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2026
-  series: null
-  url: https://climate.ec.europa.eu/eu-action/climate-strategies-targets/2040-climate-target_en
-  accessed: 2026-12-10
-  language: en
+source_id: eu-climatelaw-amend2026
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 車種ごとの基準の期間（従来の規制の車は2019年、新たに対象になった7.5トン超のトラックなどは2021年、長距離バス・トレーラー・中型トラックは2025年）。途中の目標は2030年に45%、2035年に65%
 conditions: 規則（EU）2024/1610 による新車の排出の基準。2030年には新しい市内バスの90%を排出ゼロにすることも求める。売られる車の構成への規制で、走っている車全体の排出の減り方は買い替えの速さで変わる
-scenario: null
 trend_keys: [mobility-transformation, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [電池式・燃料電池式の大型トラック, 大型車の高出力の充電と水素の充填の網, 車両の電池と燃料電池の量産]
 functions: [move-transport, energy-store, energy-transmit, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Reducing CO2 emissions from heavy-duty vehicles
-  publisher: 欧州委員会 気候行動総局（DG CLIMA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://climate.ec.europa.eu/eu-action/transport-decarbonisation/road-transport/reducing-co2-emissions-heavy-duty-vehicles_en
-  accessed: 2026-12-10
-  language: en
+source_id: ec-hdvco2-2024
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

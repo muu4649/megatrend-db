@@ -1,0 +1,20 @@
+id: nabo-ltfo2025
+title: 「2025~2072년 NABO 장기재정전망」 보고서 발간（2025〜2072年 NABO 長期財政見通し 報告書の発刊）
+publisher: 韓国 国会予算政策処（NABO）
+publisher_type: 政府
+region: その他
+country: 韓国
+year: 2025
+series: NABO 長期財政見通し
+edition: null
+url: https://www.nabo.go.kr/ko/notice/releasesView.do?idx=8642
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ko
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

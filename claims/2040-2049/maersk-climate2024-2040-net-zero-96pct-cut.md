@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年（スコープ3は90%減、自社のコンテナ船の燃料の一生の排出は96.2%減）
 conditions: 企業の目標で、科学的根拠にもとづく目標イニシアティブ（SBTi）の海運の指針で認証を受けたもの。低排出の燃料が必要な量と価格で手に入ることが前提
-scenario: null
 trend_keys: [shipping-fuel-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [メタノール・バイオ燃料などで走れる二元燃料の船, グリーンメタノールなどの燃料の長期の調達, 港の燃料補給の設備]
 functions: [move-transport, energy-store, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Climate - Maersk
-  publisher: A.P. モラー・マースク（Maersk）
-  publisher_type: 企業
-  region: 欧州
-  country: デンマーク
-  year: 2026
-  series: null
-  url: https://www.maersk.com/sustainability/climate
-  accessed: 2026-12-11
-  language: en
+source_id: maersk-climate2024
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

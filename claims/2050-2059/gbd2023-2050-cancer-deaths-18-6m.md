@@ -17,24 +17,14 @@ quantity:
   high: 21.5
   baseline: 2024年比で+74.5%。2023年の死亡は1,040万人、新規患者は1,850万人（非黒色腫皮膚がんを除く）
 conditions: 参照シナリオ。増加の大部分は人口構成の変化（高齢化と人口の増加）によるもので、年齢調整の死亡率は2024〜2050年に5.6%（-12.8〜+4.6%）下がる
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [低・中所得国のがんの診断と治療の体制, 危険因子（喫煙など）による死亡の予防]
 functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "The global, regional, and national burden of cancer, 1990-2023, with forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2023"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: 'Global Burden of Disease Study（GBD 2023 Cancer Collaborators、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12687902/
-  accessed: 2026-12-10
-  language: en
+source_id: gbd2023
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 持続可能とみなす目標の環境（2014年の打ち上げの量で、25年以内の廃棄を90%守る状態）を1とする
 conditions: 2025年1月1日の軌道上の物体から200年を模擬。2017〜2024年の打ち上げ（衛星群を除く）をくり返し、衛星群は公開情報から配備と補充を置く。運用後の廃棄の成功率はロケットの機体70%・衛星15%、衛星群は90%。爆発は今の率で続く
-scenario: 外挿（Extrapolation、今のやり方が続く場合）
 trend_keys: [space-hazards, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙ごみの能動的な除去, 運用を終えた衛星とロケットの確実な廃棄, 低軌道の衝突の監視と回避]
 functions: [space-protect, sense-measure, space-operate]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: ESA's Annual Space Environment Report（Issue 9.1, GEN-DB-LOG-00288-OPS-SD）
-  publisher: 欧州宇宙機関（ESA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2025
-  series: ESA's Annual Space Environment Report
-  url: https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I9R1_20251021.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: esa-ser2025
+scenario_id: extrapolation
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

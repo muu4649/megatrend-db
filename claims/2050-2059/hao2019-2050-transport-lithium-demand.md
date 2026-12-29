@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: シナリオ D2（乗用車と大型のトラック・バスの両方で電動車が大規模に普及。大型車の航続距離は500 km、電池の耐久は1,000回で一定）
-scenario: D2（乗用車と大型車の両方を大規模に電動化）
 trend_keys: [critical-mineral-demand, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [リチウムの採掘と精製の拡大, 使用済み電池からのリチウムの回収, 長寿命の電池]
 functions: [resource-secure, material-recover, energy-store]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: Impact of transport electrification on critical metal sustainability with a focus on the heavy-duty segment
-  publisher: 清華大学（THU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2019
-  series: Nature Communications
-  url: https://www.nature.com/articles/s41467-019-13400-1
-  accessed: 2026-12-14
-  language: en
+source_id: hao2019
+scenario_id: d2
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

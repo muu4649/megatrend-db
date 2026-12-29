@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 頂点
 quantity: null
 conditions: エネルギー転換の政策が多くの国で続く場合。要約版は化石燃料が2055年にどれだけ残るかは分からないとしている
-scenario: null
 trend_keys: [energy-transition, nuclear-fission, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [再生可能エネルギーと原子力の拡大, 重要鉱物の確保]
 functions: [energy-generate, resource-secure]
 tech_domains: [発電・再生可能エネルギー, 原子力・核融合, 金属・鉱業]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年に居住地域は国土の約5割
 conditions: 1km四方の区画（メッシュ）単位の推計。これまでの状況の変化がそのまま続いた場合を基本の前提とし、過去からの推移とその傾向で将来を推計
-scenario: null
 trend_keys: [population-decline-developed, urbanization]
 stance: 支持
 trend_keys_proposed: []
 needs: [人が住まなくなる土地と空き家の管理, 過疎地での医療・買い物・移動の確保]
 functions: [connect-people, move-transport, ecosystem-restore]
 tech_domains: [通信・ネットワーク, 輸送機器・モビリティ]
-source:
-  title: 「国土の長期展望」中間とりまとめ（令和2年10月）
-  publisher: 国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: 国土の長期展望
-  url: https://www.mlit.go.jp/common/001378243.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: mlit-kokudo2020
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

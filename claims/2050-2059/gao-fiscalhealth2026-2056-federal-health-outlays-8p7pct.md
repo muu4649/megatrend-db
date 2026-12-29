@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025会計年度（実績）に6.0%
 conditions: 今の歳入と歳出の政策が続く前提。米国会計検査院（GAO）の長期の財政シミュレーション（2026年2月時点の情報。議会予算局（CBO）の見通しをもとにする）による。医療の支出はメディケア・メディケイド・児童医療保険（CHIP）・医療保険の取引所の補助の合計
-scenario: null
 trend_keys: [health-spending-growth, ageing, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [受給者1人あたりの医療費の伸びの抑制, 高齢者の慢性疾患の管理, 医療の提供の効率化]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "The Nation's Fiscal Health: Urgent and Sustained Action Needed to Improve the Fiscal Outlook (GAO-26-108610)"
-  publisher: 米国会計検査院（GAO）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: GAO The Nation's Fiscal Health
-  url: https://www.gao.gov/products/gao-26-108610
-  accessed: 2026-12-14
-  language: en
+source_id: gao-fiscalhealth2026
+scenario_id: main
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

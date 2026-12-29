@@ -17,24 +17,14 @@ quantity:
   high: 90
   baseline: 2026年1月1日の時点で算定。平均の発生間隔は96.5年（すべり量依存BPTモデル）と117.4年（BPTモデル）、前回の地震からの経過率は0.83と0.68
 conditions: 過去の地震の繰り返しの間隔と、前回の地震からの経過時間にもとづく確率のモデル。low は BPT モデルの下限（20%）、high はすべり量依存 BPT モデルの上限（90%程度以上）
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [建物と社会基盤の耐震化, 津波からの避難と早期の警報, 被災後の事業と物流の継続]
 functions: [disaster-protect, structure-durable, sense-measure]
 tech_domains: [建設・土木・都市, 防災・気候適応, センサ・計測]
-source:
-  title: 南海トラフで発生する地震（海溝型地震の長期評価、2026年1月1日での算定）
-  publisher: 地震調査研究推進本部（HERP）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 地震調査研究推進本部 長期評価
-  url: https://www.jishin.go.jp/regional_seismicity/rs_kaiko/k_nankai/
-  accessed: 2026-12-11
-  language: ja
+source_id: herp-2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

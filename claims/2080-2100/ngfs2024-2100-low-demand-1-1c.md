@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークは1.6℃
 conditions: 低需要（Low Demand）シナリオ。炭素価格と技術による対策に加え、エネルギー需要を減らす大きな行動の変化が起き、世界の二酸化炭素排出が2050年ごろ実質ゼロになる秩序ある移行
-scenario: NGFS 長期気候シナリオ 第5版（Phase V）の低需要（Low Demand）シナリオ。区分は「秩序ある移行（Orderly）」
 trend_keys: [carbon-neutrality, values-shift, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [エネルギーを使わずに済む暮らし方と移動の手段, 需要を減らしても成り立つ事業の形]
 functions: [energy-efficiency, connect-people, move-transport]
 tech_domains: [送配電・パワーエレクトロニクス, 通信・ネットワーク, 輸送機器・モビリティ]
-source:
-  title: NGFS long-term scenarios for central banks and supervisors (Phase V, November 2024)
-  publisher: 気候変動リスク等に係る金融当局ネットワーク（NGFS）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: NGFS Climate Scenarios
-  url: https://www.ngfs.net/system/files/2025-02/NGFS%20Climate%20Scenarios%20for%20central%20banks%20and%20supervisors%20-%20Phase%20V%20%287%29.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ngfs2024
+scenario_id: low-demand
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

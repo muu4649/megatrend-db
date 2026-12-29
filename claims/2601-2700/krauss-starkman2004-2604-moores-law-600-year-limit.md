@@ -17,24 +17,14 @@ quantity:
   high: 600
   baseline: 将来に処理できる情報の総量は約1.35×10^120ビット、集められるエネルギーは約3.5×10^67 J
 conditions: 宇宙の膨張が真空のエネルギー（宇宙定数）で加速し続け、事象の地平の内側で集められるエネルギーとホーキング＝ベッケンシュタインの温度で計算の量が決まる場合。計算の能力が1.5〜2年ごとに倍になり続けると置いた場合の上限
-scenario: null
 trend_keys: [computing-limits, long-term-civilization]
 stance: 支持
 trend_keys_proposed: []
 needs: [計算の能力の伸びに頼らない価値の生み方, エネルギーあたりの計算量を物理の下限に近づける技術]
 functions: [compute, energy-efficiency]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: Universal Limits on Computation
-  publisher: Lawrence M. Krauss・Glenn D. Starkman（ケース・ウェスタン・リザーブ大学、欧州原子核研究機構（CERN））、arXiv
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2004
-  series: null
-  url: https://arxiv.org/abs/astro-ph/0404510
-  accessed: 2026-12-10
-  language: en
+source_id: krauss-starkman2004
+scenario_id: view
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [政治]
 direction: 出現
 quantity: null
 conditions: 米中が支配的な競争が激しくなるなかで、気候変動による前例のない社会・経済の混乱、組織犯罪の拡大、大量破壊兵器の拡散、新たな致死的なパンデミック、宇宙の機能の深刻な途絶が重なり、国家に協力の誘因が生まれる場合
-scenario: "Global Strategic Trends: Out to 2055 の経路シナリオ 1「Existential threats drive a new multilateral accommodation」"
 trend_keys: [global-governance, multipolarity]
 stance: 支持
 trend_keys_proposed: []
 needs: [技術の規制と知識共有の国際的な枠組み, 宇宙の統治と宇宙の機能の保護, 金融の安定と組織犯罪への多国間の対処]
 functions: [govern-trust, space-protect, secure-info]
 tech_domains: [宇宙, 金融・サービス・ビジネス方法]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: s1
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

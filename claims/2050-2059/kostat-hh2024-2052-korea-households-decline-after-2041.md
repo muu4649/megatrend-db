@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に2,166万世帯。2041年に2,437万世帯で頂点
 conditions: 韓国統計庁の将来人口推計にもとづく世帯の推計。数値は報道で確かめた
-scenario: null
 trend_keys: [housing-surplus, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [小さな世帯と高齢の一人暮らしに合う住まいへの改修, 世帯が減る地域での空き家の活用]
 functions: [repair-disassemble, structure-durable, assist-body]
 tech_domains: [建設・土木・都市, 医療機器・診断]
-source:
-  title: 将来世帯推計（2022〜2052年）
-  publisher: 韓国統計庁（KOSTAT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2024
-  series: 韓国統計庁 将来世帯推計
-  url: https://www.koreatimes.co.kr/business/banking-finance/20240912/more-than-6-out-of-10-korean-households-will-be-childless-in-2052
-  accessed: 2026-12-11
-  language: en
+source_id: kostat-hh2024
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2050-a
 updated: 2026-12-11

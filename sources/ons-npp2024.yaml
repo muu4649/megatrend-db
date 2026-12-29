@@ -1,0 +1,20 @@
+id: ons-npp2024
+title: 'National population projections: 2024-based'
+publisher: 英国国家統計局（ONS）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2026
+series: ONS National population projections
+edition: null
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/nationalpopulationprojections/latest
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

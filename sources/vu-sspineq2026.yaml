@@ -1,0 +1,20 @@
+id: vu-sspineq2026
+title: Gini and subnational income distributions for the Updated Shared Socioeconomic Pathways（preprint, DOI 10.5281/zenodo.23161357）
+publisher: アムステルダム自由大学 環境研究所（IVM）
+publisher_type: 学術
+region: 欧州
+country: オランダ
+year: 2026
+series: null
+edition: null
+url: https://zenodo.org/records/23161357
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: ssp-set
+  type: シナリオの幅
+  name: 更新版 SSP（SSP1〜SSP5）

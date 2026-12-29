@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年までに発生したプラスチックごみのうち、約 9% がリサイクル、約 12% が焼却、約 79% が埋立地か自然環境に残った
 conditions: 生産の伸びと使い方が過去の流れのまま続き、リサイクル率と焼却率がそれぞれ年 0.7 ポイントずつ上がる（2050 年にリサイクル約 44%、焼却約 50%）前提。著者は予測ではなく過去の流れの延長だとしている
-scenario: null
 trend_keys: [pollution, material-use-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [埋立と環境への流出の削減, プラスチックの生産量の抑制, 混ざったプラスチックの再資源化]
 functions: [material-recover, pollutant-remove, material-substitute]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: "Production, use, and fate of all plastics ever made（Science Advances 3(7): e1700782）"
-  publisher: Roland Geyer・Jenna R. Jambeck・Kara Lavender Law
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2017
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5517107/
-  accessed: 2026-12-10
-  language: en
+source_id: geyer2017
+scenario_id: main
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

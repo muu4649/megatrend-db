@@ -1,0 +1,29 @@
+# push とプルリクエストのたびに、検査・生成物の一致・試験・MCP サーバーの起動を確かめる
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 要るものを入れる
+        run: pip install -r requirements.txt pytest jsonschema
+      - name: 出典と見通しを検査し、一覧と配布の形を作り直す
+        run: python scripts/check.py --index --quiet
+      - name: 作り直した生成物が、置いてあるものと同じか（手で直した生成物を弾く）
+        run: git diff --exit-code -- INDEX.md docs/buckets dist schema datapackage.json
+      - name: 試験
+        run: python -m pytest -q
+      - name: MCP サーバー
+        run: python scripts/mcp_server.py --check

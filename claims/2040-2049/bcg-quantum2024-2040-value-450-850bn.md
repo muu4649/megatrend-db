@@ -17,24 +17,14 @@ quantity:
   high: 850
   baseline: 機器とソフトウェアを提供する側の市場は2040年に900億〜1,700億米ドル
 conditions: 2030年までは雑音のある中規模の量子計算機の段階、2030〜2040年に幅広い用途で古典計算を上回り、完全な誤り耐性は2040年以降という段階の想定。100件超の用途の価値の積み上げによる推計
-scenario: null
 trend_keys: [quantum]
 stance: 支持
 trend_keys_proposed: []
 needs: [材料・医薬の分子の模擬, 物流・金融の最適化, 量子計算機に耐える暗号への移行]
 functions: [compute, secure-info]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: Long-Term Forecast for Quantum Computing Still Looks Bright
-  publisher: ボストン コンサルティング グループ（BCG）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.bcg.com/publications/2024/long-term-forecast-for-quantum-computing-still-looks-bright
-  accessed: 2026-12-10
-  language: en
+source_id: bcg-quantum2024
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

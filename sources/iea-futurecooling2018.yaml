@@ -1,0 +1,20 @@
+id: iea-futurecooling2018
+title: The Future of Cooling
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2018
+series: null
+edition: null
+url: https://www.iea.org/reports/the-future-of-cooling
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: reference
+  type: 現行政策
+  name: IEA The Future of Cooling（2018）の基準シナリオ（Reference Scenario）

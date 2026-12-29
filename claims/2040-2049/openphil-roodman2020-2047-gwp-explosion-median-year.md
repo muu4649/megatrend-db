@@ -12,24 +12,14 @@ domain: [経済]
 direction: 増加
 quantity: null
 conditions: 2019年の世界総生産（73.6兆ドル）を起点とする好んで採る推計（紀元前1万年以降の系列、1950年以降は10年ごとの値）。中央値の標準誤差は8年。データの扱いを変えた推計では2041〜2060年。資源や物理の制約はモデルに入っていない
-scenario: null
 trend_keys: [growth-slowdown, ai-diffusion]
 stance: 反対
 trend_keys_proposed: []
 needs: [研究と生産を自動化する人工知能と計算の基盤, 急な成長を支えるエネルギーと資源の確保, 成長の上振れと下振れの両方に備える長期の財政と年金の設計]
 functions: [compute, automate-labor, energy-generate, resource-secure]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: "On the probability distribution of long-term changes in the growth rate of the global economy: An outside view"
-  publisher: オープン・フィランソロピー（Open Philanthropy）
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://arxiv.org/abs/2605.09182
-  accessed: 2026-12-14
-  language: en
+source_id: openphil-roodman2020
+scenario_id: main
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

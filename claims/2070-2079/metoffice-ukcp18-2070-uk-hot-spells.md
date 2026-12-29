@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今は年0.20回。2070年の夏の降水は-45〜+5%、冬は-3〜+39%
 conditions: 温室効果ガスの排出が多いシナリオ（RCP8.5）。熱波の回数は2.2kmの局地の予測、降水は確率的な予測（25km）の10〜90%の確率の幅
-scenario: null
 trend_keys: [extreme-weather, climate-warming, water-stress]
 stance: 支持
 trend_keys_proposed: []
 needs: [熱波の健康被害を防ぐ警報と冷却の場, 夏の渇水と冬の洪水の両方への備え, 都市の短時間の豪雨による内水氾濫の対策]
 functions: [climate-adapt, disaster-protect, water-supply, heat-manage]
 tech_domains: [防災・気候適応, 建設・土木・都市, 水処理・環境]
-source:
-  title: "UK Climate Projections: Headline Findings（Version 4.0, August 2022）"
-  publisher: 英国気象庁（Met Office）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2022
-  series: UK Climate Projections（UKCP18）
-  url: https://www.metoffice.gov.uk/api/assets/file/ukcp18_headline_findings_v4_aug22pdf?prefix=assets
-  accessed: 2026-12-11
-  language: en
+source_id: metoffice-ukcp18
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

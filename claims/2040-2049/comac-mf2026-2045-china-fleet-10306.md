@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2045年の世界の旅客機は51,780機（中国の比率19.9%）
 conditions: 今後20年で中国の旅客の輸送量（有償旅客キロ）が年5.8%、世界が年4.5%で伸びる前提。中国のジェット旅客機の機数は年平均4.4%で増える
-scenario: null
 trend_keys: [transport-demand-growth, china-trajectory, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [中国の航空機の量産と国産化, 中国の空港と航空路の容量の拡大]
 functions: [move-transport, manufacture-precise]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: 中国商飞公司市场预测年报（2026-2045）（発表の記事「中国商飞发布2026-2045年市场预测年报」）
-  publisher: 中国商用飛機有限責任公司（COMAC）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2026
-  series: 中国商飞公司市场预测年报
-  url: http://www.comac.cc/xwzx/gsxw/202612/07/t20261207_7406543.shtml
-  accessed: 2026-12-10
-  language: zh
+source_id: comac-mf2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

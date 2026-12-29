@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2049年は6.7%。現行の法律どおりの推計では2099年に約6.7%
 conditions: 医療機関への支払いの伸びを生産性の分だけ抑える規定が医療の生産性に見合う調整に移り、医師への支払いの引き上げが医療の物価指数（Medicare Economic Index）に合わせて行われると仮定した場合
-scenario: Illustrative Alternative（例示の代替シナリオ。2025 Medicare Trustees Report が現行の法律どおりの推計と並べて示すもの）
 trend_keys: [ageing, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療費の伸びを抑える技術と制度, 高齢者医療の財源の確保]
 functions: [diagnose, treat-prevent, govern-trust]
 tech_domains: [医療機器・診断, 医薬・バイオ, 金融・サービス・ビジネス方法]
-source:
-  title: 2025 Annual Report of the Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds
-  publisher: メディケア信託基金理事会（Medicare Trustees）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2025
-  series: Medicare Trustees Report
-  url: https://www.cms.gov/oact/tr/2025
-  accessed: 2026-12-10
-  language: en
+source_id: medicare-tr2025
+scenario_id: illustrative-alternative
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

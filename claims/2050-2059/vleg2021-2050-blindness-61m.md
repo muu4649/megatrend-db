@@ -17,24 +17,14 @@ quantity:
   high: 69.3
   baseline: 2020年に失明4,330万人、中等度・重度の視覚障害2億9,500万人、軽度2億5,800万人、近見障害5億1,000万人
 conditions: 1990〜2019年の年齢別の有病率を回帰で延ばし、地域の人口推計を掛けた推計。増加の主な要因は人口の増加と高齢化
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [白内障手術と眼鏡の供給の拡大, 緑内障・糖尿病網膜症などの眼の検診, 視覚を補う機器]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 光・フォトニクス, 計算・AI・ソフトウェア]
-source:
-  title: "Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2021
-  series: 'Global Burden of Disease Study（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group、The Lancet Global Health）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7820390/
-  accessed: 2026-12-10
-  language: en
+source_id: vleg2021
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

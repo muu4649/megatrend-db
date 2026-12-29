@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 産業革命前
 conditions: AIによる生産性の向上で経済が伸び、エネルギーの需要全体と短期の石油・ガスの需要が高まる一方、民間部門がエネルギー転換を主導する場合
-scenario: "Shell 2026 Energy Security Scenarios の「Surge」"
 trend_keys: [carbon-neutrality, ai-diffusion, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターと電化に伴う電力の大量供給, 民間の資金による低炭素の設備]
 functions: [energy-generate, compute, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 計算・AI・ソフトウェア, 送配電・パワーエレクトロニクス]
-source:
-  title: Temperature implications for a troubled world（Shell Climate Change blog、2026 Energy Security Scenarios の解説）
-  publisher: シェル（Shell plc）
-  publisher_type: 企業
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: Shell Energy Security Scenarios
-  url: https://blogs.shell.com/2026/01/19/temperature-implications-for-a-troubled-world/
-  accessed: 2026-12-10
-  language: en
+source_id: shell-ess2026
+scenario_id: surge
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

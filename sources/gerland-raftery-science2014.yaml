@@ -1,0 +1,20 @@
+id: gerland-raftery-science2014
+title: World population stabilization unlikely this century
+publisher: Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
+publisher_type: 学術
+region: 米国
+country: null
+year: 2014
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4230924/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -1,0 +1,20 @@
+id: usfs-brown2019
+title: Adaptation to Future Water Shortages in the United States Caused by Population Growth and Climate Change（米国地球物理学連合の報道発表）
+publisher: 米国農務省 森林局（USFS）
+publisher_type: 公的研究機関
+region: 米国
+country: null
+year: 2019
+series: RPA Assessment
+edition: null
+url: https://news.agu.org/press-release/population-increases-and-climate-change-point-to-future-u-s-water-shortages
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

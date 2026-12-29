@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年の世界の鉄鋼需要。直接の二酸化炭素排出は現在より約7%多い年27億トン
 conditions: 基準の見通し（Baseline）。インフラ・建物・機械向けの需要が新興国を中心に伸び、排出削減の的を絞った対策を取らない前提
-scenario: IEA Iron and Steel Technology Roadmap（2020）の基準の見通し（baseline projections）
 trend_keys: [heavy-industry-decarbonization, material-use-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [鉄鋼の増産に伴う排出の抑制, 鉄鉱石と原料炭の調達, スクラップの回収の拡大]
 functions: [resource-secure, material-recover, carbon-capture]
 tech_domains: [金属・鉱業]
-source:
-  title: Iron and Steel Technology Roadmap - Towards more sustainable steelmaking
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/iron-and-steel-technology-roadmap
-  accessed: 2026-12-10
-  language: en
+source_id: iea-istr2020
+scenario_id: baseline
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

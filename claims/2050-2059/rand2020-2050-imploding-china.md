@@ -12,24 +12,14 @@ domain: [政治, 経済]
 direction: 減少
 quantity: null
 conditions: 中国の指導部が国内の危機を処理しきれず、国内の問題で手一杯になる場合。RAND はこのシナリオを起こりにくいと判断している
-scenario: RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Imploding China（崩壊する中国）」
 trend_keys: [china-trajectory, democracy-governance]
 stance: 反対
 trend_keys_proposed: []
 needs: [大国の国内の混乱が波及したときの供給網の確保, 地域の安定の維持]
 functions: [supply-localize, defend-security]
 tech_domains: [防衛・安全保障]
-source:
-  title: "China's Grand Strategy: Trends, Trajectories, and Long-Term Competition"
-  publisher: ランド研究所（RAND Corporation）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.rand.org/pubs/research_reports/RR2798.html
-  accessed: 2026-12-10
-  language: en
+source_id: rand2020
+scenario_id: imploding
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

@@ -12,14 +12,14 @@ domain: [技術]
 direction: 増加
 quantity: {value: 818, unit: 十億kWh, low: null, high: null, baseline: 2020年の16倍超}
 conditions: 電力需要を多めに置いた感度ケース。全ケースで電力需要は2050年まで年0.9〜1.6%伸び、データセンターのサーバーの電力使用がその大きな要因とされる
-scenario: High Electricity Demand case（高電力需要ケース。EIA AEO2026 のケースの一つ）
 trend_keys: [compute-demand-growth, ai-diffusion, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターの省電力化, サーバーの冷却, 大規模な電源と送電の確保]
 functions: [compute, energy-efficiency, heat-manage, energy-transmit]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア, 送配電・パワーエレクトロニクス]
-source: {title: Annual Energy Outlook 2026（AEO2026）Narrative, publisher: 米国エネルギー情報局（EIA）, publisher_type: 政府, region: 米国, country: null, year: 2026, series: EIA Annual Energy Outlook, url: 'https://www.eia.gov/outlooks/aeo/narrative/', accessed: 2026-12-10, language: en}
+source_id: eia-aeo2026
+scenario_id: high-elec-demand
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

@@ -1,0 +1,35 @@
+id: uk-gst2055
+title: 'Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size'
+publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2024
+series: Global Strategic Trends
+edition: null
+url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり
+- id: s1
+  type: 別の未来像
+  name: 'Global Strategic Trends: Out to 2055 の経路シナリオ 1「Existential threats drive a new multilateral accommodation」'
+- id: s2
+  type: 別の未来像
+  name: 'Global Strategic Trends: Out to 2055 の経路シナリオ 2「The current system endures in a multipolar world」'
+- id: s3
+  type: 別の未来像
+  name: 'Global Strategic Trends: Out to 2055 の経路シナリオ 3「Changing spheres of influence」'
+- id: s4
+  type: 別の未来像
+  name: 'Global Strategic Trends: Out to 2055 の経路シナリオ 4「Competition and decoupling leads to conflict and a deglobalised world」'
+- id: s5
+  type: 別の未来像
+  name: 'Global Strategic Trends: Out to 2055 の経路シナリオ 5「Incremental instability leads to a new networked order」'

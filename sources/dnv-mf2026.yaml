@@ -1,0 +1,23 @@
+id: dnv-mf2026
+title: Maritime Forecast to 2050（10th edition）、報道発表 "Regulatory uncertainty demands fleet strategies built for multiple futures"
+publisher: DNV
+publisher_type: 企業
+region: 欧州
+country: ノルウェー
+year: 2026
+series: DNV Maritime Forecast to 2050
+edition: null
+url: https://www.dnv.com/news/2026/DNV-Regulatory-uncertainty-demands-fleet-strategies-built-for-multiple-futures/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: regulation-four
+  type: シナリオの幅
+  name: DNV Maritime Forecast to 2050（第10版）の4つの規制シナリオ（ネットゼロ枠組みの採択〜長期の膠着）
+- id: regulation-two
+  type: シナリオの幅
+  name: DNV Maritime Forecast to 2050（第10版）の規制シナリオ（世界共通の規制 対 地域主導の規制）

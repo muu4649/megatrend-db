@@ -1,0 +1,20 @@
+id: comac-mf2026
+title: 中国商飞公司市场预测年报（2026-2045）（発表の記事「中国商飞发布2026-2045年市场预测年报」）
+publisher: 中国商用飛機有限責任公司（COMAC）
+publisher_type: 企業
+region: 中国
+country: null
+year: 2026
+series: 中国商飞公司市场预测年报
+edition: null
+url: http://www.comac.cc/xwzx/gsxw/202612/07/t20261207_7406543.shtml
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

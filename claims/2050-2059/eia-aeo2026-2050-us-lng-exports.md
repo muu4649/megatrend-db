@@ -17,24 +17,14 @@ quantity:
   high: 37.9
   baseline: 2025年は14.9
 conditions: 輸出設備を追加で建てる多くのケースの幅。石油・ガスの供給が少ないケースだけは輸出が減る。天然ガスの生産も多くのケースで2025年の日量107十億立方フィートから2050年に133〜151十億立方フィートへ増える
-scenario: null
 trend_keys: [energy-transition, supply-chain-regionalization]
 stance: 反対
 trend_keys_proposed: []
 needs: [天然ガスの液化・輸送の設備, ガス田と輸送でのメタン漏れの監視]
 functions: [move-transport, resource-secure, sense-measure]
 tech_domains: [輸送機器・モビリティ, センサ・計測, 金属・鉱業]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

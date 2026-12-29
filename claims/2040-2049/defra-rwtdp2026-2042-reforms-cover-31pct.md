@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '2019年に1人あたり約575kg、2042年の目標は287kg以下'
 conditions: 'Defra の予測モデルによる見込み（2026年7月に2024年までのデータで更新）。新しい政策が無い場合と、廃棄物の収集と包装の改革だけを入れた場合'
-scenario: '新しい政策が無い場合（BAU）・収集と包装の改革だけの場合'
 trend_keys: [circular-economy]
 stance: 反対
 trend_keys_proposed: []
 needs: ['残余廃棄物を減らす追加の政策', '再使用と修理の仕組み', '食品とプラスチックの廃棄の抑制']
 functions: [material-recover, repair-disassemble]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: 'Residual waste reduction Environment Act target delivery plan'
-  publisher: '英国環境・食料・農村地域省（Defra）'
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: null
-  url: https://www.gov.uk/government/publications/residual-waste-reduction-environment-act-target-delivery-plan/residual-waste-reduction-environment-act-target-delivery-plan
-  accessed: 2026-12-14
-  language: en
+source_id: defra-rwtdp2026
+scenario_id: bau
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

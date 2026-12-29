@@ -17,24 +17,14 @@ quantity:
   high: 2.2
   baseline: 参照シナリオでは2016〜2040年に男女とも4.4年延び、2040年に男性74.3歳・女性79.7歳。悪いシナリオでは男性69.5歳（-0.4年）、女性75.2歳（-0.1年）
 conditions: 健康の要因（所得・教育・出生率、危険因子、医療の介入）が過去の傾向より悪い方へ進むという仮定。変化は統計的に有意ではない（ほぼ横ばい）
-scenario: GBD 2016 の 2040 年予測の「worse health scenario」（悪い方のシナリオ）
 trend_keys: [health-longevity]
 stance: 反対
 trend_keys_proposed: []
 needs: [HIV などの感染症対策の継続, 喫煙・肥満・高血圧・高血糖の危険因子の管理]
 functions: [treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "Forecasting life expectancy, years of life lost, and all-cause and cause-specific mortality for 250 causes of death: reference and alternative scenarios for 2016-40 for 195 countries and territories"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2018
-  series: 'Global Burden of Disease Study（Foreman ほか、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6227505/
-  accessed: 2026-12-10
-  language: en
+source_id: foreman2018
+scenario_id: worse
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

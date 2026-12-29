@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2027年までに科学衛星5〜8件を立案、2028〜2035年に約15件を論証・実施
 conditions: 国家空間科学中長期発展規画（2024〜2050 年）の第 3 段階。計画であり実現を約束するものではない
-scenario: null
 trend_keys: [space-exploration-spread, china-trajectory, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [深宇宙の観測と探査の装置, 科学衛星の打ち上げと運用]
 functions: [space-operate, sense-measure, communicate]
 tech_domains: [宇宙, センサ・計測, 光・フォトニクス]
-source:
-  title: 《国家空间科学中长期发展规划(2024—2050年)》发布
-  publisher: 中国科学院（CAS）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.xinhuanet.com/tech/20241016/9649d9df3c854048b386e57aea4691e8/c.html
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-spacesci-plan2024
+scenario_id: plan
 verification: 一部未検証
 collected_by: tech-asia
 updated: 2026-12-10

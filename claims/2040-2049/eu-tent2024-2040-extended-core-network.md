@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中核網は2030年までに完成
 conditions: 改正された欧州横断交通網（TEN-T）規則（規則（EU）2024/1679）の期限。実現を約束するものではなく、加盟国の予算と事業の進み方に左右される
-scenario: null
 trend_keys: [rail-modal-shift, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [国境をまたぐ鉄道の路線の改良, 鉄道の信号の統一, 長い貨物列車に対応する積み替えの拠点]
 functions: [move-transport, structure-durable, communicate]
 tech_domains: [輸送機器・モビリティ, 建設・土木・都市]
-source:
-  title: Trans-European Transport Network (TEN-T)
-  publisher: 欧州委員会 モビリティ・運輸総局（DG MOVE）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t_en
-  accessed: 2026-12-10
-  language: en
+source_id: eu-tent2024
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

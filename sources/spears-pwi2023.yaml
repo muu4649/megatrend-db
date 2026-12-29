@@ -1,0 +1,23 @@
+id: spears-pwi2023
+title: 'Long-term population projections: Scenarios of low or rebounding fertility'
+publisher: テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2023
+series: PWI Working Paper
+edition: null
+url: https://sites.utexas.edu/pwi/files/2023/09/spike_site.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: rebound
+  type: 変種
+  name: テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、出生率が回復するシナリオ群
+- id: tfr12
+  type: 変種
+  name: テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、長期の合計特殊出生率が1.2に収束するシナリオ

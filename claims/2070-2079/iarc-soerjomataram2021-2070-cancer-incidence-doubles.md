@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年の新規患者数
 conditions: 現在の罹患率の傾向が続き、人口の高齢化と増加が見込みどおり進む場合。たばこ・肥満・ヒトパピローマウイルス（HPV）感染への対策を大きく強めれば、多くの患者を防げる
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [がんの早期発見と検診, 低・中所得国のがん医療の体制づくり, たばこ・肥満・感染によるがんの予防]
 functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "Planning for tomorrow: global cancer incidence and the role of prevention 2020–2070（Nature Reviews Clinical Oncology 18, 663–672）"
-  publisher: 国際がん研究機関（IARC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://doi.org/10.1038/s41571-021-00514-z
-  accessed: 2026-12-11
-  language: en
+source_id: iarc-soerjomataram2021
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

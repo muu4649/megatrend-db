@@ -17,24 +17,14 @@ quantity:
   high: 45
   baseline: '2035年は約5%（標準炭換算で約150万トン）'
 conditions: '2055年または2050年に炭素中立に届く政策シナリオと強化政策シナリオ。ゼロ・ほぼゼロ炭素の燃料に占めるグリーンメタノールの割合は、中国船級社・米国船級社などの見通しから2035年に50〜90%、2050年に3分の1〜4分の1と置いた。基準（BAU）を含む3シナリオの幅では30〜45%'
-scenario: '低排出分析プラットフォーム（LEAP）による中国の水運の政策シナリオ（2055CNG）と強化政策シナリオ（2050CNG）'
 trend_keys: [shipping-fuel-transition, hydrogen, renewable-carbon-feedstock]
 stance: 条件付き
 trend_keys_proposed: []
 needs: ['グリーンメタノールの大量の生産', '外航の船へのメタノール・アンモニアの補給の拠点', '燃料の一生を通じた排出の算定と認証']
 functions: [move-transport, energy-generate, material-substitute]
 tech_domains: [輸送機器・モビリティ, 材料・化学, 蓄電・電池・水素]
-source:
-  title: '“双碳”目标下中国船用绿色甲醇燃料的发展趋势分析'
-  publisher: '清華大学 エネルギー環境経済研究所（3E）'
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: '科技导报'
-  url: https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/10.3981/j.issn.1000-7857.2025.10.00088
-  accessed: 2026-12-14
-  language: zh
+source_id: tsinghua3e-kjdb2025
+scenario_id: cng2055-2050
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

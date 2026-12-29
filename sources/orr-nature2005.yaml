@@ -1,0 +1,20 @@
+id: orr-nature2005
+title: Anthropogenic ocean acidification over the twenty-first century and its impact on calcifying organisms（Nature 437, 681–686）
+publisher: 気候環境科学研究所（LSCE）
+publisher_type: 公的研究機関
+region: 欧州
+country: フランス
+year: 2005
+series: null
+edition: null
+url: https://doi.org/10.1038/nature04095
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: is92a
+  type: 現行政策
+  name: IS92a（これまでどおりの排出）

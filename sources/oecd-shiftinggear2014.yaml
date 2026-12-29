@@ -1,0 +1,23 @@
+id: oecd-shiftinggear2014
+title: Shifting Gear - Policy Challenges for the next 50 Years（OECD Economics Department Policy Notes No. 24）
+publisher: 経済協力開発機構（OECD）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2014
+series: OECD Economics Department Policy Notes
+edition: null
+url: https://www.stat.berkeley.edu/~aldous/157/Papers/shifting_gear.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 中位・基準
+  name: OECD「Shifting Gear」の基準の姿（これまでの傾向が2060年まで続く場合）
+- id: less-immigration
+  type: 変種
+  name: OECD「Shifting Gear」の移民が減るシナリオ（Scenario with less immigration）

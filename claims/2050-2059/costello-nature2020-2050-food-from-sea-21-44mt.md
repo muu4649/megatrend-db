@@ -17,24 +17,14 @@ quantity:
   high: 44
   baseline: 今の海からの食用の生産は5,900万トン。2050年に8,000万〜1億300万トン
 conditions: 天然の漁業の管理の改革、海での養殖を妨げる規制の見直し、養殖の餌に使う魚粉・魚油を50〜95%減らす技術の進歩が進む前提。幅は将来の需要と極端な需要の違い
-scenario: null
 trend_keys: [ocean-economy, food-system]
 stance: 支持
 trend_keys_proposed: []
 needs: [持続可能な漁業の管理, 二枚貝と魚の海面養殖の拡大, 魚粉に頼らない養殖の餌]
 functions: [food-produce, sense-measure, ecosystem-restore]
 tech_domains: [農業・食品, センサ・計測]
-source:
-  title: The future of food from the sea（Nature 588, 95–100）
-  publisher: カリフォルニア大学サンタバーバラ校（UCSB）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://doi.org/10.1038/s41586-020-2616-y
-  accessed: 2026-12-11
-  language: en
+source_id: costello-nature2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

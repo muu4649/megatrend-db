@@ -1,0 +1,20 @@
+id: epa
+title: 'CARD No. 43: Passive Institutional Controls（WIPP の適合の審査文書）'
+publisher: 環境保護庁（EPA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 1998
+series: WIPP Compliance Application Review Documents
+edition: null
+url: https://www.epa.gov/sites/default/files/2015-05/documents/card43.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

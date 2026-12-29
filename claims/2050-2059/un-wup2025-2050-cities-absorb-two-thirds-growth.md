@@ -15,24 +15,14 @@ quantity:
   unit: 都市（人口1,000万人超の巨大都市の数）
   baseline: 2025年に33都市。都市に住む人は2025年に世界人口82億人の45%
 conditions: 世界人口推計2024年版（WPP 2024）の中位推計を前提に、居住地を都市・町・農村に分ける国際共通の基準で推計
-scenario: null
 trend_keys: [urbanization]
 stance: 支持
 trend_keys_proposed: []
 needs: [増える都市人口の住宅・交通・上下水道, 巨大都市の過密と暑さへの対策, 中小都市のインフラ整備]
 functions: [move-transport, water-supply, structure-durable, climate-adapt]
 tech_domains: [建設・土木・都市, 輸送機器・モビリティ, 水処理・環境]
-source:
-  title: "World Urbanization Prospects 2025 - Summary of Results（UN News「Cities now home to nearly half of humanity: UN report」2025年11月18日）"
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: UN World Urbanization Prospects
-  url: https://news.un.org/en/story/2025/11/1166395
-  accessed: 2026-12-10
-  language: en
+source_id: un-wup2025
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

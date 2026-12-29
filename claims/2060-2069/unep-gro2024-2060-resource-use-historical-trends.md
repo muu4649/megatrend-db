@@ -3,7 +3,7 @@ id: unep-gro2024-2060-resource-use-historical-trends
 title: これまでの傾向が続くと、世界の資源の採掘量は2060年に1,600億トンと2020年から約6割増える
 title_en: If historical trends continue, global resource extraction rises by about 60 percent from 2020 to 160 billion tonnes in 2060
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: null
 bucket: 2060-2069
@@ -12,14 +12,14 @@ domain: [経済, 環境]
 direction: 増加
 quantity: {value: 160, unit: 十億トン（年間の資源の採掘量）, baseline: '2020年に1,000億トン'}
 conditions: 今の流れと政策がそのまま続く前提。資源の使用は2050年まで大きく伸びた後に横ばいになる
-scenario: Global Resources Outlook 2024 の Historical Trends（これまでの傾向）シナリオ
 trend_keys: [material-use-growth, circular-economy, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [鉱物とバイオマスの資源の確保, 採掘と加工による環境の負荷の削減, 農地の拡大の抑制]
 functions: [resource-secure, material-recover, food-produce]
 tech_domains: [金属・鉱業, 材料・化学, 農業・食品]
-source: {title: 'Global Resources Outlook 2024 - Bend the Trend, Summary for Policymakers', publisher: 国連環境計画（UNEP）国際資源パネル（IRP）, publisher_type: 国際機関, region: 国際, country: null, year: 2024, series: Global Resources Outlook, url: 'https://www.resourcepanel.org/file/3293/download?token=hqo_WMB6', accessed: 2026-12-10, language: en}
+source_id: unep-gro2024
+scenario_id: historical-trends
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

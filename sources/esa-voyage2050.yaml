@@ -1,0 +1,20 @@
+id: esa-voyage2050
+title: Voyage 2050（ESA の科学計画の長期計画）
+publisher: 欧州宇宙機関（ESA）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2021
+series: ESA Science Programme long-term planning
+edition: null
+url: https://www.cosmos.esa.int/web/voyage-2050
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

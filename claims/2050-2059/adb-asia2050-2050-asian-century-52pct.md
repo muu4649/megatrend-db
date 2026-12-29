@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010年のアジアの GDP は17兆ドル。2050年の1人あたり GDP は4万800ドル（購買力平価）
 conditions: 高い成長を続けてきた11の経済が過去30年の実績を今後40年も保ち、中位の成長の国の一部も2020年までに追いつく側に入る前提。楽観のシナリオ
-scenario: Asian Century（アジア開発銀行「Asia 2050」）
 trend_keys: [economic-power-shift, consumption]
 stance: 支持
 trend_keys_proposed: []
 needs: [新たに豊かになる約30億人の消費と生活の基盤, エネルギーと資源の使い方の大幅な効率化]
 functions: [energy-efficiency, resource-secure, exchange-value]
 tech_domains: [発電・再生可能エネルギー, 金融・サービス・ビジネス方法]
-source:
-  title: 'Asia 2050: Realizing the Asian Century - Executive Summary'
-  publisher: アジア開発銀行（ADB）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2011
-  series: null
-  url: https://www.adb.org/sites/default/files/publication/28608/asia2050-executive-summary.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: adb-asia2050
+scenario_id: asian-century
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

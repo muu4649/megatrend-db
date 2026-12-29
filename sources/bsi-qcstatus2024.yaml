@@ -1,0 +1,20 @@
+id: bsi-qcstatus2024
+title: Status of quantum computer development（2024年の改訂版。EU の耐量子暗号への移行の工程表で引用）
+publisher: ドイツ連邦情報セキュリティ庁（BSI）
+publisher_type: 政府
+region: 欧州
+country: ドイツ
+year: 2024
+series: A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography
+edition: null
+url: https://ec.europa.eu/newsroom/dae/redirection/document/117507
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

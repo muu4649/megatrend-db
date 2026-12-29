@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年6月末に2,601万人（中位の系列では2071年に3,920万人）
 conditions: 海外からの純移動をゼロとし、人口の増減を出生と死亡だけに頼る場合（ABS が比較のために加えた系列。出生と死亡の仮定の組み合わせは本文の表に明記されていない）
-scenario: ABS 人口推計 2022〜2071 年の純海外移動ゼロの場合（zero net overseas migration）
 trend_keys: [population-peak, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る前提での都市と地方の基盤の見直し, 働き手の減少を補う自動化]
 functions: [automate-labor, structure-durable]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source:
-  title: Population Projections, Australia, 2022 (base) - 2071
-  publisher: オーストラリア統計局（ABS）
-  publisher_type: 政府
-  region: その他
-  country: オーストラリア
-  year: 2023
-  series: ABS Population Projections, Australia
-  url: https://www.abs.gov.au/statistics/people/population/population-projections-australia/latest-release
-  accessed: 2026-12-11
-  language: en
+source_id: abs-popproj2023
+scenario_id: zero-nom
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

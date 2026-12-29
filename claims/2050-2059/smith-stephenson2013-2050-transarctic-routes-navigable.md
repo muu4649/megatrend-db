@@ -17,24 +17,14 @@ quantity:
   high: 98
   baseline: 1979〜2005年は約40%。北西航路は約15%から53%（RCP4.5）〜60%（RCP8.5）へ
 conditions: 7つの気候モデルの海氷の厚さと密接度から、9月だけについて技術的に通れるかを判定したもの。普通の船は氷厚15cmまで、中程度の耐氷船（PC6）は120cmまで進めると仮定。運賃・保険・砕氷船の随伴料・港などの経済の条件は含まない
-scenario: null
 trend_keys: [polar-arctic, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [北極海を通る船の安全な航行の支援, 海氷の観測と予報, 耐氷の船体と寒冷地の装備]
 functions: [move-transport, sense-measure, extreme-environment]
 tech_domains: [輸送機器・モビリティ, センサ・計測]
-source:
-  title: "New Trans-Arctic shipping routes navigable by midcentury（PNAS 110(13): E1191-E1195）"
-  publisher: Laurence C. Smith・Scott R. Stephenson（カリフォルニア大学ロサンゼルス校（UCLA））、PNAS
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2013
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3612651/
-  accessed: 2026-12-10
-  language: en
+source_id: smith-stephenson2013
+scenario_id: main
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

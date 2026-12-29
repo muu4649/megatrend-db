@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年までに約200GWが要り、そのために導入を少なくとも年14GWへ速める必要がある
 conditions: 業界団体が既存の研究を広く見直して出した必要量の目標。多くの研究は蓄エネルギーの必要量を小さく、化石燃料の発電所の価値を大きく見積もっているとして補正した
-scenario: null
 trend_keys: [storage-batteries, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [季節をまたいで電気を貯める技術, 再生可能エネルギーの出力の変動を吸収する設備, 蓄エネルギーの導入を後押しする制度]
 functions: [energy-store, energy-transmit]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Energy Storage Targets 2030 and 2050 - Ensuring Europe's Energy Security in a Renewable Energy System
-  publisher: 欧州エネルギー貯蔵協会（EASE）
-  publisher_type: 企業
-  region: 欧州
-  country: null
-  year: 2022
-  series: null
-  url: https://energystorageeurope.eu/publication/energy-storage-targets-2030-and-2050/
-  accessed: 2026-12-11
-  language: en
+source_id: ease-targets2022
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

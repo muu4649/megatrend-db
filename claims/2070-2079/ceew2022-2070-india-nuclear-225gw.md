@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年に68GW。2015年の発電に占める原子力の割合は2.8%
 conditions: エネルギー起源の二酸化炭素の排出が2040年に頭打ちし、2070年に実質ゼロになる経路。二酸化炭素の回収・貯留（CCS）が使えず、水素が多く使える場合
-scenario: エネルギー・環境・水評議会（CEEW）の実質ゼロの経路の分析のうち「2040_2070_NoCCS_HighH2」（2040年頭打ち・2070年実質ゼロ・CCSなし・水素多）
 trend_keys: [nuclear-fission, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [原子炉の建設と燃料の供給の大幅な拡大, 原子力の運転・保守の人材]
 functions: [energy-generate, learn-transfer-skill]
 tech_domains: [原子力・核融合]
-source:
-  title: Implications of a net-zero target for India's sectoral energy transitions and climate policy
-  publisher: エネルギー・環境・水評議会（CEEW）
-  publisher_type: シンクタンク
-  region: その他
-  country: インド
-  year: 2022
-  series: null
-  url: https://academic.oup.com/oocc/article/2/1/kgac001/6524955
-  accessed: 2026-12-11
-  language: en
+source_id: ceew2022
+scenario_id: 2040-2070-noccs-highh2
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

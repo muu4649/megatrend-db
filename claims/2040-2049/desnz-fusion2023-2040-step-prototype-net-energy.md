@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 2023年の核融合戦略の目標。2026年3月にこれを置き換えた新しい戦略は、STEP の工程を2030年の敷地全体の建設の開始まで示すだけで、運転や発電の年を書いていない
-scenario: null
 trend_keys: [fusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [核融合炉の超電導磁石と熱・中性子に耐える材料, 炉の中を遠隔で保守する装置, 試作炉の建設を担う供給網と技術者]
 functions: [energy-generate, heat-manage, extreme-environment]
 tech_domains: [原子力・核融合]
-source:
-  title: "Towards fusion energy 2023: the next stage of the UK's fusion energy strategy"
-  publisher: 英国エネルギー安全保障・ネットゼロ省（DESNZ）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2023
-  series: UK fusion strategy
-  url: https://www.gov.uk/government/publications/towards-fusion-energy-the-uk-fusion-strategy-2021-to-2025/towards-fusion-energy-2023-the-next-stage-of-the-uks-fusion-energy-strategy
-  accessed: 2026-12-11
-  language: en
+source_id: desnz-fusion2023
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

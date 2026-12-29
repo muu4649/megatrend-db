@@ -1,0 +1,20 @@
+id: mason2021
+title: Mason Lab（研究室の公式サイト。The Next 500 Years Plan の紹介）
+publisher: Christopher E. Mason（ワイル・コーネル医科大学）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2021
+series: null
+edition: null
+url: https://www.masonlab.net/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

@@ -17,24 +17,14 @@ quantity:
   high: 66
   baseline: '温室効果ガスの濃度が2000年の水準のまま変わらない場合の収容力'
 conditions: '温室効果ガスの排出が増え続ける共有社会経済経路（SSP）の場合。二酸化炭素などが熱圏を冷やして縮め、高い高度の大気の密度が下がって宇宙ごみが落ちにくくなる。約11年の太陽の活動の周期とは別の数十年単位の変化'
-scenario: null
 trend_keys: [space-hazards, leo-constellation-growth, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: ['低軌道の衛星の数の上限の見積もりと管理', '宇宙ごみの除去', '運用を終えた衛星の確実な落下']
 functions: [space-protect, space-operate, communicate]
 tech_domains: [宇宙, 通信・ネットワーク]
-source:
-  title: "Study: Climate change will reduce the number of satellites that can safely orbit in space（論文は Parker・Brown・Linares, Greenhouse gases reducing the satellite carrying capacity of low Earth orbit, Nature Sustainability, 2025）"
-  publisher: マサチューセッツ工科大学（MIT）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: null
-  url: https://news.mit.edu/2025/study-climate-change-will-reduce-number-satellites-safely-orbit-space-0310
-  accessed: 2026-12-10
-  language: en
+source_id: parker-natsustain2025
+scenario_id: main
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

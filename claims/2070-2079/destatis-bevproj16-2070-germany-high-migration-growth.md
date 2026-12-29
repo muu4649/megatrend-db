@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中位の仮定では2070年に7,470万人
 conditions: 27通りの仮定のうち、純移民が多く、出生率がはっきり上がる2通りだけで人口が今より増える
-scenario: Destatis 第16回 調整人口推計の高い純移民と出生率の上昇を組み合わせた変種
 trend_keys: [population-decline-developed, migration]
 stance: 反対
 trend_keys_proposed: []
 needs: [移民の受け入れと定着の支援, 都市の住宅と社会基盤の拡充]
 functions: [learn-transfer-skill, structure-durable, connect-people]
 tech_domains: [建設・土木・都市]
-source:
-  title: By 2035, one quarter of Germany's population will be aged 67 or over（Press release No. 446、16th coordinated population projection）
-  publisher: ドイツ連邦統計局（Destatis）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2025
-  series: Destatis 調整人口推計（Koordinierte Bevölkerungsvorausberechnung）
-  url: https://www.destatis.de/EN/Press/2025/12/PE25_446_12.html
-  accessed: 2026-12-11
-  language: en
+source_id: destatis-bevproj16
+scenario_id: high-variant
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

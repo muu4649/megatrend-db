@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に660万人（低・中所得国570万人＝86%、高所得国約90万人）
 conditions: 世界疾病負荷研究（GBD）の方法による2020〜2050年の推計で、人口の増加と高齢化を織り込む。60歳超の年齢別の死亡率は36%下がる前提でも、人数は増える
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [脳卒中の急性期治療の体制（画像診断・血栓の治療）, 低費用の発症の監視と予防, 後遺症のリハビリと長期のケア]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ, ロボット・自動化]
-source:
-  title: "Pragmatic solutions to reduce the global burden of stroke: a World Stroke Organization-Lancet Neurology Commission（The Lancet の報道発表）"
-  publisher: 世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）、The Lancet Neurology
-  publisher_type: 学術
-  region: 国際
-  country: null
-  year: 2023
-  series: null
-  url: https://www.eurekalert.org/news-releases/1003831
-  accessed: 2026-12-10
-  language: en
+source_id: wso-lancetneurol2023
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

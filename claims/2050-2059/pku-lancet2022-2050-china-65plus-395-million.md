@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 高齢者の扶養比率（65歳以上÷20〜64歳）は2019年に0.18、2050年に0.55
 conditions: 既に生まれた世代の高齢化による。80歳以上は2050年に約1.35億人
-scenario: null
 trend_keys: [ageing, health-longevity]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の健康の維持と介護, 年金と医療の財源, 80歳以上の人の生活の支援]
 functions: [extend-healthspan, assist-body, diagnose]
 tech_domains: [医療機器・診断, 医薬・バイオ, ロボット・自動化]
-source:
-  title: "The path to healthy ageing in China: a Peking University-Lancet Commission（The Lancet 400巻, 2022）"
-  publisher: 北京大学・ランセット 中国の健康な高齢化委員会（PKU-Lancet Commission）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2022
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9801271/
-  accessed: 2026-12-10
-  language: en
+source_id: pku-lancet2022
+scenario_id: fixed
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

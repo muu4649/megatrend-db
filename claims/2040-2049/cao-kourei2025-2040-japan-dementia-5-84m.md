@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022 年に 443.2 万人（有病率 12.3%）。軽度認知障害は 2022 年 558.5 万人（15.5%）→ 2040 年 612.8 万人（15.6%）
 conditions: 2022〜2023 年の調査で得た性・年齢階級別の有病率が 2025 年以降も変わらないと置き、将来の人口推計に当てはめた推計
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [認知症の早期の発見と進行の抑制, 認知症の人の暮らしと金銭の管理の支え, 介護の担い手の不足への対応]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: 令和 7 年版高齢社会白書（全体版）第 1 章第 2 節 2 健康・福祉
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 高齢社会白書
-  url: https://www8.cao.go.jp/kourei/whitepaper/w-2025/html/zenbun/s1_2_2.html
-  accessed: 2026-12-11
-  language: ja
+source_id: cao-kourei2025
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

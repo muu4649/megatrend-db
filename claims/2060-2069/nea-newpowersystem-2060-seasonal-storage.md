@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 蓄電・蓄熱・蓄ガス・蓄水素の技術が容量・費用・効率で大きく突破する前提
-scenario: null
 trend_keys: [storage-batteries, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [新エネルギーの季節による出力の偏りの吸収, 日をまたぐ需給の調整]
 functions: [energy-store, energy-transmit]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: 新型电力系统发展蓝皮书
-  publisher: 国家能源局（NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

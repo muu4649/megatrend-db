@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ2060年に、高齢化の費用を含めない道筋では150%弱（図から読んだ値）
 conditions: 高齢化に伴う年金・医療・介護の支出の増加を追加の歳入で埋めず、構造的な基礎的収支が悪化する前提。OECD Economic Outlook 115（2024年5月）を基にした長期の推計。コロンビア・チリ・メキシコ・トルコ・ノルウェーを除く集計
-scenario: 高齢化の費用を含む道筋（With ageing costs）
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢化に伴う医療・介護の費用の抑制, 高齢者の就労の継続と労働参加の拡大, 公的債務の管理と財政の持続性の確保]
 functions: [extend-healthspan, automate-labor, govern-trust]
 tech_domains: [医療機器・診断, ロボット・自動化, 金融・サービス・ビジネス方法]
-source:
-  title: Ageing populations, their fiscal implications and policy responses（OECD Economics Department Working Papers No. 1844）
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: OECD Economics Department Working Papers
-  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/ageing-populations-their-fiscal-implications-and-policy-responses_be4bd619/6aec03b3-en.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: oecd-ecowp1844
+scenario_id: with-ageing-costs
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

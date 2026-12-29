@@ -1,0 +1,23 @@
+id: medicare-tr2025
+title: 2025 Annual Report of the Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds
+publisher: メディケア信託基金理事会（Medicare Trustees）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2025
+series: Medicare Trustees Report
+edition: null
+url: https://www.cms.gov/oact/tr/2025
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: illustrative-alternative
+  type: 変種
+  name: Illustrative Alternative（例示の代替シナリオ。2025 Medicare Trustees Report が現行の法律どおりの推計と並べて示すもの）

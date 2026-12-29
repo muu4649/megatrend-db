@@ -17,24 +17,14 @@ quantity:
   high: 70
   baseline: 国全体の水ストレスは今と同じ高い水準
 conditions: 複数の気候モデルと社会経済のシナリオから選んだ 1 つのありうる将来による推計。国の平均の値は地域の差を隠す
-scenario: null
 trend_keys: [water-stress]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [地域ごとの水の需給の監視, 乾燥地の農業と都市の節水, 地域をまたぐ水の融通と貯留]
 functions: [water-supply, sense-measure]
 tech_domains: [水処理・環境, センサ・計測]
-source:
-  title: Ranking the World's Most Water-Stressed Countries in 2040
-  publisher: 世界資源研究所（WRI）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: WRI Aqueduct
-  url: https://www.wri.org/insights/ranking-worlds-most-water-stressed-countries-2040
-  accessed: 2026-12-11
-  language: en
+source_id: wri-aqueduct2015
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

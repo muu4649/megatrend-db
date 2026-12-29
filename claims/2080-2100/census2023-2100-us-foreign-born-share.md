@@ -17,24 +17,14 @@ quantity:
   high: 24.4
   baseline: 2022年は13.9%
 conditions: 中位推計。low はゼロ移民シナリオ、high は高移民シナリオの値。低移民シナリオでは14.9%
-scenario: null
 trend_keys: [migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [多言語での行政・医療・教育のサービス, 移民の技能の認定と学び直し]
 functions: [learn-transfer-skill, connect-people]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

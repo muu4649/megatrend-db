@@ -12,24 +12,14 @@ domain: [宇宙・地球]
 direction: 到達
 quantity: null
 conditions: 欧州宇宙機関の探査戦略（Terrae Novae）の目標で、加盟国の予算の承認と国際協力しだい。途中の段階として 2030 年までに欧州の宇宙飛行士が月面に立ち、2030 年代を通じて月の有人探査を続ける
-scenario: null
 trend_keys: [space-settlement, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [月・火星への有人輸送と着陸, 長期滞在を支える生命維持, 低軌道の商業利用]
 functions: [space-operate, extreme-environment, assist-body]
 tech_domains: [宇宙, 医療機器・診断]
-source:
-  title: Terrae Novae（ESA の有人・ロボット探査の戦略）
-  publisher: 欧州宇宙機関（ESA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2018
-  series: null
-  url: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Terrae_Novae
-  accessed: 2026-12-10
-  language: en
+source_id: esa-terraenovae
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

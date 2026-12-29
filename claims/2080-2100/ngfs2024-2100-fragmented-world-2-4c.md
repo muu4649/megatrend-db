@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークも2.4℃
 conditions: 分断世界（Fragmented World）シナリオ。ネットゼロの目標を持つ国も目標の8割しか達成せず、ほかの国は現行政策を続ける。政策が遅れ、地域ごとの差が大きい
-scenario: NGFS 長期気候シナリオ 第5版（Phase V）の分断世界（Fragmented World）シナリオ。区分は「遅すぎて足りない（Too-little-too-late）」
 trend_keys: [carbon-neutrality, supply-chain-regionalization, climate-warming]
 stance: 反対
 trend_keys_proposed: []
 needs: [地域ごとに異なる規制と炭素価格への対応, 物理的リスクと移行リスクの両方への備え]
 functions: [climate-adapt, supply-localize, exchange-value]
 tech_domains: [防災・気候適応, 金融・サービス・ビジネス方法]
-source:
-  title: NGFS long-term scenarios for central banks and supervisors (Phase V, November 2024)
-  publisher: 気候変動リスク等に係る金融当局ネットワーク（NGFS）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: NGFS Climate Scenarios
-  url: https://www.ngfs.net/system/files/2025-02/NGFS%20Climate%20Scenarios%20for%20central%20banks%20and%20supervisors%20-%20Phase%20V%20%287%29.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ngfs2024
+scenario_id: fragmented-world
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

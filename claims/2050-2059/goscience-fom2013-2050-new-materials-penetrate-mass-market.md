@@ -12,24 +12,14 @@ domain: [技術, 経済]
 direction: 増加
 quantity: null
 conditions: 2050年までの製造業を見通した専門家の調査（Foresight）の判断。新しい材料の価値は、部品や製品に組み込んで性能を上げる製造の技術と一緒に開発されることで生まれるという前提
-scenario: null
 trend_keys: [materials-revolution]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい材料を量産の部品や製品に組み込む設計と製造, 新しい材料を扱える技術者と技能者, 軽く長持ちする製品]
 functions: [material-substitute, lightweight, structure-durable, manufacture-precise]
 tech_domains: [材料・化学, 製造・加工]
-source:
-  title: "The future of manufacturing: a new era of opportunity and challenge for the UK - summary report"
-  publisher: 英国政府科学局（GO-Science）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2013
-  series: Foresight Future of Manufacturing project
-  url: https://www.gov.uk/government/publications/future-of-manufacturing/future-of-manufacturing-a-new-era-of-opportunity-and-challenge-for-the-uk-summary-report
-  accessed: 2026-12-14
-  language: en
+source_id: goscience-fom2013
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

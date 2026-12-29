@@ -1,0 +1,21 @@
+id: iea-etp2020
+title: Reaching energy and climate goals demands a dramatic scaling up of clean energy technologies – starting now（Energy Technology Perspectives 2020 の報道発表）
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: Energy Technology Perspectives
+edition: null
+url: https://www.iea.org/news/reaching-energy-and-climate-goals-demands-a-dramatic-scaling-up-of-clean-energy-technologies-starting-now
+other_urls:
+- https://www.iea.org/reports/energy-technology-perspectives-2020
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: sds
+  type: 目標への道筋
+  name: 国際エネルギー機関（IEA）「Energy Technology Perspectives 2020」の持続可能な開発シナリオ（SDS）

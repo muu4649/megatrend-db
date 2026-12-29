@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ大会の分野の専門家は6%
 conditions: 2022年の予測大会での超予測者（予測の的中実績が高い一般の予測者）の最終予測。破局は5年以内に世界人口の10%以上が死ぬ事象と定義
-scenario: null
 trend_keys: [existential-risk]
 stance: 反対
 trend_keys_proposed: []
 needs: [危険の見積もりを検証し、優先順位を付ける仕組み]
 functions: [govern-trust, sense-measure]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Forecasting Existential Risks: Evidence from a Long-Run Forecasting Tournament"
-  publisher: 予測研究所（FRI）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2023
-  series: Existential Risk Persuasion Tournament (XPT)
-  url: https://forecastingresearch.org/research/existential-risk-persuasion-tournament
-  accessed: 2026-12-10
-  language: en
+source_id: xpt2023
+scenario_id: expert
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

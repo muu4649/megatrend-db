@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年に生態系の脅威で約2,500万人が住む場所を追われた
 conditions: 人口の増加・水ストレス・食料不安・洪水・干ばつ・サイクロン・気温と海面の上昇の2050年までの見通しと、社会の回復力の指標を組み合わせた評価による。危険にさらされる人の数であり、全員が実際に移動するという予測ではない
-scenario: null
 trend_keys: [migration, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [移動を強いられる人の受け入れと支援, 水・食料・災害への地域の回復力の強化]
 functions: [climate-adapt, water-supply, food-produce, disaster-protect]
 tech_domains: [防災・気候適応, 水処理・環境, 農業・食品]
-source:
-  title: 'Ecological Threat Register 2020: Understanding Ecological Threats, Resilience and Peace'
-  publisher: 経済平和研究所（IEP）
-  publisher_type: シンクタンク
-  region: その他
-  country: オーストラリア
-  year: 2020
-  series: Ecological Threat Register
-  url: https://www.economicsandpeace.org/wp-content/uploads/2020/09/ETR_2020_web-1.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: iep-etr2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

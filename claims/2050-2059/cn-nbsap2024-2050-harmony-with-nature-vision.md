@@ -12,24 +12,14 @@ domain: [環境, 政治]
 direction: 転換
 quantity: null
 conditions: 国務院の承認を受けて生態環境部が公表した国の計画の目標。2050年の姿は数値のない願景で、実現を約束するものではない
-scenario: null
 trend_keys: [biodiversity-loss]
 stance: 反対
 trend_keys_proposed: []
 needs: [劣化した生態系の回復の工事, 全国の生物多様性の監視網, 保護地と生態保護紅線の管理]
 functions: [ecosystem-restore, sense-measure]
 tech_domains: [センサ・計測, 水処理・環境, 建設・土木・都市]
-source:
-  title: 中国生物多样性保护战略与行动计划（2023—2030年）
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国生物多様性保護戦略と行動計画
-  url: https://www.mee.gov.cn/xxgk/hjyw/202401/W020240123333807288143.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: cn-nbsap2024
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

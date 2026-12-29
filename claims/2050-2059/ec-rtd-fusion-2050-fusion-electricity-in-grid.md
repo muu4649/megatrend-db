@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 欧州の核融合の研究の工程表の目標。ITER の運転と、その次の原型炉（DEMO）の建設と発電の実証が前提。実現を約束するものではない
-scenario: null
 trend_keys: [fusion, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [燃料の三重水素を炉の中で作る増殖の技術, 中性子に耐える材料の試験と認証, 核融合に合った規制と工学の規格]
 functions: [energy-generate, extreme-environment, heat-manage]
 tech_domains: [原子力・核融合, 材料・化学]
-source:
-  title: Fusion energy（Research and innovation の頁）
-  publisher: 欧州委員会 研究・イノベーション総局（DG RTD）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2026
-  series: null
-  url: https://research-and-innovation.ec.europa.eu/research-area/energy/fusion-energy_en
-  accessed: 2026-12-14
-  language: en
+source_id: ec-rtd-fusion
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

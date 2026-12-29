@@ -1,0 +1,20 @@
+id: mhlw-ss2040
+title: 2040 年を見据えた社会保障の将来見通し（議論の素材）（経済財政諮問会議 2018 年 5 月 21 日 資料 4-1）
+publisher: 厚生労働省（MHLW）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2018
+series: null
+edition: null
+url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2018/0521/shiryo_04-1.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

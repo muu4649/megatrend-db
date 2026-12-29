@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 到達
 quantity: null
 conditions: 2035年までに交通強国を基本的に実現し、現代的な総合交通体系をおおむね形成する前提
-scenario: null
 trend_keys: [china-trajectory, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [交通の自動運転と運行管理の知能化, 輸送部門の脱炭素化]
 functions: [move-transport, decide-autonomy, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: 交通强国建设纲要
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: http://www.gov.cn/zhengce/2019-09/19/content_5431432.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-transport-power
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

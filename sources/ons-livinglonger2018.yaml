@@ -1,0 +1,20 @@
+id: ons-livinglonger2018
+title: 'Living longer: how our population is changing and why it matters'
+publisher: 英国国家統計局（ONS）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2018
+series: null
+edition: null
+url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/ageing/articles/livinglongerhowourpopulationischangingandwhyitmatters/2018-08-13
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -1,0 +1,21 @@
+id: dnv-eto2026
+title: Energy Transition Outlook 2026
+publisher: DNV
+publisher_type: 企業
+region: 欧州
+country: ノルウェー
+year: 2026
+series: DNV Energy Transition Outlook
+edition: null
+url: https://www.dnv.com/energy-transition-outlook/2026/
+other_urls:
+- https://www.dnv.com/energy-transition-outlook/eto-2026-chart-of-the-mth-november/
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

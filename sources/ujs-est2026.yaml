@@ -1,0 +1,20 @@
+id: ujs-est2026
+title: 'From Gigabytes to Gigatons: China''s Data Centers and Their Carbon Footprint from 2006 to 2050'
+publisher: 江蘇大学（UJS）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2026
+series: Environmental Science & Technology
+edition: null
+url: https://doi.org/10.1021/acs.est.6c03248
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

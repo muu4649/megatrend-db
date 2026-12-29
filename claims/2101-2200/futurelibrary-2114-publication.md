@@ -12,14 +12,14 @@ domain: [価値観, 社会]
 direction: 出現
 quantity: {value: 1000, unit: 本（刊行用の紙のために植えたトウヒの木）, low: null, high: null, baseline: 2014年に植樹し、同年から毎年1人の作家が原稿を寄せる}
 conditions: 財団が100年間、原稿を未公開のまま保管し、森を守り続けることが前提
-scenario: null
 trend_keys: [long-term-thinking, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [世代を越えて約束と記録を受け継ぐ仕組み, 百年単位で劣化しない保管]
 functions: [preserve-record]
 tech_domains: [記録・保存]
-source: {title: Future Library（公式サイト）, publisher: フューチャー・ライブラリー財団（Future Library Trust）, publisher_type: 財団・市民団体, region: 欧州, country: ノルウェー, year: 2014, series: null, url: 'https://www.futurelibrary.no/', accessed: 2026-12-10, language: en}
+source_id: futurelibrary
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

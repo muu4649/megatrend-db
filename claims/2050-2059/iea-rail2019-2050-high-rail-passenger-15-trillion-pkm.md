@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 基準シナリオの2050年より約6兆人キロ（約60%）多い
 conditions: 1人キロ・1トンキロあたりの費用を下げる、駅周辺の地価の上昇を財源にする（土地の価値の取り込み）、道路の料金や混雑課金ですべての交通に外部の費用を負わせる、の 3 つの政策を進める前提。鉄道への投資は年平均7,700億米ドルと基準シナリオより60%多い
-scenario: IEA「The Future of Rail」の High Rail シナリオ
 trend_keys: [rail-modal-shift, transport-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [高速鉄道と地下鉄の路線の建設, 列車の運行の高密度化, 鉄道と他の交通の乗り継ぎの統合]
 functions: [move-transport, energy-efficiency, structure-durable]
 tech_domains: [輸送機器・モビリティ, 建設・土木・都市]
-source:
-  title: "The Future of Rail: Opportunities for energy and the environment"
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rail2019
+scenario_id: high-rail
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

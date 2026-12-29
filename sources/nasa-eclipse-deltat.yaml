@@ -1,0 +1,20 @@
+id: nasa-eclipse-deltat
+title: Uncertainty in Delta T（Five Millennium Canon of Solar Eclipses より）
+publisher: 航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak・Jean Meeus
+publisher_type: 政府
+region: 米国
+country: null
+year: 2007
+series: NASA Eclipse Web Site
+edition: null
+url: https://eclipse.gsfc.nasa.gov/SEhelp/uncertainty2004.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

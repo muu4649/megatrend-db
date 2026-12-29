@@ -17,24 +17,14 @@ quantity:
   high: 5
   baseline: レベル5は2040年に市場に入り始める
 conditions: 工業情報化部の指導の下で中国汽車工程学会が業界の専門家を集めて作った技術の路線図の目標。智能網聯汽車（通信でつながる知能化した車）の発展の方向として示されたもの
-scenario: null
 trend_keys: [mobility-transformation, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [車載の計算機と認識のセンサ, 車と道路・クラウドをつなぐ通信, 自動運転の安全の検証と認証]
 functions: [decide-autonomy, sense-measure, communicate, compute]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア, センサ・計測, 通信・ネットワーク]
-source:
-  title: 《节能与新能源汽车技术路线图3.0》の発表を伝える中央テレビ（央視新聞）の記事（環球網の転載）
-  publisher: 中国汽車工程学会（China SAE）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 节能与新能源汽车技术路线图
-  url: https://china.huanqiu.com/article/4OqH1N7Whb0
-  accessed: 2026-12-10
-  language: zh
+source_id: csae-tr3
+scenario_id: plan
 verification: 一部未検証
 collected_by: tech-ict
 updated: 2026-12-10

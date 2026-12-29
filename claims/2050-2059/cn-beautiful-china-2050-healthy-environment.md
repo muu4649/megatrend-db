@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: 2027年に微小粒子状物質（PM2.5）の全国平均濃度を28μg/m³以下、2035年に25μg/m³以下・森林被覆率26%・陸域の自然保護地を国土の18%以上にする中間目標を前提にする
-scenario: null
 trend_keys: [pollution, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [大気・水・土壌の汚染の除去と監視, 重点産業の深い脱炭素, 生態系の保全と回復]
 functions: [pollutant-remove, carbon-capture, ecosystem-restore, sense-measure]
 tech_domains: [水処理・環境, センサ・計測, 材料・化学]
-source:
-  title: 中共中央 国务院关于全面推进美丽中国建设的意见
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.gov.cn/zhengce/202401/content_6925406.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-beautiful-china
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

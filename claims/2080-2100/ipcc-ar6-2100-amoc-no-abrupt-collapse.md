@@ -12,24 +12,14 @@ domain: [環境]
 direction: 減少
 quantity: null
 conditions: すべての排出シナリオで弱まる（可能性が非常に高い）。2100年までに急停止しないことの確信度は中程度で、弱まる程度の確信度は低い
-scenario: null
 trend_keys: [climate-tipping, ocean-change]
 stance: 反対
 trend_keys_proposed: []
 needs: [海洋の循環の継続的な監視, 循環が急変した場合の欧州の乾燥やモンスーンの変化への備え]
 functions: [sense-measure, climate-adapt]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

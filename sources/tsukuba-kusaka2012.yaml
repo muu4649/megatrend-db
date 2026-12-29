@@ -1,0 +1,20 @@
+id: tsukuba-kusaka2012
+title: 'Urban Climate Projection by the WRF Model at 3-km Horizontal Grid Increment: Dynamical Downscaling and Predicting Heat Stress in the 2070''s August for Tokyo, Osaka, and Nagoya Metropolises'
+publisher: 筑波大学（筑波大）
+publisher_type: 学術
+region: 日本
+country: null
+year: 2012
+series: null
+edition: null
+url: https://www.jstage.jst.go.jp/article/jmsj/90B/0/90B_2012-B04/_article
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

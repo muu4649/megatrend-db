@@ -12,14 +12,14 @@ domain: [経済, 政治]
 direction: 転換
 quantity: null
 conditions: 三菱総合研究所の推計による各国の世界GDPに占める割合の推移。過去の推移はマディソンの歴史統計とIMFによる。推計の手法の詳細は概要版に示されていない
-scenario: null
 trend_keys: [china-overtakes-us, multipolarity, economic-power-shift]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [多極化に備えた供給網の分散, 資源とエネルギーの安定した確保, デジタル基盤の自給]
 functions: [supply-localize, resource-secure, secure-info]
 tech_domains: [製造・加工, 金属・鉱業, 計算・AI・ソフトウェア]
-source: {title: 新・未来社会構想 AIとの共創で切り拓く未来社会 概要版, publisher: 三菱総合研究所（MRI）, publisher_type: シンクタンク, region: 日本, country: null, year: 2025, series: MRI 未来社会構想, url: 'https://www.mri.co.jp/knowledge/insight/ecovision/i5inlu000001xt0a-att/20250526-vision_summary.pdf', accessed: 2026-12-10, language: ja}
+source_id: mri-vision2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

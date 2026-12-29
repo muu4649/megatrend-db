@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 青書は「有望」（見込みがある）という表現にとどめており、突破と商業化は確定していない。新型電力系統の成熟期（2045〜2060年）の姿として描く
-scenario: null
 trend_keys: [fusion, energy-transition]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [長期に安定して出力できる清潔な電源, 深部の掘削と高温に耐える材料]
 functions: [energy-generate, extreme-environment]
 tech_domains: [原子力・核融合, 発電・再生可能エネルギー, 材料・化学]
-source:
-  title: 新型电力系统发展蓝皮书
-  publisher: 国家能源局（NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [政治]
 direction: 分岐
 quantity: null
 conditions: 数値の推計ではなく、米中の経済・軍事の比重の高さと、2018年以降の米国の対中封じ込めによる「半ば切り離し」の流れが続く前提の見立て
-scenario: null
 trend_keys: [multipolarity, supply-chain-regionalization]
 stance: 反対
 trend_keys_proposed: []
 needs: [米中の二つの陣営の規格と供給網への同時の対応, 陣営をまたぐ取引の危険の管理]
 functions: [supply-localize, secure-info]
 tech_domains: [金融・サービス・ビジネス方法, 通信・ネットワーク]
-source:
-  title: “阿尔法世代”与中外关系的未来
-  publisher: 王文・李菡（Wang Wen・Li Han）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.aisixiang.com/data/155540.html
-  accessed: 2026-12-14
-  language: zh
+source_id: wangwen-lihan2024
+scenario_id: view
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

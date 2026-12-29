@@ -36,13 +36,17 @@ MAX_CHARS = 20000
 INSTRUCTIONS = (
     "メガトレンド・データベースは、米国・中国・欧州・国際機関・日本などの公開資料から集めた、2040〜3000 年の未来の見通しです。"
     "1 件は「1 つの出典が述べる 1 つの見通し」で、年代は 2080 年までを 10 年ごと、その先を 100 年ごとに分けています。"
+    "見通しは出典のシナリオを指し、シナリオの型から見方（見込み・幅・目標）が決まります。"
+    "見込みは出典が起こると見込む姿、幅は高位・低位の変種や別の未来像、目標は目標・公約と目標に届く道筋です。"
     "見通しごとに、確度（根拠の強さ）、流れの見出しへの立場（支持・反対・条件付き）、要求機能が付いています。"
+    "合意・分岐の判定は見込みの票で行い（1 発行元 1 票）、目標は別に数えて「目標と見込みのずれ」を出します。"
     "流れの見出しは 2 段で、メインのメガトレンド（行き先）の下に、行き先を形づくる部品（構成）と関連のサブシナリオがあります。"
     "メインに届く時期の目安（部品がそろう年代）は、部品のすべてが合意に達する年代で、いちばん遅い部品（ボトルネック）が決めます。"
     "使い方: mt_overview で全体を見る → mt_tree でメインと部品の木を見る → "
     "いまの技術・シーズ・ニーズから mt_match（自由文・要求機能・特許分類）か "
     "mt_forecast（シーズの記述から年代ごとの報告）で結びつく見通しを引く → 使う見通しは mt_get_claim で全文を読む → "
-    "mt_cdm で流れごとの合意・分岐を確かめる。条件で探すときは mt_search、key は mt_vocab で確かめる。"
+    "mt_cdm で流れごとの合意・分岐・根拠の量・一致の度合い・目標と見込みのずれを確かめる。"
+    "出典とシナリオの一覧は mt_sources、条件で探すときは mt_search、key は mt_vocab で確かめる。"
     "読み方: 確度の重みと得点は根拠の強さで、起こる確率ではありません。合意は差がつかない前提で、判断に効くのは分岐と、"
     "合意なのに技術が空いているところです。要求機能と「技術・事業への含意」は収集した担当の推論で、出典の主張ではありません。"
     "答えには見通しの id と出典（発行元・URL）を付け、数値と前提は出典で確かめるよう添えてください。"
@@ -66,8 +70,8 @@ _STATE: dict[str, Any] = {}
 # 読み込み（ファイルが変わったら読み直す）
 # ---------------------------------------------------------------------------
 def _signature() -> tuple[int, int, int]:
-    """見通しと語彙のファイルの数と更新時刻."""
-    files = list(mtlib.claim_paths(ROOT)) + sorted((ROOT / "vocab").glob("*.yaml"))
+    """出典・見通し・語彙のファイルの数と更新時刻."""
+    files = list(mtlib.claim_paths(ROOT)) + mtlib.source_paths(ROOT) + sorted((ROOT / "vocab").glob("*.yaml"))
     times = []
     for f in files:
         try:
@@ -83,6 +87,7 @@ def _db() -> dict[str, Any]:
     if _STATE.get("sig") != sig or _STATE.get("root") != ROOT:
         vocab = mtlib.load_vocab(ROOT)
         claims, errors = mtlib.load_claims(ROOT)
+        sources, _ = mtlib.load_sources(ROOT)
         _STATE.clear()
         _STATE.update(
             sig=sig,
@@ -91,6 +96,7 @@ def _db() -> dict[str, Any]:
             claims=claims,
             errors=errors,
             by_id={c.id: c for c in claims},
+            sources=sources,
             table=mtlib.cdm_table(claims, vocab),
             ptable=mtlib.cdm_table(claims, vocab, level="period"),
         )
@@ -142,6 +148,10 @@ def _summary(c: mtlib.Claim, db: dict[str, Any]) -> dict[str, Any]:
         "main_trends": mtlib.mains_of(db["vocab"], pk),
         "cdm": _label(db["table"].get((pk, c.bucket))) if pk else None,
         "cdm_period": _label(db["ptable"].get((pk, period))) if pk else None,
+        "view": c.view,
+        "scenario_type": c.scenario_type,
+        "scenario": c.scen.get("name"),
+        "source_id": c.source_id,
         "publisher": c.source.get("publisher"),
         "region": c.region,
         "source_title": c.source.get("title"),
@@ -168,6 +178,8 @@ def _main_brief(ru: dict[str, Any], vocab: dict[str, Any]) -> dict[str, Any]:
         "claims_related": ru["claims_related"],
         "aligned_bucket": _when(vocab, ru["aligned_bucket"]),
         "aligned_period": _when(vocab, ru["aligned_period"]),
+        "aligned_bucket_with_targets": _when(vocab, ru["aligned_bucket_v1"]),
+        "aligned_period_with_targets": _when(vocab, ru["aligned_period_v1"]),
         "bottleneck": ru["bottleneck"],
         "contested": ru["contested"],
         "gaps_n": len(ru["gaps"]),
@@ -184,8 +196,11 @@ def _part_detail(p: dict[str, Any], vocab: dict[str, Any]) -> dict[str, Any]:
         "publishers": p["publishers"],
         "regions": p["regions"],
         "missing_regions": p["missing_regions"],
+        "views": p["views"],
         "first_consensus": _when(vocab, p["first_consensus"]),
         "first_consensus_period": _when(vocab, p["first_consensus_period"]),
+        "first_consensus_with_targets": _when(vocab, p["first_consensus_v1"]),
+        "goal_gap_periods": p["goal_gap_periods"],
         "split_periods": p["split_periods"],
         "reverse_periods": p["reverse_periods"],
         "cdm_by_bucket": p["buckets"],
@@ -220,16 +235,24 @@ def mt_overview() -> dict[str, Any]:
     vocab, claims = db["vocab"], db["claims"]
     per_bucket = Counter(c.bucket for c in claims)
     per_cert = Counter(c.certainty for c in claims)
+    per_view = Counter(c.view for c in claims)
 
     def labels(table: dict[tuple[str, str], dict[str, Any]]) -> dict[str, int]:
         cnt = Counter(e["label"] for e in table.values())
         out = {k: cnt.get(k, 0) for k in mtlib.CDM_LABELS}
         out["分岐†（同じ発行元の中だけの分岐）"] = sum(1 for e in table.values() if e.get("within_source"))
+        out["目標と見込みのずれ"] = sum(1 for e in table.values() if e.get("goal_gap"))
+        boxes = Counter(e.get("box") for e in table.values() if e.get("box"))
+        out["根拠と一致の箱"] = {b: boxes.get(b, 0) for b in mtlib.BOXES}
         return out
 
     return mtlib._plain({
         "claims": len(claims),
+        "sources": len(db["sources"]),
+        "scenarios": len({(c.source_id, c.scenario_id) for c in claims}),
         "publishers": len({c.publisher for c in claims}),
+        "rule_version": mtlib.RULE_VERSION,
+        "views": {k: per_view.get(k, 0) for k in mtlib.VIEWS},
         "unreadable_files": len(db["errors"]),
         "buckets": [
             {"bucket": b, "label": mtlib.bucket_label(vocab, b), "period": mtlib.period_of(vocab, b),
@@ -250,23 +273,25 @@ def mt_overview() -> dict[str, Any]:
             "mt_match(text=…, functions=[…], ipc=[…]) で、技術・シーズ・ニーズに結びつく見通しを引く",
             "mt_forecast(seed={…}) か mt_forecast(example=…) で、年代ごとの報告を作る",
             "mt_get_claim(claim_id=…) で、使う見通しの全文を読む",
-            "mt_cdm(trend_key=…) で、流れの合意・分岐を年代ごとに見る",
+            "mt_cdm(trend_key=…) で、流れの合意・分岐・根拠の量・一致の度合い・目標と見込みのずれを年代ごとに見る",
+            "mt_sources(query=…) で、出典とシナリオの一覧と型を見る",
             "mt_vocab() で、流れの見出し・要求機能・年代・確度・技術分野の key を確かめる",
         ],
     })
 
 
-VOCAB_KINDS = ("trend_keys", "functions", "buckets", "certainty", "tech_domains")
+VOCAB_KINDS = ("trend_keys", "functions", "buckets", "certainty", "tech_domains", "scenario_types")
 
 
 def mt_vocab(kind: str = "all") -> dict[str, Any]:
-    """語彙（key の一覧）を返す. kind は all・trend_keys・functions・buckets・certainty・tech_domains のどれか.
+    """語彙（key の一覧）を返す. kind は all・trend_keys・functions・buckets・certainty・tech_domains・scenario_types のどれか.
 
     trend_keys は流れの見出し（statement は主流の見方の一文、timing_event は 1 つの出来事を表すもの。
     level が main の見出しはメインのメガトレンド（行き先）で、parts に部品、related に関連のサブシナリオを持つ。
     level が sub の見出しはサブシナリオで、main_trends にそれを含むメインと役割がある）、
     functions は要求機能、buckets は年代と時代、certainty は確度と重み、
-    tech_domains は技術分野と、その分野に当たる特許分類（IPC）の先頭。claims は見通しの件数。
+    tech_domains は技術分野と、その分野に当たる特許分類（IPC）の先頭、
+    scenario_types はシナリオの型と見方（見込み・幅・目標）と Börjeson・IPBES の型への対応。claims は見通しの件数。
     """
     db = _db()
     vocab = db["vocab"]
@@ -306,6 +331,13 @@ def mt_vocab(kind: str = "all") -> dict[str, Any]:
             {"key": k, "weight": c.get("weight"), "definition": c.get("definition")}
             for k, c in vocab["certainty"].items()
         ]
+    if "scenario_types" in kinds:
+        cnt = Counter(c.scenario_type for c in db["claims"])
+        out["scenario_types"] = [
+            {"key": k, "view": s.get("view"), "label_en": s.get("label_en"), "description": s.get("description"),
+             "borjeson": s.get("borjeson"), "ipbes": s.get("ipbes"), "claims": cnt.get(k, 0)}
+            for k, s in vocab["scenario_types"].items()
+        ]
     if "tech_domains" in kinds:
         out["tech_domains"] = [
             {"key": k, "ipc": d.get("ipc", []), "functions": d.get("functions", [])}
@@ -316,6 +348,7 @@ def mt_vocab(kind: str = "all") -> dict[str, Any]:
 
 def mt_search(query: str = "", bucket: str = "", region: str = "", trend_key: str = "",
               function: str = "", certainty: str = "", stance: str = "", publisher: str = "",
+              view: str = "", scenario_type: str = "", source_id: str = "",
               year_from: int | None = None, year_to: int | None = None, limit: int = 20) -> dict[str, Any]:
     """見通しを条件で探す. 返すのは要約（題・年・確度・立場・判定・発行元・URL）だけで、全文は mt_get_claim で読む.
 
@@ -326,6 +359,8 @@ def mt_search(query: str = "", bucket: str = "", region: str = "", trend_key: st
     certainty: 確度（確定・準確定・モデル予測・専門家予測・計画・目標・シナリオ・推測）
     stance: 支持・反対・条件付き
     publisher: 発行元の名前の一部
+    view: 見方（見込み・幅・目標）。scenario_type: シナリオの型（mt_vocab(kind="scenario_types")）
+    source_id: 出典の id（mt_sources）
     year_from・year_to: 見通しの年の範囲
     結果は年の順。total は条件に合う件数、shown は返した件数（limit は最大 100）。
     """
@@ -348,6 +383,12 @@ def mt_search(query: str = "", bucket: str = "", region: str = "", trend_key: st
             continue
         if publisher and publisher.lower() not in str(c.source.get("publisher", "")).lower():
             continue
+        if view and c.view != view:
+            continue
+        if scenario_type and c.scenario_type != scenario_type:
+            continue
+        if source_id and c.source_id != source_id:
+            continue
         if year_from is not None and c.year < int(year_from):
             continue
         if year_to is not None and c.year > int(year_to):
@@ -364,7 +405,8 @@ def mt_search(query: str = "", bucket: str = "", region: str = "", trend_key: st
 
 
 def mt_get_claim(claim_id: str) -> str:
-    """見通し 1 件の全文を返す（front matter と、見通し・根拠と前提・技術・事業への含意の本文）. 答えに使う前に読む."""
+    """見通し 1 件の全文を返す（front matter と、見通し・根拠と前提・技術・事業への含意の本文）と、出典のファイル
+    （発行元・URL・シナリオの一覧と型）. 答えに使う前に読む."""
     db = _db()
     c = db["by_id"].get(claim_id.strip())
     if c is None:
@@ -372,7 +414,12 @@ def mt_get_claim(claim_id: str) -> str:
         hint = f"。近い id: {', '.join(near)}" if near else "。mt_search で探してください"
         raise InputError(f"見通しが見つかりません: {claim_id}{hint}")
     rel = c.path.relative_to(ROOT).as_posix()
-    return f"<!-- {rel} -->\n" + c.path.read_text(encoding="utf-8")
+    out = f"<!-- {rel} -->\n" + c.path.read_text(encoding="utf-8")
+    if c.src:
+        src = (ROOT / c.src["_path"]).read_text(encoding="utf-8")
+        out += (f"\n<!-- 出典 {c.src['_path']}（この見通しのシナリオは {c.scenario_id}・型 {c.scenario_type}・"
+                f"見方 {c.view}） -->\n" + src)
+    return out
 
 
 def mt_match(text: str = "", functions: list[str] | None = None, ipc: list[str] | None = None,
@@ -433,7 +480,7 @@ def mt_match(text: str = "", functions: list[str] | None = None, ipc: list[str] 
 
 
 def mt_forecast(seed: dict[str, Any] | None = None, example: str = "", top: int = 5) -> str:
-    """シーズの記述から、年代ごとの報告を Markdown で返す（需要の得点・上位の見通し・分岐・時期の分岐・地域の見方・技術の状態との組み合わせ）.
+    """シーズの記述から、年代ごとの報告を Markdown で返す（需要の得点と見方ごとの件数・上位の見通し・分岐と根拠の箱・目標と見込みのずれ・時期の分岐・地域の見方・技術の状態との組み合わせ）.
 
     seed の項目: name、description、needs（リスト）、functions（要求機能の key のリスト、または {key: 重み}）、
     ipc（特許分類の先頭のリスト）、tech_domains、trend_keys（関係する流れの見出し）、
@@ -460,16 +507,23 @@ def mt_forecast(seed: dict[str, Any] | None = None, example: str = "", top: int 
 
 
 def mt_cdm(trend_key: str = "", label: str = "", bucket: str = "", level: str = "bucket",
-           include_within_source: bool = True, limit: int = 50) -> dict[str, Any]:
-    """流れの見出し×年代ごとの判定（合意・地域内合意・逆の合意・分岐・孤立・沈黙）を返す.
+           include_within_source: bool = True, box: str = "", goal_gap_only: bool = False,
+           limit: int = 50) -> dict[str, Any]:
+    """流れの見出し×年代ごとの判定を返す（規則 v2.0）.
 
-    trend_key: 流れの見出しの key。指定すると、その流れの年代ごとの判定と、判定のもとになった見通しの id を返す
-    label: 判定で絞る（例 分岐）
+    trend_key: 流れの見出しの key。指定すると、その流れの年代ごとの判定と、票になった見通し・発行元ごとの票を返す
+    label: 判定で絞る（合意・地域内合意・逆の合意・分岐・孤立・見込みなし・沈黙）
     bucket: 年代か時代の key で絞る
     level: bucket（2080 年までは 10 年ごと）か period（21 世紀後半をまとめた通し）
-    include_within_source: false にすると、反対がどれも支持と同じ発行元の別のシナリオである分岐（分岐†）を除く
-    合意は異なる発行元 3 つ以上・地域 2 つ以上の支持、分岐は支持と反対の両方があるもの、沈黙は前後の年代にあってその年代に無いもの。
-    記号の * は根拠が目標・シナリオ・推測だけの合意、† は同じ発行元の中だけの分岐。
+    include_within_source: false にすると、反対がどれも支持と同じ発行元である分岐（分岐†）を除く
+    box: 根拠と一致の箱で絞る（確立・暫定・未決・決め手なし）
+    goal_gap_only: true にすると、目標を掲げる発行元があるのに見込みが合意に達していない升目（目標と見込みのずれ）だけ
+    判定は見込みの票（1 発行元 1 票）で行う。目標の見通しは票にせず goal に数え、幅の見通しは 1 つでは票にしない
+    （同じ発行元の 2 つ以上のシナリオが同じ向きなら 1 票）。合意は異なる発行元 3 つ以上・地域 2 つ以上の支持、
+    分岐は支持と反対の両方、見込みなしは見通しが目標か票にならないシナリオだけ、沈黙は前後の年代にあってその年代に無いもの。
+    evidence（根拠の量: 限られる・中程度・十分）と agreement（一致の度合い: 低い・中程度・高い）と box は、
+    1 人の反対で分岐になる判定とは別に、向きの強さを見る軸。label_v1 は目標とシナリオも票に数える v1 の規則の判定。
+    記号の * は根拠が推測とシナリオだけの合意、† は同じ発行元の中だけの分岐。
     """
     db = _db()
     vocab = db["vocab"]
@@ -481,6 +535,8 @@ def mt_cdm(trend_key: str = "", label: str = "", bucket: str = "", level: str = 
         raise InputError(f"流れの見出しが見つかりません: {trend_key}{hint}")
     if label and label not in mtlib.CDM_LABELS:
         raise InputError(f"判定が分かりません: {label}（{'・'.join(mtlib.CDM_LABELS)}）")
+    if box and box not in mtlib.BOXES:
+        raise InputError(f"箱が分かりません: {box}（{'・'.join(mtlib.BOXES)}）")
     table = db["table"] if level == "bucket" else db["ptable"]
     order = mtlib.bucket_keys(vocab) if level == "bucket" else mtlib.period_keys(vocab)
     allowed: set[str] | None = None
@@ -498,17 +554,28 @@ def mt_cdm(trend_key: str = "", label: str = "", bucket: str = "", level: str = 
             continue
         if not include_within_source and e.get("within_source"):
             continue
+        if box and e.get("box") != box:
+            continue
+        if goal_gap_only and not e.get("goal_gap"):
+            continue
         row: dict[str, Any] = {"trend_key": tk, "bucket": b, "label": mtlib._label_text(e), "claims_n": e["n"],
-                               "support": e["support"], "oppose": e["oppose"], "regions": e["regions"]}
+                               "votes_n": e.get("n_votes"), "support": e["support"], "oppose": e["oppose"],
+                               "regions": e["regions"], "evidence": e.get("evidence"), "agreement": e.get("agreement"),
+                               "share": e.get("share"), "majority": e.get("majority"), "box": e.get("box"),
+                               "goal_support": e.get("goal", {}).get("support"), "goal_gap": e.get("goal_gap"),
+                               "range_split": (e.get("range") or {}).get("split"), "label_v1": e.get("label_v1"),
+                               "views": e.get("views")}
         if trend_key:
             row["claims"] = e["claims"]
+            row["votes"] = e.get("votes")
         else:
             row["statement"] = vocab["trend_keys"].get(tk, {}).get("statement")
         rows.append(row)
     idx = {b: i for i, b in enumerate(order)}
     rows.sort(key=lambda r: (r["trend_key"], idx.get(r["bucket"], len(order))))
     n = _limit(limit, 50)
-    out: dict[str, Any] = {"level": level, "total": len(rows), "shown": min(n, len(rows)), "rows": rows[:n]}
+    out: dict[str, Any] = {"level": level, "rule_version": mtlib.RULE_VERSION, "total": len(rows),
+                           "shown": min(n, len(rows)), "rows": rows[:n]}
     if trend_key:
         out["statement"] = vocab["trend_keys"][trend_key].get("statement")
         if mtlib.is_main(vocab, trend_key):
@@ -576,6 +643,69 @@ def mt_tree(main: str = "", gaps_only: bool = False) -> dict[str, Any]:
     })
 
 
+def mt_sources(query: str = "", source_id: str = "", publisher: str = "", region: str = "",
+               scenario_type: str = "", view: str = "", limit: int = 20) -> dict[str, Any]:
+    """出典（報告書・論文・計画など）と、その中のシナリオの一覧を返す. 1 つの出典は 1 つのファイル（sources/<id>.yaml）.
+
+    source_id を渡すと、その出典の全項目（題・発行元・年・URL・保管先・版・シナリオの一覧と型）と、
+    シナリオごとの見通しの id を返す。省くと、条件に合う出典の要約を返す。
+    query: 出典の題・発行元・シリーズ・シナリオの名前に、空白で区切った語がすべて含まれるもの
+    publisher: 発行元の名前の一部。region: 出典の地域（米国・中国・欧州・日本・国際・その他）
+    scenario_type・view: そのシナリオの型・見方（見込み・幅・目標）を持つ出典だけ
+    """
+    db = _db()
+    vocab = db["vocab"]
+    types = vocab["scenario_types"]
+    if scenario_type and scenario_type not in types:
+        raise InputError(f"シナリオの型が分かりません: {scenario_type}（{'・'.join(types)}）")
+    if view and view not in mtlib.VIEWS:
+        raise InputError(f"見方が分かりません: {view}（{'・'.join(mtlib.VIEWS)}）")
+    by_src: dict[str, list[mtlib.Claim]] = {}
+    for c in db["claims"]:
+        by_src.setdefault(c.source_id, []).append(c)
+
+    def scenarios(sid: str, s: dict[str, Any]) -> list[dict[str, Any]]:
+        out = []
+        for x in s.get("scenarios") or []:
+            ids = sorted(c.id for c in by_src.get(sid, []) if c.scenario_id == x.get("id"))
+            out.append({"id": x.get("id"), "type": x.get("type"), "view": types.get(x.get("type"), {}).get("view"),
+                        "name": x.get("name"), "claims": ids})
+        return out
+
+    if source_id:
+        s = db["sources"].get(source_id.strip())
+        if s is None:
+            near = difflib.get_close_matches(source_id.strip(), list(db["sources"]), n=5, cutoff=0.5)
+            hint = f"。近い id: {', '.join(near)}" if near else "。mt_sources(query=…) で探してください"
+            raise InputError(f"出典が見つかりません: {source_id}{hint}")
+        rec = {k: v for k, v in s.items() if not str(k).startswith("_") and k != "scenarios"}
+        return mtlib._plain({**rec, "path": s["_path"], "scenarios": scenarios(source_id.strip(), s)})
+    terms = [x.lower() for x in query.split() if x]
+    rows = []
+    for sid, s in sorted(db["sources"].items()):
+        if publisher and publisher.lower() not in str(s.get("publisher", "")).lower():
+            continue
+        if region and s.get("region") != region:
+            continue
+        sc = scenarios(sid, s)
+        if scenario_type and not any(x["type"] == scenario_type for x in sc):
+            continue
+        if view and not any(x["view"] == view for x in sc):
+            continue
+        if terms:
+            hay = " ".join(str(x) for x in (s.get("title"), s.get("publisher"), s.get("series"),
+                                            *[x["name"] for x in sc])).lower()
+            if not all(x in hay for x in terms):
+                continue
+        rows.append({"id": sid, "title": s.get("title"), "publisher": s.get("publisher"), "region": s.get("region"),
+                     "year": s.get("year"), "url": s.get("url"), "claims": len(by_src.get(sid, [])),
+                     "scenarios": [{"id": x["id"], "type": x["type"], "view": x["view"], "claims": len(x["claims"])}
+                                   for x in sc]})
+    rows.sort(key=lambda r: (-r["claims"], r["id"]))
+    n = _limit(limit, 20)
+    return mtlib._plain({"total": len(rows), "shown": min(n, len(rows)), "sources": rows[:n]})
+
+
 def mt_timing_dissent(min_spread: int = 20) -> dict[str, Any]:
     """1 つの出来事を表す流れ（世界人口のピークなど）で、同じ向き・同じ対象なのに、発行元の間で時期が min_spread 年以上ずれる組を返す.
 
@@ -600,7 +730,8 @@ def mt_timing_dissent(min_spread: int = 20) -> dict[str, Any]:
     return {"total": len(out), "rows": out}
 
 
-TOOLS = (mt_overview, mt_tree, mt_vocab, mt_search, mt_get_claim, mt_match, mt_forecast, mt_cdm, mt_timing_dissent)
+TOOLS = (mt_overview, mt_tree, mt_vocab, mt_search, mt_get_claim, mt_sources, mt_match, mt_forecast, mt_cdm,
+         mt_timing_dissent)
 
 
 # ---------------------------------------------------------------------------

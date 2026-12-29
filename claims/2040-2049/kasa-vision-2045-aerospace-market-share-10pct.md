@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年に1%未満
 conditions: 2045 年までに国の投資を 100 兆ウォンとする前提の目標。実現を約束するものではない
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [打ち上げの費用を下げる再使用ロケット, 衛星の量産と衛星データの新しい産業, 衛星航法]
 functions: [space-operate, communicate, time-position, sense-measure]
 tech_domains: [宇宙, 通信・ネットワーク, 輸送機器・モビリティ]
-source:
-  title: 비전 및 목표（宇宙航空庁のビジョンと目標）
-  publisher: 韓国宇宙航空庁（KASA）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2024
-  series: null
-  url: https://kasa.go.kr/kor/sub02_01.do
-  accessed: 2026-12-10
-  language: ko
+source_id: kasa-vision
+scenario_id: plan
 verification: 一部未検証
 collected_by: tech-asia
 updated: 2026-12-10

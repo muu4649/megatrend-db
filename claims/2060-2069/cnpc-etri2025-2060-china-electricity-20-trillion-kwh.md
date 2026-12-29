@@ -12,14 +12,14 @@ domain: [技術, 経済]
 direction: 増加
 quantity: {value: 20, unit: 兆kWh超（中国の電力需要）, low: null, high: null, baseline: 2025年の電力需要の2倍}
 conditions: 中国の一次エネルギー需要が2035年頃にピークを迎え、石油需要が2026〜2030年に頭打ちになる研究院の見通しの中での値（シナリオ名の記載なし）
-scenario: null
 trend_keys: [electricity-demand-growth, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [発電と送電の設備の倍増, 電化に伴う電力系統の安定運用, 産業と運輸の電化]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source: {title: China to hit oil demand peak by 2030（中国日報の記事。中国石油経済技術研究院の2025年版の見通しを報道）, publisher: 中国石油経済技術研究院（CNPC ETRI）, publisher_type: 企業, region: 中国, country: null, year: 2025, series: World and China Energy Outlook 2060, url: 'https://www.chinadailyhk.com/article/625738', accessed: 2026-12-10, language: en}
+source_id: cnpc-etri2025
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 到達
 quantity: null
 conditions: 処分の実施主体（BGE）の時間の見積もり。調べる地域の数と、地下の調査をボーリングで行うか坑道を掘るかで幅が出る
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [使用済み燃料の中間貯蔵の長期化への対応, 地下の地質の調査と安全評価]
 functions: [sense-measure, structure-durable, preserve-record]
 tech_domains: [原子力・核融合, センサ・計測]
-source:
-  title: New timetable for the repository search
-  publisher: 連邦放射性廃棄物処分安全庁（BASE）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2022
-  series: null
-  url: https://www.base.bund.de/shareddocs/kurzmeldungen/en/2022/timetable-repository-search.html
-  accessed: 2026-12-11
-  language: en
+source_id: base-de2022
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

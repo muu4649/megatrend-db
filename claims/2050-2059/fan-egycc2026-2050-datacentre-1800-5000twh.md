@@ -17,24 +17,14 @@ quantity:
   high: 5000
   baseline: null
 conditions: 共有社会経済経路（SSP）の5つのシナリオに沿った推計。2010年以降の3つの時期（サービスの需要の伸びが速い時期、効率の改善が大きい時期など）の傾向と、デジタル化の進み方の見通しを組み合わせる。1.5℃の目標に合わせるには、データセンターが使う電気の炭素の強度を2030年から1キロワット時あたり100グラム未満に下げる必要がある
-scenario: null
 trend_keys: [compute-demand-growth, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターへの低炭素の電力の供給, 計算の電力効率の改善, データセンターの冷却]
 functions: [compute, energy-efficiency, heat-manage, energy-generate]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品, 発電・再生可能エネルギー]
-source:
-  title: Data centre energy demand projections within shared socioeconomic pathways（Energy and Climate Change, vol. 7, 100253, DOI 10.1016/j.egycc.2026.100253）
-  publisher: Yee Van Fan・Charlie Wilson・George Kamiya・Alessio Mastrucci（オックスフォード大学、国際応用システム分析研究所（IIASA））
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: null
-  url: https://doi.org/10.1016/j.egycc.2026.100253
-  accessed: 2026-12-10
-  language: en
+source_id: fan-egycc2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

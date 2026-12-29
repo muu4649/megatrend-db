@@ -1,0 +1,20 @@
+id: ec-mobilitystrategy
+title: Sustainable and Smart Mobility Strategy
+publisher: 欧州委員会（EC）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2020
+series: null
+edition: null
+url: https://transport.ec.europa.eu/transport-themes/mobility-strategy_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

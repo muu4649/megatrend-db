@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ報告の外挿のシナリオ（今のやり方が続く場合）では約770回
 conditions: 2025年1月1日の軌道上の物体から200年を模擬し、その後の打ち上げは一切ないと仮定する。欧州宇宙機関のモデル（DELTA-4）で100回のモンテカルロ計算
-scenario: 打ち上げなし（No further launches）
 trend_keys: [space-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [既に軌道上にある大きな宇宙ごみの能動的な除去, 低軌道の物体の長期の監視]
 functions: [space-protect, sense-measure]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: ESA's Annual Space Environment Report（Issue 9.1, GEN-DB-LOG-00288-OPS-SD）
-  publisher: 欧州宇宙機関（ESA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2025
-  series: ESA's Annual Space Environment Report
-  url: https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I9R1_20251021.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: esa-ser2025
+scenario_id: no-launches
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

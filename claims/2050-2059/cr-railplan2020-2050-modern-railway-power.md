@@ -12,24 +12,14 @@ domain: [技術, 経済]
 direction: 到達
 quantity: null
 conditions: 国铁集团の「新时代交通强国铁路先行规划纲要」（2020）の 2 段階の目標の第 2 段階。第 1 段階は2035年に全国の鉄道網を約20万km（うち高速鉄道約7万km）にし、人口20万人以上の都市に鉄道、50万人以上の都市に高速鉄道を通すこと。実現を約束するものではない
-scenario: null
 trend_keys: [mobility-transformation, china-trajectory, rail-modal-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [高速鉄道と幹線の鉄道の延伸, 鉄道の知能化（運行・保守の自動化）, 鉄道の車両と設備の輸出]
 functions: [move-transport, decide-autonomy, structure-durable]
 tech_domains: [輸送機器・モビリティ, 建設・土木・都市, 計算・AI・ソフトウェア]
-source:
-  title: 国铁集团发布《新时代交通强国铁路先行规划纲要》（每日经济新闻の報道。国铁集团のサイトの発表を伝えたもの）
-  publisher: 中国国家鉄路集団有限公司（国铁集团）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.nbd.com.cn/articles/2020-08-13/1480627.html
-  accessed: 2026-12-10
-  language: zh
+source_id: cr-railplan2020
+scenario_id: plan
 verification: 一部未検証
 collected_by: logi-b
 updated: 2026-12-10

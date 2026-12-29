@@ -17,24 +17,14 @@ quantity:
   high: 36.83
   baseline: 2000年に60.5億人
 conditions: 世界の合計特殊出生率が、出生率の低い地域では2030年まで、ほかの地域では2050年までに2.5へ移り、その後は一定。平均寿命は10年に2年ずつ延び、最長90・100・120歳で止まる（low は90歳、high は120歳の場合）。国際移動はしだいに無くなると置く
-scenario: 超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率2.5のシナリオ
 trend_keys: [long-run-depopulation, africa-population-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [増え続ける人口を養う食料と水, 住まいと都市の基盤の拡大]
 functions: [food-produce, water-supply, structure-durable]
 tech_domains: [農業・食品, 水処理・環境, 建設・土木・都市]
-source:
-  title: Very long range global population scenarios to 2300 and the implications of sustained low fertility
-  publisher: 国際応用システム分析研究所（IIASA）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オーストリア
-  year: 2013
-  series: Demographic Research
-  url: https://www.demographic-research.org/volumes/vol28/39/
-  accessed: 2026-12-14
-  language: en
+source_id: iiasa-basten2013
+scenario_id: tfr25
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

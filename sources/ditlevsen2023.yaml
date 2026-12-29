@@ -1,0 +1,20 @@
+id: ditlevsen2023
+title: Warning of a forthcoming collapse of the Atlantic meridional overturning circulation
+publisher: コペンハーゲン大学（UCPH）
+publisher_type: 学術
+region: 欧州
+country: デンマーク
+year: 2023
+series: null
+edition: null
+url: https://www.nature.com/articles/s41467-023-39810-w
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

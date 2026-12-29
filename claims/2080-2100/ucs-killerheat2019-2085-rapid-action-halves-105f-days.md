@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1971〜2000年の平均で3都市圏。行動しない場合（RCP8.5）の今世紀後半は292都市圏
 conditions: 世界の排出を急速に深く減らし、気温上昇を産業革命前より2℃以下に抑える場合。各気候モデルが中位の排出の経路（RCP4.5）で2℃に達する2046〜2065年の値で代用した。人口は2010年のまま
-scenario: Rapid action（気温上昇を2℃以下に抑える場合）。同じ報告に No action（RCP8.5）と Slow action（RCP4.5）がある
 trend_keys: [heat-exposure, climate-warming]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [排出を急いで減らす対策, 減らしても残る暑さへの備え]
 functions: [climate-adapt, heat-manage]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: "Killer Heat in the United States: Climate Choices and the Future of Dangerously Hot Days"
-  publisher: 憂慮する科学者同盟（UCS）
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2019
-  series: null
-  url: https://www.ucs.org/sites/default/files/attach/2019/07/killer-heat-analysis-full-report.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ucs-killerheat2019
+scenario_id: rapid-action
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

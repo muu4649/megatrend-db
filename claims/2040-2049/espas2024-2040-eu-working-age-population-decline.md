@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年
 conditions: 欧州統計局の人口推計（EUROPOP2023）に基づく。2050 年までの追加の 1,000 万人減は EU が今の加盟国の範囲のままの場合。出生率の低下が続き、移民の流入では出生の不足を埋めきれない前提
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人手不足を補う省人化, 女性と高齢者が働き続けられる仕組み, 技能の学び直し]
 functions: [automate-labor, learn-transfer-skill]
 tech_domains: [ロボット・自動化]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: espas2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

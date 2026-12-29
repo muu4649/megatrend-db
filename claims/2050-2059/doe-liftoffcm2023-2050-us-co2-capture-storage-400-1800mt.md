@@ -17,24 +17,14 @@ quantity:
   high: 1800
   baseline: '今の回収の能力は年2,000万トン超（2050年の必要量の1〜5%）'
 conditions: '2050年に経済全体の排出を実質ゼロにする米国の約束を果たす前提の逆算。点源の回収・利用・貯留（CCUS）と大気からの除去（CDR）の両方を含み、内訳は発表に示されていない'
-scenario: '米国エネルギー省「Pathways to Commercial Liftoff: Carbon Management」（2023年4月）'
 trend_keys: [ccus-scale-up, carbon-dioxide-removal, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: ['発電所・工場の回収設備', '二酸化炭素の配管と地下の貯留の井戸の許認可', '貯留の長期の監視']
 functions: [carbon-capture, energy-transmit, sense-measure, exchange-value]
 tech_domains: [水処理・環境]
-source:
-  title: 'DOE Releases Fourth Pathways to Commercial Liftoff Report in Carbon Management'
-  publisher: '米国エネルギー省（DOE）'
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: 'DOE Pathways to Commercial Liftoff'
-  url: https://www.energy.gov/cmei/oced/articles/doe-releases-fourth-pathways-commercial-liftoff-report-carbon-management
-  accessed: 2026-12-14
-  language: en
+source_id: doe-liftoffcm2023
+scenario_id: liftoff
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

@@ -1,0 +1,20 @@
+id: bok2023
+title: Causes, Impacts, and Measures of Extreme Population Structure in Ultra-Low Fertility and Ultra-Aged Society
+publisher: 韓国銀行（BOK）
+publisher_type: 公的研究機関
+region: その他
+country: 韓国
+year: 2023
+series: null
+edition: null
+url: https://www.koreatimes.co.kr/amp/economy/20231203/korean-economy-to-start-shrinking-by-2050-if-low-birthrate-unaddressed-bok-report
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

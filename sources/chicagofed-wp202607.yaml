@@ -1,0 +1,20 @@
+id: chicagofed-wp202607
+title: Forecasting the Economic Effects of AI（Federal Reserve Bank of Chicago Working Paper 2026-07）
+publisher: シカゴ連邦準備銀行（Chicago Fed）
+publisher_type: 公的研究機関
+region: 米国
+country: null
+year: 2026
+series: Federal Reserve Bank of Chicago Working Papers
+edition: null
+url: https://doi.org/10.21033/wp-2026-07
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

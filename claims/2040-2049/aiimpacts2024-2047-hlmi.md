@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 2027年までに10%。2022年の同じ調査では50%の年は2047年より13年遅かった
 conditions: 人の科学活動が大きな妨げなく続く前提を置いた問いに、2,778人の回答者のうち1,714人が答えた確率の見積もりを集計した分布の中央
-scenario: null
 trend_keys: [agi, ai-diffusion, existential-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [人並み以上の AI を安全に使う仕組み, AI の判断を監査し統治する制度]
 functions: [compute, decide-autonomy, govern-trust]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: Thousands of AI Authors on the Future of AI
-  publisher: AI インパクツ（AI Impacts）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2024
-  series: Expert Survey on Progress in AI（Katja Grace ほか）
+source_id: aiimpacts2024
+scenario_id: expert
+locator:
   url: https://arxiv.org/abs/2401.02843
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

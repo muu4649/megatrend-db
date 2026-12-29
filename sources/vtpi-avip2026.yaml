@@ -1,0 +1,20 @@
+id: vtpi-avip2026
+title: 'Autonomous Vehicle Implementation Predictions: Implications for Transport Planning (15 July 2026)'
+publisher: ビクトリア交通政策研究所（VTPI）
+publisher_type: シンクタンク
+region: その他
+country: カナダ
+year: 2026
+series: Autonomous Vehicle Implementation Predictions
+edition: null
+url: https://www.vtpi.org/avip.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

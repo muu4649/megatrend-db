@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。温暖化で台風・豪雨が激甚化・増加していることが前提。気象への介入には社会の合意・倫理・国内外のルールづくりが要る
-scenario: null
 trend_keys: [weather-modification, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [台風・豪雨による被害の軽減, 気象への介入を管理する国際的なルールと合意]
 functions: [disaster-protect, climate-adapt, sense-measure, govern-trust]
 tech_domains: [防災・気候適応, センサ・計測, 計算・AI・ソフトウェア]
-source:
-  title: ムーンショット目標8「2050年までに、激甚化しつつある台風や豪雨を制御し極端風水害の脅威から解放された安全安心な社会を実現」
-  publisher: 内閣府 総合科学技術・イノベーション会議（CSTI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2021
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub8.html
-  accessed: 2026-12-10
-  language: ja
+source_id: moonshot-goal8
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

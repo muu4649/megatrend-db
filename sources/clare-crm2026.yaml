@@ -1,0 +1,20 @@
+id: clare-crm2026
+title: Climate-driven changes in fishing activity reshape threats to subsea cables（Climate Risk Management 54, 100917, 2026。DOI 10.1016/j.crm.2026.100917）
+publisher: Michael A. Clare ほか、英国国立海洋学センター（NOC）
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2026
+series: null
+edition: null
+url: https://nora.nerc.ac.uk/id/eprint/542875/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

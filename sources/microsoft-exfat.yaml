@@ -1,0 +1,20 @@
+id: microsoft-exfat
+title: exFAT File System Specification（Revision 1.00）
+publisher: マイクロソフト（Microsoft）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2025
+series: Microsoft Learn - Win32 apps
+edition: null
+url: https://learn.microsoft.com/en-us/windows/win32/fileio/exfat-specification
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

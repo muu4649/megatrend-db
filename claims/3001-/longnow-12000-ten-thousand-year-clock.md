@@ -12,14 +12,14 @@ domain: [価値観, 技術]
 direction: 維持
 quantity: {value: 10000, unit: 年（設計上の稼働期間）, low: null, high: null, baseline: 太陽熱による巻き上げで、人の手を借りずに振り子を500年動かせる設計}
 conditions: 財団と施設の所有者が維持し、訪問者が巻き上げを続けることが前提。完成の時期は示されていない
-scenario: null
 trend_keys: [long-term-thinking, calendar-time]
 stance: 支持
 trend_keys_proposed: []
 needs: [数千年単位で動き続ける機械と構造物, 長期の時刻を太陽に合わせ直す仕組み]
 functions: [preserve-record, time-position, structure-durable]
 tech_domains: [記録・保存, 建設・土木・都市]
-source: {title: 'The 10,000 Year Clock（公式ページ）', publisher: ロング・ナウ財団（The Long Now Foundation）, publisher_type: 財団・市民団体, region: 米国, country: null, year: 2026, series: null, url: 'https://longnow.org/clock/', accessed: 2026-12-10, language: en}
+source_id: longnow
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

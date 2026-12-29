@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 新しい送電と系統の技術の突破が前提。超伝導エネルギー管路は「有望」（見込みがある）という表現にとどまる
-scenario: null
 trend_keys: [energy-transition, materials-revolution]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [送電網の弱い地域での新エネルギーの開発, 電気と燃料をまとめて運ぶ基盤]
 functions: [energy-transmit, energy-efficiency, heat-manage]
 tech_domains: [送配電・パワーエレクトロニクス, 材料・化学]
-source:
-  title: 新型电力系统发展蓝皮书
-  publisher: 国家能源局（NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

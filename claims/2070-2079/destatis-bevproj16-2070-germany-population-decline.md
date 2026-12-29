@@ -17,24 +17,14 @@ quantity:
   high: 86.5
   baseline: 2024年の人口（すべての仮定の幅のうち、今より増えるのは2通りだけ）
 conditions: 出生率・平均寿命・純移民がいずれも中程度に推移する場合。幅は27通りの仮定の組み合わせによる
-scenario: null
 trend_keys: [population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る地域の社会基盤の縮小と再編, 高齢者の医療と介護]
 functions: [structure-durable, automate-labor, assist-body]
 tech_domains: [建設・土木・都市, ロボット・自動化]
-source:
-  title: By 2035, one quarter of Germany's population will be aged 67 or over（Press release No. 446、16th coordinated population projection）
-  publisher: ドイツ連邦統計局（Destatis）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2025
-  series: Destatis 調整人口推計（Koordinierte Bevölkerungsvorausberechnung）
-  url: https://www.destatis.de/EN/Press/2025/12/PE25_446_12.html
-  accessed: 2026-12-11
-  language: en
+source_id: destatis-bevproj16
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

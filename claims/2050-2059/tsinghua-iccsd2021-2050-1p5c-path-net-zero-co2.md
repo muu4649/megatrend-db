@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ道筋で2030年にエネルギー消費がピーク（58.7億トン標準炭未満が望ましい）
 conditions: 2030年にエネルギー消費がピーク、2030〜2050年に二酸化炭素を年9.3%ずつ減らす、森林の吸収7.8億トンとCCS・BECCS 8.8億トンを見込む
-scenario: 1.5℃目標の道筋（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の道筋の一つ）
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [大規模な二酸化炭素の回収・貯留とバイオマスCCS, 石炭・石油・ガスの大幅な置き換え, 森林による吸収源の維持]
 functions: [carbon-capture, energy-generate, material-substitute, ecosystem-restore]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 材料・化学]
-source:
-  title: "China's Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 9 Long-Term Low-Carbon Transition Pathways"
-  publisher: 清華大学 気候変動・持続可能発展研究院（ICCSD）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: null
-  url: https://link.springer.com/chapter/10.1007/978-981-16-2524-4_9
-  accessed: 2026-12-10
-  language: en
+source_id: tsinghua-iccsd2021
+scenario_id: 15c
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

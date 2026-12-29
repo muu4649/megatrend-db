@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点（現在）の世界の銅需要
 conditions: 公表政策シナリオ（STEPS）。建設の拡大と、送電網・産業設備の電化が続く前提。供給側は鉱石の品位の低下と開発の長い期間が制約になる
-scenario: IEA Global Critical Minerals Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）
 trend_keys: [critical-mineral-demand, material-use-growth, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [銅の新しい鉱山と精錬の能力, 低品位の鉱石からの銅の回収, 電線・電機の銅の使用量の削減]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 送配電・パワーエレクトロニクス]
-source:
-  title: Global Critical Minerals Outlook 2025 - Overview of outlook for key minerals
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IEA Global Critical Minerals Outlook
-  url: https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals
-  accessed: 2026-12-10
-  language: en
+source_id: iea-gcmo2025
+scenario_id: steps
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

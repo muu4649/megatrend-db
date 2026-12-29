@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2018年に13万トン程度。価格は2040年に1kg当たり3,000ウォン以下が目標
 conditions: 2019年1月の「水素経済活性化ロードマップ」の目標。水電解や国外での生産・輸入など二酸化炭素を出さない水素の比率を高めながら供給を増やす前提
-scenario: null
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [水電解による水素の製造, 国外でつくった水素の輸入と受け入れの基地, 水素の貯蔵と輸送の網]
 functions: [energy-store, energy-transmit, energy-generate]
 tech_domains: [蓄電・電池・水素]
-source:
-  title: 세계 최고수준의 수소경제 선도국가로 도약（世界最高水準の水素経済の先導国家へ飛躍。政府が「水素経済活性化ロードマップ」を発表）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2019
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/161262/view
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2roadmap2019
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

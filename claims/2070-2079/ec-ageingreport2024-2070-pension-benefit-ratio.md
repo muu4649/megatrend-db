@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に43%
 conditions: 制度を変えない前提で、法制化済みの年金改革と給付の物価・賃金への連動の規則を反映。最低年金は賃金に連動し、私的年金の積み立てが公的年金の低下を和らげると想定
-scenario: null
 trend_keys: [pension-strain, ageing, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [公的年金を補う私的年金と資産形成, 長く健康に働ける仕組み]
 functions: [exchange-value, extend-healthspan]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: "2024 Ageing Report: Economic and Budgetary Projections for the EU Member States (2022-2070)"
-  publisher: 欧州委員会 経済・財務総局（DG ECFIN）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: 'Ageing Report（経済政策委員会（EPC）と共同で作成）'
-  url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ec-ar2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

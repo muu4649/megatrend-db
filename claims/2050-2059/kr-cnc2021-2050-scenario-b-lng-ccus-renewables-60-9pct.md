@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に6.6%（原子力は2020年の29%から7.2%へ）
 conditions: 石炭発電は止めるが液化天然ガス（LNG）発電を一部残し、CCUS など吸収・除去の技術を積極的に使う案。国内の水素の一部は副生・化石燃料からの抽出でつくり、内燃機関車は環境にやさしい代替燃料を使う。国外の削減分は使わない
-scenario: 2050 炭素中立シナリオ（2050 炭素中立委員会、2021）B 案
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [LNG 火力の排ガスからの二酸化炭素の回収と地中貯留, 水素を燃やす無炭素のガスタービン, 内燃機関向けの低炭素の代替燃料]
 functions: [carbon-capture, energy-generate, material-substitute]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 蓄電・電池・水素]
-source:
-  title: 정부 탄소중립 목표 최종안…2030년 40% 감축·2050년 순배출량 0（政府の炭素中立目標の最終案。2030年に40%削減・2050年に純排出ゼロ）
-  publisher: 大韓民国 2050 炭素中立委員会
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: null
-  url: https://www.korea.kr/news/policyNewsView.do?newsId=148894458
-  accessed: 2026-12-10
-  language: ko
+source_id: kr-cnc2021
+scenario_id: b
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

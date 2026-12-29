@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "このデータベースを使うときは、次の形で示してください。If you use this dataset, please cite it as below."
+type: dataset
+title: "megatrend-db: メガトレンド・データベース（2040〜3000年）"
+abstract: >-
+  米国・中国・欧州・国際機関・日本の公開資料から、2040 年以降の未来の見通しを
+  1 つの出典の 1 つの見通しごとに集めたデータベース。出典・シナリオ・見通しの 3 段で、
+  シナリオの型から見方（見込み・幅・目標）が決まり、流れ×年代ごとに合意・分岐と
+  根拠の量・一致の度合いを出す。
+authors:
+  - name: "The megatrend-db authors"
+version: 2.0.0
+date-released: 2026-12-29
+license: CC-BY-4.0
+repository-code: "https://github.com/muu4649/megatrend-db"
+url: "https://github.com/muu4649/megatrend-db"
+keywords:
+  - megatrends
+  - foresight
+  - scenarios
+  - long-term forecasts
+  - technology intelligence

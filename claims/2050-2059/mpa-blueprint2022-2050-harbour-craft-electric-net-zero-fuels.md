@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年までに2021年比で15%削減し、すべての作業船が低炭素のエネルギーで動く
 conditions: シンガポール海事港湾庁（MPA）の脱炭素の青写真（2022）の目標。2023年の MPA の資料では、港の作業船とプレジャーボートの分野の排出を2050年までに実質ゼロにする目標に引き上げる方針が示された
-scenario: null
 trend_keys: [shipping-fuel-transition, energy-transition, storage-batteries]
 stance: 支持
 trend_keys_proposed: []
 needs: [港の作業船の電動化, 船向けの充電の設備, 小型船で使える排出が実質ゼロの燃料]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: "COS 2022 - Media Factsheet - Maritime Singapore Decarbonisation Blueprint: Working Towards 2050"
-  publisher: シンガポール海事港湾庁（MPA）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://mpa.gov.sg/media-centre/details/cos-2022---media-factsheet---maritime-singapore-decarbonisation-blueprint-working-towards-2050
-  accessed: 2026-12-10
-  language: en
+source_id: mpa-blueprint2022
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 20世紀の100年間に絶滅した数と同程度
 conditions: 科学者の推計（Ceballos ほか, 2020）を引用。生息地の破壊などの今の圧力が続く場合
-scenario: null
 trend_keys: [biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [絶滅の危機にある種と生息地の監視, 生息地の保全と回復]
 functions: [ecosystem-restore, sense-measure]
 tech_domains: [センサ・計測]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: espas2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

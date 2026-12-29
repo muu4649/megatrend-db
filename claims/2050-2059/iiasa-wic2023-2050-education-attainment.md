@@ -12,14 +12,14 @@ domain: [社会]
 direction: 増加
 quantity: {value: 64, unit: 少なくとも後期中等教育を終えた人の世界人口に占める割合（%）, low: null, high: null, baseline: 高等教育を終えた人は29%。初等教育を終えていない25歳以上の割合は世界で2020年21%から2050年13%、アフリカで48%から30%}
 conditions: 共有社会経済経路（SSP）の中位の想定（SSP2）。若い世代ほど教育の水準が高く、世代の入れ替わりで全体の水準が上がる前提
-scenario: null
 trend_keys: [education-attainment-rise, education-skills, africa-population-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [アフリカの初等・中等教育の拡充, 高い教育を受けた人材を生かす仕事]
 functions: [learn-transfer-skill, connect-people]
 tech_domains: [通信・ネットワーク]
-source: {title: 'Populations of the future: updated tool helps to visualize projections（IIASA の報道発表、Wittgenstein Centre Human Capital Data Explorer の WIC2023 版）', publisher: 国際応用システム分析研究所（IIASA）・ウィトゲンシュタイン人口・世界人的資本センター（WIC）, publisher_type: 公的研究機関, region: 欧州, country: オーストリア, year: 2024, series: Wittgenstein Centre Population and Human Capital Projections, url: 'https://www.eurekalert.org/news-releases/1037086', accessed: 2026-12-10, language: en}
+source_id: iiasa-wic2023
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

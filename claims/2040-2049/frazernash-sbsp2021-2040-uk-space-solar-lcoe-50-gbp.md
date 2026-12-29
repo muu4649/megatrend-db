@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ2040年に運転を始める場合の英国政府の推計で、洋上風力41、ガス火力とCCS 82、加圧水型原子炉の初号機96（ポンド/MWh）
 conditions: 高い地球周回軌道に置く2GWの発電衛星5基（CASSIOPeiA 方式）を英国の送電網につなぎ、2040年に運転を始めると仮定。成熟度の低さを映して投資の要求利回りを20%と高めに置く。開発費の現在価値は約163億ポンドで、最初の5年の3.5億ポンドは公費で賄う前提
-scenario: 段階的な技術開発と実証の計画が進む場合（5基×2GW、CASSIOPeiA 方式）
 trend_keys: [space-economy, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙で巨大な構造物を組み立てるロボット, 宇宙から地上へ電力を送る無線送電, 安く大量に運べる再使用型の打ち上げ]
 functions: [energy-generate, energy-transmit, space-operate]
 tech_domains: [宇宙, 発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: "Space Based Solar Power: De-risking the pathway to Net Zero"
-  publisher: フレーザー・ナッシュ・コンサルタンシー（Frazer-Nash Consultancy）
-  publisher_type: 企業
-  region: 欧州
-  country: 英国
-  year: 2021
-  series: 英国ビジネス・エネルギー・産業戦略省（BEIS）の委託調査
-  url: https://assets.publishing.service.gov.uk/media/61517f12d3bf7f71919a7f8f/space-based-solar-power-derisking-pathway-to-net-zero.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: frazernash-sbsp2021
+scenario_id: programme
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

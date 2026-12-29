@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2025年1月に着工し、2030年代に処分を始め、約40年かけて処分と並行して坑道を広げる。処分する燃料は約1万2,000トン、銅のキャニスターは6,000本以上の見込み
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [使用済み燃料を入れる銅のキャニスターの製造と検査, 処分と掘削を並行して続ける数十年の操業]
 functions: [pollutant-remove, structure-durable, automate-labor]
 tech_domains: [原子力・核融合, 建設・土木・都市, 金属・鉱業]
-source:
-  title: The Spent Fuel Repository（SKB の公式サイト、2025年6月17日に最終確認）
-  publisher: スウェーデン核燃料・廃棄物管理会社（SKB）
-  publisher_type: 企業
-  region: 欧州
-  country: スウェーデン
-  year: 2025
-  series: null
-  url: https://www.skb.com/future-projects/the-spent-fuel-repository/
-  accessed: 2026-12-14
-  language: en
+source_id: skb-forsmark
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

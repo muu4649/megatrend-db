@@ -1,0 +1,41 @@
+id: ipcc-ar6
+title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
+publisher: 気候変動に関する政府間パネル（IPCC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2021
+series: IPCC Assessment Reports
+edition: null
+url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: gwl15
+  type: 別の未来像
+  name: 地球温暖化の水準 1.5°C（SSP1-1.9 の今世紀後半に相当）
+- id: gwl4
+  type: 別の未来像
+  name: 地球温暖化の水準 4°C（SSP5-8.5 の今世紀末に相当）
+- id: ssp119
+  type: 別の未来像
+  name: SSP1-1.9（IPCC 第6次評価報告書の5つの例示シナリオの一つ）
+- id: ssp126
+  type: 別の未来像
+  name: SSP1-2.6（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が少ないもの）
+- id: ssp245
+  type: 別の未来像
+  name: SSP2-4.5（IPCC 第6次評価報告書の5つの例示シナリオの一つ）
+- id: ssp370
+  type: 別の未来像
+  name: SSP3-7.0（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が多いもの）
+- id: ssp585
+  type: 別の未来像
+  name: SSP5-8.5（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が非常に多いもの）

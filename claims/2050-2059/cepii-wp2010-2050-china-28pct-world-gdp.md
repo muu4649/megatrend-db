@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2008年に7%
 conditions: 労働・資本・エネルギーの3要素と2種類の技術進歩による成長モデルの基準の推計。国連と国際労働機関（ILO）の労働力の推計を使い、2008〜2012年は国際通貨基金（IMF）の見通しで始点をそろえる。相対価格の変化（バラッサ・サミュエルソン効果）を織り込む
-scenario: null
 trend_keys: [economic-power-shift, china-overtakes-us]
 stance: 支持
 trend_keys_proposed: []
 needs: [中国・インドの市場向けの生産と販売の拠点, 新興国の通貨での取引と為替の危険の管理]
 functions: [exchange-value, supply-localize]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: 'The world economy in 2050: a tentative picture (CEPII Working Paper No 2010-27)'
-  publisher: フランス国際経済予測研究センター（CEPII）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: フランス
-  year: 2010
-  series: CEPII Working Paper
-  url: http://www.cepii.fr/PDF_PUB/wp/2010/wp2010-27.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: cepii-wp2010
+scenario_id: main
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

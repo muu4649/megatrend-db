@@ -1,0 +1,20 @@
+id: ec-climaicm
+title: About industrial carbon management
+publisher: 欧州委員会 気候行動総局（DG CLIMA）
+publisher_type: 政府
+region: 欧州
+country: null
+year: 2025
+series: null
+edition: null
+url: https://climate.ec.europa.eu/areas-action/industrial-carbon-management/about-industrial-carbon-management_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: com2024-63
+  type: 目標への道筋
+  name: EU の2040年の気候目標の Communication（COM(2024) 63）で使われたモデルの道筋

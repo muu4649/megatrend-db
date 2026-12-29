@@ -1,0 +1,23 @@
+id: jcer-ltf2025
+title: 2075年 次世代AIでよみがえる日本経済（長期経済予測）各章の概要
+publisher: 日本経済研究センター（JCER）
+publisher_type: シンクタンク
+region: 日本
+country: null
+year: 2025
+series: JCER 長期経済予測
+edition: null
+url: https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjoxMjg4MTYsImZpbGVfcG9zdF9pZCI6MTI4ODczfQ==&post_id=128816&file_post_id=128873
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: reform
+  type: 変種
+  name: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の改革シナリオ（第1章の「改革の未来」に当たる）
+- id: standard
+  type: 中位・基準
+  name: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の標準シナリオ

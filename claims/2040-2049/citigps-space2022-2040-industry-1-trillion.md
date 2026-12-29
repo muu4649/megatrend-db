@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に約3,700億米ドル（年平均5%の伸び）
 conditions: 打ち上げの費用の大幅な低下が普及の主な条件。宇宙太陽光発電・宇宙での物流・月や小惑星の資源の採掘などの新しい用途が2040年に年約1,000億米ドルを生むとする。推計の手法は公開の頁に示されていない
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [衛星による通信・地球観測の拡大, 安い打ち上げの手段, 宇宙での物流と資源の利用]
 functions: [space-operate, communicate, sense-measure]
 tech_domains: [宇宙, 通信・ネットワーク, センサ・計測]
-source:
-  title: "Space: The Dawn of a New Age (Citi GPS: Global Perspectives & Solutions)"
-  publisher: シティグループ（Citi）の Citi GPS
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2022
-  series: Citi GPS
-  url: https://www.citigroup.com/global/insights/citigps/space_20220509
-  accessed: 2026-12-10
-  language: en
+source_id: citigps-space2022
+scenario_id: view
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

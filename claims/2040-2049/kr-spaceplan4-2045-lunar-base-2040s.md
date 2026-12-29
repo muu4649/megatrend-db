@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 出現
 quantity: null
 conditions: 2022年12月の第4次宇宙開発振興基本計画の長期の目標。2032年の無人の月着陸に続く段階で、基地は国際協力で築き、2045年の将来像には国際共同の月周回の拠点と表面の基地を描く。実現を約束するものではない
-scenario: null
 trend_keys: [space-settlement, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [月の現地の資源を使う技術（ISRU）, 月面で使う太陽光・原子力・水素・二次電池の電源, 月面を動く探査車とロボット]
 functions: [space-operate, energy-generate, resource-secure, extreme-environment]
 tech_domains: [宇宙, 蓄電・電池・水素, ロボット・自動化]
-source:
-  title: 미래 우주경제 로드맵 이행을 위한 제4차 우주개발진흥기본계획(안)（未来の宇宙経済ロードマップを実行するための第4次宇宙開発振興基本計画（案）。掲載は Space Security Portal）
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2022
-  series: 韓国 宇宙開発振興基本計画
-  url: https://cms.spacesecurityportal.org/uploads/3fd68066_1e9e_47cc_9f91_953713cc0900_be29641b5a.pdf
-  accessed: 2026-12-10
-  language: ko
+source_id: kr-spaceplan4
+scenario_id: plan
 verification: 一部未検証
 collected_by: cnkr-b
 updated: 2026-12-10

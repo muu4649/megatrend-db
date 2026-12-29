@@ -1,0 +1,23 @@
+id: iai-ghgpathways2021
+title: Aluminium Sector Greenhouse Gas Pathways to 2050
+publisher: 国際アルミニウム協会（IAI）
+publisher_type: 企業
+region: 国際
+country: null
+year: 2021
+series: null
+edition: null
+url: https://international-aluminium.org/resource/aluminium-sector-greenhouse-gas-pathways-to-2050-2021/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: recycling-efficiency
+  type: 目標への道筋
+  name: IAI Aluminium Sector Greenhouse Gas Pathways to 2050（2021）のリサイクルと資源の効率化の道筋

@@ -1,0 +1,20 @@
+id: meti-shugyo2026
+title: 2040 年の就業構造推計（改訂版）と人材需給ミスマッチを踏まえた取組について（資料 4）
+publisher: 経済産業省（METI）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2026
+series: 2040 年の就業構造推計
+edition: null
+url: https://www.mhlw.go.jp/content/12602000/001715120.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: shinkijiku
+  type: 目標への道筋
+  name: 2040 年新機軸ケース（経済産業省・経済産業研究所の 2040 年の産業構造推計）

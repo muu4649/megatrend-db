@@ -17,24 +17,14 @@ quantity:
   high: 10.9
   baseline: 2100年に8.79十億人（95%不確実性区間 6.83〜11.8）
 conditions: 参照シナリオ。女性の教育の到達度と避妊の需要の充足が過去の傾向に沿って進む前提
-scenario: null
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口減少局面での働き手の確保, 高齢者の生活の支え]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: "Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: Global Burden of Disease Study
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2020
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

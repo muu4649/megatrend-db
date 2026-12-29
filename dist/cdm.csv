@@ -1,0 +1,874 @@
+﻿level,trend_key,unit,label,within_source,weak_basis,label_v1,n,n_votes,evidence,agreement,share,majority,box,goal_support,goal_gap,range_split,support,oppose,rule_version
+bucket,africa-population-growth,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,africa-population-growth,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,IHME|UN DESA,,2.0
+bucket,africa-population-growth,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Pew Research Center,,2.0
+bucket,africa-population-growth,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Pew Research Center,,2.0
+bucket,africa-population-growth,2080-2100,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,0,False,False,IHME|UN DESA,,2.0
+bucket,africa-population-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ageing,2040-2049,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,CAO|EC,,2.0
+bucket,ageing,2050-2059,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,PKU-Lancet Commission|WHO,,2.0
+bucket,ageing,2060-2069,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,Census Bureau|ONS|社人研,,2.0
+bucket,ageing,2070-2079,合意,False,False,合意,6,6,十分,高い,1.0,支持,確立,0,False,False,ABS|IBGE|KOSTAT|PKU|UN DESA|社人研,,2.0
+bucket,ageing,2080-2100,合意,False,False,分岐,5,3,中程度,高い,1.0,支持,暫定,0,False,False,Census Bureau|Eurostat|Medicare Trustees,,2.0
+bucket,ageing,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,agi,2040-2049,分岐,False,False,分岐,4,4,中程度,中程度,0.75,支持,未決,0,False,False,AI Impacts|FHI|Rodney Brooks,AI2,2.0
+bucket,agi,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,FHI,,2.0
+bucket,agi,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,AI Impacts,,2.0
+bucket,agi,2070-2079,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,FHI,,2.0
+bucket,agi,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ai-diffusion,2040-2049,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,1,True,False,ESPAS|NIC,,2.0
+bucket,ai-diffusion,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,DCDC,,2.0
+bucket,ai-diffusion,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ai-diffusion,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PWBM,,2.0
+bucket,ai-diffusion,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,antimicrobial-resistance,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,antimicrobial-resistance,2050-2059,孤立,False,False,孤立,4,2,限られる,高い,1.0,支持,暫定,0,False,False,IHME|薬剤耐性に関するレビュー（Review on Antimicrobial Resistance）,,2.0
+bucket,antimicrobial-resistance,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2301-2400,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,astronomical-events,2601-2700,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2701-2800,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2801-2900,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,astronomical-events,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,automation-robotics,2040-2049,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,1,False,False,AI Impacts|BofA|NISTEP,,2.0
+bucket,automation-robotics,2050-2059,孤立,False,True,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,Citi|スイスの金融機関,,2.0
+bucket,automation-robotics,2060-2069,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,BofA,,2.0
+bucket,automation-robotics,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MRI,,2.0
+bucket,automation-robotics,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,biodiversity-loss,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ESPAS,,2.0
+bucket,biodiversity-loss,2050-2059,孤立,False,False,分岐,6,2,限られる,高い,1.0,支持,暫定,0,False,False,IPBES|MEE,,2.0
+bucket,biodiversity-loss,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,biodiversity-loss,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UA,,2.0
+bucket,biodiversity-loss,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,biotech-genomics,2040-2049,孤立,False,False,合意,4,1,限られる,,,支持,決め手なし,2,True,False,NISTEP,,2.0
+bucket,biotech-genomics,2050-2059,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,WBF,,2.0
+bucket,biotech-genomics,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,brain-science-medicine,2040-2049,孤立,False,False,孤立,3,1,限られる,,,支持,決め手なし,0,False,False,NISTEP,,2.0
+bucket,brain-science-medicine,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NISTEP,,2.0
+bucket,brain-science-medicine,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,calendar-time,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,calendar-time,2101-2200,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,calendar-time,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,calendar-time,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,calendar-time,2701-2800,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,"Nenad Gajić（History of Geo- and Space Sciences, Copernicus Publications）",,2.0
+bucket,calendar-time,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,calendar-time,2901-3000,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,calendar-time,3001-,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,carbon-dioxide-removal,2040-2049,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,NISTEP,,2.0
+bucket,carbon-dioxide-removal,2050-2059,見込みなし,False,False,合意,4,0,,,,,,3,True,False,,,2.0
+bucket,carbon-dioxide-removal,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,carbon-dioxide-removal,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,carbon-dioxide-removal,2080-2100,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,carbon-dioxide-removal,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,carbon-neutrality,2040-2049,分岐,False,False,分岐,7,2,限られる,低い,0.5,拮抗,決め手なし,5,True,False,NISTEP,ESPAS,2.0
+bucket,carbon-neutrality,2050-2059,分岐,False,True,分岐,22,6,十分,高い,0.92,反対,確立,12,True,False,DNV,DNV|EC|EIA|ICCSD|IMO|MLIT,2.0
+bucket,carbon-neutrality,2060-2069,孤立,False,False,分岐,8,1,限られる,,,反対,決め手なし,5,True,False,,DNV,2.0
+bucket,carbon-neutrality,2070-2079,見込みなし,False,False,合意,5,0,,,,,,4,True,False,,,2.0
+bucket,carbon-neutrality,2080-2100,孤立,False,False,分岐,9,2,限られる,高い,1.0,反対,暫定,2,True,True,,IEA|NGFS,2.0
+bucket,carbon-neutrality,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ccus-scale-up,2040-2049,孤立,False,False,分岐,2,1,限られる,,,反対,決め手なし,1,True,False,,EIA,2.0
+bucket,ccus-scale-up,2050-2059,見込みなし,False,False,合意,3,0,,,,,,3,True,False,,,2.0
+bucket,ccus-scale-up,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,ccus-scale-up,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,china-overtakes-us,2040-2049,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,Cebr|MRI|北京大学 新構造経済学研究院,,2.0
+bucket,china-overtakes-us,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,Lowy Institute,,2.0
+bucket,china-overtakes-us,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,china-overtakes-us,2070-2079,分岐,False,False,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,Goldman Sachs,JCER,2.0
+bucket,china-overtakes-us,2080-2100,分岐,False,False,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,IHME,George Friedman,2.0
+bucket,china-overtakes-us,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,china-trajectory,2040-2049,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,CAE|ESPAS,,2.0
+bucket,china-trajectory,2050-2059,見込みなし,False,False,分岐,8,0,,,,,,3,True,True,,,2.0
+bucket,china-trajectory,2060-2069,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,CASS,2.0
+bucket,china-trajectory,2070-2079,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,SASS,2.0
+bucket,china-trajectory,2080-2100,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,china-trajectory,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,chronic-disease-burden,2040-2049,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,CAO|IARC,,2.0
+bucket,chronic-disease-burden,2050-2059,合意,False,False,合意,16,7,十分,高い,1.0,支持,確立,0,False,False,IARC|IDF|IHME|WHO|世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）|米国眼科学会|首都医科大学 北京天壇医院,,2.0
+bucket,chronic-disease-burden,2060-2069,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,CDC|MGH|MHLW,,2.0
+bucket,chronic-disease-burden,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IARC,,2.0
+bucket,chronic-disease-burden,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,circular-economy,2040-2049,孤立,False,False,分岐,9,2,限られる,高い,1.0,反対,暫定,7,True,False,,Defra|ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ,2.0
+bucket,circular-economy,2050-2059,分岐,False,False,分岐,8,4,中程度,低い,0.5,拮抗,未決,4,True,False,BGS|IEA,UNEP IETC|World Bank,2.0
+bucket,circular-economy,2060-2069,孤立,False,False,分岐,3,1,限られる,,,反対,決め手なし,2,True,False,,OECD,2.0
+bucket,circular-economy,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-tipping,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-tipping,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Flores et al.,,2.0
+bucket,climate-tipping,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UCPH,,2.0
+bucket,climate-tipping,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-tipping,2080-2100,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,IPCC,2.0
+bucket,climate-tipping,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-tipping,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-tipping,2301-2400,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,University of Washington,,2.0
+bucket,climate-tipping,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-warming,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Carbon Brief,,2.0
+bucket,climate-warming,2050-2059,孤立,False,False,分岐,4,2,限られる,高い,1.0,支持,暫定,0,False,True,DNV|MIT,,2.0
+bucket,climate-warming,2060-2069,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,OECD,,2.0
+bucket,climate-warming,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Met Office,,2.0
+bucket,climate-warming,2080-2100,合意,False,False,分岐,16,6,十分,高い,1.0,支持,確立,0,False,True,DNV|Earth4All|MEE|MIT|Rhodium Group|文部科学省・気象庁,,2.0
+bucket,climate-warming,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MIT,,2.0
+bucket,climate-warming,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-warming,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,climate-warming,2901-3000,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+bucket,climate-warming,3001-,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PIK,,2.0
+bucket,compute-demand-growth,2040-2049,合意,False,False,合意,6,3,中程度,高い,1.0,支持,暫定,0,False,False,SRC|Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials|YNNU,,2.0
+bucket,compute-demand-growth,2050-2059,合意,False,False,分岐,6,3,中程度,高い,1.0,支持,暫定,1,False,False,IIASA|JST LCS|UJS,,2.0
+bucket,compute-demand-growth,2060-2069,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,DNV|HFUT,,2.0
+bucket,compute-demand-growth,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,compute-demand-growth,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,compute-demand-growth,2301-2400,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,ポーツマス大学,,2.0
+bucket,compute-demand-growth,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,compute-demand-growth,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ポーツマス大学,,2.0
+bucket,compute-demand-growth,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,computing-limits,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,computing-limits,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,computing-limits,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,computing-limits,2201-2300,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MIT,,2.0
+bucket,computing-limits,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,computing-limits,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,computing-limits,2601-2700,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CERN,,2.0
+bucket,computing-limits,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,conflict-war,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,conflict-war,2050-2059,分岐,False,True,分岐,4,2,限られる,低い,0.5,拮抗,決め手なし,0,False,True,George Friedman,PRIO,2.0
+bucket,conflict-war,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,connectivity,2040-2049,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,GSMA|NIC,,2.0
+bucket,connectivity,2050-2059,孤立,False,False,孤立,3,1,限られる,,,支持,決め手なし,1,True,False,DCDC,,2.0
+bucket,connectivity,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,cooling-demand,2040-2049,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,1,True,False,DNV|IEA,,2.0
+bucket,cooling-demand,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IEA,,2.0
+bucket,cooling-demand,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,critical-mineral-demand,2040-2049,孤立,False,False,合意,7,2,限られる,高い,1.0,支持,暫定,2,True,False,IEA|S&P Global,,2.0
+bucket,critical-mineral-demand,2050-2059,孤立,False,False,分岐,6,1,限られる,,,支持,決め手なし,2,True,True,CSU,,2.0
+bucket,critical-mineral-demand,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,critical-mineral-demand,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,data-traffic-growth,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,GSMA,,2.0
+bucket,data-traffic-growth,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,ADEME・Arcep|JST LCS,,2.0
+bucket,data-traffic-growth,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,debt,2040-2049,分岐,False,False,分岐,5,4,中程度,中程度,0.62,支持,未決,0,False,False,CASS|EC|MHLW,Australian Treasury|EC,2.0
+bucket,debt,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,GAO,,2.0
+bucket,debt,2060-2069,孤立,False,False,分岐,3,2,限られる,高い,1.0,支持,暫定,0,False,False,CAO|OECD,,2.0
+bucket,debt,2070-2079,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,BMF|EC|NABO,,2.0
+bucket,debt,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Treasury,,2.0
+bucket,debt,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,democracy-governance,2040-2049,孤立,False,False,分岐,4,2,限られる,高い,1.0,支持,暫定,0,False,False,ESPAS|NIC,,2.0
+bucket,democracy-governance,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,DCDC|Pew Research Center,,2.0
+bucket,democracy-governance,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,digital-time-limits,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Apple,,2.0
+bucket,digital-time-limits,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,digital-time-limits,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,digital-time-limits,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Microsoft,,2.0
+bucket,digital-time-limits,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,digital-time-limits,2101-2200,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,Microsoft|宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）,,2.0
+bucket,digital-time-limits,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,pandas development team,,2.0
+bucket,digital-time-limits,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,digital-time-limits,2401-2500,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,kernel.org|xfsprogs の開発コミュニティ,,2.0
+bucket,digital-time-limits,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,economic-power-shift,2040-2049,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,ESPAS|Xia Qingjie,,2.0
+bucket,economic-power-shift,2050-2059,合意,False,False,合意,5,4,中程度,高い,1.0,支持,暫定,0,False,False,ADB|CEIP|CEPII|DCDC,,2.0
+bucket,economic-power-shift,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,OECD,,2.0
+bucket,economic-power-shift,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,economic-power-shift,2080-2100,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,スタンフォード大学,,2.0
+bucket,economic-power-shift,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,education-attainment-rise,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,education-attainment-rise,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,WIC,,2.0
+bucket,education-attainment-rise,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,education-skills,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,education-skills,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,electricity-demand-growth,2040-2049,見込みなし,False,False,分岐,2,0,,,,,,1,True,False,,,2.0
+bucket,electricity-demand-growth,2050-2059,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,DNV|IEEJ|RTE,,2.0
+bucket,electricity-demand-growth,2060-2069,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,CNPC ETRI|SGERI,,2.0
+bucket,electricity-demand-growth,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,energy-demand-peak,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,energy-demand-peak,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,SGERI,,2.0
+bucket,energy-demand-peak,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,energy-self-sufficiency,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,energy-self-sufficiency,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,energy-self-sufficiency,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,energy-transition,2040-2049,孤立,False,False,合意,4,2,限られる,高い,1.0,支持,暫定,2,True,False,CNPC ETRI|NISTEP,,2.0
+bucket,energy-transition,2050-2059,分岐,False,False,分岐,15,5,十分,低い,0.5,拮抗,未決,7,True,False,DCDC|EIA|MTI,EIA|ExxonMobil|IEEJ,2.0
+bucket,energy-transition,2060-2069,分岐,False,False,分岐,8,2,限られる,低い,0.5,拮抗,決め手なし,3,True,False,DNV,IEA,2.0
+bucket,energy-transition,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,energy-transition,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,existential-risk,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,existential-risk,2080-2100,分岐,True,False,分岐,3,2,限られる,中程度,0.75,支持,決め手なし,0,False,False,FHI|FRI,FRI,2.0
+bucket,existential-risk,2101-2200,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,オックスフォード大学,,2.0
+bucket,existential-risk,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,existential-risk,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,existential-risk,2401-2500,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,FRI,,2.0
+bucket,existential-risk,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,extreme-weather,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Met Office,,2.0
+bucket,extreme-weather,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NOAA,,2.0
+bucket,extreme-weather,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,extreme-weather,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Met Office,,2.0
+bucket,extreme-weather,2080-2100,合意,False,False,合意,5,4,中程度,高い,1.0,支持,暫定,0,False,False,EC|IPCC|MEE|文部科学省・気象庁,,2.0
+bucket,extreme-weather,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,food-system,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NRI,,2.0
+bucket,food-system,2050-2059,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,DCDC|WRI,,2.0
+bucket,food-system,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,food-system,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,food-system,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MEE,,2.0
+bucket,food-system,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,fusion,2040-2049,孤立,False,False,合意,4,1,限られる,,,支持,決め手なし,3,True,False,NISTEP,,2.0
+bucket,fusion,2050-2059,孤立,False,False,合意,4,1,限られる,,,支持,決め手なし,3,True,False,NISTEP,,2.0
+bucket,fusion,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,fusion,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ICL,,2.0
+bucket,fusion,2080-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,fusion,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,geologic-hazards,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,USGS,,2.0
+bucket,geologic-hazards,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,HERP|NISTEP,,2.0
+bucket,geologic-hazards,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,geologic-hazards,2070-2079,孤立,False,False,孤立,3,1,限られる,,,支持,決め手なし,0,False,False,HERP,,2.0
+bucket,geologic-hazards,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+bucket,geologic-hazards,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UoB,,2.0
+bucket,geologic-hazards,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,glacier-loss,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,glacier-loss,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PSU,,2.0
+bucket,glacier-loss,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,global-governance,2040-2049,孤立,False,False,分岐,6,2,限られる,高い,1.0,反対,暫定,0,False,True,,ESPAS|NIC,2.0
+bucket,global-governance,2050-2059,孤立,False,False,分岐,4,2,限られる,高い,1.0,支持,暫定,0,False,True,DCDC|Yang Jiemian,,2.0
+bucket,global-governance,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,growth-slowdown,2040-2049,分岐,False,False,分岐,5,5,十分,中程度,0.6,支持,未決,0,False,False,CASS|JCER|MRI,Chicago Fed|Open Philanthropy,2.0
+bucket,growth-slowdown,2050-2059,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,0,False,False,BOK|CASS|IMF,,2.0
+bucket,growth-slowdown,2060-2069,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,1,False,False,Australian Treasury|CAO|OECD,,2.0
+bucket,growth-slowdown,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,EC,,2.0
+bucket,growth-slowdown,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IMF,,2.0
+bucket,growth-slowdown,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,health-longevity,2040-2049,見込みなし,False,False,分岐,2,0,,,,,,1,True,False,,,2.0
+bucket,health-longevity,2050-2059,孤立,False,False,合意,4,2,限られる,高い,1.0,支持,暫定,1,True,False,IHME|MRI,,2.0
+bucket,health-longevity,2060-2069,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,Census Bureau|社人研,,2.0
+bucket,health-longevity,2070-2079,合意,False,False,合意,5,5,十分,高い,1.0,支持,確立,0,False,False,EC|IBGE|KOSTAT|PKU|社人研,,2.0
+bucket,health-longevity,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,health-longevity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,health-longevity,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UN DESA,,2.0
+bucket,health-longevity,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,health-spending-growth,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,health-spending-growth,2050-2059,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,GAO|HMU|PKU,,2.0
+bucket,health-spending-growth,2060-2069,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CAO,,2.0
+bucket,health-spending-growth,2070-2079,孤立,False,False,分岐,3,1,限られる,,,支持,決め手なし,0,False,False,EC,,2.0
+bucket,health-spending-growth,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,heat-exposure,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,heat-exposure,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,heat-exposure,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,heat-exposure,2070-2079,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,0,False,False,WUR|筑波大,,2.0
+bucket,heat-exposure,2080-2100,孤立,False,False,合意,4,1,限られる,,,支持,決め手なし,1,True,False,EC,,2.0
+bucket,heat-exposure,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,heavy-industry-decarbonization,2040-2049,見込みなし,False,False,合意,3,0,,,,,,3,True,False,,,2.0
+bucket,heavy-industry-decarbonization,2050-2059,分岐,False,False,分岐,11,4,中程度,中程度,0.75,反対,未決,5,True,False,TYUT,EIA|IEA|国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ,2.0
+bucket,heavy-industry-decarbonization,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,housing-surplus,2040-2049,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,NRI,,2.0
+bucket,housing-surplus,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,KOSTAT,,2.0
+bucket,housing-surplus,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,human-enhancement,2040-2049,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,1,True,False,NISTEP|Viking 刊,,2.0
+bucket,human-enhancement,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,human-enhancement,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,hydrogen,2040-2049,孤立,False,False,合意,6,2,限られる,高い,1.0,支持,暫定,2,True,False,China SAE|DNV,,2.0
+bucket,hydrogen,2050-2059,孤立,False,True,合意,7,1,限られる,,,支持,決め手なし,4,True,False,中国氢能联盟,,2.0
+bucket,hydrogen,2060-2069,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,SGERI,,2.0
+bucket,hydrogen,2070-2079,見込みなし,False,False,孤立,2,0,,,,,,2,True,False,,,2.0
+bucket,hydrogen,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ict-emissions-growth,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,マクマスター大学,,2.0
+bucket,ict-emissions-growth,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,ict-emissions-growth,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,inequality,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,inequality,2050-2059,合意,False,False,分岐,5,3,中程度,高い,1.0,支持,暫定,0,False,False,Chicago Fed|Pew Research Center|World Inequality Lab,,2.0
+bucket,inequality,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,OECD,,2.0
+bucket,inequality,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,inequality,2080-2100,分岐,True,False,分岐,4,2,限られる,中程度,0.75,支持,決め手なし,0,False,False,Earth4All|IVM,IVM,2.0
+bucket,inequality,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,infrastructure-renewal,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,infrastructure-renewal,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MHLW,,2.0
+bucket,infrastructure-renewal,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,interstellar,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2101-2200,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,第61回国際宇宙会議での発表,,2.0
+bucket,interstellar,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,interstellar,2401-2500,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,第61回国際宇宙会議での発表,,2.0
+bucket,interstellar,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,labor-shortage,2040-2049,孤立,False,False,分岐,4,2,限られる,高い,1.0,支持,暫定,0,False,False,リクルートワークス研究所|味水佑毅,,2.0
+bucket,labor-shortage,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,labor-shortage,2060-2069,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,0,False,False,IAB|社人研,,2.0
+bucket,labor-shortage,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Destatis,,2.0
+bucket,labor-shortage,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,leo-constellation-growth,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,leo-constellation-growth,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-run-depopulation,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-run-depopulation,2101-2200,見込みなし,False,False,分岐,5,0,,,,,,0,False,True,,,2.0
+bucket,long-run-depopulation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-run-depopulation,2301-2400,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,long-run-depopulation,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-archiving,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-archiving,2501-2600,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,コーネル大学図書館（Cornell University Library）,,2.0
+bucket,long-term-archiving,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-archiving,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-archiving,3001-,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,2,True,False,ETH Zurich,,2.0
+bucket,long-term-civilization,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-civilization,2101-2200,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ニューヨーク市立大学,,2.0
+bucket,long-term-civilization,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-civilization,2301-2400,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）,,2.0
+bucket,long-term-civilization,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-civilization,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Stephen Hawking,,2.0
+bucket,long-term-civilization,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-civilization,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-civilization,3001-,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ニューヨーク市立大学,,2.0
+bucket,long-term-thinking,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-thinking,2101-2200,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,long-term-thinking,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-thinking,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-thinking,2601-2700,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,long-term-thinking,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-thinking,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,long-term-thinking,2901-3000,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,long-term-thinking,3001-,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,material-use-growth,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,material-use-growth,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IAI,,2.0
+bucket,material-use-growth,2060-2069,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,OECD|UNEP,,2.0
+bucket,material-use-growth,2070-2079,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,LBNL,,2.0
+bucket,material-use-growth,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,materials-revolution,2040-2049,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,NIC|NISTEP,,2.0
+bucket,materials-revolution,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,GO-Science,,2.0
+bucket,materials-revolution,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,migration,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ONS,,2.0
+bucket,migration,2050-2059,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,1,True,False,IEP|World Bank,,2.0
+bucket,migration,2060-2069,孤立,False,False,分岐,3,2,限られる,高い,1.0,支持,暫定,0,False,False,Census Bureau|Pew Research Center,,2.0
+bucket,migration,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Pew Research Center,,2.0
+bucket,migration,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Census Bureau,,2.0
+bucket,migration,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,mobility-transformation,2040-2049,孤立,False,False,合意,13,2,限られる,高い,1.0,支持,暫定,8,True,False,BNEF|NISTEP,,2.0
+bucket,mobility-transformation,2050-2059,分岐,False,False,分岐,9,2,限られる,低い,0.5,拮抗,決め手なし,5,True,False,EIA,EUROCONTROL,2.0
+bucket,mobility-transformation,2060-2069,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,VTPI,,2.0
+bucket,mobility-transformation,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,mobility-transformation,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,molecular-data-storage,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials,,2.0
+bucket,molecular-data-storage,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,multipolarity,2040-2049,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,0,False,False,ESPAS|NIC,,2.0
+bucket,multipolarity,2050-2059,分岐,False,False,分岐,4,3,中程度,中程度,0.67,支持,未決,1,True,False,CEIP|DCDC,Wang Wen・Li Han,2.0
+bucket,multipolarity,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,network-energy-growth,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,network-energy-growth,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,JST LCS,,2.0
+bucket,network-energy-growth,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-fission,2040-2049,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,3,True,False,CNEA|NISTEP,,2.0
+bucket,nuclear-fission,2050-2059,分岐,False,False,分岐,5,2,限られる,低い,0.5,拮抗,決め手なし,2,True,False,IAEA,EIA,2.0
+bucket,nuclear-fission,2060-2069,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,CGN|CNEA|DNV,,2.0
+bucket,nuclear-fission,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-fission,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-waste,2040-2049,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,2,True,False,NISTEP,,2.0
+bucket,nuclear-waste,2050-2059,見込みなし,False,False,孤立,2,0,,,,,,2,True,False,,,2.0
+bucket,nuclear-waste,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-waste,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,BASE,,2.0
+bucket,nuclear-waste,2080-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-waste,2101-2200,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,MSIT|世界原子力協会,,2.0
+bucket,nuclear-waste,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-waste,2301-2400,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-waste,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-waste,2501-2600,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-waste,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-waste,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,nuclear-waste,2901-3000,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,nuclear-waste,3001-,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ocean-change,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UNEP,,2.0
+bucket,ocean-change,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,LSCE,,2.0
+bucket,ocean-change,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,ocean-change,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UNEP,,2.0
+bucket,ocean-change,2080-2100,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,IPBES|文部科学省・気象庁,,2.0
+bucket,ocean-change,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ocean-change,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+bucket,ocean-change,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ocean-economy,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,ocean-economy,2050-2059,孤立,False,False,孤立,3,1,限られる,,,支持,決め手なし,1,True,False,UCSB,,2.0
+bucket,ocean-economy,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,oil-demand-peak,2040-2049,分岐,False,False,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,CNPC ETRI,OPEC,2.0
+bucket,oil-demand-peak,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,反対,暫定,0,False,False,,IEA|OPEC,2.0
+bucket,oil-demand-peak,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,oil-to-chemicals,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,oil-to-chemicals,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CNPC ETRI,,2.0
+bucket,oil-to-chemicals,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ozone-layer-recovery,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,ozone-layer-recovery,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,WMO,,2.0
+bucket,ozone-layer-recovery,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pandemic-risk,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CGD,,2.0
+bucket,pandemic-risk,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Ginkgo Bioworks,,2.0
+bucket,pandemic-risk,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pandemic-risk,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pandemic-risk,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PNAS,,2.0
+bucket,pandemic-risk,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pension-strain,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pension-strain,2070-2079,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,EC|NABO,,2.0
+bucket,pension-strain,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,polar-arctic,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,DCDC,,2.0
+bucket,polar-arctic,2050-2059,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,IPCC|UCLA,,2.0
+bucket,polar-arctic,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,polar-arctic,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,polar-arctic,2080-2100,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,Ting Wei・Qing Yan・Wei Qi・Minghu Ding・Chuya Wang（中国気象科学研究院、中国科学院 大気物理研究所、武漢大学）,,2.0
+bucket,polar-arctic,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,pollution,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ,,2.0
+bucket,pollution,2050-2059,孤立,False,False,分岐,3,2,限られる,高い,1.0,支持,暫定,0,False,False,EMF|Roland Geyer・Jenna R. Jambeck・Kara Lavender Law,,2.0
+bucket,pollution,2060-2069,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,OECD,,2.0
+bucket,pollution,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,population-decline-developed,2040-2049,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,ESPAS|ISTAT|KOSTAT,,2.0
+bucket,population-decline-developed,2050-2059,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,MLIT|国务院|社人研,,2.0
+bucket,population-decline-developed,2060-2069,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,IIASA|社人研,,2.0
+bucket,population-decline-developed,2070-2079,合意,False,False,分岐,7,5,十分,高い,1.0,支持,確立,0,False,False,Destatis|JCER|KOSTAT|PKU|社人研,,2.0
+bucket,population-decline-developed,2080-2100,合意,False,False,合意,8,3,中程度,高い,1.0,支持,暫定,1,False,False,Eurostat|IHME|UN DESA,,2.0
+bucket,population-decline-developed,2101-2200,孤立,False,False,分岐,2,1,限られる,,,支持,決め手なし,0,False,False,社人研,,2.0
+bucket,population-decline-developed,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,population-peak,2040-2049,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,1,True,False,INSEE,,2.0
+bucket,population-peak,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,IHME,,2.0
+bucket,population-peak,2060-2069,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,IHME|UN DESA,,2.0
+bucket,population-peak,2070-2079,分岐,False,False,分岐,5,3,中程度,中程度,0.67,支持,未決,0,False,True,IBGE|INSEE,ABS,2.0
+bucket,population-peak,2080-2100,分岐,False,False,分岐,8,6,十分,高い,0.83,支持,確立,0,False,False,Census Bureau|IHME|SASS|UN DESA|WIC,Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか,2.0
+bucket,population-peak,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,population-peak,2201-2300,孤立,False,False,分岐,3,1,限られる,,,支持,決め手なし,0,False,True,UN DESA,,2.0
+bucket,population-peak,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,quantum,2040-2049,合意,False,False,合意,6,5,十分,高い,1.0,支持,確立,0,False,False,BCG|BSI|EC|GRI|NISTEP,,2.0
+bucket,quantum,2050-2059,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,1,True,False,GRI|NISTEP,,2.0
+bucket,quantum,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,radical-life-extension,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,radical-life-extension,2080-2100,分岐,False,False,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）,S. Jay Olshansky（イリノイ大学シカゴ校）ほか,2.0
+bucket,radical-life-extension,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,rail-modal-shift,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,rail-modal-shift,2050-2059,孤立,False,False,分岐,5,2,限られる,高い,1.0,反対,暫定,0,False,False,,ECA|IEA,2.0
+bucket,rail-modal-shift,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,renewable-carbon-feedstock,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,renewable-carbon-feedstock,2050-2059,見込みなし,False,False,孤立,2,0,,,,,,1,True,False,,,2.0
+bucket,renewable-carbon-feedstock,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,resource-scarcity,2040-2049,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,ESPAS|NISTEP|S&P Global,,2.0
+bucket,resource-scarcity,2050-2059,孤立,False,False,分岐,6,2,限られる,高い,1.0,支持,暫定,2,True,False,EC|GPRI,,2.0
+bucket,resource-scarcity,2060-2069,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NJFU,,2.0
+bucket,resource-scarcity,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,resource-scarcity,2080-2100,孤立,False,False,合意,3,2,限られる,高い,1.0,支持,暫定,0,False,False,Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）|IAEA,,2.0
+bucket,resource-scarcity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,resource-scarcity,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,resource-scarcity,2301-2400,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,IFDC,2.0
+bucket,resource-scarcity,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,sea-level-rise,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NOC,,2.0
+bucket,sea-level-rise,2050-2059,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,DCDC|MNR|NOAA,,2.0
+bucket,sea-level-rise,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,sea-level-rise,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,sea-level-rise,2080-2100,合意,False,False,合意,6,4,中程度,高い,1.0,支持,暫定,0,False,False,EC|IPCC|NOAA|文部科学省・気象庁,,2.0
+bucket,sea-level-rise,2101-2200,孤立,False,False,孤立,5,2,限られる,高い,1.0,支持,暫定,0,False,False,IPCC|NOAA,,2.0
+bucket,sea-level-rise,2201-2300,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+bucket,sea-level-rise,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,sea-level-rise,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,sea-level-rise,3001-,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+bucket,secularization,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,secularization,2050-2059,分岐,True,False,分岐,2,1,限られる,,,拮抗,決め手なし,0,False,False,Pew Research Center,Pew Research Center,2.0
+bucket,secularization,2060-2069,孤立,False,False,分岐,2,1,限られる,,,反対,決め手なし,0,False,False,,Pew Research Center,2.0
+bucket,secularization,2070-2079,分岐,True,False,分岐,2,1,限られる,,,拮抗,決め手なし,0,False,False,Pew Research Center,Pew Research Center,2.0
+bucket,secularization,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,shipping-fuel-transition,2040-2049,見込みなし,False,False,地域内合意,3,0,,,,,,3,True,False,,,2.0
+bucket,shipping-fuel-transition,2050-2059,分岐,False,True,分岐,12,3,中程度,中程度,0.67,反対,未決,6,True,False,DNV,3E|EIA,2.0
+bucket,shipping-fuel-transition,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,shipping-fuel-transition,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,single-person-households,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ISTAT,,2.0
+bucket,single-person-households,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,soil-degradation,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,soil-degradation,2050-2059,合意,False,False,分岐,4,3,中程度,高い,1.0,支持,暫定,0,False,False,CAS|PBL|SQU,,2.0
+bucket,soil-degradation,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,soil-degradation,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Unibas,,2.0
+bucket,soil-degradation,2080-2100,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,soil-degradation,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-economy,2040-2049,合意,False,False,合意,10,4,中程度,高い,1.0,支持,暫定,4,False,False,ESA|NIC|NISTEP|シティグループ（Citi）の Citi GPS,,2.0
+bucket,space-economy,2050-2059,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,2,True,False,DCDC|NISTEP,,2.0
+bucket,space-economy,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-exploration-spread,2040-2049,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,2,True,False,NIC,,2.0
+bucket,space-exploration-spread,2050-2059,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,2,True,False,DCDC,,2.0
+bucket,space-exploration-spread,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-hazards,2040-2049,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,CAS,,2.0
+bucket,space-hazards,2050-2059,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,DCDC,,2.0
+bucket,space-hazards,2060-2069,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,NASA,2.0
+bucket,space-hazards,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-hazards,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MIT,,2.0
+bucket,space-hazards,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,space-hazards,2201-2300,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,0,False,False,ESA|IADC|NASA,,2.0
+bucket,space-hazards,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-hazards,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-hazards,2801-2900,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+bucket,space-hazards,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-mass-settlement,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-mass-settlement,2080-2100,孤立,False,False,分岐,2,1,限られる,,,反対,決め手なし,1,True,False,,Martin Rees,2.0
+bucket,space-mass-settlement,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-settlement,2040-2049,孤立,False,False,合意,6,1,限られる,,,支持,決め手なし,4,True,False,NISTEP,,2.0
+bucket,space-settlement,2050-2059,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,NISTEP,,2.0
+bucket,space-settlement,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-settlement,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,space-settlement,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ワイル・コーネル医科大学,,2.0
+bucket,space-settlement,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,storage-batteries,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,storage-batteries,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,storage-batteries,2060-2069,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,storage-batteries,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,subsea-cable-risk,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,subsea-cable-risk,2080-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NOC,,2.0
+bucket,subsea-cable-risk,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,supersonic-air-travel,2040-2049,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,supersonic-air-travel,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,supply-chain-regionalization,2040-2049,見込みなし,False,False,孤立,2,0,,,,,,1,True,False,,,2.0
+bucket,supply-chain-regionalization,2050-2059,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,Deutsche Post DHL,,2.0
+bucket,supply-chain-regionalization,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,tech-realization-acceleration,2040-2049,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MSIT,,2.0
+bucket,tech-realization-acceleration,2050-2059,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,transport-demand-growth,2040-2049,合意,False,False,合意,5,3,中程度,高い,1.0,支持,暫定,1,False,False,Airbus|Boeing|COMAC,,2.0
+bucket,transport-demand-growth,2050-2059,分岐,False,False,分岐,9,6,十分,高い,0.83,支持,確立,0,False,True,EUROCONTROL|FHWA|IATA|IEA|国連アジア太平洋経済社会委員会（ESCAP）事務局,味水佑毅,2.0
+bucket,transport-demand-growth,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,urban-air-mobility,2040-2049,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,Rodney Brooks,2.0
+bucket,urban-air-mobility,2050-2059,分岐,False,True,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,Roland Berger,Valour Consultancy,2.0
+bucket,urban-air-mobility,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,urbanization,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,urbanization,2050-2059,孤立,False,False,分岐,5,1,限られる,,,支持,決め手なし,0,False,True,UN DESA,,2.0
+bucket,urbanization,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,values-shift,2040-2049,孤立,False,False,分岐,2,1,限られる,,,支持,決め手なし,0,False,False,NIC,,2.0
+bucket,values-shift,2050-2059,見込みなし,False,False,合意,3,0,,,,,,3,True,False,,,2.0
+bucket,values-shift,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,vector-borne-disease-spread,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,vector-borne-disease-spread,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,LSHTM,,2.0
+bucket,vector-borne-disease-spread,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,water-stress,2040-2049,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,WRI,,2.0
+bucket,water-stress,2050-2059,分岐,True,False,分岐,5,4,中程度,高い,0.88,支持,暫定,0,False,False,BNU|CAGS|DCDC|WRI,CAGS,2.0
+bucket,water-stress,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,water-stress,2070-2079,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,USFS,,2.0
+bucket,water-stress,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,weather-modification,2040-2049,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,weather-modification,2050-2059,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+bucket,weather-modification,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,whole-brain-emulation,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,whole-brain-emulation,2101-2200,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ジョージ・メイソン大学,,2.0
+bucket,whole-brain-emulation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,windstorm-change,2070-2079,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,windstorm-change,2080-2100,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,EC,2.0
+bucket,windstorm-change,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,work-transformation,2040-2049,孤立,False,False,合意,4,2,限られる,高い,1.0,支持,暫定,1,True,False,CCID|NIC,,2.0
+bucket,work-transformation,2050-2059,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Pew Research Center,,2.0
+bucket,work-transformation,2060-2069,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,work-transformation,2070-2079,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+bucket,work-transformation,2080-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+bucket,work-transformation,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,AI Impacts,,2.0
+bucket,work-transformation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,africa-population-growth,2040-2100,合意,False,False,合意,7,3,中程度,高い,1.0,支持,暫定,0,False,False,IHME|Pew Research Center|UN DESA,,2.0
+period,africa-population-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ageing,2040-2100,合意,False,False,分岐,19,14,十分,高い,1.0,支持,確立,1,False,False,ABS|CAO|Census Bureau|EC|Eurostat|IBGE|KOSTAT|Medicare Trustees|ONS|PKU|PKU-Lancet Commission|UN DESA|WHO|社人研,,2.0
+period,ageing,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,agi,2040-2100,分岐,False,False,分岐,8,4,中程度,中程度,0.75,支持,未決,0,False,False,AI Impacts|FHI|Rodney Brooks,AI2,2.0
+period,agi,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ai-diffusion,2040-2100,合意,False,False,合意,7,4,中程度,高い,1.0,支持,暫定,1,False,False,DCDC|ESPAS|NIC|PWBM,,2.0
+period,ai-diffusion,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,antimicrobial-resistance,2040-2100,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,1,True,False,IHME|薬剤耐性に関するレビュー（Review on Antimicrobial Resistance）,,2.0
+period,antimicrobial-resistance,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,astronomical-events,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,astronomical-events,2301-2400,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,astronomical-events,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,astronomical-events,2601-2700,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2701-2800,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2801-2900,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,astronomical-events,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,automation-robotics,2040-2100,合意,False,False,合意,9,6,十分,高い,1.0,支持,確立,2,False,False,AI Impacts|BofA|Citi|MRI|NISTEP|スイスの金融機関,,2.0
+period,automation-robotics,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,biodiversity-loss,2040-2100,合意,False,False,分岐,8,4,中程度,高い,1.0,支持,暫定,0,False,False,ESPAS|IPBES|MEE|UA,,2.0
+period,biodiversity-loss,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,biotech-genomics,2040-2100,孤立,False,False,合意,5,2,限られる,高い,1.0,支持,暫定,2,True,False,NISTEP|WBF,,2.0
+period,biotech-genomics,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,brain-science-medicine,2040-2100,孤立,False,False,孤立,4,1,限られる,,,支持,決め手なし,0,False,False,NISTEP,,2.0
+period,brain-science-medicine,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,calendar-time,2040-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,calendar-time,2101-2200,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,calendar-time,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,calendar-time,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,calendar-time,2701-2800,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,"Nenad Gajić（History of Geo- and Space Sciences, Copernicus Publications）",,2.0
+period,calendar-time,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,calendar-time,2901-3000,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,calendar-time,3001-,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,carbon-dioxide-removal,2040-2100,孤立,False,False,合意,9,1,限られる,,,支持,決め手なし,5,True,False,NISTEP,,2.0
+period,carbon-dioxide-removal,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,carbon-neutrality,2040-2100,分岐,False,False,分岐,51,10,十分,高い,0.85,反対,確立,21,True,True,DNV|NISTEP,DNV|EC|EIA|ESPAS|ICCSD|IEA|IMO|MLIT|NGFS,2.0
+period,carbon-neutrality,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ccus-scale-up,2040-2100,孤立,False,False,分岐,6,1,限られる,,,反対,決め手なし,4,True,False,,EIA,2.0
+period,ccus-scale-up,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,china-overtakes-us,2040-2100,分岐,False,False,分岐,9,8,十分,中程度,0.75,支持,未決,0,False,False,Cebr|Goldman Sachs|IHME|Lowy Institute|MRI|北京大学 新構造経済学研究院,George Friedman|JCER,2.0
+period,china-overtakes-us,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,china-trajectory,2040-2100,分岐,False,False,分岐,14,4,中程度,低い,0.5,拮抗,未決,4,True,True,CAE|ESPAS,CASS|SASS,2.0
+period,china-trajectory,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,chronic-disease-burden,2040-2100,合意,False,False,合意,22,11,十分,高い,1.0,支持,確立,0,False,False,CAO|CDC|IARC|IDF|IHME|MGH|MHLW|WHO|世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）|米国眼科学会|首都医科大学 北京天壇医院,,2.0
+period,chronic-disease-burden,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,circular-economy,2040-2100,分岐,False,False,分岐,20,7,十分,中程度,0.71,反対,未決,12,True,False,BGS|IEA,Defra|OECD|UNEP IETC|World Bank|ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ,2.0
+period,circular-economy,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-tipping,2040-2100,分岐,False,False,分岐,3,3,中程度,中程度,0.67,支持,未決,0,False,False,Flores et al.|UCPH,IPCC,2.0
+period,climate-tipping,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-tipping,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-tipping,2301-2400,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,University of Washington,,2.0
+period,climate-tipping,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-warming,2040-2100,合意,False,False,分岐,24,9,十分,高い,1.0,支持,確立,0,False,True,Carbon Brief|DNV|Earth4All|MEE|MIT|Met Office|OECD|Rhodium Group|文部科学省・気象庁,,2.0
+period,climate-warming,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MIT,,2.0
+period,climate-warming,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-warming,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,climate-warming,2901-3000,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+period,climate-warming,3001-,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PIK,,2.0
+period,compute-demand-growth,2040-2100,合意,False,False,分岐,15,8,十分,高い,1.0,支持,確立,2,False,False,DNV|HFUT|IIASA|JST LCS|SRC|UJS|Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials|YNNU,,2.0
+period,compute-demand-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,compute-demand-growth,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,compute-demand-growth,2301-2400,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,ポーツマス大学,,2.0
+period,compute-demand-growth,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,compute-demand-growth,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ポーツマス大学,,2.0
+period,compute-demand-growth,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,computing-limits,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,computing-limits,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,computing-limits,2201-2300,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MIT,,2.0
+period,computing-limits,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,computing-limits,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,computing-limits,2601-2700,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CERN,,2.0
+period,computing-limits,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,conflict-war,2040-2100,分岐,False,True,分岐,5,2,限られる,低い,0.5,拮抗,決め手なし,0,False,True,George Friedman,PRIO,2.0
+period,conflict-war,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,connectivity,2040-2100,合意,False,False,合意,5,3,中程度,高い,1.0,支持,暫定,1,False,False,DCDC|GSMA|NIC,,2.0
+period,connectivity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,cooling-demand,2040-2100,孤立,False,False,孤立,4,2,限られる,高い,1.0,支持,暫定,1,True,False,DNV|IEA,,2.0
+period,cooling-demand,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,critical-mineral-demand,2040-2100,合意,False,False,分岐,14,3,中程度,高い,1.0,支持,暫定,5,False,True,CSU|IEA|S&P Global,,2.0
+period,critical-mineral-demand,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,data-traffic-growth,2040-2100,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,ADEME・Arcep|GSMA|JST LCS,,2.0
+period,data-traffic-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,debt,2040-2100,分岐,False,False,分岐,13,10,十分,高い,0.85,支持,確立,0,False,False,BMF|CAO|CASS|EC|GAO|MHLW|NABO|OECD|Treasury,Australian Treasury|EC,2.0
+period,debt,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,democracy-governance,2040-2100,合意,False,False,分岐,6,4,中程度,高い,1.0,支持,暫定,0,False,False,DCDC|ESPAS|NIC|Pew Research Center,,2.0
+period,democracy-governance,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,digital-time-limits,2040-2100,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,Apple|Microsoft,,2.0
+period,digital-time-limits,2101-2200,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,Microsoft|宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）,,2.0
+period,digital-time-limits,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,pandas development team,,2.0
+period,digital-time-limits,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,digital-time-limits,2401-2500,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,kernel.org|xfsprogs の開発コミュニティ,,2.0
+period,digital-time-limits,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,economic-power-shift,2040-2100,合意,False,False,合意,10,8,十分,高い,1.0,支持,確立,1,False,False,ADB|CEIP|CEPII|DCDC|ESPAS|OECD|Xia Qingjie|スタンフォード大学,,2.0
+period,economic-power-shift,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,education-attainment-rise,2040-2100,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,WIC,,2.0
+period,education-attainment-rise,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,education-skills,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,education-skills,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,electricity-demand-growth,2040-2100,合意,False,False,分岐,7,5,十分,高い,1.0,支持,確立,1,False,False,CNPC ETRI|DNV|IEEJ|RTE|SGERI,,2.0
+period,electricity-demand-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,energy-demand-peak,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,SGERI,,2.0
+period,energy-demand-peak,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,energy-self-sufficiency,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,energy-self-sufficiency,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,energy-transition,2040-2100,分岐,False,False,分岐,28,9,十分,中程度,0.61,支持,未決,11,True,False,CNPC ETRI|DCDC|DNV|EIA|MTI|NISTEP,EIA|ExxonMobil|IEA|IEEJ,2.0
+period,energy-transition,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,existential-risk,2040-2100,分岐,True,False,分岐,3,2,限られる,中程度,0.75,支持,決め手なし,0,False,False,FHI|FRI,FRI,2.0
+period,existential-risk,2101-2200,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,オックスフォード大学,,2.0
+period,existential-risk,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,existential-risk,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,existential-risk,2401-2500,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,FRI,,2.0
+period,existential-risk,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,extreme-weather,2040-2100,合意,False,False,合意,8,6,十分,高い,1.0,支持,確立,0,False,False,EC|IPCC|MEE|Met Office|NOAA|文部科学省・気象庁,,2.0
+period,extreme-weather,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,food-system,2040-2100,合意,False,False,合意,5,4,中程度,高い,1.0,支持,暫定,1,False,False,DCDC|MEE|NRI|WRI,,2.0
+period,food-system,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,fusion,2040-2100,孤立,False,False,合意,11,2,限られる,高い,1.0,支持,暫定,8,True,False,ICL|NISTEP,,2.0
+period,fusion,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,geologic-hazards,2040-2100,合意,False,False,合意,7,4,中程度,高い,1.0,支持,暫定,0,False,False,HERP|IPCC|NISTEP|USGS,,2.0
+period,geologic-hazards,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UoB,,2.0
+period,geologic-hazards,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,glacier-loss,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,PSU,,2.0
+period,glacier-loss,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,global-governance,2040-2100,分岐,False,False,分岐,10,4,中程度,低い,0.5,拮抗,未決,0,False,True,DCDC|Yang Jiemian,ESPAS|NIC,2.0
+period,global-governance,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,growth-slowdown,2040-2100,分岐,False,False,分岐,15,11,十分,高い,0.82,支持,確立,1,True,False,Australian Treasury|BOK|CAO|CASS|EC|IMF|JCER|MRI|OECD,Chicago Fed|Open Philanthropy,2.0
+period,growth-slowdown,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,health-longevity,2040-2100,合意,False,False,分岐,13,8,十分,高い,1.0,支持,確立,2,False,False,Census Bureau|EC|IBGE|IHME|KOSTAT|MRI|PKU|社人研,,2.0
+period,health-longevity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,health-longevity,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,UN DESA,,2.0
+period,health-longevity,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,health-spending-growth,2040-2100,合意,False,False,分岐,7,5,十分,高い,1.0,支持,確立,0,False,False,CAO|EC|GAO|HMU|PKU,,2.0
+period,health-spending-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,heat-exposure,2040-2100,合意,False,False,合意,8,3,中程度,高い,1.0,支持,暫定,1,False,False,EC|WUR|筑波大,,2.0
+period,heat-exposure,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,heavy-industry-decarbonization,2040-2100,分岐,False,False,分岐,14,4,中程度,中程度,0.75,反対,未決,8,True,False,TYUT,EIA|IEA|国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ,2.0
+period,heavy-industry-decarbonization,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,housing-surplus,2040-2100,孤立,False,False,孤立,3,2,限られる,高い,1.0,支持,暫定,0,False,False,KOSTAT|NRI,,2.0
+period,housing-surplus,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,human-enhancement,2040-2100,孤立,False,False,合意,6,2,限られる,高い,1.0,支持,暫定,2,True,False,NISTEP|Viking 刊,,2.0
+period,human-enhancement,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,hydrogen,2040-2100,合意,False,False,合意,17,4,中程度,高い,1.0,支持,暫定,8,False,False,China SAE|DNV|SGERI|中国氢能联盟,,2.0
+period,hydrogen,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ict-emissions-growth,2040-2100,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,マクマスター大学,,2.0
+period,ict-emissions-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,inequality,2040-2100,分岐,True,False,分岐,10,6,十分,高い,0.92,支持,確立,0,False,False,Chicago Fed|Earth4All|IVM|OECD|Pew Research Center|World Inequality Lab,IVM,2.0
+period,inequality,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,infrastructure-renewal,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MHLW,,2.0
+period,infrastructure-renewal,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,interstellar,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,interstellar,2101-2200,孤立,False,True,孤立,2,1,限られる,,,支持,決め手なし,1,True,False,第61回国際宇宙会議での発表,,2.0
+period,interstellar,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,interstellar,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,interstellar,2401-2500,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,第61回国際宇宙会議での発表,,2.0
+period,interstellar,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,labor-shortage,2040-2100,合意,False,False,分岐,9,5,中程度,高い,1.0,支持,暫定,1,False,False,Destatis|IAB|リクルートワークス研究所|味水佑毅|社人研,,2.0
+period,labor-shortage,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,leo-constellation-growth,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,leo-constellation-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-run-depopulation,2040-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-run-depopulation,2101-2200,見込みなし,False,False,分岐,5,0,,,,,,0,False,True,,,2.0
+period,long-run-depopulation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-run-depopulation,2301-2400,見込みなし,False,False,孤立,1,0,,,,,,0,False,False,,,2.0
+period,long-run-depopulation,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-archiving,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-archiving,2501-2600,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,コーネル大学図書館（Cornell University Library）,,2.0
+period,long-term-archiving,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-archiving,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-archiving,3001-,孤立,False,False,合意,3,1,限られる,,,支持,決め手なし,2,True,False,ETH Zurich,,2.0
+period,long-term-civilization,2040-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-civilization,2101-2200,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ニューヨーク市立大学,,2.0
+period,long-term-civilization,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-civilization,2301-2400,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）,,2.0
+period,long-term-civilization,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-civilization,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Stephen Hawking,,2.0
+period,long-term-civilization,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-civilization,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-civilization,3001-,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ニューヨーク市立大学,,2.0
+period,long-term-thinking,2040-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-thinking,2101-2200,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,long-term-thinking,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-thinking,2501-2600,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-thinking,2601-2700,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,long-term-thinking,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-thinking,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,long-term-thinking,2901-3000,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,long-term-thinking,3001-,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,material-use-growth,2040-2100,合意,False,False,合意,5,4,中程度,高い,1.0,支持,暫定,1,False,False,IAI|LBNL|OECD|UNEP,,2.0
+period,material-use-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,materials-revolution,2040-2100,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,1,False,False,GO-Science|NIC|NISTEP,,2.0
+period,materials-revolution,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,migration,2040-2100,合意,False,False,分岐,9,5,十分,高い,1.0,支持,確立,1,False,False,Census Bureau|IEP|ONS|Pew Research Center|World Bank,,2.0
+period,migration,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,mobility-transformation,2040-2100,分岐,False,False,分岐,25,5,十分,高い,0.8,支持,確立,13,True,False,BNEF|EIA|NISTEP|VTPI,EUROCONTROL,2.0
+period,mobility-transformation,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,molecular-data-storage,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials,,2.0
+period,molecular-data-storage,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,multipolarity,2040-2100,分岐,False,False,分岐,7,5,十分,高い,0.8,支持,確立,1,True,False,CEIP|DCDC|ESPAS|NIC,Wang Wen・Li Han,2.0
+period,multipolarity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,network-energy-growth,2040-2100,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,JST LCS,,2.0
+period,network-energy-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-fission,2040-2100,分岐,False,False,分岐,14,6,十分,高い,0.83,支持,確立,6,True,False,CGN|CNEA|DNV|IAEA|NISTEP,EIA,2.0
+period,nuclear-fission,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-waste,2040-2100,孤立,False,False,合意,8,2,限られる,高い,1.0,支持,暫定,6,True,False,BASE|NISTEP,,2.0
+period,nuclear-waste,2101-2200,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,MSIT|世界原子力協会,,2.0
+period,nuclear-waste,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-waste,2301-2400,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,nuclear-waste,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-waste,2501-2600,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,nuclear-waste,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-waste,2801-2900,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,nuclear-waste,2901-3000,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,nuclear-waste,3001-,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ocean-change,2040-2100,合意,False,False,合意,7,4,中程度,高い,1.0,支持,暫定,0,False,False,IPBES|LSCE|UNEP|文部科学省・気象庁,,2.0
+period,ocean-change,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ocean-change,2201-2300,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+period,ocean-change,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ocean-economy,2040-2100,孤立,False,False,孤立,4,1,限られる,,,支持,決め手なし,1,True,False,UCSB,,2.0
+period,ocean-economy,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,oil-demand-peak,2040-2100,分岐,False,False,分岐,4,3,中程度,中程度,0.67,反対,未決,0,False,False,CNPC ETRI,IEA|OPEC,2.0
+period,oil-demand-peak,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,oil-to-chemicals,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,CNPC ETRI,,2.0
+period,oil-to-chemicals,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,ozone-layer-recovery,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,WMO,,2.0
+period,ozone-layer-recovery,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,pandemic-risk,2040-2100,合意,False,False,合意,3,3,中程度,高い,1.0,支持,暫定,0,False,False,CGD|Ginkgo Bioworks|PNAS,,2.0
+period,pandemic-risk,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,pension-strain,2040-2100,孤立,False,False,孤立,2,2,限られる,高い,1.0,支持,暫定,0,False,False,EC|NABO,,2.0
+period,pension-strain,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,polar-arctic,2040-2100,合意,False,False,合意,5,4,中程度,高い,1.0,支持,暫定,0,False,False,DCDC|IPCC|Ting Wei・Qing Yan・Wei Qi・Minghu Ding・Chuya Wang（中国気象科学研究院、中国科学院 大気物理研究所、武漢大学）|UCLA,,2.0
+period,polar-arctic,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,pollution,2040-2100,合意,False,False,分岐,6,4,中程度,高い,1.0,支持,暫定,1,False,False,EMF|OECD|Roland Geyer・Jenna R. Jambeck・Kara Lavender Law|ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ,,2.0
+period,pollution,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,population-decline-developed,2040-2100,合意,False,False,分岐,23,13,十分,高い,1.0,支持,確立,1,False,True,Destatis|ESPAS|Eurostat|IHME|IIASA|ISTAT|JCER|KOSTAT|MLIT|PKU|UN DESA|国务院|社人研,,2.0
+period,population-decline-developed,2101-2200,孤立,False,False,分岐,2,1,限られる,,,支持,決め手なし,0,False,False,社人研,,2.0
+period,population-decline-developed,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,population-peak,2040-2100,分岐,False,False,分岐,20,9,十分,中程度,0.78,支持,未決,1,True,True,Census Bureau|IBGE|IHME|INSEE|SASS|UN DESA|WIC,ABS|Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか,2.0
+period,population-peak,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,population-peak,2201-2300,孤立,False,False,分岐,3,1,限られる,,,支持,決め手なし,0,False,True,UN DESA,,2.0
+period,population-peak,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,quantum,2040-2100,合意,False,False,合意,9,5,十分,高い,1.0,支持,確立,1,False,False,BCG|BSI|EC|GRI|NISTEP,,2.0
+period,quantum,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,radical-life-extension,2040-2100,分岐,False,False,分岐,2,2,限られる,低い,0.5,拮抗,決め手なし,0,False,False,Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）,S. Jay Olshansky（イリノイ大学シカゴ校）ほか,2.0
+period,radical-life-extension,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,rail-modal-shift,2040-2100,孤立,False,False,分岐,6,2,限られる,高い,1.0,反対,暫定,1,True,False,,ECA|IEA,2.0
+period,rail-modal-shift,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,renewable-carbon-feedstock,2040-2100,見込みなし,False,False,孤立,3,0,,,,,,2,True,False,,,2.0
+period,renewable-carbon-feedstock,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,resource-scarcity,2040-2100,合意,False,False,分岐,13,8,十分,高い,1.0,支持,確立,2,False,False,Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）|EC|ESPAS|GPRI|IAEA|NISTEP|NJFU|S&P Global,,2.0
+period,resource-scarcity,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,resource-scarcity,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,resource-scarcity,2301-2400,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,IFDC,2.0
+period,resource-scarcity,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,sea-level-rise,2040-2100,合意,False,False,合意,11,7,十分,高い,1.0,支持,確立,1,False,False,DCDC|EC|IPCC|MNR|NOAA|NOC|文部科学省・気象庁,,2.0
+period,sea-level-rise,2101-2200,孤立,False,False,孤立,5,2,限られる,高い,1.0,支持,暫定,0,False,False,IPCC|NOAA,,2.0
+period,sea-level-rise,2201-2300,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+period,sea-level-rise,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,sea-level-rise,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,sea-level-rise,3001-,孤立,False,False,孤立,2,1,限られる,,,支持,決め手なし,0,False,False,IPCC,,2.0
+period,secularization,2040-2100,分岐,True,False,分岐,7,1,限られる,,,拮抗,決め手なし,0,False,False,Pew Research Center,Pew Research Center,2.0
+period,secularization,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,shipping-fuel-transition,2040-2100,分岐,False,True,分岐,16,3,中程度,中程度,0.67,反対,未決,9,True,False,DNV,3E|EIA,2.0
+period,shipping-fuel-transition,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,single-person-households,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ISTAT,,2.0
+period,single-person-households,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,soil-degradation,2040-2100,合意,False,False,分岐,6,4,中程度,高い,1.0,支持,暫定,0,False,False,CAS|PBL|SQU|Unibas,,2.0
+period,soil-degradation,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-economy,2040-2100,合意,False,False,合意,15,5,十分,高い,1.0,支持,確立,5,False,False,DCDC|ESA|NIC|NISTEP|シティグループ（Citi）の Citi GPS,,2.0
+period,space-economy,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-exploration-spread,2040-2100,孤立,False,False,合意,6,2,限られる,高い,1.0,支持,暫定,4,True,False,DCDC|NIC,,2.0
+period,space-exploration-spread,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-hazards,2040-2100,分岐,False,False,分岐,5,4,中程度,中程度,0.75,支持,未決,1,True,False,CAS|DCDC|MIT,NASA,2.0
+period,space-hazards,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,space-hazards,2201-2300,合意,False,False,合意,4,3,中程度,高い,1.0,支持,暫定,0,False,False,ESA|IADC|NASA,,2.0
+period,space-hazards,2301-2400,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-hazards,2701-2800,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-hazards,2801-2900,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NASA,,2.0
+period,space-hazards,2901-3000,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-mass-settlement,2040-2100,孤立,False,False,分岐,2,1,限られる,,,反対,決め手なし,1,True,False,,Martin Rees,2.0
+period,space-mass-settlement,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-settlement,2040-2100,孤立,False,False,合意,8,1,限られる,,,支持,決め手なし,5,True,False,NISTEP,,2.0
+period,space-settlement,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-settlement,2401-2500,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,space-settlement,2501-2600,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ワイル・コーネル医科大学,,2.0
+period,space-settlement,2601-2700,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,storage-batteries,2040-2100,見込みなし,False,False,合意,3,0,,,,,,3,True,False,,,2.0
+period,storage-batteries,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,subsea-cable-risk,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,NOC,,2.0
+period,subsea-cable-risk,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,supersonic-air-travel,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,supersonic-air-travel,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,supply-chain-regionalization,2040-2100,孤立,False,True,合意,4,1,限られる,,,支持,決め手なし,1,True,False,Deutsche Post DHL,,2.0
+period,supply-chain-regionalization,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,tech-realization-acceleration,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,MSIT,,2.0
+period,tech-realization-acceleration,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,transport-demand-growth,2040-2100,分岐,False,False,分岐,14,9,十分,高い,0.89,支持,確立,1,True,True,Airbus|Boeing|COMAC|EUROCONTROL|FHWA|IATA|IEA|国連アジア太平洋経済社会委員会（ESCAP）事務局,味水佑毅,2.0
+period,transport-demand-growth,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,urban-air-mobility,2040-2100,分岐,False,True,分岐,3,3,中程度,中程度,0.67,反対,未決,0,False,False,Roland Berger,Rodney Brooks|Valour Consultancy,2.0
+period,urban-air-mobility,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,urbanization,2040-2100,孤立,False,False,分岐,5,1,限られる,,,支持,決め手なし,0,False,True,UN DESA,,2.0
+period,urbanization,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,values-shift,2040-2100,孤立,False,False,分岐,5,1,限られる,,,支持,決め手なし,3,True,False,NIC,,2.0
+period,values-shift,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,vector-borne-disease-spread,2040-2100,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,LSHTM,,2.0
+period,vector-borne-disease-spread,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,water-stress,2040-2100,分岐,True,False,分岐,8,5,十分,高い,0.9,支持,確立,0,False,False,BNU|CAGS|DCDC|USFS|WRI,CAGS,2.0
+period,water-stress,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,weather-modification,2040-2100,見込みなし,False,False,孤立,1,0,,,,,,1,True,False,,,2.0
+period,weather-modification,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,whole-brain-emulation,2040-2100,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,whole-brain-emulation,2101-2200,孤立,False,True,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,ジョージ・メイソン大学,,2.0
+period,whole-brain-emulation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,windstorm-change,2040-2100,孤立,False,False,孤立,1,1,限られる,,,反対,決め手なし,0,False,False,,EC,2.0
+period,windstorm-change,2101-2200,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0
+period,work-transformation,2040-2100,合意,False,False,合意,6,3,中程度,高い,1.0,支持,暫定,1,False,False,CCID|NIC|Pew Research Center,,2.0
+period,work-transformation,2101-2200,孤立,False,False,孤立,1,1,限られる,,,支持,決め手なし,0,False,False,AI Impacts,,2.0
+period,work-transformation,2201-2300,沈黙,False,False,沈黙,0,0,,,,,,0,False,False,,,2.0

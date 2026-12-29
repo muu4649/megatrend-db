@@ -1,0 +1,21 @@
+id: cao-kourei2025
+title: 令和 7 年版高齢社会白書（全体版）第 1 章第 2 節 2 健康・福祉
+publisher: 内閣府（CAO）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2025
+series: 高齢社会白書
+edition: null
+url: https://www8.cao.go.jp/kourei/whitepaper/w-2025/html/zenbun/s1_2_2.html
+other_urls:
+- https://www8.cao.go.jp/kourei/whitepaper/w-2025/html/zenbun/s1_1_1.html
+archive_url: null
+accessed: '2026-12-11'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

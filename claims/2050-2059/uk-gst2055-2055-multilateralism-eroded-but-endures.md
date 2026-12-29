@@ -12,24 +12,14 @@ domain: [政治]
 direction: 転換
 quantity: null
 conditions: シナリオではなく「将来の世界秩序」の章の中心の見立て。力が大国から中堅国・企業・都市などへ分散し続ける前提
-scenario: null
 trend_keys: [global-governance, multipolarity]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [課題ごとの連合で異なる規則と認証への対応, 国際協力の取り組みを確かめる観測とデータの共有]
 functions: [govern-trust, sense-measure]
 tech_domains: [金融・サービス・ビジネス方法, センサ・計測]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

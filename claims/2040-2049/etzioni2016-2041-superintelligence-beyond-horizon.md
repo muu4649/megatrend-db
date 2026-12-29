@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: フェロー193人に依頼し80人が回答（回答率41%）
 conditions: 2016年の匿名の調査。超知能の定義は Nick Bostrom のものを示して尋ねた。見通せる範囲は回答の区分の25年を指すと読める（担当の解釈）
-scenario: null
 trend_keys: [agi, existential-risk]
 stance: 反対
 trend_keys_proposed: []
 needs: [現在の AI の具体的な危険と便益への対処]
 functions: [decide-autonomy, govern-trust]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "No, the Experts Don't Think Superintelligent AI is a Threat to Humanity"
-  publisher: Oren Etzioni（アレン人工知能研究所（AI2））、MIT Technology Review 掲載
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2016
-  series: null
-  url: https://www.technologyreview.com/2016/09/20/70131/no-the-experts-dont-think-superintelligent-ai-is-a-threat-to-humanity/
-  accessed: 2026-12-10
-  language: en
+source_id: etzioni2016
+scenario_id: expert
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

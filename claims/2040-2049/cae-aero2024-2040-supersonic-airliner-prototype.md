@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の航空の分野の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに超音速旅客機の主要技術の攻略と飛行での検証を終えることが前提
-scenario: null
 trend_keys: [supersonic-air-travel, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [長距離の移動時間の短縮, 超音速飛行の騒音と燃料消費の低減, 高温に耐える機体とエンジンの材料]
 functions: [move-transport, heat-manage, lightweight]
 tech_domains: [輸送機器・モビリティ, 材料・化学]
-source:
-  title: 航空工程科技未来20年发展战略研究（Development Strategy of Aeronautical Engineering Science and Technology in the Next 20 Years）
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.007
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-aero2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

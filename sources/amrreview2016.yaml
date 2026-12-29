@@ -1,0 +1,20 @@
+id: amrreview2016
+title: 'Tackling Drug-Resistant Infections Globally: Final Report and Recommendations'
+publisher: 薬剤耐性に関するレビュー（Review on Antimicrobial Resistance）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2016
+series: null
+edition: null
+url: https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: no-action
+  type: 現行政策
+  name: 対策をとらない場合（薬剤耐性に関するレビュー、KPMG とランド研究所の分析）

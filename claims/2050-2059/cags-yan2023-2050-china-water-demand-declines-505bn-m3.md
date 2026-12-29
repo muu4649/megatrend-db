@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2013年の実績の頭打ちの値が6183億m³。推計の途中では2025年5828億m³、2030年5529億m³
 conditions: 15か国の経験を制約にした数理の推計（灰色モデル・回帰・原単位など）を実績で補正した1本の推計で、複数のシナリオは示していない
-scenario: null
 trend_keys: [water-stress, food-system]
 stance: 反対
 trend_keys_proposed: []
 needs: [農業の節水と灌漑の効率化, 生態系に回す水の確保, 地域間の水の融通]
 functions: [water-supply, food-produce, sense-measure]
 tech_domains: [水処理・環境, 農業・食品]
-source:
-  title: Analysis of Demand and Structural Changes in China's Water Resources over the Next 30 Years
-  publisher: 中国地質科学院（CAGS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2023
-  series: Water 15(4), 745
-  url: https://www.mdpi.com/2073-4441/15/4/745
-  accessed: 2026-12-14
-  language: en
+source_id: cags-yan2023
+scenario_id: main
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

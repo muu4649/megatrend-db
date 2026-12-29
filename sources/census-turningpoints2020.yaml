@@ -1,0 +1,20 @@
+id: census-turningpoints2020
+title: Demographic Turning Points for the United States - Population Projections for 2020 to 2060（Current Population Reports P25-1144）
+publisher: 国勢調査局（Census Bureau）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2020
+series: Current Population Reports
+edition: null
+url: https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1144.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

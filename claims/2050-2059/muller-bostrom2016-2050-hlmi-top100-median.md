@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 同じ群の10%の年は2024年、90%の年は2070年。全回答の50%の年の中央値は2040年、平均は2081年
 conditions: 人の科学の営みが大きな混乱なく続くと仮定した問い。2012〜2013年の調査で、AI 分野で引用の多い上位100人の研究者（TOP100）の群の回答
-scenario: null
 trend_keys: [agi, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [高度な AI の安全性の確保, AI の開発と利用の統治の仕組み]
 functions: [decide-autonomy, compute, govern-trust]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Future Progress in Artificial Intelligence: A Survey of Expert Opinion（Fundamental Issues of Artificial Intelligence, Synthese Library）"
-  publisher: オックスフォード大学 人類の未来研究所（FHI）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://nickbostrom.com/papers/survey.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: muller-bostrom2016
+scenario_id: expert
+locator:
+  title: 'Future Progress in Artificial Intelligence: A Survey of Expert Opinion（Fundamental Issues of Artificial Intelligence, Synthese Library）'
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

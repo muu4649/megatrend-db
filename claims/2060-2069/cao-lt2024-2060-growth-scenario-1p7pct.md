@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ試算の現状投影シナリオでは0.2%程度
 conditions: 全要素生産性（TFP）の上昇率1.4%（デフレ前の1980〜90年代の平均並み）、労働参加が2045年度まで大きく進む（高齢者の参加率が5歳分若返る）、出生率が1.8程度まで上がる場合
-scenario: 内閣府「中長期的に持続可能な経済社会の検討に向けて②」の成長実現シナリオ（ほかに現状投影シナリオ・長期安定シナリオ）
 trend_keys: [growth-slowdown, population-decline-developed]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [生産性を大きく上げる投資と技術の社会実装, 出産・子育ての希望をかなえる支援]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: 中長期的に持続可能な経済社会の検討に向けて②（経済財政諮問会議 2024年4月2日 資料5）
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2024/0402/shiryo_05.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: cao-lt2024
+scenario_id: growth
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

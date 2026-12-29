@@ -17,24 +17,14 @@ quantity:
   high: 92.2
   baseline: 2022年に82.7歳
 conditions: 中位推計。死亡率の改善が続く前提。低位・高位は死亡の仮定の違いによる
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [長い老後の医療と介護, 健康寿命を延ばす予防と治療, 長寿に合わせた年金と働き方]
 functions: [extend-healthspan, treat-prevent, assist-body]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 장래인구추계 2022~2072년（将来人口推計 2022〜2072年、政策ブリーフィングに掲載された報道発表）
-  publisher: 韓国 統計庁（KOSTAT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2023
-  series: KOSTAT 将来人口推計
-  url: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156605259
-  accessed: 2026-12-11
-  language: ko
+source_id: kostat-popproj2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

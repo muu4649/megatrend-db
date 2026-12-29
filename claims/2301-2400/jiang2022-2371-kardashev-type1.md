@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年に約0.729（世界のエネルギー供給 約1.93×10^13 W）。タイプ I の基準は10^16 W
 conditions: 化石燃料の消費が2030年に頭打ちし2050年に2030年の1〜2%まで減る、再生可能エネルギーを原子力の2倍に保つ、原子力が年2.47〜3.24%で伸びるという理想化した前提。気候の制約（2℃を十分下回る）を守る
-scenario: null
 trend_keys: [long-term-civilization, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [低炭素の大規模電源の長期にわたる拡大, 原子力と再生可能エネルギーを組み合わせた電力の運用]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 原子力・核融合, 送配電・パワーエレクトロニクス]
-source:
-  title: "Avoiding the Great Filter: Predicting the Timeline for Humanity to Reach Kardashev Type I Civilization"
-  publisher: Jonathan H. Jiang ほか（米航空宇宙局（NASA）ジェット推進研究所（JPL）・北京師範大学ほか）、学術誌 Galaxies
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2022
-  series: null
-  url: https://www.mdpi.com/2075-4434/10/3/68
-  accessed: 2026-12-10
-  language: en
+source_id: jiang2022
+scenario_id: view
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

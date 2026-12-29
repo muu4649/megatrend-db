@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2021年に5%、2035年に10%（同じ報告）
 conditions: 業界団体の発展報告の見通し（算定の方法は報道に記載なし）。今後の電力供給の増加の大部分を非化石エネルギーが担う前提
-scenario: null
 trend_keys: [nuclear-fission, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [原子力発電所の継続的な建設, 安定した脱炭素のベース電源, 使用済み燃料の管理]
 functions: [energy-generate, preserve-record, pollutant-remove]
 tech_domains: [原子力・核融合]
-source:
-  title: China's nuclear power share in energy mix on the rise（The Star が転載した中国日報の記事。中国核能行業協会『中国核能発展報告2024』を報道）
-  publisher: 中国核能行業協会（CNEA）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国核能発展報告（中国核能发展报告）
-  url: https://www.thestar.com.my/business/business-news/2024/04/18/chinas-nuclear-power-share-in-energy-mix-on-the-rise
-  accessed: 2026-12-10
-  language: en
+source_id: cnea2024
+scenario_id: expert
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

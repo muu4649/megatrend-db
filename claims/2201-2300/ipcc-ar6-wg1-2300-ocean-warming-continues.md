@@ -12,24 +12,17 @@ domain: [環境]
 direction: 増加
 quantity: null
 conditions: 低排出シナリオでも2300年までの継続は可能性が高い。海洋深層の昇温の量がシナリオで分かれ始めるのは2040年以後（確信度が中程度）
-scenario: null
 trend_keys: [ocean-change, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [海洋の深い層までの長期の観測, 水温の上昇に合わせた漁業・養殖の転換]
 functions: [sense-measure, ecosystem-restore, climate-adapt]
 tech_domains: [センサ・計測, 農業・食品]
-source:
+source_id: ipcc-ar6-wg1
+scenario_id: fixed
+locator:
   title: IPCC 第6次評価報告書 第1作業部会報告書 概要（各章の概要、第9章、日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
   url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_ES_JP.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

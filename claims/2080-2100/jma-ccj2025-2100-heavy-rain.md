@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 20世紀末の年間発生回数
 conditions: value は4℃上昇シナリオ（代表濃度経路 RCP8.5）、low は2℃上昇シナリオ（RCP2.6）の値。日本全国について21世紀末の予測を20世紀末の予測と比べた値
-scenario: null
 trend_keys: [extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の浸水と河川の氾濫への備え, 豪雨の早い予測と避難の支援]
 functions: [disaster-protect, climate-adapt, sense-measure]
 tech_domains: [防災・気候適応, 建設・土木・都市, センサ・計測]
-source:
-  title: 日本の気候変動2025 ―大気と陸・海洋に関する観測・予測評価報告書― 概要版
-  publisher: 文部科学省・気象庁
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 日本の気候変動
-  url: https://www.data.jma.go.jp/cpdinfo/ccj/2025/pdf/cc2025_gaiyo.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jma-ccj2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

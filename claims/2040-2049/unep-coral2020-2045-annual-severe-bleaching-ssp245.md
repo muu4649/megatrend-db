@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 高排出の経路（SSP5-8.5）では平均2034年
 conditions: 中位の排出の経路（SSP2-4.5）。サンゴが高温に慣れる（適応する）ことを見込まない場合。適応を0.25℃見込むごとに平均の時期は約7年遅れる
-scenario: null
 trend_keys: [ocean-change, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [海の水温とサンゴの白化の監視・早期警報, 高温に強いサンゴの保全と移植, サンゴ礁が担ってきた沿岸の防護と漁業・観光の代わりの手立て]
 functions: [ecosystem-restore, sense-measure, climate-adapt]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
-  title: Projections of future coral bleaching conditions using IPCC CMIP6 models
-  publisher: 国連環境計画（UNEP）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: 'Coral Bleaching Futures の更新（van Hooidonk ほか、CMIP6 の気候モデル）'
-  url: https://news.miami.edu/rosenstiel/stories/2020/11/new-report-projects-coral-bleaching-globally-in-this-century.html
-  accessed: 2026-12-11
-  language: en
+source_id: unep-coral2020
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2040-b
 updated: 2026-12-11

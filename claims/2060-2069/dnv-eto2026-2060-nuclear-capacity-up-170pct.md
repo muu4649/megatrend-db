@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '今後10年では30%増'
 conditions: 'DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋。世界の発電量は2060年に84,000TWhと2025年から155%増える'
-scenario: null
 trend_keys: [nuclear-fission, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: ['原子炉の建設と運転を担う人材', '核燃料の安定した供給', '使用済み燃料の管理']
 functions: [energy-generate, resource-secure]
 tech_domains: [原子力・核融合]
-source:
-  title: 'Energy Transition Outlook 2026'
-  publisher: 'DNV'
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: 'DNV Energy Transition Outlook'
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-11
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋
-scenario: null
 trend_keys: [energy-transition, storage-batteries]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動する電源を支える蓄電と送電網, 太陽光と風力の設備の大量の導入]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Energy Transition Outlook 2026
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-10
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

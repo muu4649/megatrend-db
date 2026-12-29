@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年に21兆トンキロ、2030年に29兆トンキロ
 conditions: 国際交通フォーラム（ITF）の Transport Outlook 2023 の推計を、国連アジア太平洋経済社会委員会（ESCAP）の事務局が引いたもの。経済の成長、人口の増加、地域と世界の供給網の結びつきの強まりが続く前提
-scenario: null
 trend_keys: [transport-demand-growth, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [物流の効率化, 鉄道と水運への貨物の移し替え, 貨物の輸送の低排出化]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: "Shaping the future of low-emission mobility and logistics: Note by the secretariat (ESCAP/MCT/2026/4)"
-  publisher: 国連アジア太平洋経済社会委員会（ESCAP）事務局
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: null
-  url: https://www.unescap.org/sites/default/d8files/event-documents/ESCAP_MCT_2026_4_EN.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: escap-mct2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

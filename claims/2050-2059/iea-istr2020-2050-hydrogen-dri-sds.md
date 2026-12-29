@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在は粗鋼 1 トンあたり 1.4 トンの二酸化炭素。2050 年に 0.6 トン（6 割減）
 conditions: 持続可能な開発シナリオ（SDS）。二酸化炭素の輸送・貯留の網、水素の製造、再生可能エネルギーの電力の基盤が整う前提。直接排出は 2050 年までに少なくとも半減する
-scenario: IEA Iron and Steel Technology Roadmap（2020）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）
 trend_keys: [heavy-industry-decarbonization, hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [製鉄用の水素の大量製造, 製鉄所の二酸化炭素の回収と貯留, 水素直接還元に向く鉄鉱石の確保]
 functions: [material-substitute, carbon-capture, energy-generate]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Iron and Steel Technology Roadmap - Towards more sustainable steelmaking
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/iron-and-steel-technology-roadmap
-  accessed: 2026-12-10
-  language: en
+source_id: iea-istr2020
+scenario_id: sds
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

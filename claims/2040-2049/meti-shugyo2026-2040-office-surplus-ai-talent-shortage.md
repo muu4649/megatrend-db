@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022 年の事務職の就業者 1,455 万人。2040 年の事務職の需要 1,039 万人・供給 1,476 万人
 conditions: 国内投資が名目年 4% 伸びて 2040 年度に 200 兆円となり、産業構造の転換が進む「2040 年新機軸ケース」を前提に、職種ごとの AI・ロボットによる自動化の可能性を加えて労働の需要を推計し、人口推計と就業率から供給を推計した差
-scenario: 2040 年新機軸ケース（経済産業省・経済産業研究所の 2040 年の産業構造推計）
 trend_keys: [work-transformation, labor-shortage, education-skills]
 stance: 支持
 trend_keys_proposed: []
 needs: [事務職から専門職・現場への移り替わりの支援, AI・ロボットを使いこなす人材の育成, 現場の作業の省力化]
 functions: [learn-transfer-skill, automate-labor, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 2040 年の就業構造推計（改訂版）と人材需給ミスマッチを踏まえた取組について（資料 4）
-  publisher: 経済産業省（METI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 2040 年の就業構造推計
-  url: https://www.mhlw.go.jp/content/12602000/001715120.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: meti-shugyo2026
+scenario_id: shinkijiku
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

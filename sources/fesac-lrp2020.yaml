@@ -1,0 +1,20 @@
+id: fesac-lrp2020
+title: 'Powering the Future: Fusion & Plasmas - A long-range plan to deliver fusion energy and to advance plasma science'
+publisher: 米国エネルギー省 核融合エネルギー科学諮問委員会（FESAC）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2020
+series: null
+edition: null
+url: https://science.osti.gov/-/media/fes/fesac/pdf/2020/202012/FESAC_Report_2020_Powering_the_Future.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

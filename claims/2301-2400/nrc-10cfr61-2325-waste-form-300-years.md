@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 敷地への立ち入りの管理は最長100年
 conditions: 年は2025年に処分した廃棄物を例にした目安（規則は処分からの年数で定める）。範囲は1980年代から2100年までに処分した分を想定した目安
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [300年もつ廃棄体の固化材と容器, 処分後の性能を長期に評価する手法]
 functions: [structure-durable, material-substitute]
 tech_domains: [原子力・核融合, 材料・化学]
-source:
-  title: "10 CFR 61.7 - Concepts（コーネル大学 法律情報研究所の掲載版で確認）"
-  publisher: 原子力規制委員会（NRC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: Code of Federal Regulations, Title 10, Part 61
-  url: https://www.law.cornell.edu/cfr/text/10/61.7
-  accessed: 2026-12-10
-  language: en
+source_id: nrc-10cfr61
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -1,0 +1,23 @@
+id: wir2018
+title: World Inequality Report 2018 - Executive Summary
+publisher: 世界不平等研究所（World Inequality Lab）
+publisher_type: 学術
+region: 欧州
+country: フランス
+year: 2017
+series: World Inequality Report
+edition: null
+url: https://wir2018.wid.world/files/download/wir2018-summary-english.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: これまでどおり（世界不平等レポート2018）
+- id: european-path
+  type: 別の未来像
+  name: 欧州の道（世界不平等レポート2018のシナリオ3）

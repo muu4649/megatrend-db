@@ -1,0 +1,29 @@
+id: rte-fe2026
+title: Actualisation des Futurs énergétiques - Point d'étape (décembre 2026)
+publisher: フランス送電会社（RTE）
+publisher_type: 企業
+region: 欧州
+country: フランス
+year: 2026
+series: RTE Futurs énergétiques 2050
+edition: null
+url: https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: fr
+license: null
+supersedes: null
+scenarios:
+- id: m0
+  type: 目標への道筋
+  name: RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「M0」
+- id: median-trajectory
+  type: 中位・基準
+  name: RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の「中央の道筋（trajectoire médiane）」
+- id: n4
+  type: 目標への道筋
+  name: RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「N4」
+- id: slow-decarbonisation
+  type: ストレス
+  name: RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の失敗のシナリオ「Décarbonation lente（遅い脱炭素）」

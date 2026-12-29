@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の航空の分野の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに 4 次元の航跡（位置と時刻）を細かく管制する技術を突破していることと、旅客機と航空管制の系統が協調して動くことが前提
-scenario: null
 trend_keys: [ai-diffusion, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [有人機と無人機が混在する空域の安全な管制, 操縦士の負担の軽減と人手の不足への備え, 自律の判断の安全性の証明]
 functions: [decide-autonomy, move-transport, sense-measure, communicate]
 tech_domains: [計算・AI・ソフトウェア, 輸送機器・モビリティ, 通信・ネットワーク]
-source:
-  title: 航空工程科技未来20年发展战略研究（Development Strategy of Aeronautical Engineering Science and Technology in the Next 20 Years）
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.007
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-aero2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

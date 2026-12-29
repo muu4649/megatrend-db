@@ -1,0 +1,20 @@
+id: nasa
+title: Comet 1P/Halley
+publisher: 航空宇宙局（NASA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2024
+series: NASA Science - Solar System
+edition: null
+url: https://science.nasa.gov/solar-system/comets/1p-halley/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

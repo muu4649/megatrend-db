@@ -1,0 +1,20 @@
+id: sa-sgi
+title: Saudi Green Initiative - Reduce carbon emissions
+publisher: サウジ・グリーン・イニシアティブ（SGI）
+publisher_type: 政府
+region: その他
+country: サウジアラビア
+year: 2026
+series: null
+edition: null
+url: https://www.sgi.gov.sa/en/about-sgi/sgi-targets/reduce-carbon-emissions/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

@@ -12,14 +12,14 @@ domain: [技術, 経済]
 direction: 増加
 quantity: {value: 66, unit: ％（2023年比の2050年の発電量の増加、レファレンスシナリオ）, low: 66, high: 92, baseline: 2023年に約30PWh（ペタワット時）。先進技術シナリオでは92％増}
 conditions: レファレンスシナリオでは主に産業と住宅の冷暖房、先進技術シナリオではそれに加えて運輸の電化と水素製造・二酸化炭素回収向けの電力が伸びる。データセンターの電力需要を含み、送配電損失を加えて推計
-scenario: null
 trend_keys: [electricity-demand-growth, energy-transition, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [発電設備と送電網の大幅な増強, データセンターと電化する運輸への電力の供給]
 functions: [energy-generate, energy-transmit, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source: {title: 'Challenges for global energy transition: Based on the major findings from IEEJ Outlook 2026（第16回 IEA-IEF-OPEC エネルギー見通しシンポジウムでの発表）', publisher: 日本エネルギー経済研究所（IEEJ）, publisher_type: シンクタンク, region: 日本, country: null, year: 2026, series: IEEJ Outlook, url: 'https://www.ief.org/_resources/files/events/16th-iea-ief-opec-symposium-on-energy-outlooks/speaker-presentations/session-iii/ken-koyama.pdf', accessed: 2026-12-10, language: en}
+source_id: ieej-outlook2026
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

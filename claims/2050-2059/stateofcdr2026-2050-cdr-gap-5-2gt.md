@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 各国の公約の除去は2050年に年3.60 GtCO2、1.5℃の最も野心的なシナリオの中央値は年8.75 GtCO2。差は2030年に0.3、2035年に1.2 GtCO2
 conditions: 最新の国が決定する貢献（NDC）と主要国の長期の目標に書かれた除去の量を、パリ協定に沿うシナリオと比べた評価
-scenario: null
 trend_keys: [carbon-dioxide-removal, global-governance]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [各国の除去の目標の引き上げ, 企業の除去の約束の信頼性の確認, 新しい除去の方法を育てる政策]
 functions: [carbon-capture, govern-trust, sense-measure]
 tech_domains: [水処理・環境]
-source:
-  title: The State of Carbon Dioxide Removal, 3rd Edition - Executive Summary
-  publisher: 「二酸化炭素除去の現状」研究班（State of CDR）
-  publisher_type: 学術
-  region: 国際
-  country: null
-  year: 2026
-  series: The State of Carbon Dioxide Removal
-  url: https://www.stateofcdr.org/asset/The-State-of-CDR-Executive-summary_Engish-June-2026.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: stateofcdr2026
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

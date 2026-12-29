@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年は7%
 conditions: 米国エネルギー情報局（EIA）の Annual Energy Outlook 2019（AEO2019）の基準ケース。2019年時点の法律と規制が続く前提で、2020年の船舶燃料の硫黄分の規制強化への対応を中心に見積もったもの。ゼロ排出の燃料への切り替えは見込まれていない
-scenario: null
 trend_keys: [shipping-fuel-transition, energy-transition, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [石油系の船舶燃料の供給と品質の管理, 港でのLNGの補給の設備, 硫黄酸化物の排ガスの浄化]
 functions: [move-transport, pollutant-remove, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 水処理・環境]
-source:
-  title: More stringent marine sulfur limits mean changes for U.S. refiners and ocean vessels（Today in Energy）
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2019
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/todayinenergy/detail.php?id=38233
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2019
+scenario_id: main
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

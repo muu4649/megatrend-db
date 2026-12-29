@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に6.6%（原子力は2020年の29%から6.1%へ）
 conditions: 石炭・液化天然ガス（LNG）を含む火力発電を全面的に止め、排出そのものを最大限減らす案。国内で生産する水素はすべて水電解（グリーン水素）。内燃機関車は電気・水素車へ全面転換。残る排出は CCUS と直接空気回収（DAC）で吸収し、国外の削減分は使わない
-scenario: 2050 炭素中立シナリオ（2050 炭素中立委員会、2021）A 案
 trend_keys: [energy-transition, carbon-neutrality, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [大量の再生可能エネルギーの変動を吸収する送電網と蓄電, 水素・アンモニアを燃やす無炭素のガスタービン, 水電解による水素の製造]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: 정부 탄소중립 목표 최종안…2030년 40% 감축·2050년 순배출량 0（政府の炭素中立目標の最終案。2030年に40%削減・2050年に純排出ゼロ）
-  publisher: 大韓民国 2050 炭素中立委員会
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: null
-  url: https://www.korea.kr/news/policyNewsView.do?newsId=148894458
-  accessed: 2026-12-10
-  language: ko
+source_id: kr-cnc2021
+scenario_id: a
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

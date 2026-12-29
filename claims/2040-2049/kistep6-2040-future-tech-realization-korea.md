@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2045年までに実現しうる未来技術241件のうち228件
 conditions: 第6回科学技術予測調査（2021年に実施、2回のデルファイ調査）。韓国での実現時期
-scenario: null
 trend_keys: [tech-realization-acceleration, ai-diffusion, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [未来技術を社会に広げる基盤, AI 半導体と自律作業ロボットの量産]
 functions: [compute, decide-autonomy, automate-labor]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: 과기부, '과학기술예측조사' 결과 발표…향후 25년 메가트랜드 도출（第6回科学技術予測調査（2021〜2045）の結果発表の報道）
-  publisher: 韓国科学技術企画評価院（KISTEP）・韓国科学技術情報通信部（MSIT）
-  publisher_type: 公的研究機関
-  region: その他
-  country: 韓国
-  year: 2022
-  series: 韓国 科学技術予測調査（KISTEP）
-  url: https://www.newsis.com/view/NISX20220623_0001918127
-  accessed: 2026-12-10
-  language: ko
+source_id: kistep6
+scenario_id: expert
 verification: 一部未検証
 collected_by: tech-asia
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年ごろのデジタル情報の生産は年約7.3×10^21ビット。今の世界の消費電力は論文の表記で18.5 TW
 conditions: デジタル情報の生産が年20%で伸び続け、1ビットの書き込みに要るエネルギーが熱力学の下限（ランダウアーの原理による k_B T ln2、室温で約18 meV）まで下がったと置いた場合
-scenario: null
 trend_keys: [compute-demand-growth, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [書き込みと保存のエネルギーを熱力学の下限に近づける記憶の技術, 残す情報を選んで不要な情報を消す管理の仕組み]
 functions: [data-store, energy-efficiency, compute]
 tech_domains: [記録・保存, 半導体・電子部品]
-source:
-  title: The information catastrophe
-  publisher: Melvin M. Vopson（ポーツマス大学）、AIP Advances
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://doi.org/10.1063/5.0019941
-  accessed: 2026-12-10
-  language: en
+source_id: vopson2020
+scenario_id: view
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

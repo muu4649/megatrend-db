@@ -17,24 +17,14 @@ quantity:
   high: 25
   baseline: 現在の魚類の生物量
 conditions: 気候の温暖化が小さいシナリオで3%、大きいシナリオで25%の減少
-scenario: null
 trend_keys: [ocean-change, food-system, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [漁業資源の管理, 養殖と代わりのたんぱく質, 海の生態系の保全]
 functions: [food-produce, ecosystem-restore, sense-measure]
 tech_domains: [農業・食品, センサ・計測]
-source:
-  title: IPBES Global Assessment Report on Biodiversity and Ecosystem Services - Media Release（2019年5月6日）
-  publisher: 生物多様性及び生態系サービスに関する政府間科学政策プラットフォーム（IPBES）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: IPBES Assessments
-  url: https://www.ipbes.net/news/Media-Release-Global-Assessment
-  accessed: 2026-12-10
-  language: en
+source_id: ipbes-ga2019
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

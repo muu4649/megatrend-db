@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 陸上交通マスタープラン 2040 の構想。電動化が主な手段で、水素燃料電池は動向を見守る位置づけ
-scenario: null
 trend_keys: [mobility-transformation, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [車両の電動化と充電の基盤, 大型車両の脱炭素化]
 functions: [move-transport, energy-store, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Singapore's National Hydrogen Strategy
-  publisher: シンガポール貿易産業省（MTI）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://isomer-user-content.by.gov.sg/1004/d39b6777-d0c6-4758-93fb-4e4fa3694f22/ebrochure_HPO_Oct_26.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sg-nhs2022
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

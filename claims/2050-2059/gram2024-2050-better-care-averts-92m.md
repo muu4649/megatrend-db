@@ -17,24 +17,14 @@ quantity:
   high: 102.0
   baseline: 2050年の参照シナリオ（薬剤耐性に起因する死亡が年191万人）
 conditions: 重い細菌感染症の医療の質と、適切な抗菌薬の入手を改善するという仮定の代替シナリオ
-scenario: GRAM の 2050 年予測の代替シナリオ「Better care」（医療の質と抗菌薬の入手の改善）
 trend_keys: [antimicrobial-resistance]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [低・中所得国での重い感染症の診療体制, 適切な抗菌薬の安定した供給, 感染症の早い診断]
 functions: [treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: 'Global Research on Antimicrobial Resistance (GRAM)（GBD 2021 Antimicrobial Resistance Collaborators、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/
-  accessed: 2026-12-10
-  language: en
+source_id: gram2024
+scenario_id: better-care
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

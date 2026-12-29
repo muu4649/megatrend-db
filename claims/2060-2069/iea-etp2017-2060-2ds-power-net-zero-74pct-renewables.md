@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 気温の上昇を2℃に抑える道筋に沿って、各部門の技術が協調して入る前提。2060年の発電は原子力15%、CCS 付きの化石燃料7%、残りは天然ガス
-scenario: 2℃シナリオ（2DS）、IEA Energy Technology Perspectives 2017
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動する再生可能エネルギーを大量に受け入れる送電網と調整力, CCS 付きの火力と BECCS の設備]
 functions: [energy-generate, energy-transmit, energy-store, carbon-capture]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: Energy Technology Perspectives 2017
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2017
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/energy-technology-perspectives-2017
-  accessed: 2026-12-11
-  language: en
+source_id: iea-etp2017
+scenario_id: 2ds
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

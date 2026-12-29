@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 全米アカデミーズの委員会の勧告で、政府の決定ではない。エネルギー省（DOE）と民間がすぐに投資し、概念・技術・試作炉の設計を並行して進めることが前提。委員会自身が、2019年の燃焼プラズマの報告より攻めた、危険の大きい計画だと述べる
-scenario: null
 trend_keys: [fusion, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [正味の電力を生む試作の核融合発電所の設計・建設, 核融合炉の材料と部品の供給網, 電力会社が核融合を評価するための運転の実績]
 functions: [energy-generate, extreme-environment, heat-manage]
 tech_domains: [原子力・核融合]
-source:
-  title: Bringing Fusion to the U.S. Grid
-  publisher: 全米科学・工学・医学アカデミー（NASEM）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://www.energy.gov/science/articles/nasem-bringing-fusion-us-grid-2021
-  accessed: 2026-12-14
-  language: en
+source_id: nasem-fusiongrid2021
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

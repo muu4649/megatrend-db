@@ -1,0 +1,20 @@
+id: ifdc
+title: IFDC Report Indicates Adequate Phosphorus Resources Available to Meet Global Food Demands（World Phosphate Rock Reserves and Resources）
+publisher: 国際肥料開発センター（IFDC）、Steven J. Van Kauwenbergh
+publisher_type: 財団・市民団体
+region: 米国
+country: null
+year: 2010
+series: null
+edition: null
+url: https://ifdc.org/2010/09/22/ifdc-report-indicates-adequate-phosphorus-resources-available-to-meet-global-food-demands/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

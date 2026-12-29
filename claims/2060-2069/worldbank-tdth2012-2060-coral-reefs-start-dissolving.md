@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2012年9月に391ppm超
 conditions: 温暖化が2060年代に約2.4℃に達する排出の道筋。濃度が450ppmに近づく2030年代（約1.4℃）にサンゴ礁の成長が止まりうる
-scenario: Turn Down the Heat（2012）の、各国の排出削減の約束が守られず今世紀中に4℃に向かう道筋
 trend_keys: [ocean-change, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [サンゴ礁の保全と再生, サンゴ礁に代わる沿岸の防護, 漁業と観光に頼る島国の生計の転換]
 functions: [ecosystem-restore, climate-adapt, sense-measure]
 tech_domains: [防災・気候適応, センサ・計測]
-source:
-  title: "Turn Down the Heat: Why a 4°C Warmer World Must Be Avoided"
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2012
-  series: Turn Down the Heat
-  url: https://ca1-clm.edcdn.com/assets/turn_down_the_heat_11-16-12.pdf?v=1679477788
-  accessed: 2026-12-11
-  language: en
+source_id: worldbank-tdth2012
+scenario_id: pledges-not-met
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

@@ -12,14 +12,14 @@ domain: [経済]
 direction: 転換
 quantity: {value: 52.5, unit: 兆米ドル（2075年のインドの実質国内総生産）, low: null, high: null, baseline: null}
 conditions: 104か国の人口の見通しと生産性の追い上げを前提にした長期の成長の推計。ポピュリズム的な国家主義による保護主義と環境の大災害が主な危険とされる
-scenario: null
 trend_keys: [china-overtakes-us, economic-power-shift, growth-slowdown]
 stance: 支持
 trend_keys_proposed: []
 needs: [新興国の巨大市場に向けた製品とサービス, 新興国の社会基盤への投資]
 functions: [structure-durable, exchange-value, supply-localize]
 tech_domains: [金融・サービス・ビジネス方法, 建設・土木・都市]
-source: {title: 'The Path to 2075 — Slower Global Growth, But Convergence Remains Intact', publisher: ゴールドマン・サックス（Goldman Sachs）, publisher_type: 企業, region: 米国, country: null, year: 2022, series: null, url: 'https://www.goldmansachs.com/insights/articles/the-global-economy-in-2075-growth-slows-as-asia-rises', accessed: 2026-12-10, language: en}
+source_id: gs-path2075
+scenario_id: main
 verification: 未検証
 collected_by: us-b
 updated: 2026-12-10

@@ -3,7 +3,7 @@ id: jcer-ltf2025-2040-world-growth-slowdown
 title: 世界の成長率は生成AIの普及で2020年代に3％台へ上がるが、2040年代以降は少子化で1％台前半に鈍る
 title_en: World growth rises to over 3% in the 2020s on generative AI but slows to the low 1% range from the 2040s as birth rates fall
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2040
 year_range: [2040, 2075]
 bucket: 2040-2049
@@ -12,24 +12,14 @@ domain: [経済]
 direction: 減少
 quantity: null
 conditions: 政策が変わらず足元のトレンドを延長した場合。人口減少を移民で補い、生成AIを生産性の向上に結びつけられるかが各国の成長力を左右する
-scenario: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の標準シナリオ
 trend_keys: [growth-slowdown, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [少子化の下での生産性の向上, 移民の受け入れと定着の支援]
 functions: [automate-labor, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 2075年 次世代AIでよみがえる日本経済（長期経済予測）各章の概要
-  publisher: 日本経済研究センター（JCER）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2025
-  series: JCER 長期経済予測
-  url: "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjoxMjg4MTYsImZpbGVfcG9zdF9pZCI6MTI4ODczfQ==&post_id=128816&file_post_id=128873"
-  accessed: 2026-12-10
-  language: ja
+source_id: jcer-ltf2025
+scenario_id: standard
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

@@ -12,14 +12,14 @@ domain: [宇宙・地球, 価値観]
 direction: 維持
 quantity: null
 conditions: 気候変動など地球の問題を地球で解く方が、火星を地球化するよりはるかに易しいという見方に立つ
-scenario: null
 trend_keys: [space-mass-settlement, space-settlement]
 stance: 反対
 trend_keys_proposed: []
 needs: [地球の環境を長く住めるように保つ技術, 少数の開拓者が極限の環境で暮らす手段]
 functions: [climate-adapt, space-operate, extreme-environment]
 tech_domains: [宇宙, 防災・気候適応]
-source: {title: Space won't offer an escape from Earth's problems, publisher: Martin Rees（英国王室天文官、ケンブリッジ大学）、The Spectator, publisher_type: 未来学者・個人, region: 欧州, country: 英国, year: 2022, series: null, url: 'https://spectator.com/?p=403494', accessed: 2026-12-10, language: en}
+source_id: rees2022
+scenario_id: view
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 2022 年に 5,167 万人。2072 年に 3,622 万人（高位 4,282 万人・低位 3,017 万人）
 conditions: 中位推計。2072 年の合計特殊出生率の前提は高位 1.34・低位 0.82 で、中位はその間。国際的な純移入は 2024 年以降に年 6 万人台
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口の減る地域の公共サービスと学校の再編, 高齢者の介護と医療, 働き手の不足を補う自動化]
 functions: [automate-labor, assist-body, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
+source_id: kostat-popproj2023
+scenario_id: main
+locator:
   title: 장래인구추계(2022~2072년) 브리핑（政策ブリーフィング、部処ブリーフィング）
-  publisher: 韓国統計庁（KOSTAT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2023
-  series: 韓国 将来人口推計
-  url: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156605259
-  accessed: 2026-12-11
-  language: ko
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 排出が多い経路（RCP8.5）では約35億人
 conditions: 温室効果ガスの排出を強く抑える経路（RCP2.6）と人口の経路（SSP3）を置き、人が大きく移住しない場合
-scenario: Xu ほか（2020）の RCP2.6・SSP3 の組み合わせ（他に RCP8.5）
 trend_keys: [heat-exposure, climate-warming, migration]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [排出の削減による暑さの被害の回避, 残る暑さへの住まいと働き方の適応]
 functions: [climate-adapt, heat-manage, energy-generate]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: Future of the human climate niche
-  publisher: ワーゲニンゲン大学（WUR）
-  publisher_type: 学術
-  region: 欧州
-  country: オランダ
-  year: 2020
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7260949/
-  accessed: 2026-12-11
-  language: en
+source_id: xu2020
+scenario_id: rcp26-ssp3
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

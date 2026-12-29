@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年に102.2百万バレル／日（前年の見通しの2045年は116.0）
 conditions: OPEC の World Oil Outlook 2024年版の見通し。インド・その他のアジア・中東・アフリカの需要の伸びが続く前提
-scenario: null
 trend_keys: [oil-demand-peak]
 stance: 反対
 trend_keys_proposed: []
 needs: [石油の上流の開発への長期の投資, 製油所と石油化学の設備, 増える需要の地域への輸送]
 functions: [resource-secure, move-transport]
 tech_domains: [金属・鉱業, 材料・化学]
-source:
-  title: World Oil Outlook（2024年版）
-  publisher: 石油輸出国機構（OPEC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: OPEC World Oil Outlook
-  url: https://www.hellenicshippingnews.com/?p=1057264
-  accessed: 2026-12-11
-  language: en
+source_id: opec-woo2024
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2040-b
 updated: 2026-12-11

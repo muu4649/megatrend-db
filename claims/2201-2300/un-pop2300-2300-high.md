@@ -15,24 +15,14 @@ quantity:
   unit: 十億人
   baseline: 2004年に64億人。中位シナリオでは2300年に90億人
 conditions: 女性1人あたりの子どもの数が、中位シナリオの約2人より4分の1人多い水準で続く前提
-scenario: World Population to 2300 の高位シナリオ（High）
 trend_keys: [population-peak]
 stance: 反対
 trend_keys_proposed: []
 needs: [増え続ける人口のための食料と水の大幅な増産, エネルギーと資源の確保]
 functions: [food-produce, water-supply, energy-generate, resource-secure]
 tech_domains: [農業・食品, 水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: World Population to 2300（UN News の記事「World population in 2300 could stabilize at 9 billion, UN estimates」）
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2004
-  series: UN Long-Range World Population Projections
-  url: https://news.un.org/en/node/120052
-  accessed: 2026-12-10
-  language: en
+source_id: un-pop2300
+scenario_id: high
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

@@ -12,14 +12,14 @@ domain: [技術, 社会]
 direction: 到達
 quantity: null
 conditions: 2035年までに実体の路線網を合計約70万km（鉄道約20万km、道路約46万km、高等級航路約2.5万km）に整える計画を土台にする
-scenario: null
 trend_keys: [mobility-transformation, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [鉄道・道路・港湾・空港の長期の維持管理, 複数の交通手段をつなぐ一体の運行]
 functions: [move-transport, structure-durable, sense-measure]
 tech_domains: [輸送機器・モビリティ, 建設・土木・都市, センサ・計測]
-source: {title: 国家综合立体交通网规划纲要, publisher: 中国共産党中央委員会・国務院（中共中央・国务院）, publisher_type: 政府, region: 中国, country: null, year: 2021, series: null, url: 'http://www.gov.cn/zhengce/2021-02/24/content_5588654.htm', accessed: 2026-12-10, language: zh}
+source_id: cn-3d-transport-network
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

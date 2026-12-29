@@ -17,24 +17,14 @@ quantity:
   high: 1000000
   baseline: トランジスタ1つ・1ビットあたりのエネルギーは過去50年で27分の1に下がった
 conditions: 半導体研究協会（SRC）の十年計画（Decadal Plan）は今後20年で1,000倍〜100万倍、米国エネルギー省（DOE）の先端材料・製造技術室（AMMTO）は20年で計算のエネルギーを1,000分の1にすることを目指す。年は2025年の版が記す「今後20年」から置いた
-scenario: null
 trend_keys: [computing-limits, compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [低消費電力の計算の素子と回路, 新しい計算の原理（専用回路・光・アナログなど）, 冷却と電力の管理を含めた効率化]
 functions: [compute, energy-efficiency, manufacture-precise, heat-manage]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア]
-source:
-  title: "MAPT Roadmap 2.0, Chapter 2: Sustainability & Energy Efficiency"
-  publisher: 半導体研究協会（SRC）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2025
-  series: Microelectronics and Advanced Packaging Technologies (MAPT) Roadmap
-  url: https://srcmapt.org/chapter2/
-  accessed: 2026-12-10
-  language: en
+source_id: src-mapt2025
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

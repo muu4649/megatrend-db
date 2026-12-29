@@ -1,0 +1,20 @@
+id: iarc-globocan2022
+title: Global cancer burden growing, amidst mounting need for services
+publisher: 国際がん研究機関（IARC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: GLOBOCAN
+edition: null
+url: https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

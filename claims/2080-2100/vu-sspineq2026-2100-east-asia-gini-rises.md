@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年代に約28（図から読んだ値）
 conditions: 更新版 SSP の人口・教育・都市化・GDP の経路に、資本と労働の所得の比・資本の収益と成長の差・全要素生産率・平等を重んじる政治の姿勢の経路を加えた推計。低い値（約31）は SSP1 の値。地域の値の集計の仕方は原稿で確かめていない
-scenario: 更新版 SSP（SSP1〜SSP5）
 trend_keys: [inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [資産と所得の偏りに対応する再分配と社会保障, 働き手の技能を高め続ける学び直し]
 functions: [learn-transfer-skill, exchange-value, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: Gini and subnational income distributions for the Updated Shared Socioeconomic Pathways（preprint, DOI 10.5281/zenodo.23161357）
-  publisher: アムステルダム自由大学 環境研究所（IVM）
-  publisher_type: 学術
-  region: 欧州
-  country: オランダ
-  year: 2026
-  series: null
-  url: https://zenodo.org/records/23161357
-  accessed: 2026-12-14
-  language: en
+source_id: vu-sspineq2026
+scenario_id: ssp-set
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

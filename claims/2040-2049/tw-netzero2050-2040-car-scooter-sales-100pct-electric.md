@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2030 年に乗用車 30%・スクーター 35%、2035 年に乗用車 60%・スクーター 70% を経る段階の目標。市内の路線バスは 2030 年にすべて電動にする
-scenario: null
 trend_keys: [mobility-transformation, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [電動スクーターと電動車の充電・電池交換の基盤, 車載電池の調達, 電動車の部品の国内生産]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Taiwan's Pathway to Net-Zero Emissions in 2050
-  publisher: 台湾 行政院 国家発展委員会（NDC）
-  publisher_type: 政府
-  region: その他
-  country: 台湾
-  year: 2022
-  series: null
-  url: https://service.cca.gov.tw/File/Get/climatetalks/zh-tw/IyH2o5o7djpwmTe
-  accessed: 2026-12-10
-  language: en
+source_id: tw-netzero2050
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

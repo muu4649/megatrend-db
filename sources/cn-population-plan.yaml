@@ -1,0 +1,20 @@
+id: cn-population-plan
+title: 国务院关于印发国家人口发展规划（2016—2030年）的通知（国发〔2016〕87号）
+publisher: 国務院（国务院）
+publisher_type: 政府
+region: 中国
+country: null
+year: 2017
+series: null
+edition: null
+url: http://www.gov.cn/zhengce/content/2017-01/25/content_5163309.htm
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

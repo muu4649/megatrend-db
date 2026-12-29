@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 頂点は2054年の36％。出生率が現状程度（1.36）のままなら2100年も40％で高止まり
 conditions: 合計特殊出生率が2060年に2.07に達し、2040年以降は国際人口移動が均衡する場合（Bケース）。出生率が2040年に2.07まで急に戻るAケースでは、高齢化率は2052年の35％を頂点に2100年に28％へ下がる
-scenario: 人口戦略会議『人口ビジョン2100』の「人口定常化」をめぐる4つのケースのうちBケース（出生率回復）。他にAケース（出生率急回復）、Cケース（将来推計・中位）、Dケース（将来推計・低位）
 trend_keys: [ageing, population-decline-developed]
 stance: 反対
 trend_keys_proposed: []
 needs: [高齢化の頂点までの介護と医療の担い手, 頂点の後の社会保障の組み替え]
 functions: [assist-body, extend-healthspan]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: 『人口ビジョン2100』―安定的で、成長力のある「8000万人国家」へ―（概要版）
-  publisher: 人口戦略会議
-  publisher_type: 財団・市民団体
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www.hit-north.or.jp/cms/wp-content/uploads/2024/02/02_gaiyo.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jinkosenryaku-vision2100
+scenario_id: case-b
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '2025年に0.05%'
 conditions: '2060年前の炭素中立に向け、内陸の船の二酸化炭素の排出の強度を2025年の5.832 g/トンキロから2060年に2.435 g/トンキロへ下げる目標を置いた場合。輸送量は国内総生産の弾性値で推計し、電動船の広がり方を指数的・一定・対数的の3通りで置く。経済成長と技術の不確かさ、他の電池の市場との取り合いは扱わない'
-scenario: '中国の内陸の水運の電動船の普及シナリオ（広がり方3通り×電池の需要と回収の想定）'
 trend_keys: [shipping-fuel-transition, storage-batteries, critical-mineral-demand]
 stance: 条件付き
 trend_keys_proposed: []
 needs: ['内陸の船の充電・電池交換の基盤', '船の電池のリチウムの確保と回収', '電動船の新造と既存の船の置き換え']
 functions: [move-transport, energy-store, material-recover]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 'Forecasting Lithium Demand for Electric Ship Batteries in China''s Inland Shipping Under Decarbonization Scenarios'
-  publisher: '上海交通大学（SJTU）'
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 'Journal of Marine Science and Engineering'
-  url: https://www.mdpi.com/2077-1312/13/9/1676
-  accessed: 2026-12-14
-  language: en
+source_id: sjtu-jmse2025
+scenario_id: adoption-3
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

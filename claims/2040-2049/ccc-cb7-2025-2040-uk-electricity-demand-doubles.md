@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今（洋上風力は2023年に15GW）
 conditions: 気候変動委員会が第7次炭素予算（2038〜2042年）の助言で示した Balanced Pathway。電化と低炭素の電力で2040年までの排出の削減の6割を担う前提。政府と議会が予算と政策をどう決めるかで変わる
-scenario: 英国気候変動委員会 第7次炭素予算の Balanced Pathway
 trend_keys: [electricity-demand-growth, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [洋上風力と送電網の大幅な増強, 電気自動車とヒートポンプの普及, 電力の需給を合わせる蓄電と需要の調整]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: The Seventh Carbon Budget
-  publisher: 英国気候変動委員会（CCC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2025
-  series: UK Carbon Budget advice
-  url: https://www.theccc.org.uk/publication/the-seventh-carbon-budget/
-  accessed: 2026-12-11
-  language: en
+source_id: ccc-cb7-2025
+scenario_id: balanced-pathway
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

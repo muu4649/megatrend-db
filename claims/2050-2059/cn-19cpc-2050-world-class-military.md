@@ -12,24 +12,14 @@ domain: [政治]
 direction: 到達
 quantity: null
 conditions: 2035年までに国防と軍の現代化を基本的に実現する前提
-scenario: null
 trend_keys: [multipolarity, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [周辺国・各国の防衛力の増強, 軍民両用技術の管理]
 functions: [defend-security, sense-measure, decide-autonomy]
 tech_domains: [防衛・安全保障, 宇宙, 計算・AI・ソフトウェア]
-source:
-  title: 决胜全面建成小康社会 夺取新时代中国特色社会主义伟大胜利——在中国共产党第十九次全国代表大会上的报告
-  publisher: 中国共産党中央委員会（中共中央）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2017
-  series: 中国共産党全国代表大会報告
-  url: http://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-19cpc
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

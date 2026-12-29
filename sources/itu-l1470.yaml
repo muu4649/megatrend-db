@@ -1,0 +1,20 @@
+id: itu-l1470
+title: 'Recommendation ITU-T L.1470: Greenhouse gas emissions trajectories for the information and communication technology sector compatible with the UNFCCC Paris Agreement'
+publisher: 国際電気通信連合 電気通信標準化部門（ITU-T）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: null
+edition: null
+url: https://www.itu.int/rec/T-REC-L.1470-202001-I/en
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

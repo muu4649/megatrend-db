@@ -17,24 +17,14 @@ quantity:
   high: 185
   baseline: 規制が強いシナリオでは2030年に22 Mtoe
 conditions: 国際海事機関（IMO）のネットゼロ枠組みが採択される場合から、合意が長く滞る場合までの4つの規制シナリオの幅。燃料の供給と、他の産業との燃料・原料の取り合いにも左右される
-scenario: DNV Maritime Forecast to 2050（第10版）の4つの規制シナリオ（ネットゼロ枠組みの採択〜長期の膠着）
 trend_keys: [shipping-fuel-transition, carbon-neutrality, energy-transition]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [船舶向けの低排出燃料の大量の生産と供給, 複数の燃料に対応できる船の設計と改造, 船のエネルギー消費の削減]
 functions: [energy-generate, move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Maritime Forecast to 2050（10th edition）、報道発表 "Regulatory uncertainty demands fleet strategies built for multiple futures"
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Maritime Forecast to 2050
-  url: https://www.dnv.com/news/2026/DNV-Regulatory-uncertainty-demands-fleet-strategies-built-for-multiple-futures/
-  accessed: 2026-12-10
-  language: en
+source_id: dnv-mf2026
+scenario_id: regulation-four
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年に34.4%
 conditions: EUROPOP2025 の基準の推計（出生・死亡・移民が国の間で部分的に収れんする前提）
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の暮らしと介護の支え, 少ない働き手で社会を回す省人化, 健康で長く働ける仕組み]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: Population projections in the EU（Statistics Explained, EUROPOP2025）
-  publisher: 欧州連合統計局（Eurostat）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2026
-  series: EUROPOP（Eurostat の人口推計）
-  url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_projections_in_the_EU
-  accessed: 2026-12-10
-  language: en
+source_id: eurostat-europop2025
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

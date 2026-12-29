@@ -17,24 +17,14 @@ quantity:
   high: 34
   baseline: null
 conditions: 中国の研究者による、将来の気候の変化の想定のもとでの動植物の分布の変化と危険の評価をまとめた値。排出の経路は表に示されていない
-scenario: null
 trend_keys: [biodiversity-loss, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [絶滅の危険が高い植物の保全と移し替え, 種の分布の変化の観測, 遺伝資源の保存]
 functions: [ecosystem-restore, sense-measure, preserve-record]
 tech_domains: [センサ・計測, 医薬・バイオ]
-source:
-  title: 中华人民共和国气候变化第四次国家信息通报
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
-  url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: cn-nc4
+scenario_id: main
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在は年14億ユーロ
 conditions: 気候変動の緩和も沿岸の適応もしない場合。緩やかな緩和と堤防のかさ上げを組み合わせれば被害の約 95% を避けられる
-scenario: null
 trend_keys: [sea-level-rise, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [堤防などの沿岸の防護, 沿岸の浸水の監視と予測, 洪水の危険に応じた保険と土地利用]
 functions: [climate-adapt, disaster-protect, structure-durable, exchange-value]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: "JRC PESETA IV: Climate change impacts and adaptation in Europe"
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2020
-  series: JRC PESETA
-  url: https://joint-research-centre.ec.europa.eu/peseta-projects/jrc-peseta-iv_en
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-pesetaiv
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

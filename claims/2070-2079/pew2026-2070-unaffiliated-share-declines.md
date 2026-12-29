@@ -12,14 +12,14 @@ domain: [価値観, 社会]
 direction: 減少
 quantity: {value: 17, unit: '%（世界人口に占める無宗教の人の割合）', low: null, high: null, baseline: 2020年に24%}
 conditions: 宗教の乗り換えは近年の水準が続く前提。世俗化の急な進行や、無宗教の人の宗教への回帰は織り込まない
-scenario: null
 trend_keys: [secularization, values-shift, population-decline-developed]
 stance: 反対
 trend_keys_proposed: []
 needs: [国・地域ごとに異なる価値観に合わせた製品とサービス]
 functions: [connect-people]
 tech_domains: [通信・ネットワーク]
-source: {title: 'The Future of World Religions, 2020-2070', publisher: ピュー・リサーチ・センター（Pew Research Center）, publisher_type: シンクタンク, region: 米国, country: null, year: 2026, series: Pew-Templeton Global Religious Futures, url: 'https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/', accessed: 2026-12-10, language: en}
+source_id: pew2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

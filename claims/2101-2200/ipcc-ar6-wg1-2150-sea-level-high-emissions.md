@@ -17,24 +17,14 @@ quantity:
   high: 1.88
   baseline: 1995〜2014年の平均を基準
 conditions: GHG排出が非常に多いシナリオ（SSP5-8.5）。可能性が高い範囲は確信度が中程度。5mに迫る上昇は氷床の過程の深い不確実性によるもので、確信度は低い
-scenario: null
 trend_keys: [sea-level-rise, climate-tipping]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の都市とインフラの長期の防護・移転, 海面上昇の幅を織り込んだ設計基準]
 functions: [climate-adapt, disaster-protect, structure-durable]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar6-wg1
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

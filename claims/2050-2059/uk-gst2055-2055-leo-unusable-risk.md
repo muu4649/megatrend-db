@@ -12,24 +12,14 @@ domain: [技術, 政治]
 direction: 増加
 quantity: null
 conditions: 国家と民間の主体が宇宙に増え、宇宙の利用が広がり、軍民両用の能力をめぐる競争が強まる場合
-scenario: null
 trend_keys: [space-hazards, space-economy, conflict-war]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙ごみの監視と除去, 衛星の機能の冗長化と防護]
 functions: [space-protect, sense-measure, communicate]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

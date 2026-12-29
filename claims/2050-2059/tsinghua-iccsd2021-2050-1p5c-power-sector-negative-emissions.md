@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 2023年にピークの42.1億トン
 conditions: 1.5℃シナリオ。2050年の電力需要14.27兆kWh、発電設備6,284GW、発電量に占める非化石の割合91.1%。2040〜2050年に累計41.3億トンの二酸化炭素を回収
-scenario: 1.5℃シナリオ（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の4シナリオの一つ）
 trend_keys: [carbon-neutrality, storage-batteries, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [電力系統の蓄電の大幅な増強, 地域をまたぐ送電, バイオマス発電と二酸化炭素回収・貯留]
 functions: [energy-store, energy-transmit, carbon-capture, energy-generate]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス, 水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: "China's Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 4 Power Sector"
-  publisher: 清華大学 気候変動・持続可能発展研究院（ICCSD）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: null
+source_id: tsinghua-iccsd2021
+scenario_id: 15c
+locator:
+  title: 'China''s Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 4 Power Sector'
   url: https://link.springer.com/chapter/10.1007/978-981-16-2524-4_4
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

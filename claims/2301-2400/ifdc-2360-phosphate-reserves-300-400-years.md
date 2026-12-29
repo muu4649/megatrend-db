@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 資源量は約2,900億トン、未確認の分を含めると約4,600億トン
 conditions: 2010年当時の生産のペースが続く前提。暫定の推定で、すべての国・鉱床を含むわけではない。年は2010年から300〜400年の目安
-scenario: null
 trend_keys: [resource-scarcity, food-system]
 stance: 反対
 trend_keys_proposed: []
 needs: [リン鉱石の産地の偏りへの備え, 肥料のリンの回収と再利用]
 functions: [resource-secure, material-recover, food-produce]
 tech_domains: [金属・鉱業, 農業・食品, 水処理・環境]
-source:
-  title: IFDC Report Indicates Adequate Phosphorus Resources Available to Meet Global Food Demands（World Phosphate Rock Reserves and Resources）
-  publisher: 国際肥料開発センター（IFDC）、Steven J. Van Kauwenbergh
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2010
-  series: null
-  url: https://ifdc.org/2010/09/22/ifdc-report-indicates-adequate-phosphorus-resources-available-to-meet-global-food-demands/
-  accessed: 2026-12-10
-  language: en
+source_id: ifdc
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

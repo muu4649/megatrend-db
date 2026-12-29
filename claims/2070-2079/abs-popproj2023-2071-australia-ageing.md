@@ -17,24 +17,14 @@ quantity:
   high: 27
   baseline: 2022年に17%
 conditions: 高位・中位・低位の3系列の幅。純海外移動は年17.5万〜27.5万人、合計特殊出生率は1.45〜1.75とする
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療と長期の介護, 超高齢の人の生活支援]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: Population Projections, Australia, 2022 (base) - 2071
-  publisher: オーストラリア統計局（ABS）
-  publisher_type: 政府
-  region: その他
-  country: オーストラリア
-  year: 2023
-  series: ABS Population Projections, Australia
-  url: https://www.abs.gov.au/statistics/people/population/population-projections-australia/latest-release
-  accessed: 2026-12-11
-  language: en
+source_id: abs-popproj2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

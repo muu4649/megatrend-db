@@ -1,0 +1,20 @@
+id: herp
+title: 今までに公表した活断層及び海溝型地震の長期評価結果一覧（令和8年1月14日現在、算定基準日 令和8年1月1日）
+publisher: 地震調査研究推進本部 地震調査委員会（地震本部）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2026
+series: 長期評価による地震発生確率値の更新
+edition: null
+url: https://www.jishin.go.jp/main/choukihyoka/ichiran.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

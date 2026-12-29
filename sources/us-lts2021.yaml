@@ -1,0 +1,23 @@
+id: us-lts2021
+title: 'The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050'
+publisher: 米国国務省・大統領府（DOS・EOP）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2021
+series: null
+edition: null
+url: https://unfccc.int/sites/default/files/resource/US-LongTermStrategy-2021.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: nz2050-12
+  type: 目標への道筋
+  name: 米国の長期戦略（LTS）の2050年実質ゼロの道筋（Balanced Advanced・Lower Industry など12シナリオ）
+- id: nz2050-removal
+  type: 目標への道筋
+  name: 米国の長期戦略（LTS）の2050年実質ゼロの道筋（除去の低・中・高のケース）

@@ -1,0 +1,23 @@
+id: pew-religion2022
+title: Modeling the Future of Religion in America
+publisher: ピュー・リサーチ・センター（Pew Research Center）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2022
+series: null
+edition: null
+url: https://www.pewresearch.org/religion/2022/09/13/modeling-the-future-of-religion-in-america/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: rising-without-limits
+  type: 別の未来像
+  name: Rising disaffiliation without limits（ピュー・リサーチ・センター「Modeling the Future of Religion in America」の 4 つのシナリオの一つ）
+- id: steady-switching
+  type: 別の未来像
+  name: ピュー・リサーチ・センター「Modeling the Future of Religion in America」の4つのシナリオのうち Steady switching（乗り換えが一定の率で続く）

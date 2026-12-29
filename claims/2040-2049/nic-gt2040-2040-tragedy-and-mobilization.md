@@ -12,24 +12,17 @@ domain: [政治, 環境]
 direction: 転換
 quantity: null
 conditions: 2030年代初めに海水温の上昇と酸性化で漁業が壊れ、降水の変化で穀物が不作となって世界的な飢饉が起きる。若い世代の国境を越えた運動が政治を動かす
-scenario: Tragedy and Mobilization（悲劇と結集）。Global Trends 2040 の5つのシナリオの一つ
 trend_keys: [global-governance, food-system, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [食料の安定した生産と流通, 途上国への低炭素のエネルギー技術の移転, 食料・健康・環境の安全の検証]
 functions: [food-produce, energy-generate, sense-measure]
 tech_domains: [農業・食品, 発電・再生可能エネルギー, センサ・計測]
-source:
+source_id: nic-gt2040
+scenario_id: tragedy-and-mobilization
+locator:
   title: 'Global Trends 2040: A More Contested World - Scenario 5: Tragedy and Mobilization'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/tragedy-and-transformation
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

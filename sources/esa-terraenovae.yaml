@@ -1,0 +1,20 @@
+id: esa-terraenovae
+title: Terrae Novae（ESA の有人・ロボット探査の戦略）
+publisher: 欧州宇宙機関（ESA）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2018
+series: null
+edition: null
+url: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Terrae_Novae
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

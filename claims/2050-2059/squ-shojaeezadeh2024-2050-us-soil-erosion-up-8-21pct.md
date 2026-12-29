@@ -17,24 +17,14 @@ quantity:
   high: 21
   baseline: 2020年に年2.32t/ha（今の保全の取り組みのもと）
 conditions: 今の農地の保全の取り組みが続く前提。気候と土地利用・土地被覆の変化を、社会経済と排出の経路（SSP-RCP）の3つの組み合わせ（2.6・4.5・8.5）で置く
-scenario: SSP-RCP の3つの組み合わせ（2.6・4.5・8.5）
 trend_keys: [soil-degradation, food-system, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [保全耕起や被覆作物など土を守る営農, 圃場ごとの侵食の監視と予測, 流れ出た土による水質の悪化への対策]
 functions: [food-produce, sense-measure, ecosystem-restore]
 tech_domains: [農業・食品, センサ・計測, 計算・AI・ソフトウェア]
-source:
-  title: "Soil erosion in the United States: Present and future (2020–2050)"
-  publisher: スルタン・カブース大学（SQU）
-  publisher_type: 学術
-  region: その他
-  country: オマーン
-  year: 2024
-  series: CATENA 242, 108074
-  url: https://opus.lib.uts.edu.au/handle/10453/185086
-  accessed: 2026-12-14
-  language: en
+source_id: squ-shojaeezadeh2024
+scenario_id: ssp-set
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

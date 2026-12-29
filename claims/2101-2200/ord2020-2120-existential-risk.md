@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 自然由来の危険だけなら1世紀あたり約1万分の1
 conditions: 著者自身の大まかな見積もり。存亡の破局は絶滅だけでなく、人類の長期の可能性が失われる事態（回復できない崩壊など）を含む。人類が危険への対応を強めれば下がる
-scenario: null
 trend_keys: [existential-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [人為的な存亡の危険（AI・人工的な感染症・核）の予防, 長期の危険に取り組む国際的な統治]
 functions: [govern-trust, defend-security, treat-prevent]
 tech_domains: [計算・AI・ソフトウェア, 医薬・バイオ]
-source:
-  title: "The Precipice: Existential Risk and the Future of Humanity（公式サイトの FAQ）"
-  publisher: Toby Ord（オックスフォード大学）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://theprecipice.com/faq
-  accessed: 2026-12-10
-  language: en
+source_id: ord2020
+scenario_id: view
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

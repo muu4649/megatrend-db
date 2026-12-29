@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年の平均（2040年は31%減、2050年は80%減）
 conditions: 規則（EU）2023/1805（FuelEU Maritime）の上限。EU の港に寄る総トン数5,000トン超の船（旗国を問わず、漁船などを除く）が1年に使うエネルギーの強度の平均に課す。実現は燃料の供給と費用に左右される
-scenario: null
 trend_keys: [shipping-fuel-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [低排出の船の燃料の生産と港での補給, 新しい燃料に対応する船の機関と燃料タンク, 停泊中の船への陸上からの給電]
 functions: [move-transport, energy-transmit, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Decarbonising maritime transport - FuelEU Maritime
-  publisher: 欧州委員会 モビリティ・運輸総局（DG MOVE）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en
-  accessed: 2026-12-11
-  language: en
+source_id: eu-fueleu2023
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

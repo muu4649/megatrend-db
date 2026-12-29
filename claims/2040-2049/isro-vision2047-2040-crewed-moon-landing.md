@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 到達
 quantity: null
 conditions: 「Viksit Bharat（先進国インド）2047」に向けた国の宇宙の構想。宇宙ステーションの完成の時期はこの出典には書かれていない
-scenario: null
 trend_keys: [space-exploration-spread, space-settlement, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [有人宇宙船と生命維持, 大型ロケットと月着陸機, 宇宙ステーションの建設と運用]
 functions: [space-operate, extreme-environment, communicate]
 tech_domains: [宇宙]
-source:
-  title: State Meet 2025 for Uttarakhand on 'Leveraging Space Technology for Viksit Bharat 2047'
-  publisher: インド宇宙研究機関（ISRO）
-  publisher_type: 政府
-  region: その他
-  country: インド
-  year: 2025
-  series: null
-  url: https://www.isro.gov.in/StateMeet2025Uttarakhand.html
-  accessed: 2026-12-10
-  language: en
+source_id: isro-vision2047
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

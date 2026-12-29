@@ -3,7 +3,7 @@ id: lbnl-globus2024-2070-building-stock-growth
 title: 改修を考えない場合、2070年の建物の床面積は先進国で2020年の約1.4倍、途上国で約2.2倍に増える
 title_en: Without renovation, building stocks in 2070 reach about 1.4 times the 2020 level in developed economies and 2.2 times in developing economies
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2070
 year_range: null
 bucket: 2070-2079
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年。先進国の8つの経済は2070年に約1.4倍の1,000億m²。世界全体は2070年に5,404億m²
 conditions: 既存の建物の改修を考えないシナリオ。改修の技術的・経済的な潜在量を見込むシナリオでは、先進国は2020年の約0.8倍に減り、途上国は約2倍にとどまる
-scenario: 全球建物ストックモデル（GLOBUS）の「改修を考えない」シナリオ（他に「技術的・経済的な潜在量」シナリオ）
 trend_keys: [material-use-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [途上国での建物の大量の新築に伴う低炭素の建材, 先進国での既存の建物の改修による長寿命化, 建物の床面積と状態の把握]
 functions: [structure-durable, repair-disassemble, material-substitute, energy-efficiency]
 tech_domains: [建設・土木・都市, 材料・化学]
-source:
-  title: "Estimation of global building stocks by 2070: Unlocking renovation potential"
-  publisher: ローレンス・バークレー国立研究所（LBNL）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2024
-  series: null
-  url: https://arxiv.org/abs/2406.04074
-  accessed: 2026-12-11
-  language: en
+source_id: lbnl-globus2024
+scenario_id: no-retrofit
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

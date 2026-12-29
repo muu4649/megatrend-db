@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2035年の目標は1,500m超
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の海洋装備の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに海底ノード地震探査の水深 1,500m 超と、深い海での水素製造・蓄エネルギーの工学的な実証を終えることが前提
-scenario: null
 trend_keys: [ocean-economy, supply-chain-regionalization, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [深海の石油・ガスの探査と開発, 海洋装備の中核部品の国産化, 洋上の再生可能エネルギーの貯蔵と輸送]
 functions: [resource-secure, extreme-environment, supply-localize, energy-store]
 tech_domains: [金属・鉱業, センサ・計測, 蓄電・電池・水素]
-source:
-  title: 海洋强国目标下我国海洋装备关键基础性技术发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.010
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-oceq2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

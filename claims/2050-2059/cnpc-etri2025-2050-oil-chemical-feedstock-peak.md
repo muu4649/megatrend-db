@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中国の石油需要全体は2026〜2030年に頭打ち
 conditions: 電気自動車が旅客輸送の燃料を置き換え、石油需要全体が2030年までに頭打ちになる研究院の見通しの中での値（シナリオ名の記載なし）
-scenario: null
 trend_keys: [oil-to-chemicals, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [精製設備の化学品向けへの転換, 化学・新素材の原料の確保, 化学品の脱炭素とリサイクル]
 functions: [material-substitute, material-recover, carbon-capture]
 tech_domains: [材料・化学]
-source:
-  title: China to hit oil demand peak by 2030（中国日報の記事。中国石油経済技術研究院の2025年版の見通しを報道）
-  publisher: 中国石油経済技術研究院（CNPC ETRI）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2025
-  series: World and China Energy Outlook 2060
-  url: https://www.chinadailyhk.com/article/625738
-  accessed: 2026-12-10
-  language: en
+source_id: cnpc-etri2025
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

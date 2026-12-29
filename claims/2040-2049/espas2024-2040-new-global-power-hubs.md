@@ -12,24 +12,14 @@ domain: [政治]
 direction: 増加
 quantity: null
 conditions: 数値の推計ではなく、EU の諸機関の分析担当による見立て。新興国どうしの対立で「グローバルサウス」としてのまとまりは揺らぐとする
-scenario: null
 trend_keys: [multipolarity, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [新興国の市場と生産拠点への分散, 地政学の変化を織り込んだ調達と投資の判断]
 functions: [supply-localize, defend-security]
 tech_domains: [金融・サービス・ビジネス方法, 防衛・安全保障]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: espas2024
+scenario_id: view
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

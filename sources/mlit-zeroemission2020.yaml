@@ -1,0 +1,26 @@
+id: mlit-zeroemission2020
+title: 国際海運のゼロエミッションに向けたロードマップ 概要説明資料
+publisher: 国土交通省・国際海運GHGゼロエミッションプロジェクト
+publisher_type: 政府
+region: 日本
+country: null
+year: 2020
+series: null
+edition: null
+url: https://www.mlit.go.jp/common/001377661.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: h2-nh3
+  type: 目標への道筋
+  name: 国際海運のゼロエミッションに向けたロードマップ（2020）の「水素・アンモニア燃料拡大シナリオ」
+- id: lng-to-emethane
+  type: 目標への道筋
+  name: 国際海運のゼロエミッションに向けたロードマップ（2020）の「LNG→カーボンリサイクルメタン移行シナリオ」

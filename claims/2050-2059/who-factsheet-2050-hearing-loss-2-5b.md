@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在、リハビリが必要な難聴の人は4億3,000万人（世界人口の5%超、うち子ども3,400万人）。2050年にリハビリが必要な人は7億人超
 conditions: 世界保健機関の推計（聴覚に関する世界報告書の推計に基づく）。人口の高齢化と、聴覚を守る対策の普及が今の水準にとどまる前提と読める（前提の詳細は未検証）
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [補聴器・人工内耳の普及, 難聴の検診, 騒音から聴覚を守る対策]
 functions: [assist-body, diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 半導体・電子部品]
-source:
-  title: Deafness and hearing loss (Fact sheet)
-  publisher: 世界保健機関（WHO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: WHO Fact sheets
-  url: https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
-  accessed: 2026-12-10
-  language: en
+source_id: who-factsheet
+scenario_id: main
 verification: 一部未検証
 collected_by: tech-health
 updated: 2026-12-10

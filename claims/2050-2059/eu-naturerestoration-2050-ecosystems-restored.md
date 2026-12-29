@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に陸と海の20%以上で回復の措置
 conditions: EU 自然再生規則（Regulation (EU) 2024/1991）の目標。加盟国の国別の再生計画（2026 年 9 月までに提出）と実施しだいで、実現を約束するものではない
-scenario: null
 trend_keys: [biodiversity-loss]
 stance: 反対
 trend_keys_proposed: []
 needs: [劣化した生態系の回復の工事と管理, 回復の進み具合の監視, 河川の流れを妨げる構造物の撤去]
 functions: [ecosystem-restore, sense-measure]
 tech_domains: [センサ・計測, 建設・土木・都市, 農業・食品]
-source:
-  title: Nature Restoration Law（Regulation (EU) 2024/1991）
-  publisher: 欧州連合（EU）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://environment.ec.europa.eu/topics/nature-and-biodiversity/nature-restoration-law_en
-  accessed: 2026-12-10
-  language: en
+source_id: eu-naturerestoration
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

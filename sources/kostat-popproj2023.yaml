@@ -1,0 +1,20 @@
+id: kostat-popproj2023
+title: 장래인구추계 2022~2072년（将来人口推計 2022〜2072年、政策ブリーフィングに掲載された報道発表）
+publisher: 韓国 統計庁（KOSTAT）
+publisher_type: 政府
+region: その他
+country: 韓国
+year: 2023
+series: KOSTAT 将来人口推計
+edition: null
+url: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156605259
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ko
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

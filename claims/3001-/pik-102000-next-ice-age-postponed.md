@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 人の影響が無くても次の氷期は約5万年来ないと見込まれる
 conditions: 人為的な炭素の累積排出が1000〜1500ギガトン炭素に達した場合。これまでの排出でも約5万年の先送りに十分とされる。年は2016年からの年数の目安
-scenario: null
 trend_keys: [climate-warming, long-term-civilization]
 stance: 支持
 trend_keys_proposed: []
 needs: [超長期の気候の見通しにもとづく国土と資源の計画]
 functions: [climate-adapt]
 tech_domains: [防災・気候適応]
-source:
-  title: Human-made climate change suppresses the next ice age（Ganopolski, Winkelmann, Schellnhuber, Nature 2016 の発表）
-  publisher: ポツダム気候影響研究所（PIK）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: ドイツ
-  year: 2016
-  series: null
-  url: https://www.pik-potsdam.de/en/news/latest-news/human-made-climate-change-suppresses-the-next-ice-age
-  accessed: 2026-12-10
-  language: en
+source_id: pik
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

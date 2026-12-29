@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 実用の下限の目安とする系の値は10^-17 J/ビット、素子の理論の下限（ランダウアーの限界）は3×10^-21 J/ビット
 conditions: 世界の計算の量を Hilbert・López の推計の延長とし（2040年に約5×10^23 MIPS）、命令の数とビットの反転の数の経験則から必要な反転の数を出し、系のエネルギーを1ビットあたり10^-14 Jのまま置いた場合。効率が上がれば交わる時期は遅れる
-scenario: null
 trend_keys: [compute-demand-growth, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [ビットあたりのエネルギーを桁で下げる素子と回路, データの移動を減らす計算の構造, 計算機の電力の確保]
 functions: [compute, energy-efficiency, heat-manage]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア]
-source:
-  title: "Rebooting the IT Revolution: A Call to Action"
-  publisher: 米国半導体工業会（SIA）・半導体研究協会（SRC）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: null
-  url: https://www.semiconductors.org/wp-content/uploads/2018/06/RITR-WEB-version-FINAL.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sia-src-ritr2015
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

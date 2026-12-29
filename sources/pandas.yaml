@@ -1,0 +1,20 @@
+id: pandas
+title: 'pandas documentation: Time series / date functionality - Timestamp limitations'
+publisher: pandas 開発チーム（pandas development team）
+publisher_type: 財団・市民団体
+region: 国際
+country: null
+year: 2026
+series: pandas documentation（3.1.2）
+edition: null
+url: https://pandas.pydata.org/docs/user_guide/timeseries.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

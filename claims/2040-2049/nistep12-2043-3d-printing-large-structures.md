@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2041年
 conditions: 第12回デルファイ調査の2回目の回答の集計。社会的実現は日本で製品・サービスとして普及する、または施設として使えるようになる時期
-scenario: null
 trend_keys: [automation-robotics, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [建設の働き手の不足への対応, 型枠の要らない自由な形の構造物]
 functions: [manufacture-precise, automate-labor, structure-durable]
 tech_domains: [製造・加工, 建設・土木・都市, ロボット・自動化]
-source:
-  title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: nistep12
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

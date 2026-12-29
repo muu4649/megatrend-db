@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年は約5か月（おおむね8〜12月）
 conditions: 第6期結合モデル相互比較計画（CMIP6）の16のモデルの平均。排出が非常に多い SSP5-8.5 のもとで、ポーラークラス6（PC6）に相当する中程度の耐氷船を想定。2086〜2100年に北極点を通る航路を通れる確率は9月に67.5%、4月でも48.8%。耐氷構造のない普通の船では、通れる期間はずっと短くなる。モデル間の差は大きい
-scenario: null
 trend_keys: [polar-arctic, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [冬も含めた北極海の航行の安全の確保, 耐氷船の建造, 海氷の観測と航路の予報]
 functions: [move-transport, extreme-environment, sense-measure]
 tech_domains: [輸送機器・モビリティ, センサ・計測]
-source:
-  title: "Projections of Arctic sea ice conditions and shipping routes in the twenty-first century using CMIP6 forcing scenarios（Environmental Research Letters 15: 104079）"
-  publisher: Ting Wei・Qing Yan・Wei Qi・Minghu Ding・Chuya Wang（中国気象科学研究院、中国科学院 大気物理研究所、武漢大学）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2020
-  series: null
-  url: https://iopscience.iop.org/article/10.1088/1748-9326/abb2c8
-  accessed: 2026-12-10
-  language: en
+source_id: wei2020
+scenario_id: main
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 9885
   baseline: 2020年に1億2,615万人
 conditions: 出生中位・死亡中位推計。外国人を含む総人口。長期の合計特殊出生率1.36、外国人の入国超過が年16.4万人程度（2041年以降は総人口に対する比率を固定）の前提。low・high は出生低位（1.13）・出生高位（1.64）の2065年の値
-scenario: null
 trend_keys: [population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [利用者が減る地域での生活の基盤の維持, 縮む国内市場に合わせた事業の組み替え]
 functions: [structure-durable, automate-labor]
 tech_domains: [建設・土木・都市, ロボット・自動化]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: ipss2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

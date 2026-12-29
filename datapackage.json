@@ -1,0 +1,600 @@
+{
+ "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+ "name": "megatrend-db",
+ "id": "https://github.com/muu4649/megatrend-db",
+ "title": "メガトレンド・データベース（2040〜3000年）",
+ "description": "米国・中国・欧州・国際機関・日本の公開資料から、2040 年以降の未来の見通しを 1 つの出典の 1 つの見通しごとに集めたもの。出典・シナリオ・見通しの 3 段で、見通しのシナリオの型から見方（見込み・幅・目標）が決まる。流れ×年代の判定は見込みを 1 発行元 1 票で数える（判定の規則 2.0）。scripts/check.py --index が作る。手で直さない。",
+ "version": "2.0.0",
+ "homepage": "https://github.com/muu4649/megatrend-db",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "keywords": [
+  "megatrends",
+  "foresight",
+  "scenarios",
+  "long-term forecasts",
+  "technology intelligence"
+ ],
+ "contributors": [
+  {
+   "title": "The megatrend-db authors",
+   "roles": [
+    "creator"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "米国・中国・欧州・国際機関・日本などの公開資料。出典の一覧は dist/sources.csv と sources/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "claims",
+   "path": "dist/claims.csv",
+   "title": "見通し",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "先頭に BOM（バイト順マーク）がある。",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "見通しの id"
+     },
+     {
+      "name": "bucket",
+      "type": "string",
+      "description": "年代（vocab/buckets.yaml）"
+     },
+     {
+      "name": "period",
+      "type": "string",
+      "description": "時代（21 世紀後半は 2040-2100）"
+     },
+     {
+      "name": "target_year",
+      "type": "integer"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "certainty",
+      "type": "string"
+     },
+     {
+      "name": "direction",
+      "type": "string"
+     },
+     {
+      "name": "stance",
+      "type": "string"
+     },
+     {
+      "name": "cdm",
+      "type": "string",
+      "description": "年代ごとの判定"
+     },
+     {
+      "name": "cdm_period",
+      "type": "string",
+      "description": "時代を通した判定"
+     },
+     {
+      "name": "cdm_v1",
+      "type": "string",
+      "description": "目標とシナリオも票に数える数え方（規則 1.0）での年代ごとの判定"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "scenario_id",
+      "type": "string"
+     },
+     {
+      "name": "scenario_type",
+      "type": "string",
+      "description": "シナリオの型（vocab/scenario_types.yaml）"
+     },
+     {
+      "name": "view",
+      "type": "string",
+      "description": "見方（見込み・幅・目標）"
+     },
+     {
+      "name": "scope",
+      "type": "string"
+     },
+     {
+      "name": "domain",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "trend_keys",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "main_trends",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "functions",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "needs",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "tech_domains",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "publisher",
+      "type": "string"
+     },
+     {
+      "name": "publisher_type",
+      "type": "string"
+     },
+     {
+      "name": "source_region",
+      "type": "string"
+     },
+     {
+      "name": "source_year",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "verification",
+      "type": "string"
+     },
+     {
+      "name": "collected_by",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "path": "dist/sources.csv",
+   "title": "出典",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "先頭に BOM（バイト順マーク）がある。",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "見通しの id"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "publisher",
+      "type": "string"
+     },
+     {
+      "name": "publisher_type",
+      "type": "string"
+     },
+     {
+      "name": "region",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "integer"
+     },
+     {
+      "name": "series",
+      "type": "string"
+     },
+     {
+      "name": "edition",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "archive_url",
+      "type": "string"
+     },
+     {
+      "name": "accessed",
+      "type": "string"
+     },
+     {
+      "name": "language",
+      "type": "string"
+     },
+     {
+      "name": "license",
+      "type": "string"
+     },
+     {
+      "name": "supersedes",
+      "type": "string"
+     },
+     {
+      "name": "superseded_by",
+      "type": "string"
+     },
+     {
+      "name": "scenarios",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "claims",
+      "type": "integer",
+      "description": "見通しの件数"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
+   "name": "scenarios",
+   "path": "dist/scenarios.csv",
+   "title": "シナリオ",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "先頭に BOM（バイト順マーク）がある。",
+   "schema": {
+    "fields": [
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "scenario_id",
+      "type": "string"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "view",
+      "type": "string",
+      "description": "見方（見込み・幅・目標）"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "claims",
+      "type": "integer",
+      "description": "見通しの件数"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "source_id",
+     "scenario_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "quantities",
+   "path": "dist/quantities.csv",
+   "title": "数値（1 行 1 値。単位は出典の書き方のまま）",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "先頭に BOM（バイト順マーク）がある。",
+   "schema": {
+    "fields": [
+     {
+      "name": "claim_id",
+      "type": "string"
+     },
+     {
+      "name": "source_id",
+      "type": "string"
+     },
+     {
+      "name": "scenario_id",
+      "type": "string"
+     },
+     {
+      "name": "scenario_type",
+      "type": "string",
+      "description": "シナリオの型（vocab/scenario_types.yaml）"
+     },
+     {
+      "name": "view",
+      "type": "string",
+      "description": "見方（見込み・幅・目標）"
+     },
+     {
+      "name": "trend_key",
+      "type": "string"
+     },
+     {
+      "name": "scope",
+      "type": "string"
+     },
+     {
+      "name": "target_year",
+      "type": "integer"
+     },
+     {
+      "name": "stance",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "description": "値（出典の単位のまま）"
+     },
+     {
+      "name": "low",
+      "type": "number"
+     },
+     {
+      "name": "high",
+      "type": "number"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "年代か時代の key"
+     },
+     {
+      "name": "baseline",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "claim_id"
+      ],
+      "reference": {
+       "resource": "claims",
+       "fields": [
+        "id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "id"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "cdm",
+   "path": "dist/cdm.csv",
+   "title": "流れ×年代の判定",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "先頭に BOM（バイト順マーク）がある。",
+   "schema": {
+    "fields": [
+     {
+      "name": "level",
+      "type": "string"
+     },
+     {
+      "name": "trend_key",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "年代か時代の key"
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "判定"
+     },
+     {
+      "name": "within_source",
+      "type": "boolean",
+      "description": "分岐の反対がどれも支持と同じ発行元"
+     },
+     {
+      "name": "weak_basis",
+      "type": "boolean",
+      "description": "合意の根拠が推測とシナリオだけ"
+     },
+     {
+      "name": "label_v1",
+      "type": "string",
+      "description": "規則 1.0 での判定"
+     },
+     {
+      "name": "n",
+      "type": "integer",
+      "description": "見通しの件数"
+     },
+     {
+      "name": "n_votes",
+      "type": "integer",
+      "description": "票の数（見込みの発行元）"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "根拠の量（限られる・中程度・十分）"
+     },
+     {
+      "name": "agreement",
+      "type": "string",
+      "description": "一致の度合い（低い・中程度・高い）"
+     },
+     {
+      "name": "share",
+      "type": "number",
+      "description": "多い側の票の割合（混在は両側に 0.5）"
+     },
+     {
+      "name": "majority",
+      "type": "string",
+      "description": "多い側の向き（支持・反対・拮抗）"
+     },
+     {
+      "name": "box",
+      "type": "string",
+      "description": "箱（確立・暫定・未決・決め手なし）"
+     },
+     {
+      "name": "goal_support",
+      "type": "integer",
+      "description": "目標で支持する発行元の数"
+     },
+     {
+      "name": "goal_gap",
+      "type": "boolean",
+      "description": "目標と見込みのずれ"
+     },
+     {
+      "name": "range_split",
+      "type": "boolean",
+      "description": "幅の見通しの向きが割れている"
+     },
+     {
+      "name": "support",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "oppose",
+      "type": "string",
+      "description": "「|」で区切ったリスト"
+     },
+     {
+      "name": "rule_version",
+      "type": "string",
+      "description": "判定の規則の版"
+     }
+    ],
+    "missingValues": [
+     ""
+    ],
+    "primaryKey": [
+     "level",
+     "trend_key",
+     "unit"
+    ]
+   }
+  },
+  {
+   "name": "claims-jsonl",
+   "path": "dist/claims.jsonl",
+   "title": "見通し（1 行 1 件。出典・シナリオ・判定を展開）",
+   "format": "jsonl",
+   "mediatype": "application/x-ndjson",
+   "encoding": "utf-8"
+  },
+  {
+   "name": "cdm-json",
+   "path": "dist/cdm.json",
+   "title": "流れ×年代の判定（票・目標・幅・規則の版つき）",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8"
+  },
+  {
+   "name": "main-trends",
+   "path": "dist/main_trends.json",
+   "title": "メインのメガトレンドと部品のサブシナリオの木",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8"
+  }
+ ]
+}

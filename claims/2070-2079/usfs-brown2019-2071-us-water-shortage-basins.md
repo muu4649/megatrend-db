@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 全米48州の204の流域
 conditions: 人口の増加と複数の気候の予測を置き、これ以上の適応をしない場合。1人当たりの水の使用の効率は今後も改善が続く前提
-scenario: null
 trend_keys: [water-stress, food-system]
 stance: 支持
 trend_keys_proposed: []
 needs: [灌漑の水の使用の削減と農業から都市への水の融通, 節水と水の再利用, 地下水の取り過ぎと河川の流量の確保の両立]
 functions: [water-supply, food-produce, sense-measure]
 tech_domains: [水処理・環境, 農業・食品]
-source:
-  title: Adaptation to Future Water Shortages in the United States Caused by Population Growth and Climate Change（米国地球物理学連合の報道発表）
-  publisher: 米国農務省 森林局（USFS）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2019
-  series: RPA Assessment
-  url: https://news.agu.org/press-release/population-increases-and-climate-change-point-to-future-u-s-water-shortages
-  accessed: 2026-12-11
-  language: en
+source_id: usfs-brown2019
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2070-b
 updated: 2026-12-11

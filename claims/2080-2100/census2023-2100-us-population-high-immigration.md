@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中位推計の2100年は366百万人
 conditions: 国際移動（純移入）を中位より多く置いた別系列。米国の人口についての見通しで、「今世紀中にピークを迎え減少に転じる」という型に反する
-scenario: 高移民シナリオ（High-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）
 trend_keys: [population-peak, migration]
 stance: 反対
 trend_keys_proposed: []
 needs: [増え続ける人口に向けた住宅・インフラの拡張, 移民の言語・技能の習得の支援]
 functions: [learn-transfer-skill, structure-durable, connect-people]
 tech_domains: [建設・土木・都市]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: high-immigration
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: opec-woo2026
+title: World Oil Outlook 2026 launch - remarks by the OPEC Secretary General (18 June 2026)
+publisher: 石油輸出国機構（OPEC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2026
+series: OPEC World Oil Outlook
+edition: null
+url: https://www.opec.org/speech-detail/394-18-june-2026.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

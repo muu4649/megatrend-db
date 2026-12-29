@@ -1,0 +1,20 @@
+id: mlit-kokudo2020
+title: 「国土の長期展望」中間とりまとめ（令和2年10月）
+publisher: 国土交通省 国土審議会計画推進部会 国土の長期展望専門委員会
+publisher_type: 政府
+region: 日本
+country: null
+year: 2020
+series: 国土の長期展望
+edition: null
+url: https://www.mlit.go.jp/common/001378243.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -1,0 +1,20 @@
+id: etzioni2016
+title: No, the Experts Don't Think Superintelligent AI is a Threat to Humanity
+publisher: Oren Etzioni（アレン人工知能研究所（AI2））、MIT Technology Review 掲載
+publisher_type: 学術
+region: 米国
+country: null
+year: 2016
+series: null
+edition: null
+url: https://www.technologyreview.com/2016/09/20/70131/no-the-experts-dont-think-superintelligent-ai-is-a-threat-to-humanity/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

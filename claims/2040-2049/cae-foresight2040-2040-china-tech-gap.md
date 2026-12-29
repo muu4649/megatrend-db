@@ -17,24 +17,14 @@ quantity:
   high: 4
   baseline: 2回目のデルファイ調査で評価した922項目
 conditions: 「中国工程科技 2040」の技術予見（11 分野・93 小分野）。2 回のデルファイ調査の集計で、技術の実現時期と社会での応用時期は分けて示されていない
-scenario: null
 trend_keys: [china-trajectory, supply-chain-regionalization]
 stance: 支持
 trend_keys_proposed: []
 needs: [遅れの残る分野の部材・装置の国産化, 中国企業との技術での競争への備え]
 functions: [supply-localize, manufacture-precise, compute]
 tech_domains: [製造・加工, 半導体・電子部品, 計算・AI・ソフトウェア]
-source:
-  title: 中国工程科技2040技术预见方法体系及其应用（Methodology System and Application of Technology Foresight on China's Engineering Science and Technology Toward 2040）
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 技術予見（2035・2040）
-  url: https://www.engineering.org.cn/sscae/CN/1160105490430615868
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-foresight2040
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

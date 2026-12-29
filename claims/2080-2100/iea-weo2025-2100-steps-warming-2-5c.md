@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024年のエネルギー由来の二酸化炭素排出は約38ギガトン、2050年に30ギガトン未満
 conditions: 公表政策シナリオ（STEPS）。施行済みの政策に加え、正式に示されたが未採択の政策と公式の戦略を織り込む。各国が掲げる野心的な目標の達成は前提にしない
-scenario: IEA World Energy Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）
 trend_keys: [carbon-neutrality, climate-warming, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [2℃を超える温暖化を前提にした適応策, 残る排出を減らす追加の手段]
 functions: [climate-adapt, energy-generate, carbon-capture]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー, 水処理・環境]
-source:
-  title: World Energy Outlook 2025 - Executive Summary
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IEA World Energy Outlook
-  url: https://www.iea.org/reports/world-energy-outlook-2025/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-weo2025
+scenario_id: steps
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

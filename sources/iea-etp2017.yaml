@@ -1,0 +1,26 @@
+id: iea-etp2017
+title: Energy Technology Perspectives 2017
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2017
+series: IEA Energy Technology Perspectives
+edition: null
+url: https://www.iea.org/reports/energy-technology-perspectives-2017
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: 2ds
+  type: 目標への道筋
+  name: 2℃シナリオ（2DS）、IEA Energy Technology Perspectives 2017
+- id: b2ds
+  type: 目標への道筋
+  name: IEA Energy Technology Perspectives 2017 の Beyond 2°C Scenario（B2DS、2℃を下回るシナリオ）
+- id: rts
+  type: 現行政策
+  name: 基準技術シナリオ（RTS）、IEA Energy Technology Perspectives 2017

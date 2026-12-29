@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 回収の費用は今より40〜50%低く
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の炭素中和の分野の研究組が示した発展目標で、政府が決めた計画ではない。CCUS の系統の統合と危険の管理の技術を突破し、CCUS の集積地（クラスター）を建設することが前提
-scenario: null
 trend_keys: [heavy-industry-decarbonization, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [削減の難しい産業の二酸化炭素の処理, 二酸化炭素の輸送と地下貯留の基盤, 回収した二酸化炭素を使う製品]
 functions: [carbon-capture, energy-efficiency]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: 面向2040年我国碳中和重点领域工程科技发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.009
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-cn2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

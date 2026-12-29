@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022 年の就業者は大卒理系 525 万人・院卒理系 164 万人。2040 年の大卒理系の需要 683 万人に対し供給 586 万人
 conditions: 国内投資の拡大と産業構造の転換が進む「2040 年新機軸ケース」で、職種ごとの AI・ロボットによる自動化の可能性を加えた労働の需要と、人口と大学進学率の推計による供給の差
-scenario: 2040 年新機軸ケース（経済産業省・経済産業研究所の 2040 年の産業構造推計）
 trend_keys: [education-skills, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [理系・工業系の人材の育成の拡大, 文系の人材の理系の技能の学び直し, 工業高校・高専の教育の強化]
 functions: [learn-transfer-skill]
 tech_domains: []
-source:
-  title: 2040 年の就業構造推計（改訂版）と人材需給ミスマッチを踏まえた取組について（資料 4）
-  publisher: 経済産業省（METI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 2040 年の就業構造推計
-  url: https://www.mhlw.go.jp/content/12602000/001715120.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: meti-shugyo2026
+scenario_id: shinkijiku
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

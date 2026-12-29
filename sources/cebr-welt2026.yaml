@@ -1,0 +1,20 @@
+id: cebr-welt2026
+title: World Economic League Table 2026（17th edition）
+publisher: 英国経済ビジネス研究センター（Cebr）
+publisher_type: シンクタンク
+region: 欧州
+country: 英国
+year: 2025
+series: Cebr World Economic League Table
+edition: null
+url: https://cebr.com/world-economic-league-table/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

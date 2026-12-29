@@ -3,7 +3,7 @@ id: cao-lt2024-2060-baseline-public-debt-290pct
 title: 現状投影シナリオでは、日本の国・地方の公債等残高のGDP比は2030年代から上がり続け、2060年度に約290%に達する
 title_en: Under the baseline projection, Japan's central and local government debt rises steadily from the 2030s to about 290% of GDP by FY2060
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2060
 year_range: [2030, 2060]
 bucket: 2060-2069
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年代半ばに約200%（同じグラフの読み取り）
 conditions: 全要素生産性（TFP）0.5%・出生率1.36程度の現状投影シナリオ。医療・介護の高度化などによる費用の伸び（その他要因）を年1%、長期金利を名目成長率＋0.6ポイントと置く。その他要因が年2%なら300%を超える
-scenario: 内閣府「中長期的に持続可能な経済社会の検討に向けて②」の現状投影シナリオ（ほかに長期安定シナリオ・成長実現シナリオ）
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [社会保障の給付と負担の見直し, 行政サービスの効率化による歳出の抑制]
 functions: [exchange-value, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法, 計算・AI・ソフトウェア]
-source:
-  title: 中長期的に持続可能な経済社会の検討に向けて②（経済財政諮問会議 2024年4月2日 資料5）
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2024/0402/shiryo_05.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: cao-lt2024
+scenario_id: baseline
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

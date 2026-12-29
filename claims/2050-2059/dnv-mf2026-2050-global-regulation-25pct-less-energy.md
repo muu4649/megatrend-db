@@ -17,24 +17,14 @@ quantity:
   high: 25
   baseline: 地域ごとの規制だけが働くシナリオ
 conditions: DNV の4つの規制シナリオのうち、国際海事機関（IMO）のネットゼロ枠組みのような世界共通の規制が採択される場合と、欧州など地域の規制だけが働く場合の比較。燃料の供給と価格にも左右される
-scenario: DNV Maritime Forecast to 2050（第10版）の規制シナリオ（世界共通の規制 対 地域主導の規制）
 trend_keys: [carbon-neutrality, shipping-fuel-transition, energy-transition]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [船の燃費を大きく下げる設計と装置, 運航の最適化, 世界共通の排出の規制と価格づけ]
 functions: [energy-efficiency, move-transport, decide-autonomy]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア]
-source:
-  title: Maritime Forecast to 2050（10th edition）、報道発表 "Regulatory uncertainty demands fleet strategies built for multiple futures"
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Maritime Forecast to 2050
-  url: https://www.dnv.com/news/2026/DNV-Regulatory-uncertainty-demands-fleet-strategies-built-for-multiple-futures/
-  accessed: 2026-12-10
-  language: en
+source_id: dnv-mf2026
+scenario_id: regulation-two
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

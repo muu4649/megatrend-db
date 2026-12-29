@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '同じ年（2040年）の衛星群が無い場合を1とする'
 conditions: 'Starlink の第1・第2段階の4,452機が2026年に配備を終え、設計寿命は5年。運用後の廃棄の成功率を50〜100%の4通りで比べ、100%なら約1.07倍。欧州宇宙機関の長期の進化モデル（DELTA）によるモンテカルロ計算'
-scenario: null
 trend_keys: [space-hazards, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: ['衛星群の運用後の確実な廃棄', '低軌道の衝突の監視と回避の自動化']
 functions: [space-protect, sense-measure, space-operate]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: 'The Interaction between the LEO Satellite Constellation and the Space Debris Environment（Applied Sciences 11(20): 9490）'
-  publisher: '中国科学院（CAS）'
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2021
-  series: 'Applied Sciences'
-  url: https://www.mdpi.com/2076-3417/11/20/9490
-  accessed: 2026-12-14
-  language: en
+source_id: ren-applsci2021
+scenario_id: main
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

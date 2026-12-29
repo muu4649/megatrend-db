@@ -12,24 +12,14 @@ domain: [技術, 経済]
 direction: 到達
 quantity: null
 conditions: 2020年に革新型の経済の枠組みを形づくり、2030年に主要産業を世界のバリューチェーンの中・高位に入れるという「三歩走」の前の2段階を前提にする
-scenario: null
 trend_keys: [china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [世界一流の研究機関・大学・企業の育成, 高度人材の集積, 資源とエネルギーの消費の少ない成長]
 functions: [learn-transfer-skill, compute, energy-efficiency]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品, 医薬・バイオ]
-source:
-  title: 国家创新驱动发展战略纲要
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2016
-  series: null
-  url: http://www.gov.cn/zhengce/2016-05/19/content_5074812.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-innovation-strategy
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

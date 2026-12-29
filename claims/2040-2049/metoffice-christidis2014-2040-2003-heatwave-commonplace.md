@@ -12,24 +12,14 @@ domain: [環境]
 direction: 増加
 quantity: null
 conditions: 温室効果ガスの排出が続く前提での気候モデルによる見通し（英国気象庁の2004年の研究の予測を、2014年の続報が要旨で改めて示したもの）。対象は欧州の中部と地中海の地域の夏の平均気温
-scenario: null
 trend_keys: [extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [熱波の早期警報と暑さによる健康被害の予防, 建物と都市の冷房・遮熱, 高温に耐える送電・交通の設備]
 functions: [climate-adapt, heat-manage, disaster-protect]
 tech_domains: [防災・気候適応, センサ・計測]
-source:
-  title: Dramatically increasing chance of extremely hot summers since the 2003 European heatwave
-  publisher: 英国気象庁（Met Office）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2014
-  series: null
-  url: https://doi.org/10.1038/nclimate2468
-  accessed: 2026-12-11
-  language: en
+source_id: metoffice-christidis2014
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

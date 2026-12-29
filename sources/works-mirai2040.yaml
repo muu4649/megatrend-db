@@ -1,0 +1,20 @@
+id: works-mirai2040
+title: 未来予測2040 労働供給制約社会がやってくる
+publisher: リクルートワークス研究所
+publisher_type: シンクタンク
+region: 日本
+country: null
+year: 2023
+series: リクルートワークス研究所 未来予測
+edition: null
+url: https://www.works-i.com/research/report/item/forecast2040.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

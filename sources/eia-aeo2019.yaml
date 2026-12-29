@@ -1,0 +1,20 @@
+id: eia-aeo2019
+title: More stringent marine sulfur limits mean changes for U.S. refiners and ocean vessels（Today in Energy）
+publisher: 米国エネルギー情報局（EIA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2019
+series: EIA Annual Energy Outlook
+edition: null
+url: https://www.eia.gov/todayinenergy/detail.php?id=38233
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

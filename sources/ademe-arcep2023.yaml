@@ -1,0 +1,30 @@
+id: ademe-arcep2023
+title: 'ADEME-Arcep study: assessment of the digital environmental footprint in France in 2020, 2030 and 2050 (Press kit)'
+publisher: フランス環境移行庁・電子通信郵便新聞流通規制機関（ADEME・Arcep）
+publisher_type: 政府
+region: 欧州
+country: フランス
+year: 2023
+series: null
+edition: null
+url: https://en.arcep.fr/uploads/tx_gspublication/press-kit-study-Ademe-Arcep-lot3_march2023.pdf
+other_urls:
+- https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: generation-frugale
+  type: 目標への道筋
+  name: 節度ある世代（Génération frugale。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）
+- id: pari-reparateur
+  type: 目標への道筋
+  name: 修復への賭け（Pari réparateur。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）
+- id: technologies-vertes
+  type: 目標への道筋
+  name: グリーン技術（Technologies vertes。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）

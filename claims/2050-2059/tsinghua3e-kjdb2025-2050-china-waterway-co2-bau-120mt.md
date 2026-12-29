@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2035年ごろの頂点で年1.4億〜1.6億トン
 conditions: 今の延長の基準（BAU）のシナリオ。水運の貨物の輸送量は2030年に年19兆〜20兆トンキロ、2040年ごろに約24兆トンキロで頭打ちになり、エネルギーの強度は年1〜2.5%下がる前提
-scenario: 低排出分析プラットフォーム（LEAP）による中国の水運の基準シナリオ（BAU）
 trend_keys: [shipping-fuel-transition, carbon-neutrality, transport-demand-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [船の省エネと運航の効率化, 既存の船の燃料の転換の改造, 水運の排出の算定と規制]
 functions: [energy-efficiency, move-transport, sense-measure]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: “双碳”目标下中国船用绿色甲醇燃料的发展趋势分析
-  publisher: 清華大学 エネルギー環境経済研究所（3E）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 科技导报
-  url: https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/10.3981/j.issn.1000-7857.2025.10.00088
-  accessed: 2026-12-14
-  language: zh
+source_id: tsinghua3e-kjdb2025
+scenario_id: bau
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

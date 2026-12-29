@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年に30%
 conditions: 気候変動委員会が第7次炭素予算（2038〜2042年）の助言で示した Balanced Pathway。産業の熱の工程の電化が削減の最大の柱になる前提。政策と電力の価格で変わる
-scenario: 英国気候変動委員会 第7次炭素予算の Balanced Pathway
 trend_keys: [heavy-industry-decarbonization, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [工業の加熱の工程の電化（電気炉・ヒートポンプ・電気ボイラー）, 化学・セメント・石灰の二酸化炭素の回収と貯留, 産業向けの低炭素の水素]
 functions: [energy-efficiency, carbon-capture, heat-manage]
 tech_domains: [送配電・パワーエレクトロニクス, 水処理・環境]
-source:
-  title: The Seventh Carbon Budget
-  publisher: 英国気候変動委員会（CCC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2025
-  series: UK Carbon Budget advice
-  url: https://www.theccc.org.uk/publication/the-seventh-carbon-budget/
-  accessed: 2026-12-11
-  language: en
+source_id: ccc-cb7-2025
+scenario_id: balanced-pathway
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

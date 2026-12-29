@@ -1,0 +1,20 @@
+id: unibas-borrelli2020
+title: Land use and climate change impacts on global soil erosion by water (2015-2070)
+publisher: バーゼル大学（Unibas）
+publisher_type: 学術
+region: 欧州
+country: スイス
+year: 2020
+series: null
+edition: null
+url: https://doi.org/10.1073/pnas.2001403117
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

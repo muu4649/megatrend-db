@@ -1,0 +1,24 @@
+id: ipcc-ar6-wg1
+title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
+publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2021
+series: IPCC Assessment Report（AR6 WG1）
+edition: null
+url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
+other_urls:
+- https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_ES_JP.pdf
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に再生可能エネルギーの発電の比率を20%にする政策（再生可能エネルギー3020）
 conditions: 「イノベート・コリア 2045」（2020 年 10 月）の長期の目標。宇宙太陽光発電と輸送の水素化は技術開発の提案の長期で、年は書かれていない
-scenario: null
 trend_keys: [energy-transition, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [発電の脱炭素化, エネルギーの輸入依存の引き下げ, 輸送の燃料の転換]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 宇宙]
-source:
-  title: イノベート・コリア 2045：未来のための挑戦と変革（仮訳）／Innovate Korea 2045 Challenges and Changes for the Future
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2020
-  series: 韓国の科学技術長期ビジョン（Vision 2025・Vision 2040・Innovate Korea 2045）
-  url: https://spap.jst.go.jp/resource/pdf/aprc-fy2022-pd-kor03.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: innovatekorea2045
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

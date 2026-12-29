@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今後10年で約200万台（2035年ごろ）
 conditions: 今後20年で価格と費用が70%超下がり、2030〜2050年に普及の転換点が来る前提。市場の規模は1.4〜1.7兆米ドル。投資銀行の分析者の見立てで、2050年の数値の算定の手法は原報告で確かめていない
-scenario: null
 trend_keys: [automation-robotics, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [製造・物流・サービスの人手の代替, 人型ロボットの部品の量産, ロボットの動きを学ばせるデータと計算]
 functions: [automate-labor, decide-autonomy, manufacture-precise]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: UBS の人型ロボットの報告（2025年）を伝える第一財経グローバルの記事「World to Have 300 Million Humanoid Robots by 2050, UBS Report Says」
-  publisher: UBS（スイスの金融機関）
-  publisher_type: 企業
-  region: 欧州
-  country: スイス
-  year: 2025
-  series: null
-  url: https://www.yicaiglobal.com/news/300-million-humanoid-robots-to-roam-the-globe-by-2050-ubs-report-says
-  accessed: 2026-12-10
-  language: en
+source_id: ubs-humanoids2025
+scenario_id: view
 verification: 一部未検証
 collected_by: tech-ict
 updated: 2026-12-10

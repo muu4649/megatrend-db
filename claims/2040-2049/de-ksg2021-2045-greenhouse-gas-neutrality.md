@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1990年（2030年は65%以上の削減）
 conditions: 連邦気候保護法の2021年の改正で定めた国の目標。2050年からは自然の吸収が排出を上回る「負の排出」を目指す。実現は各部門の対策の進み方に左右される
-scenario: null
 trend_keys: [carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [電力・熱・産業の排出の削減, 森林や土壌などの吸収源の維持と拡大, 残る排出を相殺する二酸化炭素の除去]
 functions: [energy-generate, carbon-capture, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境]
-source:
-  title: "Climate Change Act 2021: Intergenerational contract for the climate"
-  publisher: ドイツ連邦政府（Bundesregierung）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2021
-  series: null
-  url: https://www.bundesregierung.de/breg-en/issues/climate-action/climate-change-act-2021-1936846
-  accessed: 2026-12-11
-  language: en
+source_id: de-ksg2021
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

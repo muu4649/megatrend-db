@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2047年
 conditions: 第12回デルファイ調査の2回目の回答の集計。代表値が選択肢の最後の区分「2056年以降」に入ったため、年は区分の始まりで示した
-scenario: null
 trend_keys: [fusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [二酸化炭素を出さない大規模で安定した電源, 燃料の制約の少ない発電]
 functions: [energy-generate]
 tech_domains: [原子力・核融合]
-source:
+source_id: nistep12
+scenario_id: expert
+locator:
   title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料・概要
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年の数（うち小型のつながる機器は約2億4,500万台）
 conditions: ADEMEが描いた2050年の炭素中立への4つの道筋をデジタル部門に当てはめた推計。21世紀初めの暮らし方を保ち、デジタルの排出は二酸化炭素の回収・貯留などの技術で相殺する前提。家庭の自動化・都市のスマート化・交流の仮想化が極まり、ソフトウェアの頻繁な更新で機器の買い替えが速い。発行元は2050年の推計の不確かさが大きいと断っている
-scenario: 修復への賭け（Pari réparateur。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）
 trend_keys: [connectivity, data-traffic-growth, compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [膨大な数の端末を収容する通信網, 端末の素材の確保と回収, スマートグリッドと都市の管理の仕組み]
 functions: [communicate, sense-measure, resource-secure]
 tech_domains: [通信・ネットワーク, センサ・計測]
-source:
-  title: "ADEME-Arcep study: assessment of the digital environmental footprint in France in 2020, 2030 and 2050 (Press kit)"
-  publisher: フランス環境移行庁・電子通信郵便新聞流通規制機関（ADEME・Arcep）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2023
-  series: null
-  url: https://en.arcep.fr/uploads/tx_gspublication/press-kit-study-Ademe-Arcep-lot3_march2023.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ademe-arcep2023
+scenario_id: pari-reparateur
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

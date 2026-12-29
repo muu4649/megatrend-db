@@ -1,0 +1,20 @@
+id: lowy2022
+title: Revising down the rise of China
+publisher: ローウィー研究所（Lowy Institute）
+publisher_type: シンクタンク
+region: その他
+country: オーストラリア
+year: 2022
+series: null
+edition: null
+url: https://www.lowyinstitute.org/publications/revising-down-rise-china
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

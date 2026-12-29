@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2100年に98億8,000万人。2018年版（WIC2018）は2070年に97億人で頂点、2100年に93億人
 conditions: 今の見方で最も確からしいシナリオ（報道発表は共有社会経済経路（SSP）の名を示していないが、中位の SSP2 に当たると見られる）。死亡率がさらに下がり、出生率の高い国での出生率の低下が以前の想定より遅い前提
-scenario: null
 trend_keys: [population-peak, africa-population-growth, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が頂点を越えた後の労働力の確保, 高齢化への対応, 人口が増え続ける地域の教育と雇用]
 functions: [automate-labor, assist-body, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: "Populations of the future: updated tool helps to visualize projections（IIASA の報道発表、Wittgenstein Centre Human Capital Data Explorer の WIC2023 版）"
-  publisher: 国際応用システム分析研究所（IIASA）・ウィトゲンシュタイン人口・世界人的資本センター（WIC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オーストリア
-  year: 2024
-  series: Wittgenstein Centre Population and Human Capital Projections
-  url: https://www.eurekalert.org/news-releases/1037086
-  accessed: 2026-12-10
-  language: en
+source_id: iiasa-wic2023
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

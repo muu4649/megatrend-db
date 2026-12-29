@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2007年は世界の排出の約1〜1.6%
 conditions: 端末（パソコン・画面・タブレット・スマートフォン）の製造と使用、データセンターと通信網の使用の排出を、これまでの伸びのまま延ばした場合。比べる相手は2016年の世界の排出で固定。著者は指数関数の伸びの場合を最も現実的とみる
-scenario: null
 trend_keys: [ict-emissions-growth, compute-demand-growth, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターと通信網の再生可能エネルギーへの切り替え, 端末の長寿命化と製造の排出の削減, 情報通信の排出の計測と開示]
 functions: [energy-efficiency, compute, repair-disassemble]
 tech_domains: [半導体・電子部品, 通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: "Assessing ICT global emissions footprint: Trends to 2040 & recommendations"
-  publisher: Lotfi Belkhir・Ahmed Elmeligi（マクマスター大学）、Journal of Cleaner Production
-  publisher_type: 学術
-  region: その他
-  country: カナダ
-  year: 2018
-  series: null
-  url: https://doi.org/10.1016/j.jclepro.2017.12.239
-  accessed: 2026-12-10
-  language: en
+source_id: belkhir2018
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

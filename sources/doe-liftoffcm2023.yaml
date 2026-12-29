@@ -1,0 +1,20 @@
+id: doe-liftoffcm2023
+title: DOE Releases Fourth Pathways to Commercial Liftoff Report in Carbon Management
+publisher: 米国エネルギー省（DOE）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2023
+series: DOE Pathways to Commercial Liftoff
+edition: null
+url: https://www.energy.gov/cmei/oced/articles/doe-releases-fourth-pathways-commercial-liftoff-report-carbon-management
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: liftoff
+  type: 目標への道筋
+  name: '米国エネルギー省「Pathways to Commercial Liftoff: Carbon Management」（2023年4月）'

@@ -1,0 +1,20 @@
+id: geyer2017
+title: 'Production, use, and fate of all plastics ever made（Science Advances 3(7): e1700782）'
+publisher: Roland Geyer・Jenna R. Jambeck・Kara Lavender Law
+publisher_type: 学術
+region: 米国
+country: null
+year: 2017
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5517107/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

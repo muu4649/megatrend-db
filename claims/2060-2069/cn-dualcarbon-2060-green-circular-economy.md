@@ -12,24 +12,14 @@ domain: [経済, 環境]
 direction: 到達
 quantity: null
 conditions: 2060年までの炭素中立の実現と一体の目標。2030年までに排出のピークを越える前提
-scenario: null
 trend_keys: [circular-economy, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [廃棄物と使用済み製品の再資源化, 工場・建物・輸送の省エネ]
 functions: [material-recover, energy-efficiency, repair-disassemble]
 tech_domains: [水処理・環境, 材料・化学, 送配電・パワーエレクトロニクス]
-source:
-  title: 中共中央 国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2021
-  series: null
-  url: http://www.gov.cn/zhengce/2021-10/24/content_5644613.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-dualcarbon
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

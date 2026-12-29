@@ -17,24 +17,14 @@ quantity:
   high: 4.4
   baseline: 生成AIが無い道筋（上乗せ0%）
 conditions: 生成AIは公開から約15年でほぼ生産に組み込まれ、今の労働所得の約40%が自動化に晒され、そのうち約23%の作業が最終的に自動化され、AIによる労働費用の節約が約25%から約40%へ上がる前提。high の4.4%は晒される範囲を広く取った場合。製品の質の向上・新しい製品や仕事・技術革新への効果は含まない
-scenario: 基準の想定（PWBM）
 trend_keys: [ai-diffusion, growth-slowdown]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [生成AIを業務の流れに組み込む支援, 自動化される作業を担っていた働き手の配置換え, AIの効果を生産性として測る仕組み]
 functions: [decide-autonomy, compute, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: The Projected Impact of Generative AI on Future Productivity Growth
-  publisher: ペンシルベニア大学 ペン・ウォートン予算モデル（PWBM）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: null
-  url: https://budgetmodel.wharton.upenn.edu/issues/2025/9/8/projected-impact-of-generative-ai-on-future-productivity-growth
-  accessed: 2026-12-14
-  language: en
+source_id: pwbm-genai2025
+scenario_id: baseline
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

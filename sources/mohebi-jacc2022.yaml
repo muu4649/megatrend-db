@@ -1,0 +1,20 @@
+id: mohebi-jacc2022
+title: Cardiovascular Disease Projections in the United States Based on the 2020 Census Estimates（Journal of the American College of Cardiology 80(6):565-578）
+publisher: マサチューセッツ総合病院（MGH）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2022
+series: null
+edition: null
+url: https://doi.org/10.1016/j.jacc.2022.05.033
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

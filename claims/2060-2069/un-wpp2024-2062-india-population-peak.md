@@ -15,24 +15,14 @@ quantity:
   unit: 十億人
   baseline: 2024年に14億5,100万人、2100年に15億500万人（頂点から12%減）
 conditions: 中位推計（確率推計の中央値）。今世紀を通じて世界で最も人口の多い国であり続ける
-scenario: null
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [増える働き手の雇用と技能の育成, 頂点の後に進む高齢化への備え, 都市のインフラと水・食料]
 functions: [learn-transfer-skill, water-supply, food-produce, assist-body]
 tech_domains: [農業・食品, 水処理・環境, 医療機器・診断]
-source:
-  title: World Population Prospects 2024 - Summary of Results (advance unedited version)
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
-  url: https://desapublications.un.org/file/20622/download
-  accessed: 2026-12-10
-  language: en
+source_id: un-wpp2024
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

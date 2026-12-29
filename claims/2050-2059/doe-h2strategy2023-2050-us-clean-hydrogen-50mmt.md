@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に年1,000万トン、2040年に年2,000万トン
 conditions: 2030・2040・2050年の需要シナリオに基づく戦略上の機会。製造と輸送の費用が競争力を持つことと、規制や需要側の施策で需要が支えられることが前提。2050年の温室効果ガスの実質ゼロを目指した2023年の戦略
-scenario: null
 trend_keys: [hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [電気分解による水素の低コストな製造, 水素の貯蔵・輸送の設備, 製鉄・化学など電化しにくい産業での水素の利用]
 functions: [energy-store, energy-transmit, carbon-capture]
 tech_domains: [蓄電・電池・水素, 材料・化学]
-source:
-  title: U.S. National Clean Hydrogen Strategy and Roadmap
-  publisher: 米国エネルギー省（DOE）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/us-national-clean-hydrogen-strategy-roadmap.pdf?sfvrsn=c425b44f_5
-  accessed: 2026-12-10
-  language: en
+source_id: doe-h2strategy2023
+scenario_id: plan
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

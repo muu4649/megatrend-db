@@ -17,24 +17,14 @@ quantity:
   high: 9100
   baseline: 2016年に3,100ユーロ。各国が自国の傾向を続ければ6,300ユーロ、米国の道なら4,500ユーロ
 conditions: 2017〜2050年に、すべての国が1980〜2016年の欧州連合の穏やかな所得の格差の動きをたどる場合。アフリカ・中南米・アジアの所得は今後30年に比較的高く伸びると置く。low は米国の道をたどる場合の値
-scenario: 欧州の道（世界不平等レポート2018のシナリオ3）
 trend_keys: [inequality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [累進的な課税と所得の再分配, 低所得層の教育と仕事の機会]
 functions: [exchange-value, learn-transfer-skill, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: World Inequality Report 2018 - Executive Summary
-  publisher: 世界不平等研究所（World Inequality Lab）
-  publisher_type: 学術
-  region: 欧州
-  country: フランス
-  year: 2017
-  series: World Inequality Report
-  url: https://wir2018.wid.world/files/download/wir2018-summary-english.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: wir2018
+scenario_id: european-path
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

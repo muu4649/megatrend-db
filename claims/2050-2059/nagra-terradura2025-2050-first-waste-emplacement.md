@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 出現
 quantity: null
 conditions: 一般許可が2031年ごろに認められること（国民投票になれば有権者が最終的に決める）。建設の許可の申請は2030年代の初め、最初の建設の工事は2030年代半ばからの予定
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [地層処分場の建設と長期の安全の評価, 放射性廃棄物の輸送と定置の遠隔の作業, 処分場の長期の監視と記録]
 functions: [structure-durable, sense-measure, preserve-record, automate-labor]
 tech_domains: [原子力・核融合, 建設・土木・都市, ロボット・自動化]
-source:
-  title: Terradura（Nagra の地層処分場の計画のページ、Milestones）
-  publisher: スイス放射性廃棄物管理共同組合（Nagra）
-  publisher_type: 企業
-  region: 欧州
-  country: スイス
-  year: 2025
-  series: null
-  url: https://nagra.ch/en/terradura/projektphasen
-  accessed: 2026-12-11
-  language: en
+source_id: nagra-terradura2025
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

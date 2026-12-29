@@ -1,0 +1,20 @@
+id: bipm-cgpm2022
+title: 'Resolution 4 of the 27th CGPM (2022): On the use and future development of UTC'
+publisher: 国際度量衡局（BIPM）／国際度量衡総会（CGPM）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2022
+series: CGPM Resolutions
+edition: null
+url: https://www.bipm.org/en/cgpm-2022/resolution-4
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

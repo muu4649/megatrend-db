@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: これまでどおりの排出のシナリオ（IS92a）。海洋の炭素循環のモデル13個による推計。2100年には南極海の全体と北太平洋の亜寒帯に広がりうる
-scenario: IS92a（これまでどおりの排出）
 trend_keys: [ocean-change, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [海の酸性化の観測, 炭酸カルシウムの殻を持つ生き物と漁業への影響の把握, 養殖の水質の管理]
 functions: [sense-measure, ecosystem-restore, food-produce]
 tech_domains: [センサ・計測, 農業・食品]
-source:
-  title: Anthropogenic ocean acidification over the twenty-first century and its impact on calcifying organisms（Nature 437, 681–686）
-  publisher: 気候環境科学研究所（LSCE）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: フランス
-  year: 2005
-  series: null
-  url: https://doi.org/10.1038/nature04095
-  accessed: 2026-12-11
-  language: en
+source_id: orr-nature2005
+scenario_id: is92a
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

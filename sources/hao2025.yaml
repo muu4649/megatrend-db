@@ -1,0 +1,20 @@
+id: hao2025
+title: 中国电力系统低碳转型的铜资源需求预测
+publisher: 中国科学院（CAS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2025
+series: 资源科学 47巻7号
+edition: null
+url: https://doi.org/10.18402/resci.2025.07.05
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: ipac-targets
+  type: 目標への道筋
+  name: IPAC の 1.5℃ 情景・2℃ 情景、中国の双炭情景

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ試算の成長実現シナリオでは1.7%程度
 conditions: 全要素生産性（TFP）の上昇率0.5%、労働参加は2045年度まで一定程度進む（65〜69歳の参加率は2020年度51%→2045年度57%）、出生率は1.36程度（出生中位）。中長期試算のベースラインケースを2034〜2060年度に延ばした機械的な試算
-scenario: 内閣府「中長期的に持続可能な経済社会の検討に向けて②」の現状投影シナリオ（ほかに長期安定シナリオ・成長実現シナリオ）
 trend_keys: [growth-slowdown, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減るなかでの生産性の向上, 高齢者と女性の労働参加の拡大]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 中長期的に持続可能な経済社会の検討に向けて②（経済財政諮問会議 2024年4月2日 資料5）
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2024/0402/shiryo_05.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: cao-lt2024
+scenario_id: baseline
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

@@ -12,24 +12,14 @@ domain: [政治]
 direction: 転換
 quantity: null
 conditions: 数値の推計ではなく、EU の諸機関の分析担当による見立て。多国間主義の弱まりと国連が動けなくなっている現状が続く前提
-scenario: null
 trend_keys: [global-governance, multipolarity]
 stance: 反対
 trend_keys_proposed: []
 needs: [宇宙・海洋・サイバー空間の監視, 国際的な規則が弱い領域での安全の確保]
 functions: [sense-measure, space-protect, secure-info]
 tech_domains: [宇宙, センサ・計測, 通信・ネットワーク]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: espas2024
+scenario_id: view
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

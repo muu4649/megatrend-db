@@ -17,24 +17,14 @@ quantity:
   high: 21
   baseline: 比較の基準年はページに明記なし（2030 年にはレアアース 6 倍、リチウム 12 倍）
 conditions: 欧州委員会の重要原材料法のページが示す需要の見込み。推計の前提（技術の普及の速さなど）はページに書かれていない
-scenario: null
 trend_keys: [resource-scarcity, storage-batteries]
 stance: 支持
 trend_keys_proposed: []
 needs: [重要原材料の域内での採掘・精製, 使用済み製品からのリサイクル, 調達先の多様化]
 functions: [resource-secure, material-recover, supply-localize]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Critical Raw Materials Act
-  publisher: 欧州委員会 域内市場・産業・起業・中小企業総局（DG GROW）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en
-  accessed: 2026-12-10
-  language: en
+source_id: ec-crma
+scenario_id: main
 verification: 一部未検証
 collected_by: eu-a
 updated: 2026-12-10

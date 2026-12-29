@@ -1,0 +1,20 @@
+id: nistep12
+title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料
+publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
+publisher_type: 公的研究機関
+region: 日本
+country: null
+year: 2025
+series: NISTEP 科学技術予測調査
+edition: null
+url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

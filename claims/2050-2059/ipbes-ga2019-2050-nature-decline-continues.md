@@ -12,24 +12,14 @@ domain: [環境]
 direction: 減少
 quantity: null
 conditions: 検討した政策シナリオのうち、社会・経済・技術の根本的な変革（変革的な変化）を含むもの以外のすべてで続く
-scenario: null
 trend_keys: [biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [土地と海の利用の見直し, 生態系の回復, 生物の種と生息地の監視]
 functions: [ecosystem-restore, sense-measure, food-produce]
 tech_domains: [センサ・計測, 農業・食品]
-source:
-  title: IPBES Global Assessment Report on Biodiversity and Ecosystem Services - Media Release（2019年5月6日）
-  publisher: 生物多様性及び生態系サービスに関する政府間科学政策プラットフォーム（IPBES）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: IPBES Assessments
-  url: https://www.ipbes.net/news/Media-Release-Global-Assessment
-  accessed: 2026-12-10
-  language: en
+source_id: ipbes-ga2019
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

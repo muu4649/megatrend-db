@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に約25%（同じ意見の中間目標）
 conditions: 2060年までの炭素中立と、清潔・低炭素・安全・高効率のエネルギー体系の全面的な確立を前提にした目標
-scenario: null
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動する再生可能エネルギーを受け入れる電力網, 長時間の蓄電と調整力]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: 中共中央 国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2021
-  series: null
-  url: http://www.gov.cn/zhengce/2021-10/24/content_5644613.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-dualcarbon
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年は4億6000万トン。環境への流出はマクロプラスチックが1940万トンから3800万トンへ、マイクロプラスチックは2倍の600万トンへ
 conditions: これまでどおり（business as usual）の基準シナリオ。多地域・多部門の動学モデル（ENV-Linkages）による。流出をなくす政策パッケージ（地域行動・世界的な野心）をとれば大きく下がる
-scenario: 'OECD Global Plastics Outlook: Policy Scenarios to 2060 の基準シナリオ（Baseline）'
 trend_keys: [pollution, circular-economy, consumption]
 stance: 支持
 trend_keys_proposed: []
 needs: [プラスチックごみの収集と処理の基盤, 再生材の利用と使い捨ての削減]
 functions: [material-recover, material-substitute, pollutant-remove]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: 'Global Plastics Outlook: Policy scenarios to 2060（OECD 環境局による説明資料、WTO の会合、2022年9月19日）'
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: OECD Global Plastics Outlook
-  url: https://www.wto.org/english/tratop_e/ppesp_e/oecd.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: oecd-gpo2022
+scenario_id: baseline
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

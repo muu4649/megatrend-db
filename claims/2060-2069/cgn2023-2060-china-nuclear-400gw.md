@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年の設備の約7倍。発電量に占める割合は現在約5%
 conditions: 2060年まで毎年9GW超の新しい設備を加える必要がある（過去10年の平均は年4.3GW、最大は2016年の7.6GW）
-scenario: null
 trend_keys: [nuclear-fission, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [年9GW超の原子炉の建設の能力, 原子炉の機器とウラン燃料の供給, 運転と保守の人材]
 functions: [energy-generate, manufacture-precise, resource-secure]
 tech_domains: [原子力・核融合, 製造・加工, 金属・鉱業]
-source:
-  title: "China nuclear energy to grow sevenfold in capacity by 2060: nuclear chairman（Taipei Times が転載したブルームバーグの記事）"
-  publisher: 中国広核集団（CGN）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.taipeitimes.com/News/world/archives/2023/04/28/2003798768
-  accessed: 2026-12-10
-  language: en
+source_id: cgn2023
+scenario_id: view
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

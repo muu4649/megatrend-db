@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年までに電力需要は約65%増え、世界の二酸化炭素の排出は20%減る
 conditions: 費用の手ごろさと政策が転換の速さを決めるという、エクソンモービルの見立てによる中心の見通し。途上国のエネルギー使用は生活水準の向上に伴い25%増える
-scenario: null
 trend_keys: [energy-transition, carbon-neutrality, climate-warming]
 stance: 反対
 trend_keys_proposed: []
 needs: [増える電力需要への供給, 化石燃料を使い続ける中での排出の削減]
 functions: [energy-generate, carbon-capture, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 送配電・パワーエレクトロニクス]
-source:
-  title: Global Outlook（2026年版）
-  publisher: エクソンモービル（ExxonMobil）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: ExxonMobil Global Outlook
-  url: https://corporate.exxonmobil.com/what-we-do/energy-supply/global-outlook
-  accessed: 2026-12-10
-  language: en
+source_id: exxonmobil-go2026
+scenario_id: view
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

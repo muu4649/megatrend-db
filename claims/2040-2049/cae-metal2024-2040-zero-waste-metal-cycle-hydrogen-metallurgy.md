@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 転換
 quantity: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の冶金の分野の研究組が示した発展目標で、政府が決めた計画ではない。2030 年に向けて資源・エネルギーの消費と汚染の負荷を減らし、炭素のピークを越えることが前の段階として置かれている
-scenario: null
 trend_keys: [circular-economy, heavy-industry-decarbonization]
 stance: 支持
 trend_keys_proposed: []
 needs: [金属資源の国内での循環と自給, 製錬の二酸化炭素と汚染の削減, 製錬所の知能化]
 functions: [material-recover, resource-secure, energy-efficiency, pollutant-remove]
 tech_domains: [金属・鉱業, 材料・化学, 水処理・環境]
-source:
-  title: 面向2040年冶金工程科技前沿与创新发展研究（Frontiers and Innovative Development of Metallurgical Engineering Science and Technology in China Toward 2040）
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.003
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-metal2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

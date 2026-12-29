@@ -12,24 +12,14 @@ domain: [政治]
 direction: 維持
 quantity: null
 conditions: ウクライナが自由な国家として持ちこたえ、結束した西側がそれを支え、米国が国際的な役割を保ち、開かれた民主的な社会が他国を引きつける力を保つ場合
-scenario: "Global Strategic Trends: Out to 2055 の経路シナリオ 2「The current system endures in a multipolar world」"
 trend_keys: [conflict-war, global-governance, multipolarity]
 stance: 反対
 trend_keys_proposed: []
 needs: [同盟国間の技術共有と相互運用, 大きな紛争を抑止する防衛力, 既存の国際機関の改革]
 functions: [defend-security, govern-trust]
 tech_domains: [防衛・安全保障]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: s2
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

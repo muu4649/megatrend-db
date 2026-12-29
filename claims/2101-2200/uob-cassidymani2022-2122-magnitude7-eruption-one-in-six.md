@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 氷床コアに記録された過去の噴火の頻度が今後も同じと置く。2022年から100年
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [火山の監視の網と専用の監視衛星, 巨大噴火による寒冷化と凶作への備え, 大規模噴火の影響を和らげる手段の研究]
 functions: [sense-measure, disaster-protect, food-produce, climate-adapt]
 tech_domains: [センサ・計測, 宇宙, 防災・気候適応, 農業・食品]
-source:
-  title: Risk of volcano catastrophe 'a roll of the dice', say experts（Prepare now for big eruptions（Nature, 2022）の紹介）
-  publisher: バーミンガム大学（UoB）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2022
-  series: Nature
-  url: https://www.birmingham.ac.uk/news-archive/2022/risk-of-volcano-catastrophe-a-roll-of-the-dice-say-experts
-  accessed: 2026-12-14
-  language: en
+source_id: uob-cassidymani2022
+scenario_id: main
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

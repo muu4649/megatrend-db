@@ -12,24 +12,14 @@ domain: [政治, 経済]
 direction: 維持
 quantity: null
 conditions: 中国が大きな難題に直面し、2050年に向けた大戦略をほとんど実行できない場合
-scenario: RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Stagnant China（停滞する中国）」。RAND は「台頭する中国」と並んで最もありうるとした
 trend_keys: [china-trajectory, multipolarity]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [停滞する大国との安定した関係の維持, 供給網の危険の分散]
 functions: [govern-trust, supply-localize]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: "China's Grand Strategy: Trends, Trajectories, and Long-Term Competition"
-  publisher: ランド研究所（RAND Corporation）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.rand.org/pubs/research_reports/RR2798.html
-  accessed: 2026-12-10
-  language: en
+source_id: rand2020
+scenario_id: stagnant
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

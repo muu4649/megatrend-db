@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2011年に790億トン
 conditions: 2017年時点の政策のまま新しい政策を足さない基準の道筋。2011〜2060年に世界のGDPが4倍、人口が1.5倍になる前提
-scenario: null
 trend_keys: [material-use-growth, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [建設用の骨材と金属の安定した供給, 採掘と加工による環境負荷の削減, 建設資材の再利用]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 材料・化学, 建設・土木・都市]
-source:
-  title: "Global Material Resources Outlook to 2060: Economic Drivers and Environmental Consequences (Highlights)"
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.oecd.org/environment/waste/highlights-global-material-resources-outlook-to-2060.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-gmro2019
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

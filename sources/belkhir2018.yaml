@@ -1,0 +1,20 @@
+id: belkhir2018
+title: 'Assessing ICT global emissions footprint: Trends to 2040 & recommendations'
+publisher: Lotfi Belkhir・Ahmed Elmeligi（マクマスター大学）、Journal of Cleaner Production
+publisher_type: 学術
+region: その他
+country: カナダ
+year: 2018
+series: null
+edition: null
+url: https://doi.org/10.1016/j.jclepro.2017.12.239
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

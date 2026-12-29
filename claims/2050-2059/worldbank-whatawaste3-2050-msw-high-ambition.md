@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: これまでどおりなら 2050 年に年 38.6 億トン。低い野心のシナリオでは年 31.2 億トン
 conditions: 野心的なシナリオ（high ambition）。発生の抑制、発生源での削減、収集の拡大、リサイクル、堆肥化、規制の強化を組み合わせる前提。廃棄物部門の排出は 2050 年に年 9.1 億トン（二酸化炭素換算）と、これまでどおりの約半分
-scenario: 世界銀行 What a Waste 3.0（2026）の野心的なシナリオ（high ambition）
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [ごみの発生の抑制, 分別収集とリサイクル・堆肥化の拡大, 廃棄物の規制の整備]
 functions: [material-recover, repair-disassemble, material-substitute]
 tech_domains: [水処理・環境]
-source:
-  title: "What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050"
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: World Bank What a Waste
-  url: https://www.worldbank.org/what-a-waste
-  accessed: 2026-12-10
-  language: en
+source_id: worldbank-whatawaste3
+scenario_id: high-ambition
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

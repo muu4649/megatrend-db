@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 対策を急がない場合は2050年に最大2億1600万人
 conditions: 世界の排出を減らす即時の協調した対策と、環境に配慮し包摂的で強靱な開発への支援が同時に進む場合
-scenario: World Bank Groundswell Part 2（2021）の対策を進める場合のシナリオ
 trend_keys: [migration, global-governance]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [移住の多発地域を早く見つけて備える計画, 気候に強い地域の開発への投資]
 functions: [climate-adapt, sense-measure, govern-trust]
 tech_domains: [防災・気候適応, センサ・計測]
-source:
-  title: 'Climate Change Could Force 216 Million People to Migrate Within Their Own Countries by 2050 (Groundswell Part 2 press release)'
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: World Bank Groundswell
-  url: https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050
-  accessed: 2026-12-10
-  language: en
+source_id: wb-groundswell2021
+scenario_id: climate-friendly
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

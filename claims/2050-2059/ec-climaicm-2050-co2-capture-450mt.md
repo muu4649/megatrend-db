@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2040年までに約2億8,000万トン、2030年までに年5,000万トン以上の貯留
 conditions: 2040年に純排出を1990年比で90%減らし、2050年に気候中立に届く道筋のモデルの値。量の内訳（化石・バイオマス・大気の由来、貯留と利用の別）は頁に示されていない
-scenario: EU の2040年の気候目標の Communication（COM(2024) 63）で使われたモデルの道筋
 trend_keys: [ccus-scale-up, carbon-neutrality, carbon-dioxide-removal]
 stance: 支持
 trend_keys_proposed: []
 needs: [削りにくい産業の排出の回収の標準化, 二酸化炭素の輸送と貯留の共同の基盤, 回収した二酸化炭素を使う化学品・燃料の製造]
 functions: [carbon-capture, energy-transmit, material-substitute]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: About industrial carbon management
-  publisher: 欧州委員会 気候行動総局（DG CLIMA）
-  publisher_type: 政府
-  region: 欧州
-  country: null
-  year: 2025
-  series: null
-  url: https://climate.ec.europa.eu/areas-action/industrial-carbon-management/about-industrial-carbon-management_en
-  accessed: 2026-12-14
-  language: en
+source_id: ec-climaicm
+scenario_id: com2024-63
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

@@ -15,24 +15,14 @@ quantity:
   unit: 十億人
   baseline: 2004年に64億人
 conditions: すべての国で女性1人あたりの子どもの数が今後数十年のうちに約2人に落ち着き、その後も保たれる前提
-scenario: World Population to 2300 の中位シナリオ（Medium）
 trend_keys: [population-peak]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [一定の人口を長く支える食料とエネルギーの持続的な供給, 高齢の人が多い社会の医療]
 functions: [food-produce, energy-generate, extend-healthspan]
 tech_domains: [農業・食品, 発電・再生可能エネルギー, 医薬・バイオ]
-source:
-  title: World Population to 2300（UN News の記事「World population in 2300 could stabilize at 9 billion, UN estimates」）
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2004
-  series: UN Long-Range World Population Projections
-  url: https://news.un.org/en/node/120052
-  accessed: 2026-12-10
-  language: en
+source_id: un-pop2300
+scenario_id: medium
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

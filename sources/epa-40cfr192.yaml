@@ -1,0 +1,20 @@
+id: epa-40cfr192
+title: 40 CFR 192.02 - Standards（コーネル大学 法律情報研究所の掲載版で確認）
+publisher: 環境保護庁（EPA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2026
+series: Code of Federal Regulations, Title 40, Part 192
+edition: null
+url: https://www.law.cornell.edu/cfr/text/40/192.02
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

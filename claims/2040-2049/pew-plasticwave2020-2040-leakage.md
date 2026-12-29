@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016年に年1100万トン。海の中のプラスチックの量は 2040 年に約 4 倍
 conditions: 対策を強めない場合（Business-as-Usual）。政府と産業界の現在の約束は流入を 7% しか減らさない
-scenario: Breaking the Plastic Wave（2020）の現状維持シナリオ（Business-as-Usual）
 trend_keys: [pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: [廃棄物の回収の仕組みの整備, 海と陸のプラスチックの回収と除去, 流出しにくい包装と製品]
 functions: [pollutant-remove, material-recover, material-substitute]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: Breaking the Plastic Wave - A Comprehensive Assessment of Pathways Towards Stopping Ocean Plastic Pollution（One Pager）
-  publisher: ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.systemiq.earth/wp-content/uploads/2020/07/Breaking-the-Plastic-Wave-One-Pager.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: pew-plasticwave2020
+scenario_id: bau
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

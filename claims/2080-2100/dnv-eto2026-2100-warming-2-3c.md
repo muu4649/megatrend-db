@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 産業革命前
 conditions: DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋。気候感度は気候変動に関する政府間パネル（IPCC）の現在の評価による
-scenario: null
 trend_keys: [climate-warming, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [2℃を超える温暖化への適応, 排出の削減を上積みする技術]
 functions: [climate-adapt, carbon-capture, energy-generate]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: Energy Transition Outlook 2026
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-10
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

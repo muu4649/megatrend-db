@@ -1,0 +1,20 @@
+id: parker-natsustain2025
+title: 'Study: Climate change will reduce the number of satellites that can safely orbit in space（論文は Parker・Brown・Linares, Greenhouse gases reducing the satellite carrying capacity of low Earth orbit, Nature Sustainability, 2025）'
+publisher: マサチューセッツ工科大学（MIT）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://news.mit.edu/2025/study-climate-change-will-reduce-number-satellites-safely-orbit-space-0310
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

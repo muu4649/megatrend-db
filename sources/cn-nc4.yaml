@@ -1,0 +1,23 @@
+id: cn-nc4
+title: 中华人民共和国气候变化第四次国家信息通报
+publisher: 生態環境部（MEE）
+publisher_type: 政府
+region: 中国
+country: null
+year: 2023
+series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
+edition: null
+url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high-ghg
+  type: 別の未来像
+  name: 温室効果ガスの濃度が高い想定（報告の表記は「未来高温室气体浓度情景」）

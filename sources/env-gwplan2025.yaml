@@ -1,0 +1,21 @@
+id: env-gwplan2025
+title: 地球温暖化対策計画（令和7年2月18日閣議決定）本文・概要
+publisher: 環境省
+publisher_type: 政府
+region: 日本
+country: null
+year: 2025
+series: 地球温暖化対策計画
+edition: null
+url: https://www.env.go.jp/earth/ondanka/keikaku/250218.html
+other_urls:
+- https://www.env.go.jp/content/000291668.pdf
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

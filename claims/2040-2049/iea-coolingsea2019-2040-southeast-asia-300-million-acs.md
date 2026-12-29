@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年に4,000万台
 conditions: 公表政策シナリオ（STEPS）。冷房の機器と建物の効率をより強く高める政策が無い場合。持続可能な開発シナリオでは、冷房の電力需要の山に占める割合は2割未満に下がる
-scenario: IEA The Future of Cooling in Southeast Asia の公表政策シナリオ（Stated Policies Scenario）
 trend_keys: [cooling-demand, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [高効率のエアコンの普及, 電力需要の山に備える発電と送電の増強, 建物の断熱と遮熱]
 functions: [heat-manage, energy-efficiency, energy-generate]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: The Future of Cooling in Southeast Asia
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia
-  accessed: 2026-12-11
-  language: en
+source_id: iea-coolingsea2019
+scenario_id: steps
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年に3,920万人
 conditions: 2013〜2018年の国民健康栄養調査（NHANES）で推計した年齢・性・人種・民族別の有病率を、国勢調査局の2020年の人口推計に当てはめた場合
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [糖尿病・高血圧の予防と早期の治療, 心不全・脳卒中の後の暮らしの支援]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: Cardiovascular Disease Projections in the United States Based on the 2020 Census Estimates（Journal of the American College of Cardiology 80(6):565-578）
-  publisher: マサチューセッツ総合病院（MGH）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2022
-  series: null
-  url: https://doi.org/10.1016/j.jacc.2022.05.033
-  accessed: 2026-12-11
-  language: en
+source_id: mohebi-jacc2022
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

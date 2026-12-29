@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年1月30日時点で8,180MW（2014年は4,780MW）
 conditions: 原子力法と原子力損害賠償法を改正して民間の投資を呼び込む前提。独立 100 周年の「Viksit Bharat（先進国インド）」の目標の一部
-scenario: null
 trend_keys: [nuclear-fission, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [小型モジュール炉の量産, 鉄鋼・アルミの工場の自家発電の脱炭素化, トリウムの利用と水素の併産]
 functions: [energy-generate, manufacture-precise]
 tech_domains: [原子力・核融合]
-source:
-  title: Nuclear Power in Union Budget 2025-26
-  publisher: インド政府 報道情報局（PIB）調査部（原子力庁（DAE）の発表）
-  publisher_type: 政府
-  region: その他
-  country: インド
-  year: 2025
-  series: null
-  url: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc202523495401.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: india-nem2025
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

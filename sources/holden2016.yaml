@@ -1,0 +1,20 @@
+id: holden2016
+title: Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050
+publisher: Holden ほか（ブライアン・ホールデン視覚研究所（Brien Holden Vision Institute））、Ophthalmology（米国眼科学会）
+publisher_type: 学術
+region: その他
+country: オーストラリア
+year: 2016
+series: null
+edition: null
+url: https://pubmed.ncbi.nlm.nih.gov/26875007/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

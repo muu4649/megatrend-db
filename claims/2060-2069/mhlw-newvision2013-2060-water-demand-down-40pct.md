@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2013年ごろの水需要。人口は2060年に8600万人程度へ3割ほど減る
 conditions: 当時の将来推計人口にもとづく推計。節水型の機器の普及などで水需要は減少傾向が続く前提
-scenario: null
 trend_keys: [infrastructure-renewal, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [水道施設の縮小と統廃合, 老朽管の計画的な更新, 少ない職員での施設の運転と管理]
 functions: [structure-durable, water-supply, automate-labor, sense-measure]
 tech_domains: [水処理・環境, 建設・土木・都市, センサ・計測]
-source:
-  title: 新水道ビジョン
-  publisher: 厚生労働省（MHLW）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2013
-  series: 水道ビジョン
-  url: https://www.mlit.go.jp/common/830004445.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: mhlw-newvision2013
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

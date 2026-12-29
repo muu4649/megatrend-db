@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 出現
 quantity: null
 conditions: 新型電力系統が成熟期に入り、新エネルギーが電力の供給の主体になる前提。2060年までの炭素中立と一体の構想
-scenario: null
 trend_keys: [hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [製鉄・化学・重量輸送の脱炭素化, 再生可能電力からの燃料と原料の製造]
 functions: [energy-store, material-substitute, carbon-capture]
 tech_domains: [蓄電・電池・水素, 材料・化学, 金属・鉱業]
-source:
-  title: 新型电力系统发展蓝皮书
-  publisher: 国家能源局（NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

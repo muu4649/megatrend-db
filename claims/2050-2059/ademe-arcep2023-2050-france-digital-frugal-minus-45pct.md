@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に1,720万トンCO2換算
 conditions: ADEMEが描いた2050年の炭素中立への4つの道筋をデジタル部門に当てはめた推計。規制と意識の高まり（または原料の不足）でデジタルの娯楽を絞り、機器の数を2020年の半分に、つながる機器を2020年並みにする。健康・教育・移動・文化などの優先のサービスと固定の光回線は全員が使える。発行元は2050年の推計の不確かさが大きいと断っている
-scenario: 節度ある世代（Génération frugale。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）
 trend_keys: [compute-demand-growth, ict-emissions-growth, circular-economy]
 stance: 反対
 trend_keys_proposed: []
 needs: [長く使える機器の設計と修理・再生, 機器を分け合って使う仕組み, 資源の少ない機器への置き換え]
 functions: [repair-disassemble, material-recover, energy-efficiency]
 tech_domains: [通信・ネットワーク, 半導体・電子部品, 製造・加工]
-source:
-  title: "ADEME-Arcep study: assessment of the digital environmental footprint in France in 2020, 2030 and 2050 (Press kit)"
-  publisher: フランス環境移行庁・電子通信郵便新聞流通規制機関（ADEME・Arcep）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2023
-  series: null
-  url: https://en.arcep.fr/uploads/tx_gspublication/press-kit-study-Ademe-Arcep-lot3_march2023.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ademe-arcep2023
+scenario_id: generation-frugale
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

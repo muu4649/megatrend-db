@@ -1,0 +1,20 @@
+id: jrc-geco2025
+title: Global Energy and Climate Outlook 2025（GECO 2025）
+publisher: 欧州委員会 共同研究センター（JRC）
+publisher_type: 公的研究機関
+region: 欧州
+country: null
+year: 2026
+series: JRC Global Energy and Climate Outlook（GECO）
+edition: null
+url: https://joint-research-centre.ec.europa.eu/scientific-activities/global-energy-and-climate-outlook/geco-2025_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 前回の近日点通過は1986年2月9日
 conditions: 無条件（周期は惑星の重力で回ごとに少し変わる）
-scenario: null
 trend_keys: [astronomical-events]
 stance: 支持
 trend_keys_proposed: []
 needs: [彗星の観測・探査の機会, 天文現象を通じた科学教育]
 functions: [sense-measure]
 tech_domains: [宇宙]
-source:
-  title: "Comet 1P/Halley"
-  publisher: 航空宇宙局（NASA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2024
-  series: NASA Science - Solar System
-  url: https://science.nasa.gov/solar-system/comets/1p-halley/
-  accessed: 2026-12-10
-  language: en
+source_id: nasa
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

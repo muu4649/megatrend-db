@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年代に4%、2050年代に10%の減少（同じ条件）
 conditions: 既存の研究の結果をまとめた分析（メタ分析）による。将来の気候変化の想定のもとでの値で、二酸化炭素の施肥効果を考えるかどうかで結果が分かれる
-scenario: null
 trend_keys: [food-system, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [高温と乾燥に強い品種, 作付けの地域と時期の見直し, 病害虫の監視と防除]
 functions: [food-produce, climate-adapt, sense-measure]
 tech_domains: [農業・食品, 医薬・バイオ, センサ・計測]
-source:
-  title: 中华人民共和国气候变化第四次国家信息通报
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
-  url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-nc4
+scenario_id: main
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

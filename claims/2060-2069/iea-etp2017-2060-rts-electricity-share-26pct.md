@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点で18%
 conditions: パリ協定のもとで各国が約束した削減目標（NDC）を含む、既存のエネルギーと気候の約束だけを織り込んだ基準のシナリオ
-scenario: 基準技術シナリオ（RTS）、IEA Energy Technology Perspectives 2017
 trend_keys: [energy-transition, electricity-demand-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [燃料を燃やし続ける産業の熱と輸送の効率の改善, 後から排出を減らす二酸化炭素の回収・貯留]
 functions: [energy-efficiency, heat-manage, carbon-capture]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: Energy Technology Perspectives 2017
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2017
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/energy-technology-perspectives-2017
-  accessed: 2026-12-11
-  language: en
+source_id: iea-etp2017
+scenario_id: rts
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

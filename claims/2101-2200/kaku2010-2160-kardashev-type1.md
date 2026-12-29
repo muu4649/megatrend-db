@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在の人類は化石燃料に頼るタイプ0の文明
 conditions: 経済とエネルギー利用が年約3%で伸び続けると仮定。記事の掲載年はページに示されておらず、年は2010年前後を起点にした担当の換算
-scenario: null
 trend_keys: [long-term-civilization, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [惑星規模のエネルギーの生産と管理]
 functions: [energy-generate, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 原子力・核融合]
-source:
-  title: The Physics of Interstellar Travel（著者の公式サイトの記事）
-  publisher: 加来道雄（ニューヨーク市立大学）
-  publisher_type: 未来学者・個人
-  region: 米国
-  country: null
-  year: 2010
-  series: null
-  url: https://mkaku.org/home/articles/the-physics-of-interstellar-travel/
-  accessed: 2026-12-10
-  language: en
+source_id: kaku2010
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

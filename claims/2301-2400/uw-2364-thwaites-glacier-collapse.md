@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 崩壊は西南極氷床の残りに広がり、さらに3〜4mの上昇につながりうる
 conditions: 2014年の研究による。最も速い場合は約200年、最も遅い場合は1000年を超える。年は最も可能性が高い200〜500年後（2014年起点）の中央の目安
-scenario: null
 trend_keys: [climate-tipping, sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [南極の氷河の観測と崩壊の早期の把握, 数世紀かけて進む海面上昇への沿岸の適応]
 functions: [sense-measure, climate-adapt]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
-  title: West Antarctic Ice Sheet collapse is under way（UW News）
-  publisher: ワシントン大学（University of Washington）、Ian Joughin
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2014
-  series: null
-  url: https://www.washington.edu/news/2014/05/12/west-antarctic-ice-sheet-collapse-is-under-way/
-  accessed: 2026-12-10
-  language: en
+source_id: uw
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

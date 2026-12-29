@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2000年に8.7%、2023年に15.6%
 conditions: 2024年改訂の推計。合計特殊出生率は2070年に1.50、出生時の平均寿命は2070年に83.9歳とする
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療と長期の介護, 年金の財源の確保, 高齢者が長く働ける環境]
 functions: [assist-body, extend-healthspan, exchange-value]
 tech_domains: [医療機器・診断, 金融・サービス・ビジネス方法]
-source:
-  title: População do país vai parar de crescer em 2041（Projeções da População 2024、政府通信 Agência Gov による IBGE の発表の転載）
-  publisher: ブラジル地理統計院（IBGE）
-  publisher_type: 政府
-  region: その他
-  country: ブラジル
-  year: 2024
-  series: IBGE Projeções da População
-  url: https://agenciagov.ebc.com.br/noticias/202408/populacao-do-pais-vai-parar-de-crescer-em-2041
-  accessed: 2026-12-11
-  language: pt
+source_id: ibge-projpop2024
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2070-a
 updated: 2026-12-11

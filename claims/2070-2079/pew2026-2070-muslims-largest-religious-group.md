@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に26%。2070年のイスラム教徒は36億人超、キリスト教徒は30億人弱（29%）
 conditions: 各国の出生率は国連の世界人口推計2024の中位推計。宗教の乗り換えは近年の水準が続く前提。戦争・感染症の流行・世俗化の急変は織り込まない
-scenario: null
 trend_keys: [africa-population-growth, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [宗教・文化の多様な利用者に合わせた製品とサービス, 若い人口の多い地域での教育と雇用]
 functions: [connect-people, learn-transfer-skill]
 tech_domains: [通信・ネットワーク]
-source:
-  title: The Future of World Religions, 2020-2070
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2026
-  series: Pew-Templeton Global Religious Futures
-  url: https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/
-  accessed: 2026-12-10
-  language: en
+source_id: pew2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

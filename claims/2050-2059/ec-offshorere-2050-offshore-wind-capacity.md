@@ -17,24 +17,14 @@ quantity:
   high: 366
   baseline: 2030年の目標は86〜89GW。欧州委員会の2020年の戦略の目標は2050年に300GW
 conditions: 加盟国が海域ごとに 2024 年 12 月に合意した拘束力のない目標。欧州委員会の 2020 年の戦略は 2050 年に洋上風力 300 GW、波力・潮力などの海洋エネルギー 40 GW を掲げる
-scenario: null
 trend_keys: [energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [洋上風力の建設と保守, 洋上から陸への送電, 発電の変動を吸収する蓄電]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 輸送機器・モビリティ]
-source:
-  title: Offshore renewable energy（EU Offshore Renewable Energy Strategy, COM/2020/741 と加盟国の海域ごとの目標）
-  publisher: 欧州委員会 エネルギー総局（DG ENER）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://energy.ec.europa.eu/topics/renewable-energy/offshore-renewable-energy_en
-  accessed: 2026-12-10
-  language: en
+source_id: ec-offshorere
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

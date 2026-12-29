@@ -1,0 +1,20 @@
+id: ipcc-ar5-wg1
+title: IPCC 第5次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2015年12月1日修正版）
+publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2013
+series: IPCC Assessment Report（AR5 WG1）
+edition: null
+url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar5/ipcc_ar5_wg1_spm_jpn.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

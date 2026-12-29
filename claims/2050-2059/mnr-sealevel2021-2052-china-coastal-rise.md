@@ -17,24 +17,14 @@ quantity:
   high: 170
   baseline: 2022年の公表時点から30年。1980〜2021年の上昇は平均で年3.4mm
 conditions: 公報の予測の前提（排出の経路・手法）は報道では示されていない
-scenario: null
 trend_keys: [sea-level-rise, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の防潮施設のかさ上げ, 高潮・浸水・塩水の侵入への備え]
 functions: [climate-adapt, disaster-protect, sense-measure]
 tech_domains: [建設・土木・都市, 防災・気候適応, センサ・計測]
-source:
-  title: "China's coastal areas face increasing risks from rising sea levels: Report"
-  publisher: 自然資源部（MNR）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2022
-  series: 中国海平面公報
-  url: https://www.chinadaily.com.cn/a/202206/09/WS62a19adda310fd2b29e61b68.html
-  accessed: 2026-12-10
-  language: en
+source_id: mnr-sealevel2021
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-a
 updated: 2026-12-10

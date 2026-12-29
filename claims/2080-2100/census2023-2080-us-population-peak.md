@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2100年は366百万人。2022年から2100年までの増加は9.7%
 conditions: 中位推計（main series）。出生・死亡・国際移動を中位の仮定で置いた場合。米国の人口についての見通しで、stance は「今世紀中にピークを迎え減少に転じる」という型に対して付けた
-scenario: null
 trend_keys: [population-peak, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が頭打ちになる国内市場での労働力の確保, 移民の受け入れと定着の支援]
 functions: [automate-labor, learn-transfer-skill]
 tech_domains: [ロボット・自動化]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

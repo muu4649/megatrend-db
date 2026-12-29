@@ -1,0 +1,23 @@
+id: rite-cn2024
+title: 2050年カーボンニュートラルに向けた我が国のエネルギー需給分析（総合資源エネルギー調査会に提供の2040年、2050年エネルギーミックス分析、詳細データ追加版）
+publisher: 地球環境産業技術研究機構（RITE）
+publisher_type: 公的研究機関
+region: 日本
+country: null
+year: 2024
+series: RITE エネルギー・温暖化対策のシナリオ分析
+edition: null
+url: https://www.rite.or.jp/system/global-warming-ouyou/download-data/RITE2040cnenergyanalysis_rev.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: cn-scenarios
+  type: 目標への道筋
+  name: 地球環境産業技術研究機構「2040年、2050年エネルギーミックス分析」の成長実現・再エネ・水素系燃料・CCSの各シナリオ
+- id: upside-emission-risk
+  type: ストレス
+  name: 地球環境産業技術研究機構「2040年、2050年エネルギーミックス分析」の排出上振れリスクシナリオ（他に成長実現・再エネ・水素系燃料・CCSの各シナリオ）

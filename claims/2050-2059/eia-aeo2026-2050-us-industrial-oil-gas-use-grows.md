@@ -17,24 +17,14 @@ quantity:
   high: 7.7
   baseline: 2025年に日量550万バレル
 conditions: 2025年12月時点で施行されている法律と規制のまま（AEO2026 の Counterfactual Baseline などほとんどのケース）。電気分解の水素の税額控除（45V）は2027年末に終わり、新しい気候の政策は加えない。経済成長が産業の燃料の需要を押し上げる前提
-scenario: EIA Annual Energy Outlook 2026（Counterfactual Baseline ほかのケース）
 trend_keys: [heavy-industry-decarbonization, hydrogen, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [産業のボイラー・炉の省エネ, 天然ガスからの水素の製造と排出の回収, 石油化学の原料の安定した供給]
 functions: [energy-efficiency, resource-secure, carbon-capture]
 tech_domains: [材料・化学, 金属・鉱業]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-14
-  language: en
+source_id: eia-aeo2026
+scenario_id: cb-and-others
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

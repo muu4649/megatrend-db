@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年ごろのデジタル情報の生産は年約7.3×10^21ビット
 conditions: デジタル情報の生産が年20%で伸び続け、作られた情報が積み上がる場合。人口の伸びや情報技術の普及が鈍れば頭打ちになりうる
-scenario: null
 trend_keys: [compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [記録の密度を原子の大きさに近づける記憶の技術, 残す情報を選ぶ仕組み]
 functions: [data-store, preserve-record]
 tech_domains: [記録・保存]
-source:
-  title: The information catastrophe
-  publisher: Melvin M. Vopson（ポーツマス大学）、AIP Advances
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://doi.org/10.1063/5.0019941
-  accessed: 2026-12-10
-  language: en
+source_id: vopson2020
+scenario_id: view
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

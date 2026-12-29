@@ -17,24 +17,14 @@ quantity:
   high: 40
   baseline: 2100年までの見通しでは、AI の専門家の方が予測者よりはるかに高い危険を見込み、差は縮まらなかった
 conditions: 今世紀の AI の存亡の危険について反対の見方を持つ AI の専門家と、的中実績の高い予測者を組ませた共同研究での見通し。2500年以降の長い期間をとった問い
-scenario: null
 trend_keys: [existential-risk, agi]
 stance: 支持
 trend_keys_proposed: []
 needs: [数世紀にわたる AI の安全性の確保, 早い段階で危険の兆しを知らせる指標]
 functions: [govern-trust, decide-autonomy, sense-measure]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Belief updating in AI-risk debates: Exploring the limits of adversarial collaboration"
-  publisher: Josh Rosenberg・Ezra Karger ほか（予測研究所（FRI））、学術誌 Risk Analysis
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2025
-  series: null
-  url: https://forecastingresearch.org/research/belief-updating-in-ai-risk-debates-exploring-the-limits-of-adversarial-collaboration
-  accessed: 2026-12-10
-  language: en
+source_id: fri2025
+scenario_id: expert
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 2075
   baseline: 10%の年の中央値は2022年、90%の年の中央値は2075年。被引用の多い研究者100人の群では50%が2050年
 conditions: 人の科学活動が大きな混乱なく続くと仮定した問い。「実現しない」を選んだ回答は平均・中央値から除外（90%の問いで16.5%）
-scenario: null
 trend_keys: [agi, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [人並みの機械知能を前提にした仕事と制度の設計, AI の安全性の評価]
 functions: [decide-autonomy, compute, automate-labor]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: "Future Progress in Artificial Intelligence: A Survey of Expert Opinion"
-  publisher: Vincent C. Müller・Nick Bostrom（オックスフォード大学 人類の未来研究所（FHI））
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://nickbostrom.com/papers/survey.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: muller-bostrom2016
+scenario_id: expert
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

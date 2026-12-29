@@ -1,0 +1,29 @@
+id: un-pop2300
+title: World Population to 2300（UN News の記事「World population in 2300 could stabilize at 9 billion, UN estimates」）
+publisher: 国連経済社会局 人口部（UN DESA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2004
+series: UN Long-Range World Population Projections
+edition: null
+url: https://news.un.org/en/node/120052
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high
+  type: 変種
+  name: World Population to 2300 の高位シナリオ（High）
+- id: low
+  type: 変種
+  name: World Population to 2300 の低位シナリオ（Low）
+- id: medium
+  type: 中位・基準
+  name: World Population to 2300 の中位シナリオ（Medium）

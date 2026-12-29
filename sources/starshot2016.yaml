@@ -1,0 +1,20 @@
+id: starshot2016
+title: Breakthrough Starshot（公式ページ）
+publisher: ブレークスルー・イニシアチブ（Breakthrough Initiatives）
+publisher_type: 財団・市民団体
+region: 米国
+country: null
+year: 2016
+series: null
+edition: null
+url: https://breakthroughinitiatives.org/initiative/3
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

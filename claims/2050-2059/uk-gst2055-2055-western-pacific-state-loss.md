@@ -12,24 +12,14 @@ domain: [環境, 政治]
 direction: 消滅
 quantity: null
 conditions: 気候変動の影響（海面上昇・極端な気象など）が重なり、オセアニアの人口の流出が増える場合。要約版は具体的な国名や時期の幅を示していない
-scenario: null
 trend_keys: [sea-level-rise, migration, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [島嶼国の住民の移住と受け入れ, 沿岸の防護と土地のかさ上げ]
 functions: [climate-adapt, disaster-protect]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

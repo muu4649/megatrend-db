@@ -1,0 +1,20 @@
+id: goscience-fom2013
+title: 'The future of manufacturing: a new era of opportunity and challenge for the UK - summary report'
+publisher: 英国政府科学局（GO-Science）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2013
+series: Foresight Future of Manufacturing project
+edition: null
+url: https://www.gov.uk/government/publications/future-of-manufacturing/future-of-manufacturing-a-new-era-of-opportunity-and-challenge-for-the-uk-summary-report
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

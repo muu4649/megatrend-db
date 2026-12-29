@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点の再生アルミニウムの量。ほぼ全量の回収と資源の効率化で一次アルミニウムの必要量を現状維持（BAU）比で 20% 減らし、排出を年 3 億トン（二酸化炭素換算）追加で減らす
 conditions: 使用済み品のアルミニウムをほぼ 100% 回収し、資源の効率を高める道筋（リサイクルと資源の効率化の道筋）。回収の仕組みが整わなければ削減は小さくなる
-scenario: IAI Aluminium Sector Greenhouse Gas Pathways to 2050（2021）のリサイクルと資源の効率化の道筋
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [使用済みアルミニウムの回収と合金ごとの選別, 再生材で高品位の合金をつくる技術, 解体しやすく分別しやすい製品]
 functions: [material-recover, repair-disassemble, lightweight]
 tech_domains: [金属・鉱業, 製造・加工]
-source:
-  title: Aluminium Sector Greenhouse Gas Pathways to 2050
-  publisher: 国際アルミニウム協会（IAI）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://international-aluminium.org/resource/aluminium-sector-greenhouse-gas-pathways-to-2050-2021/
-  accessed: 2026-12-10
-  language: en
+source_id: iai-ghgpathways2021
+scenario_id: recycling-efficiency
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

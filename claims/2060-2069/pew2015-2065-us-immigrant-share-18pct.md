@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年に14%
 conditions: 2015年時点の人口動態の傾向（移民の流入・出生・死亡）が続く前提。総人口は2065年に4億4,100万人
-scenario: null
 trend_keys: [migration, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [多様な言語と文化の人が使える公共サービスと製品, 移民の働き手の技能を生かす仕組み]
 functions: [connect-people, learn-transfer-skill]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: Modern Immigration Wave Brings 59 Million to U.S., Driving Population Growth and Change Through 2065
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: null
-  url: https://www.pewresearch.org/hispanic/2015/09/28/modern-immigration-wave-brings-59-million-to-u-s-driving-population-growth-and-change-through-2065/
-  accessed: 2026-12-11
-  language: en
+source_id: pew2015
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

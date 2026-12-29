@@ -8,7 +8,7 @@
    "statement": "温室効果ガスの排出が実質ゼロに近づく",
    "claims": 51,
    "claims_any": 132,
-   "publishers": 31,
+   "publishers": 30,
    "regions": {
     "欧州": 11,
     "日本": 8,
@@ -18,8 +18,18 @@
     "中国": 4
    },
    "missing_regions": [],
-   "first_consensus": "2070-2079",
+   "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": "2070-2079",
+   "first_consensus_period_v1": null,
+   "views": {
+    "目標": 31,
+    "見込み": 14,
+    "幅": 6
+   },
+   "goal_gap_periods": [
+    "2040-2100"
+   ],
    "split_periods": [
     "2040-2100"
    ],
@@ -27,9 +37,9 @@
    "buckets": {
     "2040-2049": "分岐",
     "2050-2059": "分岐",
-    "2060-2069": "分岐",
-    "2070-2079": "合意*",
-    "2080-2100": "分岐†",
+    "2060-2069": "孤立",
+    "2070-2079": "見込みなし",
+    "2080-2100": "孤立",
     "2101-2200": "沈黙"
    },
    "periods": {
@@ -53,17 +63,26 @@
      "国際": 4
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 10,
+     "目標": 18
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "分岐",
-     "2060-2069": "分岐†",
-     "2070-2079": "孤立",
+     "2060-2069": "分岐",
+     "2070-2079": "見込みなし",
      "2080-2100": "沈黙"
     },
     "periods": {
@@ -86,17 +105,27 @@
      "日本": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6,
+     "目標": 18,
+     "幅": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "分岐",
      "2060-2069": "孤立",
-     "2070-2079": "孤立",
+     "2070-2079": "見込みなし",
      "2080-2100": "沈黙"
     },
     "periods": {
@@ -118,14 +147,23 @@
      "その他": 4
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 10,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意*",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐",
      "2060-2069": "沈黙"
     },
@@ -151,14 +189,23 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 13,
+     "見込み": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "地域内合意*",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
@@ -180,20 +227,30 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 7,
+     "見込み": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "合意*",
-     "2060-2069": "孤立",
-     "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2050-2059": "見込みなし",
+     "2060-2069": "見込みなし",
+     "2070-2079": "見込みなし",
+     "2080-2100": "見込みなし",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -210,20 +267,27 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
+    "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 5,
+     "見込み": 1
+    },
+    "goal_gap_periods": [
      "2040-2100"
     ],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "合意*",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    }
@@ -244,19 +308,24 @@
      "米国"
     ],
     "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 2,
+     "見込み": 5
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
+     "2040-2049": "見込みなし",
      "2050-2059": "合意",
      "2060-2069": "孤立",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -274,15 +343,22 @@
      "国際": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 4,
+     "目標": 13
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "合意*",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
-     "2070-2079": "孤立",
+     "2070-2079": "見込みなし",
      "2080-2100": "沈黙"
     },
     "periods": {
@@ -304,6 +380,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -324,17 +404,26 @@
      "欧州": 3
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": "2060-2069",
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 7
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "分岐",
      "2060-2069": "合意",
-     "2070-2079": "孤立",
+     "2070-2079": "見込みなし",
      "2080-2100": "沈黙"
     },
     "periods": {
@@ -355,20 +444,29 @@
      "中国": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 8,
+     "見込み": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "合意",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2080-2100": "見込みなし",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -386,17 +484,25 @@
      "米国"
     ],
     "first_consensus": null,
-    "first_consensus_period": "2040-2100",
+    "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
-     "2050-2059": "孤立",
-     "2060-2069": "孤立",
+     "2040-2049": "見込みなし",
+     "2050-2059": "見込みなし",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意*",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -416,6 +522,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -445,6 +557,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -472,6 +590,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -499,15 +623,23 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2050-2059": "沈黙",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -527,17 +659,25 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 2,
+     "幅": 3
+    },
+    "goal_gap_periods": [
      "2040-2100"
     ],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
-     "2050-2059": "分岐",
+     "2040-2049": "見込みなし",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -556,15 +696,23 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
-     "2050-2059": "孤立",
+     "2040-2049": "見込みなし",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -585,6 +733,16 @@
     "missing_regions": [],
     "first_consensus": "2040-2049",
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 11,
+     "目標": 1,
+     "幅": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
@@ -612,20 +770,26 @@
      "中国": 4
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 6,
+     "見込み": 6,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "分岐†",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -644,6 +808,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -661,24 +831,75 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
+   {
+    "key": "energy-transition",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "mobility-transformation",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "heavy-industry-decarbonization",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
    {
     "key": "shipping-fuel-transition",
     "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "carbon-dioxide-removal",
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
+   },
+   {
+    "key": "ccus-scale-up",
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
   "contested": [
    "energy-transition",
    "mobility-transformation",
    "heavy-industry-decarbonization",
-   "shipping-fuel-transition",
-   "ccus-scale-up"
+   "shipping-fuel-transition"
   ],
   "gaps": [
+   {
+    "key": "energy-transition",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "mobility-transformation",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "heavy-industry-decarbonization",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
    {
     "key": "shipping-fuel-transition",
     "reasons": [
      "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "carbon-dioxide-removal",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   },
+   {
+    "key": "ccus-scale-up",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
     ]
    }
   ],
@@ -703,6 +924,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -723,18 +948,24 @@
      "日本": 2
     },
     "missing_regions": [],
-    "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2080-2100",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 15,
+     "幅": 9,
+     "目標": 3
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "分岐†",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "孤立",
-     "2080-2100": "分岐†",
+     "2080-2100": "合意",
      "2101-2200": "孤立",
      "2201-2300": "沈黙",
      "2801-2900": "沈黙",
@@ -742,7 +973,7 @@
      "3001-": "孤立"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "孤立",
      "2201-2300": "沈黙",
      "2801-2900": "沈黙",
@@ -766,6 +997,13 @@
     "missing_regions": [],
     "first_consensus": "2080-2100",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2080-2100",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 6,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -797,13 +1035,21 @@
     "missing_regions": [],
     "first_consensus": "2050-2059",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 14,
+     "目標": 1,
+     "幅": 5
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "合意",
      "2060-2069": "沈黙",
-     "2070-2079": "孤立",
+     "2070-2079": "見込みなし",
      "2080-2100": "合意",
      "2101-2200": "孤立",
      "2201-2300": "孤立",
@@ -833,16 +1079,24 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2080-2100",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2080-2100",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "幅": 5,
+     "見込み": 2,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙",
      "2070-2079": "孤立",
-     "2080-2100": "合意",
+     "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
@@ -869,6 +1123,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -907,6 +1167,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -936,12 +1202,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 6,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "孤立",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "孤立",
      "2080-2100": "孤立",
      "2101-2200": "沈黙",
@@ -971,6 +1244,15 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 3,
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -998,6 +1280,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1026,15 +1314,23 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -1053,6 +1349,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1081,21 +1383,27 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "孤立",
-     "2060-2069": "分岐",
+     "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1113,6 +1421,12 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 8
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -1144,6 +1458,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1158,21 +1478,21 @@
    }
   ],
   "aligned_bucket": null,
-  "aligned_period": null,
+  "aligned_period": "2040-2100",
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
-    "key": "climate-warming",
-    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    "key": "heat-exposure",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    }
   ],
-  "contested": [
-   "climate-warming"
-  ],
+  "contested": [],
   "gaps": [
    {
-    "key": "climate-warming",
+    "key": "heat-exposure",
     "reasons": [
-     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+     "通しでは合意だが、10 年ごとでは合意に届かない"
     ]
    }
   ],
@@ -1197,6 +1517,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -1217,20 +1541,26 @@
     },
     "missing_regions": [],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "目標": 3,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "分岐",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙",
      "2070-2079": "孤立",
      "2080-2100": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1248,6 +1578,12 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 8
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -1278,22 +1614,28 @@
     "missing_regions": [
      "米国"
     ],
-    "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2050-2059",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "目標": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "分岐†",
+     "2050-2059": "合意",
      "2060-2069": "沈黙",
      "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2080-2100": "見込みなし",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1310,13 +1652,20 @@
      "米国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 4,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙",
      "2070-2079": "沈黙",
      "2080-2100": "孤立",
@@ -1343,19 +1692,24 @@
     },
     "missing_regions": [],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "目標": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "分岐",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1375,6 +1729,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1404,12 +1764,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 6,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "孤立",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "孤立",
      "2080-2100": "孤立",
      "2101-2200": "沈黙",
@@ -1426,43 +1793,48 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
     "key": "biodiversity-loss",
-    "reason": "発行元の間で見方が割れ、合意に達しない"
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    },
    {
     "key": "water-stress",
-    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    "reason": "同じ発行元の中で向きが分かれ、合意に達しない"
    },
    {
-    "key": "soil-degradation",
-    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    "key": "food-system",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    }
   ],
   "contested": [
-   "biodiversity-loss",
-   "water-stress",
-   "soil-degradation"
+   "water-stress"
   ],
   "gaps": [
    {
     "key": "biodiversity-loss",
     "reasons": [
-     "発行元の間で見方が割れ、合意に達しない"
+     "通しでは合意だが、10 年ごとでは合意に届かない"
     ]
    },
    {
     "key": "water-stress",
     "reasons": [
-     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+     "同じ発行元の中で向きが分かれ、合意に達しない"
     ]
    },
    {
     "key": "soil-degradation",
     "reasons": [
-     "米国の出典が無い",
-     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+     "米国の出典が無い"
+    ]
+   },
+   {
+    "key": "food-system",
+    "reasons": [
+     "通しでは合意だが、10 年ごとでは合意に届かない"
     ]
    }
   ],
@@ -1487,6 +1859,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -1508,24 +1884,30 @@
     },
     "missing_regions": [],
     "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 9,
+     "目標": 3,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "分岐†",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "沈黙",
-     "2080-2100": "合意",
+     "2080-2100": "孤立",
      "2101-2200": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
      "2401-2500": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
@@ -1548,14 +1930,23 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 13,
+     "見込み": 7
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐†",
+     "2040-2049": "孤立",
      "2050-2059": "分岐",
-     "2060-2069": "分岐",
+     "2060-2069": "孤立",
      "2070-2079": "沈黙"
     },
     "periods": {
@@ -1576,20 +1967,26 @@
      "中国": 4
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": null,
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 6,
+     "見込み": 6,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "分岐†",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    }
@@ -1611,6 +2008,13 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 4,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1640,15 +2044,23 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
-     "2050-2059": "孤立",
+     "2040-2049": "見込みなし",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -1666,6 +2078,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -1686,10 +2102,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 3,
+     "見込み": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
@@ -1713,6 +2138,12 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 5
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1742,19 +2173,24 @@
     },
     "missing_regions": [],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "目標": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "分岐",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1773,6 +2209,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -1788,22 +2230,32 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
     "key": "circular-economy",
     "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
+    "key": "critical-mineral-demand",
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    }
   ],
   "contested": [
-   "resource-scarcity",
-   "circular-economy",
-   "critical-mineral-demand"
+   "circular-economy"
   ],
   "gaps": [
    {
     "key": "circular-economy",
     "reasons": [
      "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "critical-mineral-demand",
+    "reasons": [
+     "通しでは合意だが、10 年ごとでは合意に届かない"
     ]
    }
   ],
@@ -1828,6 +2280,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -1848,27 +2304,36 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 7,
+     "目標": 2,
+     "見込み": 14
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
-     "2040-2100",
-     "2201-2300"
+     "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "孤立",
-     "2070-2079": "分岐†",
+     "2070-2079": "分岐",
      "2080-2100": "分岐",
      "2101-2200": "沈黙",
-     "2201-2300": "分岐†",
+     "2201-2300": "孤立",
      "2301-2400": "沈黙"
     },
     "periods": {
      "2040-2100": "分岐",
      "2101-2200": "沈黙",
-     "2201-2300": "分岐†",
+     "2201-2300": "孤立",
      "2301-2400": "沈黙"
     }
    },
@@ -1887,22 +2352,28 @@
      "その他": 3
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2060-2069",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 16,
+     "目標": 2,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "合意",
      "2070-2079": "合意",
-     "2080-2100": "分岐",
+     "2080-2100": "合意",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -1922,24 +2393,29 @@
     },
     "missing_regions": [],
     "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100",
-     "2101-2200"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 21,
+     "幅": 3,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
      "2050-2059": "合意",
      "2060-2069": "孤立",
-     "2070-2079": "分岐†",
+     "2070-2079": "合意",
      "2080-2100": "合意",
-     "2101-2200": "分岐†",
+     "2101-2200": "孤立",
      "2201-2300": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
-     "2101-2200": "分岐†",
+     "2040-2100": "合意",
+     "2101-2200": "孤立",
      "2201-2300": "沈黙"
     }
    },
@@ -1958,22 +2434,26 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
-     "2101-2200"
-    ],
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 6
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2080-2100": "沈黙",
-     "2101-2200": "分岐†",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
-     "2301-2400": "孤立",
+     "2301-2400": "見込みなし",
      "2401-2500": "沈黙"
     },
     "periods": {
      "2040-2100": "沈黙",
-     "2101-2200": "分岐†",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
-     "2301-2400": "孤立",
+     "2301-2400": "見込みなし",
      "2401-2500": "沈黙"
     }
    }
@@ -1995,6 +2475,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 7
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2025,20 +2511,26 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 2,
+     "見込み": 6,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -2058,21 +2550,27 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "孤立",
-     "2060-2069": "分岐",
+     "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -2093,17 +2591,22 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 3,
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "分岐†",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -2122,6 +2625,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2150,6 +2659,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2178,6 +2693,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2206,6 +2727,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2234,6 +2761,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2249,24 +2782,33 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
+    "key": "population-peak",
+    "reason": "発行元の間で見方が割れ、合意に達しない"
+   },
+   {
     "key": "long-run-depopulation",
-    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    "reason": "見通しが目標かシナリオの 1 つだけで、見込みが無い"
    }
   ],
   "contested": [
-   "population-peak",
-   "ageing",
-   "population-decline-developed",
-   "long-run-depopulation"
+   "population-peak"
   ],
   "gaps": [
+   {
+    "key": "population-peak",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
    {
     "key": "long-run-depopulation",
     "reasons": [
      "中国の出典が無い",
-     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+     "見通しが目標かシナリオの 1 つだけで、見込みが無い"
     ]
    }
   ],
@@ -2291,6 +2833,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -2312,15 +2858,21 @@
      "国際": 1
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2070-2079",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 1,
+     "目標": 2,
+     "見込み": 11
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "合意",
+     "2040-2049": "見込みなし",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "合意",
      "2080-2100": "沈黙",
@@ -2329,7 +2881,7 @@
      "2301-2400": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙",
      "2201-2300": "孤立",
      "2301-2400": "沈黙"
@@ -2352,6 +2904,13 @@
     "missing_regions": [],
     "first_consensus": "2050-2059",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 21,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2380,20 +2939,25 @@
     },
     "missing_regions": [],
     "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
      "2050-2059": "合意",
      "2060-2069": "孤立",
-     "2070-2079": "分岐†",
+     "2070-2079": "孤立",
      "2080-2100": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    }
@@ -2414,22 +2978,28 @@
      "その他": 3
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2060-2069",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 16,
+     "目標": 2,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "合意",
      "2070-2079": "合意",
-     "2080-2100": "分岐",
+     "2080-2100": "合意",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -2449,6 +3019,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2474,17 +3050,26 @@
      "欧州": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -2503,6 +3088,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -2531,16 +3122,26 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": "2040-2100",
+    "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 1,
+     "見込み": 2,
+     "幅": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -2559,6 +3160,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2589,6 +3196,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2616,17 +3229,26 @@
      "中国",
      "欧州"
     ],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -2643,16 +3265,24 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2080-2100",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2080-2100",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "幅": 5,
+     "見込み": 2,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙",
      "2070-2079": "孤立",
-     "2080-2100": "合意",
+     "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
@@ -2661,26 +3291,17 @@
     }
    }
   ],
-  "aligned_bucket": "2050-2059",
-  "aligned_period": null,
+  "aligned_bucket": "2070-2079",
+  "aligned_period": "2040-2100",
+  "aligned_bucket_v1": "2050-2059",
+  "aligned_period_v1": null,
   "bottleneck": [
    {
     "key": "health-longevity",
     "reason": "合意にいちばん遅く達する"
-   },
-   {
-    "key": "chronic-disease-burden",
-    "reason": "合意にいちばん遅く達する"
-   },
-   {
-    "key": "health-spending-growth",
-    "reason": "合意にいちばん遅く達する"
    }
   ],
-  "contested": [
-   "health-longevity",
-   "health-spending-growth"
-  ],
+  "contested": [],
   "gaps": [],
   "claims_parts": 43,
   "claims_related": 53
@@ -2703,6 +3324,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -2721,12 +3346,20 @@
      "米国": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 4,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙",
      "2070-2079": "孤立",
@@ -2752,11 +3385,18 @@
     "missing_regions": [],
     "first_consensus": "2040-2049",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 7,
+     "目標": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "合意*",
+     "2050-2059": "孤立",
      "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "沈黙"
@@ -2779,15 +3419,23 @@
      "米国": 3
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 4,
+     "幅": 2,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙",
-     "2070-2079": "孤立",
+     "2070-2079": "見込みなし",
      "2080-2100": "沈黙",
      "2101-2200": "孤立",
      "2201-2300": "沈黙"
@@ -2816,6 +3464,13 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -2847,20 +3502,26 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 2,
+     "見込み": 6,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -2880,14 +3541,22 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -2906,17 +3575,26 @@
      "中国",
      "欧州"
     ],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -2935,6 +3613,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -2962,15 +3646,21 @@
     },
     "missing_regions": [],
     "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 2,
+     "見込み": 13,
+     "目標": 3
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "分岐",
-     "2060-2069": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
      "2070-2079": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
@@ -2979,7 +3669,7 @@
      "2601-2700": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
@@ -3002,6 +3692,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -3023,6 +3717,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3035,24 +3735,35 @@
     }
    }
   ],
-  "aligned_bucket": "2040-2049",
+  "aligned_bucket": null,
   "aligned_period": "2040-2100",
+  "aligned_bucket_v1": "2040-2049",
+  "aligned_period_v1": "2040-2100",
   "bottleneck": [
    {
     "key": "ai-diffusion",
-    "reason": "合意にいちばん遅く達する"
-   },
-   {
-    "key": "automation-robotics",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    },
    {
     "key": "work-transformation",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    }
   ],
   "contested": [],
-  "gaps": [],
+  "gaps": [
+   {
+    "key": "ai-diffusion",
+    "reasons": [
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   },
+   {
+    "key": "work-transformation",
+    "reasons": [
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   }
+  ],
   "claims_parts": 23,
   "claims_related": 44
  },
@@ -3074,6 +3785,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -3094,15 +3809,21 @@
     },
     "missing_regions": [],
     "first_consensus": "2040-2049",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 2,
+     "見込み": 13,
+     "目標": 3
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "分岐",
-     "2060-2069": "合意",
+     "2050-2059": "合意",
+     "2060-2069": "孤立",
      "2070-2079": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
@@ -3111,7 +3832,7 @@
      "2601-2700": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙",
      "2201-2300": "沈黙",
      "2301-2400": "孤立",
@@ -3137,6 +3858,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3165,6 +3892,13 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 3,
+     "目標": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3192,10 +3926,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙",
      "2101-2200": "沈黙",
      "2201-2300": "孤立",
@@ -3205,7 +3948,7 @@
      "2701-2800": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙",
      "2201-2300": "孤立",
      "2301-2400": "沈黙",
@@ -3233,11 +3976,18 @@
     ],
     "first_consensus": "2040-2049",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 8,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -3261,6 +4011,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3289,11 +4045,18 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -3316,14 +4079,22 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -3342,6 +4113,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3370,6 +4147,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3407,6 +4190,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -3427,19 +4214,24 @@
      "米国"
     ],
     "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 2,
+     "見込み": 5
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
+     "2040-2049": "見込みなし",
      "2050-2059": "合意",
      "2060-2069": "孤立",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -3458,6 +4250,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3472,6 +4270,8 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
     "key": "data-traffic-growth",
@@ -3483,12 +4283,10 @@
    },
    {
     "key": "computing-limits",
-    "reason": "発行元が足りず、合意に達しない"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
-  "contested": [
-   "compute-demand-growth"
-  ],
+  "contested": [],
   "gaps": [
    {
     "key": "data-traffic-growth",
@@ -3510,7 +4308,7 @@
     "reasons": [
      "見通しが 3 件",
      "中国・欧州の出典が無い",
-     "発行元が足りず、合意に達しない"
+     "見込みを述べる発行元が足りない（目標はある）"
     ]
    }
   ],
@@ -3535,6 +4333,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -3558,11 +4360,18 @@
     ],
     "first_consensus": "2040-2049",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 8,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -3583,17 +4392,26 @@
      "欧州": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -3610,12 +4428,19 @@
      "欧州": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 1,
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
@@ -3637,20 +4462,29 @@
      "中国": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 8,
+     "見込み": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "合意",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2080-2100": "見込みなし",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    }
@@ -3671,10 +4505,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙",
      "2101-2200": "沈黙",
      "2201-2300": "孤立",
@@ -3684,7 +4527,7 @@
      "2701-2800": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙",
      "2201-2300": "孤立",
      "2301-2400": "沈黙",
@@ -3709,6 +4552,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3736,17 +4585,26 @@
      "中国",
      "欧州"
     ],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 2,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -3766,6 +4624,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3792,6 +4656,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -3818,14 +4688,22 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -3845,6 +4723,13 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -3862,24 +4747,22 @@
     }
    }
   ],
-  "aligned_bucket": "2040-2049",
-  "aligned_period": "2040-2100",
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "aligned_bucket_v1": "2040-2049",
+  "aligned_period_v1": "2040-2100",
   "bottleneck": [
    {
-    "key": "quantum",
-    "reason": "合意にいちばん遅く達する"
-   },
-   {
     "key": "biotech-genomics",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    },
    {
     "key": "materials-revolution",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    },
    {
     "key": "fusion",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
   "contested": [],
@@ -3891,9 +4774,22 @@
     ]
    },
    {
+    "key": "biotech-genomics",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   },
+   {
     "key": "materials-revolution",
     "reasons": [
-     "見通しが 4 件"
+     "見通しが 4 件",
+     "通しでは合意だが、10 年ごとでは合意に届かない"
+    ]
+   },
+   {
+    "key": "fusion",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
     ]
    }
   ],
@@ -3918,6 +4814,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -3938,12 +4838,20 @@
      "米国": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": "2050-2059",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 7,
+     "目標": 1,
+     "幅": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "合意",
      "2060-2069": "孤立",
      "2070-2079": "沈黙",
@@ -3967,14 +4875,24 @@
      "中国": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 5,
+     "幅": 1,
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "分岐",
      "2060-2069": "沈黙"
     },
@@ -3995,18 +4913,28 @@
      "米国": 3
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
+    "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "目標": 6,
+     "幅": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "分岐†",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "孤立",
      "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2080-2100": "見込みなし",
      "2101-2200": "沈黙"
     },
     "periods": {
@@ -4032,6 +4960,13 @@
     "missing_regions": [],
     "first_consensus": "2040-2049",
     "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 8,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -4064,16 +4999,25 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": "2040-2100",
+    "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 1,
+     "幅": 3
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意*",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -4091,13 +5035,20 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "幅": 6
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "分岐†",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -4120,12 +5071,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 3,
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐",
      "2060-2069": "沈黙"
     },
@@ -4150,6 +5108,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 7
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -4179,6 +5143,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -4199,40 +5167,59 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2050-2059": "沈黙",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    }
   ],
-  "aligned_bucket": "2040-2049",
+  "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": "2040-2049",
+  "aligned_period_v1": null,
   "bottleneck": [
    {
-    "key": "economic-power-shift",
-    "reason": "合意にいちばん遅く達する"
-   },
-   {
     "key": "multipolarity",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "発行元の間で見方が割れ、合意に達しない"
    },
    {
     "key": "china-trajectory",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
   "contested": [
    "multipolarity",
    "china-trajectory"
   ],
-  "gaps": [],
+  "gaps": [
+   {
+    "key": "multipolarity",
+    "reasons": [
+     "発行元の間で見方が割れ、合意に達しない"
+    ]
+   },
+   {
+    "key": "china-trajectory",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   }
+  ],
   "claims_parts": 31,
   "claims_related": 36
  },
@@ -4254,6 +5241,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -4277,6 +5268,16 @@
     "missing_regions": [],
     "first_consensus": "2050-2059",
     "first_consensus_period": null,
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 13,
+     "幅": 1,
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
@@ -4311,6 +5312,13 @@
     "missing_regions": [],
     "first_consensus": "2070-2079",
     "first_consensus_period": null,
+    "first_consensus_v1": "2070-2079",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 12,
+     "目標": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -4318,7 +5326,7 @@
     "buckets": {
      "2040-2049": "分岐",
      "2050-2059": "孤立",
-     "2060-2069": "分岐†",
+     "2060-2069": "孤立",
      "2070-2079": "合意",
      "2080-2100": "孤立",
      "2101-2200": "沈黙"
@@ -4341,22 +5349,30 @@
      "国際": 1
     },
     "missing_regions": [],
-    "first_consensus": null,
+    "first_consensus": "2050-2059",
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 2,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "分岐",
+     "2050-2059": "合意",
      "2060-2069": "孤立",
      "2070-2079": "沈黙",
      "2080-2100": "分岐†",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "分岐†",
      "2101-2200": "沈黙"
     }
    }
@@ -4376,20 +5392,25 @@
     },
     "missing_regions": [],
     "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
      "2050-2059": "合意",
      "2060-2069": "孤立",
-     "2070-2079": "分岐†",
+     "2070-2079": "孤立",
      "2080-2100": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐†",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -4409,6 +5430,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -4435,6 +5462,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -4455,32 +5486,40 @@
      "その他": 3
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus": "2060-2069",
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 16,
+     "目標": 2,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "合意",
      "2070-2079": "合意",
-     "2080-2100": "分岐",
+     "2080-2100": "合意",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    }
   ],
-  "aligned_bucket": null,
+  "aligned_bucket": "2070-2079",
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
-    "key": "inequality",
-    "reason": "発行元の間で見方が割れ、合意に達しない"
+    "key": "debt",
+    "reason": "合意にいちばん遅く達する"
    }
   ],
   "contested": [
@@ -4488,14 +5527,7 @@
    "debt",
    "inequality"
   ],
-  "gaps": [
-   {
-    "key": "inequality",
-    "reasons": [
-     "発行元の間で見方が割れ、合意に達しない"
-    ]
-   }
-  ],
+  "gaps": [],
   "claims_parts": 38,
   "claims_related": 28
  },
@@ -4517,6 +5549,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -4536,19 +5572,27 @@
      "日本": 1
     },
     "missing_regions": [],
-    "first_consensus": "2050-2059",
+    "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
+    "first_consensus_v1": "2050-2059",
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 1,
+     "見込み": 1,
+     "目標": 3
+    },
+    "goal_gap_periods": [
      "2040-2100"
     ],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "合意*",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -4565,18 +5609,24 @@
     },
     "missing_regions": [],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 4,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -4594,13 +5644,20 @@
     "missing_regions": [],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4,
+     "幅": 6
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "分岐",
-     "2050-2059": "分岐†",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -4625,14 +5682,21 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 2,
+     "見込み": 5
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐†",
-     "2060-2069": "分岐†",
+     "2060-2069": "孤立",
      "2070-2079": "分岐†",
      "2080-2100": "沈黙"
     },
@@ -4654,22 +5718,30 @@
      "国際": 1
     },
     "missing_regions": [],
-    "first_consensus": null,
+    "first_consensus": "2050-2059",
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 2,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "沈黙",
-     "2050-2059": "分岐",
+     "2050-2059": "合意",
      "2060-2069": "孤立",
      "2070-2079": "沈黙",
      "2080-2100": "分岐†",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "分岐†",
      "2101-2200": "沈黙"
     }
    },
@@ -4689,21 +5761,27 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": null,
-    "split_periods": [
-     "2040-2100"
-    ],
+    "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "目標": 1,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "孤立",
      "2050-2059": "孤立",
-     "2060-2069": "分岐",
+     "2060-2069": "孤立",
      "2070-2079": "孤立",
      "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "合意",
      "2101-2200": "沈黙"
     }
    },
@@ -4721,6 +5799,10 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {},
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {},
@@ -4741,12 +5823,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 3,
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐",
      "2060-2069": "沈黙"
     },
@@ -4770,60 +5859,81 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 4
+    },
+    "goal_gap_periods": [
+     "2101-2200",
+     "2601-2700",
+     "2901-3000",
+     "3001-"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2080-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2501-2600": "沈黙",
-     "2601-2700": "孤立",
+     "2601-2700": "見込みなし",
      "2701-2800": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
-     "3001-": "孤立"
+     "2901-3000": "見込みなし",
+     "3001-": "見込みなし"
     },
     "periods": {
      "2040-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2501-2600": "沈黙",
-     "2601-2700": "孤立",
+     "2601-2700": "見込みなし",
      "2701-2800": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
-     "3001-": "孤立"
+     "2901-3000": "見込みなし",
+     "3001-": "見込みなし"
     }
    }
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
+    "key": "values-shift",
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
+   },
+   {
     "key": "democracy-governance",
-    "reason": "発行元の間で見方が割れ、合意に達しない"
+    "reason": "通しでは合意だが、10 年ごとでは合意に届かない"
    },
    {
     "key": "global-governance",
-    "reason": "発行元の間で見方が割れ、合意に達しない"
+    "reason": "発行元が足りず、合意に達しない"
    }
   ],
   "contested": [
-   "values-shift",
-   "democracy-governance",
    "global-governance"
   ],
   "gaps": [
    {
+    "key": "values-shift",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   },
+   {
     "key": "democracy-governance",
     "reasons": [
-     "発行元の間で見方が割れ、合意に達しない"
+     "通しでは合意だが、10 年ごとでは合意に届かない"
     ]
    },
    {
     "key": "global-governance",
     "reasons": [
-     "発行元の間で見方が割れ、合意に達しない"
+     "発行元が足りず、合意に達しない"
     ]
    }
   ],
@@ -4848,6 +5958,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -4870,11 +5984,18 @@
     "missing_regions": [],
     "first_consensus": "2040-2049",
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 7,
+     "見込み": 8
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2040-2049": "合意",
-     "2050-2059": "合意",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
@@ -4895,17 +6016,26 @@
      "欧州": 2
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 4,
+     "見込み": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "合意",
+     "2040-2049": "孤立",
+     "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -4923,12 +6053,21 @@
      "米国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 5,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
+     "2040-2049": "孤立",
      "2050-2059": "孤立",
      "2060-2069": "沈黙",
      "2401-2500": "沈黙",
@@ -4936,7 +6075,7 @@
      "2601-2700": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙",
      "2401-2500": "沈黙",
      "2501-2600": "孤立",
@@ -4960,17 +6099,24 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
-    "split_periods": [
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 1
+    },
+    "goal_gap_periods": [
      "2040-2100"
     ],
+    "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2070-2079": "沈黙",
-     "2080-2100": "分岐",
+     "2080-2100": "孤立",
      "2101-2200": "沈黙"
     },
     "periods": {
-     "2040-2100": "分岐",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -4989,11 +6135,21 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 2,
+     "見込み": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100",
+     "2101-2200"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2050-2059": "沈黙",
-     "2060-2069": "孤立",
+     "2060-2069": "見込みなし",
      "2070-2079": "沈黙",
      "2080-2100": "沈黙",
      "2101-2200": "孤立",
@@ -5003,7 +6159,7 @@
      "2501-2600": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "孤立",
      "2201-2300": "沈黙",
      "2301-2400": "沈黙",
@@ -5027,6 +6183,16 @@
     "missing_regions": [],
     "first_consensus": "2201-2300",
     "first_consensus_period": "2201-2300",
+    "first_consensus_v1": "2201-2300",
+    "first_consensus_period_v1": "2201-2300",
+    "views": {
+     "目標": 1,
+     "見込み": 9,
+     "幅": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
@@ -5069,14 +6235,22 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "沈黙"
     },
     "periods": {
-     "2040-2100": "孤立",
+     "2040-2100": "見込みなし",
      "2101-2200": "沈黙"
     }
    },
@@ -5095,6 +6269,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5121,24 +6301,35 @@
     }
    }
   ],
-  "aligned_bucket": "2040-2049",
-  "aligned_period": "2040-2100",
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "aligned_bucket_v1": "2040-2049",
+  "aligned_period_v1": "2040-2100",
   "bottleneck": [
    {
-    "key": "space-economy",
-    "reason": "合意にいちばん遅く達する"
-   },
-   {
     "key": "space-exploration-spread",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    },
    {
     "key": "space-settlement",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
   "contested": [],
-  "gaps": [],
+  "gaps": [
+   {
+    "key": "space-exploration-spread",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   },
+   {
+    "key": "space-settlement",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   }
+  ],
   "claims_parts": 30,
   "claims_related": 22
  },
@@ -5160,6 +6351,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -5180,36 +6375,48 @@
      "中国": 1
     },
     "missing_regions": [],
-    "first_consensus": "2040-2049",
-    "first_consensus_period": "2040-2100",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "2040-2049",
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 9,
+     "見込み": 4
+    },
+    "goal_gap_periods": [
+     "2040-2100",
+     "2301-2400",
+     "2501-2600",
+     "2901-3000"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "合意",
-     "2050-2059": "孤立",
-     "2060-2069": "孤立",
+     "2040-2049": "孤立",
+     "2050-2059": "見込みなし",
+     "2060-2069": "見込みなし",
      "2070-2079": "孤立",
-     "2080-2100": "孤立",
+     "2080-2100": "見込みなし",
      "2101-2200": "孤立",
      "2201-2300": "沈黙",
-     "2301-2400": "孤立",
+     "2301-2400": "見込みなし",
      "2401-2500": "沈黙",
-     "2501-2600": "孤立",
+     "2501-2600": "見込みなし",
      "2601-2700": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
+     "2901-3000": "見込みなし",
      "3001-": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "孤立",
      "2201-2300": "沈黙",
-     "2301-2400": "孤立",
+     "2301-2400": "見込みなし",
      "2401-2500": "沈黙",
-     "2501-2600": "孤立",
+     "2501-2600": "見込みなし",
      "2601-2700": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
+     "2901-3000": "見込みなし",
      "3001-": "沈黙"
     }
    },
@@ -5226,8 +6433,17 @@
     "missing_regions": [
      "中国"
     ],
-    "first_consensus": "3001-",
-    "first_consensus_period": "3001-",
+    "first_consensus": null,
+    "first_consensus_period": null,
+    "first_consensus_v1": "3001-",
+    "first_consensus_period_v1": "3001-",
+    "views": {
+     "見込み": 2,
+     "目標": 2
+    },
+    "goal_gap_periods": [
+     "3001-"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5235,14 +6451,14 @@
      "2501-2600": "孤立",
      "2601-2700": "沈黙",
      "2901-3000": "沈黙",
-     "3001-": "合意"
+     "3001-": "孤立"
     },
     "periods": {
      "2401-2500": "沈黙",
      "2501-2600": "孤立",
      "2601-2700": "沈黙",
      "2901-3000": "沈黙",
-     "3001-": "合意"
+     "3001-": "孤立"
     }
    }
   ],
@@ -5262,29 +6478,40 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 4
+    },
+    "goal_gap_periods": [
+     "2101-2200",
+     "2601-2700",
+     "2901-3000",
+     "3001-"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2080-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2501-2600": "沈黙",
-     "2601-2700": "孤立",
+     "2601-2700": "見込みなし",
      "2701-2800": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
-     "3001-": "孤立"
+     "2901-3000": "見込みなし",
+     "3001-": "見込みなし"
     },
     "periods": {
      "2040-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2501-2600": "沈黙",
-     "2601-2700": "孤立",
+     "2601-2700": "見込みなし",
      "2701-2800": "沈黙",
      "2801-2900": "沈黙",
-     "2901-3000": "孤立",
-     "3001-": "孤立"
+     "2901-3000": "見込みなし",
+     "3001-": "見込みなし"
     }
    },
    {
@@ -5303,11 +6530,20 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "目標": 1,
+     "見込み": 2
+    },
+    "goal_gap_periods": [
+     "2101-2200"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
      "2080-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2601-2700": "沈黙",
      "2701-2800": "孤立",
@@ -5317,7 +6553,7 @@
     },
     "periods": {
      "2040-2100": "沈黙",
-     "2101-2200": "孤立",
+     "2101-2200": "見込みなし",
      "2201-2300": "沈黙",
      "2601-2700": "沈黙",
      "2701-2800": "孤立",
@@ -5342,6 +6578,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5380,6 +6622,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5425,6 +6673,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5451,6 +6705,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5477,21 +6737,34 @@
     }
    }
   ],
-  "aligned_bucket": "3001-",
-  "aligned_period": "3001-",
+  "aligned_bucket": null,
+  "aligned_period": null,
+  "aligned_bucket_v1": "3001-",
+  "aligned_period_v1": "3001-",
   "bottleneck": [
    {
+    "key": "nuclear-waste",
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
+   },
+   {
     "key": "long-term-archiving",
-    "reason": "合意にいちばん遅く達する"
+    "reason": "見込みを述べる発行元が足りない（目標はある）"
    }
   ],
   "contested": [],
   "gaps": [
    {
+    "key": "nuclear-waste",
+    "reasons": [
+     "見込みを述べる発行元が足りない（目標はある）"
+    ]
+   },
+   {
     "key": "long-term-archiving",
     "reasons": [
      "見通しが 4 件",
-     "中国の出典が無い"
+     "中国の出典が無い",
+     "見込みを述べる発行元が足りない（目標はある）"
     ]
    }
   ],
@@ -5516,6 +6789,10 @@
    ],
    "first_consensus": null,
    "first_consensus_period": null,
+   "first_consensus_v1": null,
+   "first_consensus_period_v1": null,
+   "views": {},
+   "goal_gap_periods": [],
    "split_periods": [],
    "reverse_periods": [],
    "buckets": {},
@@ -5537,6 +6814,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -5576,6 +6859,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 8
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5609,6 +6898,16 @@
     "missing_regions": [],
     "first_consensus": "2201-2300",
     "first_consensus_period": "2201-2300",
+    "first_consensus_v1": "2201-2300",
+    "first_consensus_period_v1": "2201-2300",
+    "views": {
+     "目標": 1,
+     "見込み": 9,
+     "幅": 1
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [
      "2040-2100"
     ],
@@ -5653,6 +6952,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": "2040-2100",
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "見込み": 3
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5685,6 +6990,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 4
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -5723,12 +7034,19 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "幅": 3,
+     "見込み": 2
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "分岐",
      "2060-2069": "沈黙"
     },
@@ -5753,6 +7071,13 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 7,
+     "幅": 1
+    },
+    "goal_gap_periods": [],
     "split_periods": [
      "2040-2100"
     ],
@@ -5783,16 +7108,26 @@
      "中国"
     ],
     "first_consensus": null,
-    "first_consensus_period": "2040-2100",
+    "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": "2040-2100",
+    "views": {
+     "目標": 1,
+     "見込み": 2,
+     "幅": 2
+    },
+    "goal_gap_periods": [
+     "2040-2100"
+    ],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
-     "2040-2049": "孤立",
+     "2040-2049": "見込みなし",
      "2050-2059": "孤立",
      "2060-2069": "沈黙"
     },
     "periods": {
-     "2040-2100": "合意",
+     "2040-2100": "孤立",
      "2101-2200": "沈黙"
     }
    },
@@ -5811,6 +7146,12 @@
     ],
     "first_consensus": null,
     "first_consensus_period": null,
+    "first_consensus_v1": null,
+    "first_consensus_period_v1": null,
+    "views": {
+     "見込み": 6
+    },
+    "goal_gap_periods": [],
     "split_periods": [],
     "reverse_periods": [],
     "buckets": {
@@ -5844,10 +7185,12 @@
   ],
   "aligned_bucket": null,
   "aligned_period": null,
+  "aligned_bucket_v1": null,
+  "aligned_period_v1": null,
   "bottleneck": [
    {
     "key": "existential-risk",
-    "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+    "reason": "同じ発行元の中で向きが分かれ、合意に達しない"
    },
    {
     "key": "geologic-hazards",
@@ -5863,7 +7206,7 @@
     "key": "existential-risk",
     "reasons": [
      "中国の出典が無い",
-     "同じ発行元のシナリオで向きが分かれ、合意に達しない"
+     "同じ発行元の中で向きが分かれ、合意に達しない"
     ]
    },
    {

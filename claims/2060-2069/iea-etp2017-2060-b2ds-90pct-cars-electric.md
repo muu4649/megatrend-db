@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '2016年ごろの電気自動車の保有は約200万台'
 conditions: '2100年までの気温上昇を1.75℃に抑えるために、利用できる技術を最大限に使うと仮定した道筋。電動の定義（電池式とプラグインハイブリッドの扱い）はページに記載なし'
-scenario: 'IEA Energy Technology Perspectives 2017 の Beyond 2°C Scenario（B2DS、2℃を下回るシナリオ）'
 trend_keys: [mobility-transformation, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: ['車載の電池の大量の供給', '充電の基盤', '電池の資源の確保と再資源化']
 functions: [energy-store, move-transport, material-recover]
 tech_domains: [蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: 'Energy Technology Perspectives 2017'
-  publisher: '国際エネルギー機関（IEA）'
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2017
-  series: 'IEA Energy Technology Perspectives'
-  url: https://www.iea.org/reports/energy-technology-perspectives-2017
-  accessed: 2026-12-11
-  language: en
+source_id: iea-etp2017
+scenario_id: b2ds
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

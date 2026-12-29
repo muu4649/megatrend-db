@@ -1,0 +1,20 @@
+id: bofa-physicalai2026
+title: 'Physical AI, part 2: Humanoid robots'
+publisher: バンク・オブ・アメリカ（BofA）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2026
+series: Bank of America Institute「Physical AI」シリーズ
+edition: null
+url: https://institute.bankofamerica.com/transformation/physical-ai-part-2.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

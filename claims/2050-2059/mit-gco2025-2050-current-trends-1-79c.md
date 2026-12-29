@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ年の Accelerated Actions（パリ協定の長期目標に沿う削減）では1.62℃
 conditions: いまある排出削減の措置を、強めも弱めもせずに無期限に延ばす前提。値は多数の計算の中央値
-scenario: Current Trends（2025 Global Change Outlook。ほかに Accelerated Actions）
 trend_keys: [climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [1.5℃を超えた世界を前提にした暑さと水への備え, 排出の削減の加速]
 functions: [climate-adapt, heat-manage, energy-generate]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: 2025 Global Change Outlook
-  publisher: マサチューセッツ工科大学（MIT）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: MIT Global Change Outlook
-  url: https://cs3.mit.edu/Outlook2025
-  accessed: 2026-12-14
-  language: en
+source_id: mit-gco2025
+scenario_id: current-trends
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

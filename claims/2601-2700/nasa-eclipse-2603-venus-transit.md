@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 前の組は2490年と2498年の6月で、2501〜2600年には通過が無い
 conditions: 無条件
-scenario: null
 trend_keys: [astronomical-events]
 stance: 支持
 trend_keys_proposed: []
 needs: [天文現象の観測と科学教育の機会]
 functions: [sense-measure]
 tech_domains: [光・フォトニクス]
-source:
-  title: "Six Millennium Catalog of Venus Transits: 2000 BCE to 4000 CE"
-  publisher: 航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2003
-  series: NASA Eclipse Web Site
-  url: https://eclipse.gsfc.nasa.gov/transit/catalog/VenusCatalog.html
-  accessed: 2026-12-10
-  language: en
+source_id: nasa-eclipse
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

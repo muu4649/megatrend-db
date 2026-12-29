@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に5.93%
 conditions: 人口の推計と資本ストックの推計を使った成長会計による長期の潜在成長率。新型コロナなどの短期の衝撃は考えない
-scenario: null
 trend_keys: [growth-slowdown, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の減少を補う生産性の向上, 成長の鈍化に合わせた投資と産業の高度化]
 functions: [automate-labor, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 新发展阶段下中国经济发展若干关键节点的判断和认识（经济学动态）
-  publisher: 中国社会科学院（CASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2021
-  series: 经济学动态
-  url: https://jjxdt.ajcass.com/Admin/UploadFile/SiteContent/FJList/iliygovf.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: cass-jjxdt2021
+scenario_id: main
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

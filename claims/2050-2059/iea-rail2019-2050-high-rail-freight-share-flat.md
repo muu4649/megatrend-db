@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年に28%、基準シナリオの2050年に23%
 conditions: 運賃・料金の政策、積み替えの拠点への投資、供給網への鉄道の組み込みを進める High Rail シナリオ。鉄道の貨物は基準シナリオより3兆トンキロ多いが、長距離の海運から鉄道への移し替えは想定しない
-scenario: IEA「The Future of Rail」の High Rail シナリオ
 trend_keys: [rail-modal-shift, transport-demand-growth]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [大型トラックから鉄道への貨物の移し替え, 鉄道と道路・港の積み替えの拠点, 道路の貨物の低排出化]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: "The Future of Rail: Opportunities for energy and the environment"
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rail2019
+scenario_id: high-rail
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

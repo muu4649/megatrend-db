@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に6%。移住がない場合の2070年は9%
 conditions: 近年の国際移住の流れが続く前提。各国の出生率は国連の世界人口推計2024の中位推計
-scenario: null
 trend_keys: [migration, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [移民の言葉と技能の習得, 多様な住民の暮らす地域社会の合意づくり]
 functions: [learn-transfer-skill, connect-people, govern-trust]
 tech_domains: [通信・ネットワーク]
-source:
-  title: The Future of World Religions, 2020-2070
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2026
-  series: Pew-Templeton Global Religious Futures
-  url: https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/
-  accessed: 2026-12-10
-  language: en
+source_id: pew2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

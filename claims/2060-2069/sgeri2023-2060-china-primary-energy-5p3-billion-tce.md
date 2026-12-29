@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2035年に64億トン。電力消費は2035年に14.1兆kWh、2060年に16.9兆kWh
 conditions: 2030年の排出のピークと2060年のカーボンニュートラルの達成を前提にした研究院の見通し（シナリオ名の記載なし）
-scenario: null
 trend_keys: [energy-demand-peak, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [エネルギーの使い方の効率化, 電化による化石燃料の置き換え, 新しい蓄電設備による再生可能エネルギーの受け入れ]
 functions: [energy-efficiency, energy-store, energy-generate]
 tech_domains: [送配電・パワーエレクトロニクス, 蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: Energy consumption continues to grow amid green changeover（中国日報の記事。国網能源研究院の見通しを報道）
-  publisher: 国網能源研究院（SGERI）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国のエネルギー・電力の発展の展望（国網能源研究院）
-  url: https://www.chinadaily.com.cn/a/202311/23/WS655edf7ba31090682a5efb57.html
-  accessed: 2026-12-10
-  language: en
+source_id: sgeri2023
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [経済, 技術]
 direction: 増加
 quantity: null
 conditions: 2021〜2050年に、広く受け入れられた3つの気候シナリオ（実質ゼロ排出（NZE）を含む）を全面的に実施する。世界を10の地域に分けた物質フローのモデル
-scenario: 3つの気候シナリオの全面的な実施（実質ゼロ排出（NZE）など）
 trend_keys: [resource-scarcity, critical-mineral-demand]
 stance: 支持
 trend_keys_proposed: []
 needs: [重希土類を減らすか使わない磁石, 使用済みの磁石からのレアアースの回収, 中国以外での採掘と分離・精製]
 functions: [resource-secure, material-substitute, material-recover]
 tech_domains: [金属・鉱業, 材料・化学]
-source:
-  title: Regional rare-earth element supply and demand balanced with circular economy strategies
-  publisher: 中国科学院（CAS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: Nature Geoscience
-  url: https://www.nature.com/articles/s41561-023-01350-9
-  accessed: 2026-12-14
-  language: en
+source_id: wang2024
+scenario_id: three-climate
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

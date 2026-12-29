@@ -17,24 +17,14 @@ quantity:
   high: 48
   baseline: '2023年に70%'
 conditions: '中国の総合政策評価モデル（IPAC）の世界の気温上昇1.5℃の情景・2℃の情景と、中国の「双炭」（排出の頂点と炭素中立）の情景。動的な物質フロー分析で1950〜2050年の電力系統の銅を見積もる。廃棄量は理論上の量'
-scenario: 'IPAC の 1.5℃ 情景・2℃ 情景、中国の双炭情景'
 trend_keys: [resource-scarcity, circular-economy, critical-mineral-demand]
 stance: 反対
 trend_keys_proposed: []
 needs: ['電力設備から出る廃棄銅の回収と再生', '銅の国内の探査', '銅の需給の評価']
 functions: [material-recover, resource-secure]
 tech_domains: [金属・鉱業, 送配電・パワーエレクトロニクス]
-source:
-  title: '中国电力系统低碳转型的铜资源需求预测'
-  publisher: '中国科学院（CAS）'
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2025
-  series: '资源科学 47巻7号'
-  url: https://doi.org/10.18402/resci.2025.07.05
-  accessed: 2026-12-14
-  language: zh
+source_id: hao2025
+scenario_id: ipac-targets
 verification: 一部未検証
 collected_by: hier-resource
 updated: 2026-12-14

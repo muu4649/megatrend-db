@@ -17,24 +17,14 @@ quantity:
   high: 100
   baseline: 2008年の排出。途中の目標は2030年に少なくとも30%減、2040年に80%減
 conditions: 英国運輸省（DfT）の Maritime Decarbonisation Strategy（2025年3月）の目標。対象は英国の国内の海運。実現を約束するものではない
-scenario: null
 trend_keys: [carbon-neutrality, shipping-fuel-transition, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [国内の航路の船の電動化とゼロ排出の燃料への切り替え, 港の電力と燃料の補給の設備, 燃料の一生の排出の計測]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Maritime Decarbonisation Strategy
-  publisher: 英国運輸省（DfT）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2025
-  series: null
-  url: https://www.gov.uk/government/publications/maritime-decarbonisation-strategy
-  accessed: 2026-12-10
-  language: en
+source_id: uk-dft-mds2025
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

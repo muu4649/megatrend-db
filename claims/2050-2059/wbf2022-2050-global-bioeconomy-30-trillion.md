@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 各国の発表から積み上げた今の価値は約4兆ドル
 conditions: 生物の資源を持続可能に使って財・サービス・エネルギーをつくる経済をまとめた見積もり。定義は国によって違い、国際的に合意された範囲は無い
-scenario: null
 trend_keys: [biotech-genomics, renewable-carbon-feedstock]
 stance: 支持
 trend_keys_proposed: []
 needs: [微生物や細胞を使うものづくり（バイオ製造）, 生物資源から化学品・材料をつくる技術, 生物資源の持続可能な利用の認証]
 functions: [material-substitute, food-produce, treat-prevent]
 tech_domains: [医薬・バイオ, 材料・化学, 農業・食品]
-source:
-  title: A Status of the Global Bioeconomy
-  publisher: 世界バイオエコノミー・フォーラム（WBF）
-  publisher_type: 財団・市民団体
-  region: 欧州
-  country: フィンランド
-  year: 2022
-  series: null
-  url: https://igarape.org.br/wp-content/uploads/2024/05/CI_EN_The-Global-Bioeconomy.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: wbf2022
+scenario_id: view
 verification: 一部未検証
 collected_by: dec-2050-b
 updated: 2026-12-11

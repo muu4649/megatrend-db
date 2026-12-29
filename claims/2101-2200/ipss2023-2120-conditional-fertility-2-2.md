@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に1億2,615万人。基本推計（出生中位）の2120年は4,973万人
 conditions: 2070年の合計特殊出生率が2.20となるよう出生率を機械的に変えた反実仮想の試算（感応度分析）。死亡中位、外国人の国際人口移動は基本推計と同じ。基本推計の長期の出生率の仮定は1.36
-scenario: 日本の将来推計人口（令和5年推計）条件付推計「出生率2.20（2070年）」
 trend_keys: [population-decline-developed, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [子育てと出産を支える仕組み, 人口が保たれる前提での教育・住宅の供給]
 functions: [learn-transfer-skill, structure-durable]
 tech_domains: [建設・土木・都市]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipss2023
+scenario_id: cond-tfr220
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

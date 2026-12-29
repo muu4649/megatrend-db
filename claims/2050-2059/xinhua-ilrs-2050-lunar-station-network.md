@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 出現
 quantity: null
 conditions: 2035年までに月の南極域で基本型を完成させる前提。2030年までの中国人の月面着陸の計画と並行する
-scenario: null
 trend_keys: [space-settlement, space-economy]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [月面で長期に使える電源, 月面と地球を結ぶ高速通信, 有人の月面移動]
 functions: [space-operate, energy-generate, communicate, move-transport]
 tech_domains: [宇宙, 原子力・核融合, 通信・ネットワーク]
-source:
-  title: China outlines blueprint for international lunar research station
-  publisher: 新華社（Xinhua）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://en.people.cn/n3/2024/0905/c90000-20215634.html
-  accessed: 2026-12-10
-  language: en
+source_id: xinhua-ilrs
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2026年の機数から約80%増
 conditions: 旅客の輸送量が年約4%、航空貨物が年約3.7%で2045年まで伸びる前提。20年間の新造機（旅客機と貨物機）は約4万4,000機で、約半分が旧世代の機材の置き換え
-scenario: null
 trend_keys: [transport-demand-growth, mobility-transformation, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [航空機の量産と納入の能力の拡大, 旧世代の機材の置き換え, 新興国の空港と航空路の容量]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: Commercial Market Outlook 2026-2045
-  publisher: ボーイング（Boeing）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: Boeing Commercial Market Outlook
-  url: https://www.boeing.com/commercial/market/commercial-market-outlook
-  accessed: 2026-12-10
-  language: en
+source_id: boeing-cmo2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

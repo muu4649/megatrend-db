@@ -17,24 +17,14 @@ quantity:
   high: 9.2
   baseline: 2018年に9,810万トン（A 案は280万トンで97.1%減、B 案は920万トンで90.6%減）
 conditions: A 案は内燃機関車を電気・水素車へ全面転換、B 案は内燃機関車が残って代替燃料（e-fuel など）を使う。鉄道・海運・航空も環境にやさしい方式へ移る前提
-scenario: 2050 炭素中立シナリオ（2050 炭素中立委員会、2021）A 案・B 案
 trend_keys: [mobility-transformation, carbon-neutrality, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [電気自動車と燃料電池車の充電・水素の供給網, 残る内燃機関向けの合成燃料, 鉄道・船・航空機の動力の転換]
 functions: [move-transport, energy-store, material-substitute]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 탄소중립 산업·에너지 R&D 전략（炭素中立の産業・エネルギーの研究開発戦略。第2回 炭素中立産業転換推進委員会）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: null
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/2eefa6d1e399969ee90810c1fc0aca26/13055e35ba7465cb478c5b4be490c5a8
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-cnrnd2021
+scenario_id: a-b
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 43.1
   baseline: 2021年に29.2%。2100年に54.3%
 conditions: 参照シナリオ（モデル・過去の出生率・説明の変数の予測と過去の関係から見て最もありそうな将来）。説明の変数は女性の教育・避妊の需要の充足・居住地の人口密度・5歳未満の死亡率
-scenario: null
 trend_keys: [africa-population-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [出生が集まる地域の母子保健と医療, 子どもと若者の教育の基盤]
 functions: [treat-prevent, diagnose, learn-transfer-skill]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 'Global fertility in 204 countries and territories, 1950-2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021'
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: 'Global Burden of Disease Study（GBD 2021 Fertility and Forecasting Collaborators）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11122687/
-  accessed: 2026-12-11
-  language: en
+source_id: gbd2021fert
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

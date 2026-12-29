@@ -17,24 +17,14 @@ quantity:
   high: 60
   baseline: 今後10年以内は2%〜10%、30年以内は7%〜40%。算定基準日は2026年1月1日
 conditions: 津波堆積物の調査から平均発生間隔を約340〜380年と推定し、BPT分布モデルで計算。発生年代の推定に幅があるため確率の幅も広い
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [太平洋沿岸での津波からの避難, 港湾と漁業の施設の津波対策]
 functions: [disaster-protect, sense-measure, structure-durable]
 tech_domains: [防災・気候適応, センサ・計測, 建設・土木・都市]
-source:
-  title: 今までに公表した活断層及び海溝型地震の長期評価結果一覧（令和8年1月14日現在、算定基準日 令和8年1月1日）
-  publisher: 地震調査研究推進本部 地震調査委員会（地震本部）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 長期評価による地震発生確率値の更新
-  url: https://www.jishin.go.jp/main/choukihyoka/ichiran.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: herp
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

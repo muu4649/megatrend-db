@@ -15,24 +15,14 @@ quantity:
   unit: 十億人
   baseline: 2024年に82億人
 conditions: 中位推計（確率推計の中央値）。今世紀中にピークを迎える確率は80%
-scenario: null
 trend_keys: [population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口減少国での働き手の確保, 高齢者の生活と介護の支援]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: World Population Prospects 2024 - Summary of Results (advance unedited version)
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
-  url: https://desapublications.un.org/file/20622/download
-  accessed: 2026-12-10
-  language: en
+source_id: un-wpp2024
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

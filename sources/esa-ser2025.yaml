@@ -1,0 +1,23 @@
+id: esa-ser2025
+title: ESA's Annual Space Environment Report（Issue 9.1, GEN-DB-LOG-00288-OPS-SD）
+publisher: 欧州宇宙機関（ESA）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2025
+series: ESA's Annual Space Environment Report
+edition: null
+url: https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I9R1_20251021.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: extrapolation
+  type: 現行政策
+  name: 外挿（Extrapolation、今のやり方が続く場合）
+- id: no-launches
+  type: 変種
+  name: 打ち上げなし（No further launches）

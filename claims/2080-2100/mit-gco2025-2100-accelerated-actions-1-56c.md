@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ年の Current Trends（今の措置をそのまま延ばす道筋）では2.74℃
 conditions: 各地域がパリ協定の長期目標に沿う、より強い排出削減の目標を採り、世界の排出が2050年までに60%減る場合。値は多数の計算の中央値
-scenario: Accelerated Actions（2025 Global Change Outlook。ほかに Current Trends）
 trend_keys: [climate-warming, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [排出の大幅な削減を支える再生可能エネルギーと電化, 削減の政策の地域どうしの協調]
 functions: [energy-generate, energy-efficiency, carbon-capture]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: 2025 Global Change Outlook
-  publisher: マサチューセッツ工科大学（MIT）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: MIT Global Change Outlook
-  url: https://cs3.mit.edu/Outlook2025
-  accessed: 2026-12-14
-  language: en
+source_id: mit-gco2025
+scenario_id: accelerated-actions
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 容器は約3,300本、1年に最大60本、深さ約450m
 conditions: 政府が2026年に運転の許可を出した計画による。閉鎖の後は使用済み燃料の責任が国に移る
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [100年続く処分の操業と監視, 閉鎖後の記録の引き継ぎ]
 functions: [structure-durable, preserve-record, sense-measure]
 tech_domains: [原子力・核融合, 建設・土木・都市]
-source:
-  title: Posiva given go-ahead to operate Finnish used fuel repository
-  publisher: World Nuclear News（世界原子力協会）
-  publisher_type: 財団・市民団体
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: World Nuclear News
-  url: https://world-nuclear-news.org/articles/posiva-given-go-ahead-to-operate-finnish-used-fuel-repository
-  accessed: 2026-12-10
-  language: en
+source_id: wnn
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '途中の目標は2030年までに2005年比で絶対量を少なくとも60%削減'
 conditions: 'シンガポール海事港湾庁（MPA）の「Maritime Singapore Decarbonisation Blueprint: Working Towards 2050」（2022）の目標。実現を約束するものではない'
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: ['港の荷役機械と車両の電動化', '港での再生可能エネルギーと蓄電', '港の電力需要の管理']
 functions: [energy-efficiency, energy-store, automate-labor]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, ロボット・自動化]
-source:
-  title: "COS 2022 - Media Factsheet - Maritime Singapore Decarbonisation Blueprint: Working Towards 2050"
-  publisher: 'シンガポール海事港湾庁（MPA）'
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://mpa.gov.sg/media-centre/details/cos-2022---media-factsheet---maritime-singapore-decarbonisation-blueprint-working-towards-2050
-  accessed: 2026-12-10
-  language: en
+source_id: mpa-blueprint2022
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

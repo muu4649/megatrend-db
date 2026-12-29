@@ -17,24 +17,16 @@ quantity:
   high: 23
   baseline: 2014年の世界のセメント生産。直接の二酸化炭素排出は 2014 年に年 22 億トン。low・high は報告書が示す 2050 年までの生産の増加の幅
 conditions: 基準技術シナリオ（RTS）。パリ協定の国別約束などの公約と省エネの目標は織り込むが、それ以上の対策は取らない前提（2100 年に約 2.7℃ の上昇に当たる）
-scenario: "IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の基準技術シナリオ（Reference Technology Scenario, RTS）"
 trend_keys: [heavy-industry-decarbonization, material-use-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [インフラ・住宅の建設に伴うセメントの増産, セメントの製造時の排出の削減, クリンカーを減らした混合セメント]
 functions: [material-substitute, carbon-capture, structure-durable]
 tech_domains: [材料・化学, 建設・土木・都市]
-source:
-  title: "Technology Roadmap: Low-Carbon Transition in the Cement Industry"
-  publisher: 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2018
-  series: IEA Technology Roadmap
+source_id: iea-cement2018
+scenario_id: rts
+locator:
   url: https://www.iea.org/reports/technology-roadmap-low-carbon-transition-in-the-cement-industry
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

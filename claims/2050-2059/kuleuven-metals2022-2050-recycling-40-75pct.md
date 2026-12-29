@@ -17,24 +17,14 @@ quantity:
   high: 75
   baseline: null
 conditions: 'EU の2050年の気候中立に向けたクリーンエネルギーの計画を実現し、欧州がいまからリサイクルの設備に大規模に投資して法制度の障害を除く場合。2030年以降の技術の進歩と消費の変化は評価に含めない'
-scenario: 'EU の気候中立（2050年）に向けたクリーンエネルギーの計画'
 trend_keys: [circular-economy, critical-mineral-demand]
 stance: 条件付き
 trend_keys_proposed: []
 needs: ['使用済み電池と磁石のリサイクルの設備', '域内で回収した金属による正極材の製造', 'リサイクルが立ち上がるまでの一次供給の確保']
 functions: [material-recover, resource-secure, supply-localize]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 水処理・環境]
-source:
-  title: 'Study quantifies metal supplies needed to reach EU''s climate neutrality goal（KU Leuven の報道発表、EurekAlert! 掲載）'
-  publisher: 'ルーヴェン・カトリック大学（KU Leuven）'
-  publisher_type: 学術
-  region: 欧州
-  country: ベルギー
-  year: 2022
-  series: "Metals for Clean Energy: Pathways to solving Europe's raw materials challenge（Eurometaux の委託）"
-  url: https://www.eurekalert.org/news-releases/949848
-  accessed: 2026-12-14
-  language: en
+source_id: kuleuven-metals2022
+scenario_id: eu-cn2050
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

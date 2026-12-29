@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年末の設備は太陽光30GW・陸上風力24GW・洋上風力2GW・原子力63GW
 conditions: 原子力なしで2050年のカーボンニュートラルを達成するという政治の選択。既存の原子炉の停止を基準の想定より前倒しし、消費は中央の道筋（810TWh）とする場合
-scenario: "RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「M0」"
 trend_keys: [nuclear-fission, energy-transition, storage-batteries]
 stance: 反対
 trend_keys_proposed: []
 needs: [再生可能エネルギーの急速な大量導入, 需給を合わせる蓄電池と脱炭素の火力]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: "Actualisation des Futurs énergétiques - Point d'étape (décembre 2026)"
-  publisher: フランス送電会社（RTE）
-  publisher_type: 企業
-  region: 欧州
-  country: フランス
-  year: 2026
-  series: RTE Futurs énergétiques 2050
-  url: https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf
-  accessed: 2026-12-10
-  language: fr
+source_id: rte-fe2026
+scenario_id: m0
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

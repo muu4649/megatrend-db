@@ -17,24 +17,14 @@ quantity:
   high: 0.86
   baseline: 1995〜2014年の平均を基準
 conditions: GHG排出が非常に少ないシナリオ（SSP1-1.9）。確信度は中程度
-scenario: null
 trend_keys: [sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [どの排出の道筋でも避けられない海面上昇への沿岸の適応, 沿岸の土地利用の長期の計画]
 functions: [climate-adapt, disaster-protect]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar6-wg1
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

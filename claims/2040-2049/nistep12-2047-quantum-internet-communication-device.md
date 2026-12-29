@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
 conditions: 第12回デルファイ調査の2回目の回答の集計。社会的実現は日本で製品・サービスとして普及する、または設備として使えるようになる時期
-scenario: null
 trend_keys: [quantum, connectivity]
 stance: 支持
 trend_keys_proposed: []
 needs: [量子コンピュータどうしの接続, 盗聴されない通信網]
 functions: [communicate, secure-info, compute]
 tech_domains: [光・フォトニクス, 通信・ネットワーク, 半導体・電子部品]
-source:
+source_id: nistep12
+scenario_id: expert
+locator:
   title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料・概要
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

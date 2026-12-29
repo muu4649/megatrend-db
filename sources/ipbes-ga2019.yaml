@@ -1,0 +1,20 @@
+id: ipbes-ga2019
+title: IPBES Global Assessment Report on Biodiversity and Ecosystem Services - Media Release（2019年5月6日）
+publisher: 生物多様性及び生態系サービスに関する政府間科学政策プラットフォーム（IPBES）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2019
+series: IPBES Assessments
+edition: null
+url: https://www.ipbes.net/news/Media-Release-Global-Assessment
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

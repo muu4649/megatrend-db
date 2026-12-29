@@ -1,0 +1,32 @@
+id: dhl-logistics2050
+title: 'Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie'
+publisher: ドイツポスト DHL（Deutsche Post DHL）
+publisher_type: 企業
+region: 欧州
+country: ドイツ
+year: 2012
+series: Delivering Tomorrow
+edition: null
+url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: de
+license: null
+supersedes: null
+scenarios:
+- id: s1
+  type: 別の未来像
+  name: ドイツポスト DHL「Logistik 2050」シナリオ 1「Untamed Economy – Impending Collapse（抑えのない成長―迫る崩壊）」
+- id: s2
+  type: 別の未来像
+  name: ドイツポスト DHL「Logistik 2050」シナリオ 2「Mega-Efficiency in Megacities（巨大都市の超効率）」
+- id: s3
+  type: 別の未来像
+  name: ドイツポスト DHL「Logistik 2050」シナリオ 3「Customized Lifestyles（個別化した暮らし）」
+- id: s4
+  type: 別の未来像
+  name: ドイツポスト DHL「Logistik 2050」シナリオ 4「Paralyzing Protectionism（麻痺させる保護主義）」
+- id: s5
+  type: 別の未来像
+  name: ドイツポスト DHL「Logistik 2050」シナリオ 5「Global Resilience – Local Adaptation（世界の強靱さ―地域の適応）」

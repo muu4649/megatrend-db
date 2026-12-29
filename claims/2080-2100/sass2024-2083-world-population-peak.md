@@ -12,24 +12,14 @@ domain: [社会]
 direction: 頂点
 quantity: null
 conditions: 中国の出生率を下方へ見直した推計（2100年の中国の人口を従来より約6,200万人少なく見積もる）。インドの今後の人口の動きは不確か
-scenario: null
 trend_keys: [population-peak, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口の減少に合わせた市場と社会基盤の縮小, 働き手の不足を補う省人化, 高齢者の生活の支援]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: China's population could more than halve by 2100（The Conversation の記事を Phys.org が転載。上海社会科学院とビクトリア大学 政策研究センターの研究チームの推計）
-  publisher: 上海社会科学院（SASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://phys.org/news/2024-01-china-population-halve.html
-  accessed: 2026-12-10
-  language: en
+source_id: sass2024
+scenario_id: main
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

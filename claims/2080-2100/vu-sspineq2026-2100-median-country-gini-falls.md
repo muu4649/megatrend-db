@@ -17,24 +17,14 @@ quantity:
   high: 43
   baseline: 2010年以降の実績の中央値は約43（図から読んだ値）
 conditions: 更新版 SSP の人口・教育・都市化・GDP の経路に、資本と労働の所得の比・資本の収益と成長の差・全要素生産率・平等を重んじる政治の姿勢の経路を加えた推計。モンテカルロ法で不確かさを扱う。幅（低い値・高い値）は経路の違い（SSP1・SSP5 が約33、SSP3・SSP4 が約42〜43）
-scenario: 更新版 SSP（中道の SSP2 を中心に SSP1〜SSP5）
 trend_keys: [inequality]
 stance: 反対
 trend_keys_proposed: []
 needs: [教育の格差の縮小を支える学びの仕組み, 分配と社会保障の仕組みの設計]
 functions: [learn-transfer-skill, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: Gini and subnational income distributions for the Updated Shared Socioeconomic Pathways（preprint, DOI 10.5281/zenodo.23161357）
-  publisher: アムステルダム自由大学 環境研究所（IVM）
-  publisher_type: 学術
-  region: 欧州
-  country: オランダ
-  year: 2026
-  series: null
-  url: https://zenodo.org/records/23161357
-  accessed: 2026-12-14
-  language: en
+source_id: vu-sspineq2026
+scenario_id: ssp-set
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

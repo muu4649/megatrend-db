@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 基準シナリオ。中国の成長率は2030年までに年約3%、2040年までに約2%へ下がり、2050年までの平均は年2〜3%（基準は2.5%）と置く。為替と相対的な物価の水準が今のままなら、中国はドル建てで米国を抜けない可能性もある
-scenario: null
 trend_keys: [china-overtakes-us, china-trajectory]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [米中が拮抗する前提での供給網と市場の分散, 働き手が減る中国での生産性の向上]
 functions: [supply-localize, automate-labor]
 tech_domains: [製造・加工, ロボット・自動化]
-source:
-  title: Revising down the rise of China
-  publisher: ローウィー研究所（Lowy Institute）
-  publisher_type: シンクタンク
-  region: その他
-  country: オーストラリア
-  year: 2022
-  series: null
-  url: https://www.lowyinstitute.org/publications/revising-down-rise-china
-  accessed: 2026-12-11
-  language: en
+source_id: lowy2022
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

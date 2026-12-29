@@ -17,24 +17,14 @@ quantity:
   high: 207
   baseline: 2019年は実績なし（土地の吸収による正味の除去は2億3,700万トン）
 conditions: 1.5℃に整合しEUが2050年に気候中立に届く科学文献のシナリオから、実現性に大きな懸念があるものを除いた36本。土地の吸収を年1億〜4億トン、CCUSの総量を2050年に年4億2,500万トン以下、地中の貯留を累積572億トン以下に絞り込んだ
-scenario: 欧州気候変動に関する科学諮問委員会の実現可能な道筋（filtered scenarios、36本）
 trend_keys: [carbon-dioxide-removal, ccus-scale-up, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [バイオマスの発電・熱供給からの二酸化炭素の回収と貯留, 二酸化炭素の輸送と地中の貯留の基盤, 除去量の測定・報告・検証]
 functions: [carbon-capture, energy-generate, sense-measure]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: Scientific advice for the determination of an EU-wide 2040 climate target and a greenhouse gas budget for 2030-2050
-  publisher: 欧州気候変動に関する科学諮問委員会（ESABCC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://climate-advisory-board.europa.eu/reports-and-publications/scientific-advice-for-the-determination-of-an-eu-wide-2040/scientific-advice-for-the-determination-of-an-eu-wide-2040-climate-target-and-a-greenhouse-gas-budget-for-2030-2050.pdf/@@display-file/file
-  accessed: 2026-12-14
-  language: en
+source_id: esabcc-advice2023
+scenario_id: filtered-36
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

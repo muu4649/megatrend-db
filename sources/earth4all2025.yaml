@@ -1,0 +1,23 @@
+id: earth4all2025
+title: 'The Earth4All scenarios: human wellbeing on a finite planet towards 2100 (Global Sustainability, 8, e22)'
+publisher: Earth4All（ローマクラブ）
+publisher_type: 学術
+region: 欧州
+country: ノルウェー
+year: 2025
+series: Earth for All（ローマクラブ）
+edition: null
+url: https://www.cambridge.org/core/journals/global-sustainability/article/earth4all-scenarios-human-wellbeing-on-a-finite-planet-towards-2100/72AA234348FD84005D03365524560288
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: giant-leap
+  type: 目標への道筋
+  name: Earth4All の 2 つのシナリオの一つ「Giant Leap（GL）」
+- id: tltl
+  type: 現行政策
+  name: Earth4All の 2 つのシナリオの一つ「Too Little Too Late（TLTL）」

@@ -17,24 +17,14 @@ quantity:
   high: 1150
   baseline: 埋蔵量は8億9,000万トン、資源量は56億トン。2022年の供給は年2,500万トン
 conditions: 上限は ETC の「基準の脱炭素」シナリオ（今世紀半ばまでに世界がクリーンエネルギーの技術を積極的に入れ、材料の使い方とリサイクルはこれまでの傾向のまま）。下限は材料の効率化とリサイクルを最大に進める場合
-scenario: Baseline Decarbonisation（上限）と Maximum Efficiency and Recycling（下限）（ETC Material and Resource Requirements for the Energy Transition）
 trend_keys: [critical-mineral-demand, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [銅の探鉱と新しい鉱山の開発, 銅の使用量を減らす設計とアルミニウムへの置き換え, 低品位の鉱石の処理と鉱山の廃水の対策]
 functions: [resource-secure, material-substitute, material-recover]
 tech_domains: [金属・鉱業, 送配電・パワーエレクトロニクス]
-source:
-  title: Material and Resource Requirements for the Energy Transition - Copper factsheet
-  publisher: エネルギー移行委員会（ETC）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: 英国
-  year: 2023
-  series: null
-  url: https://www.energy-transitions.org/app/uploads/2023/07/ETC_Materials_Factsheets_copper.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: etc-materials2023
+scenario_id: bd-mer
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

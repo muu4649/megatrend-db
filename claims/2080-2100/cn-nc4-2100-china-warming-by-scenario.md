@@ -17,24 +17,14 @@ quantity:
   high: 3.4
   baseline: 基準の期間は図に明記なし。SSP1-2.6では約1.3〜2.0℃、SSP5-8.5では約4〜6.8℃（同じ図の目盛り）
 conditions: 第6次結合モデル相互比較計画（CMIP6）の多数のモデルによる、3つの共通社会経済経路（SSP1-2.6・SSP2-4.5・SSP5-8.5）の予測
-scenario: null
 trend_keys: [climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑熱への備えと冷房の確保, 栽培の地域と品種の切り替え, 高原・寒冷地の凍土とインフラの監視]
 functions: [climate-adapt, heat-manage, food-produce]
 tech_domains: [防災・気候適応, 農業・食品, 建設・土木・都市]
-source:
-  title: 中华人民共和国气候变化第四次国家信息通报
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
-  url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-nc4
+scenario_id: main
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 6.8
   baseline: 2000年に0.4%
 conditions: 中位の死亡率・出生率の仮定で、高齢者の生活の自立の度合いの移り変わりの確率は今の水準のまま。1人あたりの世話の費用は GDP と同じ率で伸びると置く。high は1人あたりの費用の伸びを過去の時系列の回帰で延ばした場合
-scenario: 中位の方案（中方案）
 trend_keys: [health-spending-growth, ageing, single-person-households]
 stance: 支持
 trend_keys_proposed: []
 needs: [介助の要る高齢者の世話の担い手, 独居の高齢者を支える仕組み, 家族の介護の負担の軽減]
 functions: [assist-body, automate-labor, connect-people]
 tech_domains: [ロボット・自動化, 医療機器・診断, 通信・ネットワーク]
-source:
-  title: 我国21世纪老年家庭、健康和照料需求成本变动趋势分析（北京大学中国经济研究中心 讨论稿 No. C2011012）
-  publisher: 北京大学（PKU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2011
-  series: 北京大学中国经济研究中心 讨论稿系列
-  url: https://nsd.pku.edu.cn/attachments/fc272a4c513145729d57092905f5cc51.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: pku-zeng2011
+scenario_id: medium
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

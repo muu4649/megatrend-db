@@ -17,24 +17,14 @@ quantity:
   high: 52.1
   baseline: 2024年度は需要と供給が一致すると置く。同じシナリオで2040年度は8.0%不足。対策を重ねない現状維持のシナリオでは2050年度に41.6%不足
 conditions: 需要中位×供給中位のケース。令和10年度（2028年度）までに5割の運行で1運行あたりの荷待ち・荷役などの時間を計2時間以内にする改正物流効率化法の目標を達成し、さらに積載効率の向上と新しいモーダルシフト（鉄道・船への移し替え）で生産効率を13%高めた場合。幅は需要と供給の高位・低位の組み合わせによる
-scenario: トラック輸送の労働需給ギャップの将来推計の新物効法目標達成シナリオ（生産効率13%向上）
 trend_keys: [labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [運転者に頼らない輸送の仕組み, 貨物の量そのものを減らす供給網の見直し, 物流の自動化への投資]
 functions: [automate-labor, move-transport, decide-autonomy]
 tech_domains: [ロボット・自動化, 輸送機器・モビリティ]
-source:
-  title: トラック輸送における労働需給ギャップの将来推計（国土交通省の会議の資料1-2）
-  publisher: 流通経済大学（味水佑毅）
-  publisher_type: 学術
-  region: 日本
-  country: null
-  year: 2026
-  series: null
-  url: https://www.mlit.go.jp/seisakutokatsu/freight/content/001984795.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: rku-misui2026
+scenario_id: target-achieved
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

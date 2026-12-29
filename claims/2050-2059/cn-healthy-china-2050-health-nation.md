@@ -12,24 +12,14 @@ domain: [社会]
 direction: 到達
 quantity: null
 conditions: 2030年に平均寿命79.0歳、重大な慢性疾患による早死の率を2015年比30%下げるなどの中間目標を前提にする
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [慢性疾患の予防と早期発見, 医療と健康サービスの担い手の確保]
 functions: [treat-prevent, diagnose, extend-healthspan]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: “健康中国2030”规划纲要
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2016
-  series: null
-  url: http://www.gov.cn/zhengce/2016-10/25/content_5124174.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-healthy-china
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

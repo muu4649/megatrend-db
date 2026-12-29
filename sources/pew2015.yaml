@@ -1,0 +1,20 @@
+id: pew2015
+title: Modern Immigration Wave Brings 59 Million to U.S., Driving Population Growth and Change Through 2065
+publisher: ピュー・リサーチ・センター（Pew Research Center）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2015
+series: null
+edition: null
+url: https://www.pewresearch.org/hispanic/2015/09/28/modern-immigration-wave-brings-59-million-to-u-s-driving-population-growth-and-change-through-2065/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

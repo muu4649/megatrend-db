@@ -1,0 +1,20 @@
+id: irena-weto2024
+title: 'World Energy Transitions Outlook 2024: 1.5°C Pathway - Executive Summary'
+publisher: 国際再生可能エネルギー機関（IRENA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: IRENA World Energy Transitions Outlook
+edition: null
+url: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Nov/IRENA_World_energy_transitions_outlook_2024_Summary.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: 15c
+  type: 目標への道筋
+  name: IRENA World Energy Transitions Outlook 2024 の1.5℃シナリオ（1.5°C Scenario）

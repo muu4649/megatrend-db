@@ -1,0 +1,732 @@
+﻿claim_id,source_id,scenario_id,scenario_type,view,trend_key,scope,target_year,stance,value,low,high,unit,baseline
+aiimpacts2024-2040-robot-electrical-wiring,aiimpacts2024,expert,見立て,見込み,automation-robotics,世界,2040,支持,50,,,%（2040年ごろまでに技術的に可能になる確率）,
+apple-tn1150-2040-hfsplus-date-limit,apple-tn1150,fixed,法則・慣性,見込み,digital-time-limits,世界,2040,支持,2040,,,年（表せる最後の時刻は2月6日6時28分15秒 GMT）,1904年1月1日0時（GMT）からの秒を符号なし32ビットで数える
+bcg-quantum2024-2040-value-450-850bn,bcg-quantum2024,main,中位・基準,見込み,quantum,世界,2040,支持,650,450,850,十億米ドル（利用する側に生まれる経済価値、幅の中央）,"機器とソフトウェアを提供する側の市場は2040年に900億〜1,700億米ドル"
+belkhir2018-2040-ict-emissions-14pct,belkhir2018,main,中位・基準,見込み,ict-emissions-growth,世界,2040,支持,14,14,,%（2016年の世界の温室効果ガスの排出に対する情報通信技術の排出の比、下限）,2007年は世界の排出の約1〜1.6%
+bgs-cmic2026-2040-uk-battery-metal-demand-surge,bgs-cmic2026,fes-ht,目標への道筋,目標,critical-mineral-demand,英国,2040,支持,225000,,,トン（2030〜2040年の累計。英国の電気自動車の電池向けのリチウムの需要）,2020〜2030年の累計 約6万トン
+bnef-evo2026-2040-two-thirds-vehicle-sales-electric,bnef-evo2026,main,中位・基準,見込み,mobility-transformation,世界,2040,支持,67,,,%（乗用車・バン・トラックの新車の販売に占める電動車の比率、下限の目安）,電動の乗用車は2035年に新車の販売の50%を超える
+bofa-physicalai2026-2040-300m-humanoids,bofa-physicalai2026,view,見立て,見込み,automation-robotics,世界,2040,支持,300,,,百万台（世界で稼働する人型ロボット）,2025年の年の出荷は2万台
+borlaff-nature2025-2040-560k-satellites-telescope-trails,borlaff-nature2025,all-filed,約束の実現,目標,leo-constellation-growth,宇宙,2040,条件付き,560000,,,基（2040年までに運用される衛星の数。届け出られた計画がすべて実現する場合）,"2025年3月に約1万5,000基"
+cae-aero2024-2040-supersonic-airliner-prototype,cae-aero2024,plan,計画・目標,目標,supersonic-air-travel,中国,2040,支持,1.8,,,"マッハ数（開発する超音速旅客機の速度の目標。航続距離の目標は8,000km以上）",
+cae-cn2024-2040-ccus-15pct-of-reductions,cae-cn2024,plan,計画・目標,目標,heavy-industry-decarbonization,中国,2040,支持,15,,,%（全国の炭素の排出削減量に占める CCUS の削減量の割合、以上）,回収の費用は今より40〜50%低く
+cae-cn2024-2040-new-energy-storage-market-85pct-domestic,cae-cn2024,plan,計画・目標,目標,storage-batteries,中国,2040,支持,85,,,%（新しい型の蓄エネルギーの中核の技術・装備の国産の比率、以上）,
+cae-foresight2040-2040-china-tech-gap,cae-foresight2040,expert,見立て,見込み,china-trajectory,中国,2040,支持,4,0,4,年（世界の実現時期に対する中国の遅れの上限）,2回目のデルファイ調査で評価した922項目
+cae-vision2040-2040-deep-sea-mining-ocean-economy-10pct,cae-vision2040,plan,計画・目標,目標,ocean-economy,中国,2040,支持,10,,,%（海洋経済の占める割合）,
+cae-vision2040-2040-organ-regeneration-bci-rehab,cae-vision2040,plan,計画・目標,目標,biotech-genomics,中国,2040,支持,80,,,%（ネットの医療のサービスを使うネットの利用者の割合、以上）,
+cao-kourei2025-2040-japan-dementia-5-84m,cao-kourei2025,main,中位・基準,見込み,chronic-disease-burden,日本,2040,支持,5.842,,,百万人（2040 年の 65 歳以上の認知症の人）,2022 年に 443.2 万人（有病率 12.3%）。軽度認知障害は 2022 年 558.5 万人（15.5%）→ 2040 年 612.8 万人（15.6%）
+cass-jjxdt2021-2040-china-potential-growth-3p8pct,cass-jjxdt2021,main,中位・基準,見込み,growth-slowdown,中国,2040,支持,3.76,,,%（潜在成長率、年率）,2020年に5.93%
+ccc-cb7-2025-2040-uk-electricity-demand-doubles,ccc-cb7-2025,balanced-pathway,目標への道筋,目標,electricity-demand-growth,英国,2040,支持,2,,,倍（2040年の電力の需要、今との比）,今（洋上風力は2023年に15GW）
+ccc-cb7-2025-2040-uk-industry-electricity-61pct,ccc-cb7-2025,balanced-pathway,目標への道筋,目標,heavy-industry-decarbonization,英国,2040,支持,61,,,%（英国の産業のエネルギーのうち電気が賄う割合）,2025年に30%
+ccc-cb7-2025-2040-uk-shipping-ammonia-22pct,ccc-cb7-2025,balanced-pathway,目標への道筋,目標,shipping-fuel-transition,英国,2040,支持,22,,,%（英国の海運のエネルギーのうちアンモニアが賄う割合）,"海運の排出は2023年の1,120万トンから2040年に540万トン（二酸化炭素換算、52%減）"
+citigps-space2022-2040-industry-1-trillion,citigps-space2022,view,見立て,見込み,space-economy,世界,2040,支持,1000,,,十億米ドル（宇宙産業の年間の売上）,"2020年に約3,700億米ドル（年平均5%の伸び）"
+citigps-space2022-2040-launch-cost-100-usd-per-kg,citigps-space2022,view,見立て,見込み,space-economy,世界,2040,支持,100,33,,米ドル／kg（打ち上げの費用）,2022年の水準からさらに約95%の低下。強気のシナリオでは33米ドル／kg
+cnea2026-2040-china-nuclear-capacity-200gw,cnea2026,expert,見立て,見込み,nuclear-fission,中国,2040,支持,200,,,GW（原子力発電の設備容量）,"2025年末に商業運転中60基・6,369万kW、建設中と承認済みを含めて112基・1億2,500万kW"
+cnpc-etri2025-2040-china-gas-demand-plateau,cnpc-etri2025,main,中位・基準,見込み,energy-transition,中国,2040,支持,635,620,650,十億立方メートル（天然ガス需要。幅の中央）,中国の一次エネルギー需要は2035年頃にピーク、石油需要は2026〜2030年に頭打ち（同じ見通し）
+cnpc-etri2025-2040-global-oil-demand-peak,cnpc-etri2025,main,中位・基準,見込み,oil-demand-peak,世界,2040,条件付き,4.8,,,十億トン（世界の石油需要）,前年版の見通しより量を5.2%引き上げ、時期を10年遅らせた
+csae-tr3-2040-fuel-cell-commercial-vehicles-4-5-million,csae-tr3,view,見立て,見込み,hydrogen,中国,2040,支持,4,4,5,百万台（燃料電池の商用車の保有、幅の下限）,2040年には年に百万台規模の新しい製品が出るとする
+csae-tr3-2040-l4-autonomous-widespread,csae-tr3,plan,計画・目標,目標,mobility-transformation,中国,2040,支持,4,,5,自動運転の水準（レベル4が全面的に普及）,レベル5は2040年に市場に入り始める
+csae-tr3-2040-nev-share-over-80pct,csae-tr3,plan,計画・目標,目標,mobility-transformation,中国,2040,支持,80,,,%（新車の販売に占める新エネルギー車の比率、下限）,乗用車では85%以上で、その8割が電池式の電気自動車（BEV）。ハイブリッド車（HEV）・プラグインハイブリッド車（PHEV）・発電用エンジン付きの電気自動車（REEV）を合わせた内燃機関を積む乗用車は新車の約3分の1
+dnv-eto2026-2040-cooling-electricity-demand-plus-80pct,dnv-eto2026,main,中位・基準,見込み,cooling-demand,世界,2040,支持,80,,,"%（冷房の電力需要の増加、今の約2,800TWh比）","今の冷房の電力需要は約2,800TWh（過去15年の伸びは55%）"
+earth4all2023-2040-giant-leap-population-peak,earth4all2023,giant-leap,目標への道筋,目標,population-peak,世界,2040,支持,8.5,,,十億人（世界人口の頂点）,
+ec-climaicm-2040-co2-capture-280mt,ec-climaicm,com2024-63,目標への道筋,目標,ccus-scale-up,欧州,2040,支持,280,,,"百万トン CO2（2040年までに必要な回収量。年あたりとは明記されていないが、2030年の年5,000万トンの貯留に続く値として示される）","今の政策のもとで、2030年までに年5,000万トン以上を欧州の地下に貯留する必要がある"
+ec-hdvco2-2024-2040-new-trucks-co2-minus-90pct,ec-hdvco2-2024,plan,計画・目標,目標,mobility-transformation,欧州,2040,支持,90,,,%（新車の大型車の二酸化炭素の排出の削減率）,車種ごとの基準の期間（従来の規制の車は2019年、新たに対象になった7.5トン超のトラックなどは2021年、長距離バス・トレーラー・中型トラックは2025年）。途中の目標は2030年に45%、2035年に65%
+ec-quantumstrategy2025-2040-quantum-sector-155bn-eur,ec-quantumstrategy2025,view,見立て,見込み,quantum,世界,2040,支持,155,,,十億ユーロ超（量子の分野の世界の価値）,
+enecho-plan7-2040-nuclear-share,enecho-plan7,plan,計画・目標,目標,nuclear-fission,日本,2040,支持,20,,,%（発電電力量に占める割合）,2024年度（速報値）に9.4%
+enecho-plan7-2040-renewables-share,enecho-plan7,plan,計画・目標,目標,energy-transition,日本,2040,支持,40,40,50,%（発電電力量に占める割合）,2024年度（速報値）に23.0%
+entsos-tyndp2024-2040-eu-hydrogen-supply-1500twh,entsos-tyndp2024,nt-plus,約束の実現,目標,hydrogen,欧州,2040,支持,1500,,,TWh超（EU27 の水素の供給量）,今は約250TWhで、ほとんどが域内の生産で原料に使われる
+env-gwplan2025-2040-ghg-73pct,env-gwplan2025,plan,計画・目標,目標,carbon-neutrality,日本,2040,支持,3.8,,,億トン（二酸化炭素換算の排出・吸収量）,2013年度に14.1億トン。2022年度の実績は10.8億トン（22.9%減）
+ep-ppwr2024-2040-packaging-reduction-15pct,ep-ppwr2024,plan,計画・目標,目標,circular-economy,欧州,2040,支持,15,,,%（包装の削減の目標）,
+esa-cm23res-2040-space-economy-1-trillion-eur,esa-cm23res,view,見立て,見込み,space-economy,世界,2040,支持,1,,,兆ユーロ超,
+esabcc-advice2023-2040-eu-beccs-46-207mt,esabcc-advice2023,filtered-36,目標への道筋,目標,carbon-dioxide-removal,欧州,2040,支持,207,46,207,百万トン CO2／年（2040年のEUのBECCSによる除去。実現可能なシナリオの幅の上限）,"2019年は実績なし（土地の吸収による正味の除去は2億3,700万トン）"
+esabcc-advice2023-2040-eu-industry-electrification-33-61pct,esabcc-advice2023,filtered-36,目標への道筋,目標,heavy-industry-decarbonization,欧州,2040,支持,61,33,61,%（2040年のEUの産業の最終エネルギーに占める電気の割合。実現可能なシナリオの幅の上限）,2019年は22%
+espas2024-2040-critical-minerals-scarce,espas2024,main,中位・基準,見込み,resource-scarcity,世界,2040,支持,6,,,倍（クリーンエネルギー技術向けの鉱物の需要、2020年比）,2020年
+espas2024-2040-eu-share-global-gdp,espas2024,main,中位・基準,見込み,economic-power-shift,欧州,2040,支持,14.2,,,%（世界の GDP に占める EU の割合）,2021年に17.9%
+espas2024-2040-eu-working-age-population-decline,espas2024,main,中位・基準,見込み,population-decline-developed,欧州,2040,支持,17,,,百万人（2023年比の生産年齢人口の減少）,2023年
+espas2024-2040-land-vertebrate-extinctions,espas2024,main,中位・基準,見込み,biodiversity-loss,世界,2040,支持,500,,,種（2040 年までに絶滅する陸の脊椎動物、500 種超）,20世紀の100年間に絶滅した数と同程度
+eu-climatelaw-2040-90pct-reduction,eu-climatelaw-amend2026,plan,計画・目標,目標,carbon-neutrality,欧州,2040,支持,90,85,90,%（1990年比の温室効果ガスの正味の排出の削減率）,1990年
+eu-tent2024-2040-extended-core-network,eu-tent2024,plan,計画・目標,目標,rail-modal-shift,欧州,2040,支持,160,,,km/h以上（中核網と拡張中核網の旅客の鉄道が対応すべき列車の速度）,中核網は2030年までに完成
+foreman2018-2040-worse-scenario-life-expectancy-stalls,foreman2018,worse,変種,幅,health-longevity,世界,2040,反対,-0.4,-2.8,2.2,年（男性の平均寿命の2016〜2040年の変化）,参照シナリオでは2016〜2040年に男女とも4.4年延び、2040年に男性74.3歳・女性79.7歳。悪いシナリオでは男性69.5歳（-0.4年）、女性75.2歳（-0.1年）
+frazernash-sbsp2021-2040-uk-space-solar-lcoe-50-gbp,frazernash-sbsp2021,programme,約束の実現,目標,space-economy,英国,2040,支持,50,,,ポンド/MWh（2018年価格の均等化発電原価）,同じ2040年に運転を始める場合の英国政府の推計で、洋上風力41、ガス火力とCCS 82、加圧水型原子炉の初号機96（ポンド/MWh）
+globalmou-zemhdv-2040-zero-emission-truck-sales-100pct,globalmou-zemhdv,plan,計画・目標,目標,mobility-transformation,世界,2040,支持,100,,,%（新しく売られるトラックとバスに占める排出ゼロの車の割合）,途中の目標は2030年に30%
+gsma-vision2040-2040-midband-spectrum-2-3ghz,gsma-vision2040,main,中位・基準,見込み,connectivity,世界,2040,支持,2,2,3,GHz（2035〜2040年に1国あたり必要な中帯域の周波数の世界の平均の下限。需要の多い国の上位半分は2.5〜4GHz）,多くの国で今の移動通信向けの中帯域は約1GHz
+gsma-vision2040-2040-mobile-traffic-1700-3900eb,gsma-vision2040,main,中位・基準,見込み,data-traffic-growth,世界,2040,支持,1700,1700,3900,EB/月（2040年の世界の移動通信の通信量。低い伸びの場合。1回線あたり月140〜360GB）,
+hfut-commsustain2026-2040-ai-net-saving-130pct-best-case,hfut-commsustain2026,efficient-td,変種,幅,compute-demand-growth,中国,2040,条件付き,130.3,,,%（2040年の純節約率。AIが電力系統で節約する電力÷AIの電力消費。最良のシナリオ）,100%（節約と消費が釣り合う点）
+iab-ki2025-2040-1-6m-jobs-restructured,iab-ki2025,ki,変種,幅,work-transformation,ドイツ,2040,支持,1.6,,,百万の職（参照シナリオに比べて生まれる職と消える職の合計）,参照シナリオ（QuBe の基本の推計。働き口の総数はほぼ同じ）
+iab-ki2025-2040-ai-scenario-gdp-growth,iab-ki2025,ki,変種,幅,ai-diffusion,ドイツ,2040,支持,0.8,,,ポイント（年の経済成長率の上乗せ、15年の平均）,参照シナリオ（QuBe の基本の推計。上乗せ0ポイント）
+iarc-globocan2020-2040-cancer-cases-28m,iarc-globocan2020,main,中位・基準,見込み,chronic-disease-burden,世界,2040,支持,28.4,,,百万人（1 年間のがんの新規患者）,"2020 年に 1,930 万人（死亡は 1,000 万人）"
+iea-coolingsea2019-2040-efficient-cooling-peak-below-20pct,iea-coolingsea2019,sds,目標への道筋,目標,cooling-demand,アジア,2040,条件付き,20,,,%未満（冷房が地域の電力需要の山に占める割合）,公表政策シナリオでは最大30%
+iea-coolingsea2019-2040-southeast-asia-300-million-acs,iea-coolingsea2019,steps,現行政策,見込み,cooling-demand,アジア,2040,支持,300,,,百万台（東南アジアのエアコンの台数）,"2017年に4,000万台"
+iea-gcmo2025-2040-copper-demand,iea-gcmo2025,steps,現行政策,見込み,critical-mineral-demand,世界,2040,支持,30,,,%（現在の需要比の増加）,報告書の時点（現在）の世界の銅需要
+iea-gcmo2025-2040-graphite-nickel-rare-earth-demand,iea-gcmo2025,steps,現行政策,見込み,critical-mineral-demand,世界,2040,支持,2,,,倍（黒鉛・ニッケルの需要、現在比。コバルトとレアアースは 1.5〜1.6 倍）,報告書の時点（現在）の需要
+iea-gcmo2025-2040-lithium-demand,iea-gcmo2025,steps,現行政策,見込み,critical-mineral-demand,世界,2040,支持,5,,,倍（現在の需要比）,報告書の時点（現在）の世界のリチウム需要
+iea-rcm2021-2040-mineral-demand-sds,iea-rcm2021,sds,目標への道筋,目標,critical-mineral-demand,世界,2040,支持,4,,,倍（クリーンエネルギー技術向けの鉱物需要、2020年比）,2020年のクリーンエネルギー技術向けの鉱物需要
+iea-rcm2021-2040-mineral-demand-steps,iea-rcm2021,steps,現行政策,見込み,critical-mineral-demand,世界,2040,支持,2,,,倍（クリーンエネルギー技術向けの鉱物需要、2020年比）,2020年のクリーンエネルギー技術向けの鉱物需要
+imo-ghgstrategy2023-2040-shipping-ghg-minus-70pct,imo-ghgstrategy2023,plan,計画・目標,目標,carbon-neutrality,世界,2040,支持,70,70,80,%（2008年比の削減率、少なくとも）,2008年の国際海運の年間排出量。2030年の目安は少なくとも20%（できれば30%）削減
+istat-prev2024-2040-italy-population-57m,istat-prev2024,main,中位・基準,見込み,population-decline-developed,イタリア,2040,支持,57.0,56.0,58.1,百万人（2040 年 1 月 1 日の人口）,"2023 年に 5,900 万人。2050 年 5,480 万人、2080 年 4,610 万人"
+kistep6-2040-future-tech-realization-korea,kistep6,expert,見立て,見込み,tech-realization-acceleration,韓国,2040,支持,94.6,,,%,2045年までに実現しうる未来技術241件のうち228件
+maersk-climate2024-2040-net-zero-96pct-cut,maersk-climate2024,plan,計画・目標,目標,shipping-fuel-transition,世界,2040,支持,96,,,%（スコープ1・2の排出の絶対量の削減、2022年比）,2022年（スコープ3は90%減、自社のコンテナ船の燃料の一生の排出は96.2%減）
+meti-shugyo2026-2040-no-large-overall-labor-shortage,meti-shugyo2026,shinkijiku,目標への道筋,目標,labor-shortage,日本,2040,反対,6303,,,万人（2040 年の就業者数）,"2022 年に 6,706 万人"
+meti-shugyo2026-2040-office-surplus-ai-talent-shortage,meti-shugyo2026,shinkijiku,目標への道筋,目標,work-transformation,日本,2040,支持,437,,,万人（2040 年の事務職の供給の需要に対する余剰）,"2022 年の事務職の就業者 1,455 万人。2040 年の事務職の需要 1,039 万人・供給 1,476 万人"
+meti-shugyo2026-2040-stem-graduate-shortage,meti-shugyo2026,shinkijiku,目標への道筋,目標,education-skills,日本,2040,支持,124,,,万人（2040 年の大卒・院卒の理系人材の不足。大卒 96 万人・院卒 27 万人）,2022 年の就業者は大卒理系 525 万人・院卒理系 164 万人。2040 年の大卒理系の需要 683 万人に対し供給 586 万人
+mhlw-ss2040-2040-japan-social-security-24pct-gdp,mhlw-ss2040,main,中位・基準,見込み,debt,日本,2040,支持,24.0,23.8,24.0,%（2040 年度の社会保障給付費の対 GDP 比、範囲の上限）,2018 年度に GDP の 21.5%（121.3 兆円）
+motie-h2roadmap2019-2040-fcev-6-2-million,motie-h2roadmap2019,plan,計画・目標,目標,hydrogen,韓国,2040,支持,620,,,万台（水素車の累計生産。国内290万台・輸出330万台）,"2018年に累計2,000台、水素ステーションは14か所"
+motie-h2roadmap2019-2040-fuel-cell-power-15gw,motie-h2roadmap2019,plan,計画・目標,目標,hydrogen,韓国,2040,支持,15,,,GW（発電用の燃料電池。うち輸出7GW）,家庭・建物用は2040年に2.1GW（約94万世帯分）
+motie-h2roadmap2019-2040-hydrogen-supply-5-26mt,motie-h2roadmap2019,plan,計画・目標,目標,hydrogen,韓国,2040,支持,526,,,万トン（年間の水素の供給量、以上）,"2018年に13万トン程度。価格は2040年に1kg当たり3,000ウォン以下が目標"
+mri-vision2025-2040-world-growth-2pct,mri-vision2025,main,中位・基準,見込み,growth-slowdown,世界,2040,支持,2,,,％（2040年ごろの世界の実質GDP成長率、年率）,2040年の成長率は日本0.2％、EU1.0％、米国1.7％、中国2.9％、インド3.9％、ASEAN2.6％、グローバルサウス2.8％（実績はIMF、予測は三菱総合研究所）
+mullerbostrom2016-2040-hlmi-even-odds,muller-bostrom2016,expert,見立て,見込み,agi,世界,2040,支持,2040,2022,2075,年（50%の確率で実現する年、全回答者の中央値）,10%の年の中央値は2022年、90%の年の中央値は2075年。被引用の多い研究者100人の群では50%が2050年
+nic-gt2040-2040-automation-changes-third-of-jobs,nic-gt2040,expert,見立て,見込み,work-transformation,世界,2040,支持,33,,,%（自動化で根本から変わる今の職の割合、約3分の1）,
+nistep12-2040-bmi-experience-extraction,nistep12,expert,見立て,見込み,human-enhancement,日本,2040,支持,2040,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
+nistep12-2040-closed-plant-factory-space-polar,nistep12,expert,見立て,見込み,space-settlement,日本,2040,支持,2040,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2037年
+nistep12-2040-co2-free-blast-furnace,nistep12,expert,見立て,見込み,carbon-neutrality,日本,2040,支持,2040,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2033年
+noc-jevrejeva2016-2040-coastal-sea-level-above-20cm,noc-jevrejeva2016,main,中位・基準,見込み,sea-level-rise,世界,2040,支持,20,,40,cm（2040年の世界平均の海面上昇の見積もり。沿岸の9割超でこれを上回る）,
+nri-housing2025-2040-housing-starts,nri-housing2025,main,中位・基準,見込み,housing-surplus,日本,2040,支持,61,,,万戸（年度の新設住宅着工戸数）,2024年度に82万戸、2030年度に80万戸
+nri-nenpyo2025-2040-plant-factory-vegetables,nri-nenpyo2025,main,中位・基準,見込み,food-system,日本,2040,支持,18,18,24,％（植物工場から出荷される野菜の割合）,
+pew-plasticwave2020-2040-leakage,pew-plasticwave2020,bau,現行政策,見込み,pollution,海洋,2040,支持,29,,,百万トン/年（海へのプラスチックの流入）,2016年に年1100万トン。海の中のプラスチックの量は 2040 年に約 4 倍
+pew-plasticwave2020-2040-plastic-generation,pew-plasticwave2020,bau,現行政策,見込み,circular-economy,世界,2040,反対,2,,,倍（プラスチックの発生量、2016年比）,2016年の世界のプラスチックの発生量
+pew-plasticwave2020-2040-system-change,pew-plasticwave2020,system-change,目標への道筋,目標,circular-economy,世界,2040,支持,80,,,%（2040 年の海へのプラスチックの流入の削減、現状維持比）,2040年の現状維持の流入（年2900万トン）
+ren-applsci2021-2040-leo-debris-starlink-1-3x,ren-applsci2021,main,中位・基準,見込み,space-hazards,宇宙,2040,支持,1.3,,,倍（低軌道の10 cm以上の物体の数。衛星群が無い場合との比）,同じ年（2040年）の衛星群が無い場合を1とする
+rku-misui2026-2040-japan-truck-capacity-shortfall-25pct,rku-misui2026,status-quo,現行政策,見込み,labor-shortage,日本,2040,支持,25.2,12.8,45.2,%（2040年度の営業用トラックの輸送力の不足の割合。不足量は5.8億トン）,2024年度は需要と供給が一致すると置く。2030年度は7.0%（1.7億トン）不足、2050年度は41.6%（8.9億トン）不足
+sg-nhs2022-2040-cleaner-energy-vehicles-100pct,sg-nhs2022,plan,計画・目標,目標,mobility-transformation,シンガポール,2040,支持,100,,,%（車両に占めるクリーンエネルギー車の割合）,
+sia-src-ritr2015-2040-compute-capacity-5e23-mips,sia-src-ritr2015,main,中位・基準,見込み,compute-demand-growth,世界,2040,支持,5e+23,,,MIPS（世界の計算の能力の合計。100万命令/秒が単位）,汎用の計算機の分は2040年に約5×10^19 MIPS。1986〜2007年の実績の推計（Hilbert・López）の延長
+sia-src-ritr2015-2040-computing-energy-exceeds-world-energy,sia-src-ritr2015,main,中位・基準,見込み,compute-demand-growth,世界,2040,支持,1e-14,,,J/ビット（今の主流の系でビット1回の反転に要るエネルギー。この値のままだと2040年に世界のエネルギーの生産を上回る）,実用の下限の目安とする系の値は10^-17 J/ビット、素子の理論の下限（ランダウアーの限界）は3×10^-21 J/ビット
+sia-src-ritr2015-2040-stored-data-transfer-20-years,sia-src-ritr2015,main,中位・基準,見込み,compute-demand-growth,世界,2040,支持,20,20,,年（世界に蓄えたデータをすべて送るのに要る年数、下限）,2014年には1年未満で送れた。2040年の世界の通信の能力は年約10^23ビット（図では年2×10^23ビット）
+spglobal-copperai2026-2040-copper-demand,spglobal-copperai2026,main,中位・基準,見込み,critical-mineral-demand,世界,2040,支持,42,,,百万トン/年（世界の銅の需要）,現在（2025 年ごろ）から約 50% 増
+spglobal-copperai2026-2040-copper-shortfall,spglobal-copperai2026,main,中位・基準,見込み,resource-scarcity,世界,2040,支持,10,,,百万トン/年（2040 年の銅の供給の不足）,2040年の需要約4200万トンの約25%。鉱山からの一次供給は大きな投資がなければ 2040 年に 2200 万トンと現在より約 100 万トン少なく、リサイクルの銅は現在の 400 万トンから 1000 万トンへ増える
+tw-netzero2050-2040-car-scooter-sales-100pct-electric,tw-netzero2050,plan,計画・目標,目標,mobility-transformation,台湾,2040,支持,100,,,%（乗用車とスクーターの新車販売に占める電動車の割合）,
+unep-turningoffthetap2023-2040-80pct-reduction,unep-turningoffthetap2023,system-change,目標への道筋,目標,circular-economy,世界,2040,支持,80,,,%（2040 年の世界のプラスチック汚染の削減）,対策の転換を行わない場合の 2040 年のプラスチック汚染
+works-mirai2040-2040-essential-services-shortage,works-mirai2040,main,中位・基準,見込み,labor-shortage,日本,2040,支持,25.3,,,％（介護サービス職の2040年の労働需要に対する不足率）,2040年の職種別の不足率は介護サービス25.3％、商品販売24.8％、輸送・機械運転・運搬24.2％、建設22.0％。事務・技術者・専門職は6.8％
+works-mirai2040-2040-labor-shortage,works-mirai2040,main,中位・基準,見込み,labor-shortage,日本,2040,支持,1100,,,万人（労働供給の不足）,2030年に341万人余の不足。労働供給は2022年の約6587万人から2040年に5767万人へ減り、労働需要は約6868万人でほぼ横ばい
+wri-aqueduct2015-2040-33-countries-extreme-water-stress,wri-aqueduct2015,main,中位・基準,見込み,water-stress,世界,2040,支持,33,,,か国（水ストレスが極めて高い国の数）,
+wri-aqueduct2015-2040-us-china-india-stress-flat,wri-aqueduct2015,main,中位・基準,見込み,water-stress,世界,2040,条件付き,70,40,70,%（米国南西部・中国の寧夏回族自治区などの水ストレスの上昇の最大値）,国全体の水ストレスは今と同じ高い水準
+xia-aisixiang2025-2040-bri-exports-70pct,xia-aisixiang2025,view,見立て,見込み,economic-power-shift,世界,2040,支持,70,,,中国の輸出に占める一帯一路の国々の割合（%）,2013年に47%
+zhirnov2016-2040-dna-1kg-world-storage,zhirnov2016,main,中位・基準,見込み,molecular-data-storage,世界,2040,支持,1,,,kg（2040年の世界の保存の需要を蓄えるのに要るDNAの量）,論文の別の箇所では、記憶の需要（約3×10^24ビット）をフラッシュメモリで蓄えると約10^9kgのシリコンウェハーが要るとする
+zhirnov2016-2040-memory-demand-exceeds-silicon-supply,zhirnov2016,main,中位・基準,見込み,compute-demand-growth,世界,2040,支持,3e+24,,,ビット（2040年の世界の記憶の需要）,フラッシュメモリなら約10^9kgのシリコンウェハーが要るが、ウェハーの供給の見通しは約10^7〜10^8kg
+etzioni2016-2041-superintelligence-beyond-horizon,etzioni2016,expert,見立て,見込み,agi,世界,2041,反対,92.5,,,%（超知能は見通せる範囲より先と答えた回答者の割合）,フェロー193人に依頼し80人が回答（回答率41%）
+kostat-proj2023-2041-korea-population-below-50m,kostat-popproj2023,main,中位・基準,見込み,population-decline-developed,韓国,2041,支持,49.852,,,百万人（2041 年の総人口）,"2022 年に 5,167 万人。2072 年に 3,622 万人（高位 4,282 万人・低位 3,017 万人）"
+nistep12-2041-photosynthesis-plant-co2-capture,nistep12,expert,見立て,見込み,carbon-dioxide-removal,日本,2041,支持,2041,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年。光合成の能力は今の1.5〜2倍以上
+nistep12-2041-regenerative-medicine-organ-preservation,nistep12,expert,見立て,見込み,biotech-genomics,日本,2041,支持,2041,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
+brooks-predictions2026-2042-flying-cars-0p01pct,brooks-predictions2026,view,見立て,見込み,urban-air-mobility,米国,2042,反対,0.01,,0.1,%（米国の車の総数に占める空飛ぶクルマの比率。早くても2042年）,"今の車の総数なら0.01%は約2万6,000台に当たる。0.1%は2050年より前には届かない"
+defra-rwtdp2026-2042-reforms-cover-31pct,defra-rwtdp2026,bau,現行政策,見込み,circular-economy,英国,2042,反対,31,,,%（2042年の法定の目標に要る削減のうち、廃棄物の収集と包装の改革で賄える割合）,2019年に1人あたり約575kg、2042年の目標は287kg以下
+defra-rwtdp2026-2042-residual-waste-287kg-target,defra-rwtdp2026,plan,計画・目標,目標,circular-economy,英国,2042,支持,287,,,kg（1人あたり。主要な鉱物の廃棄物を除く残余廃棄物）,2019年に約575kg（2024年は535kg）
+nistep12-2042-neural-interface-double-intelligence,nistep12,expert,見立て,見込み,human-enhancement,日本,2042,支持,2042,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2038年
+nistep12-2042-species-reconstruction-from-genome,nistep12,expert,見立て,見込み,biotech-genomics,日本,2042,支持,2042,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
+cao-kourei2025-2043-japan-65plus-peak,cao-kourei2025,main,中位・基準,見込み,ageing,日本,2043,支持,39.53,,,百万人（65 歳以上の人口の頂点）,高齢化率は 2037 年に 33.3%、2070 年に 38.7%
+carbonbrief2020-2043-2c-exceeded-ssp585,carbonbrief2020,main,中位・基準,見込み,climate-warming,世界,2043,支持,2043,2034,2052,年（産業革命前より2℃高くなる年の中央値）,2020年までの観測の昇温は1.17℃。中位の経路（SSP2-4.5）では中央値2052年
+census2023-2043-us-population-low-immigration-peak,census2023,low-immigration,変種,幅,population-peak,米国,2043,支持,346,,,百万人,2100年は319百万人。中位推計のピークは2080年の約370百万人
+istat-prev2024-2043-italy-households-fragment-75plus-alone,istat-prev2024,main,中位・基準,見込み,single-person-households,イタリア,2043,支持,4.1,,,百万人（2043 年に一人で暮らす 75 歳以上の人）,2023 年より 120 万人多い。1 世帯の平均の人数は 2023 年の 2.25 人から 2043 年に 2.08 人
+nistep12-2043-3d-printing-large-structures,nistep12,expert,見立て,見込み,automation-robotics,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2041年
+nistep12-2043-biomimetic-sensory-materials,nistep12,expert,見立て,見込み,human-enhancement,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2038年
+nistep12-2043-fast-reactor-fuel-cycle,nistep12,expert,見立て,見込み,nuclear-fission,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
+nistep12-2043-multifunctional-building-material,nistep12,expert,見立て,見込み,materials-revolution,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
+nistep12-2043-radioactive-waste-disposal-sealing-material,nistep12,expert,見立て,見込み,nuclear-waste,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
+nistep12-2043-space-solar-power-land-use,nistep12,expert,見立て,見込み,space-economy,日本,2043,支持,2043,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2040年
+nri-housing2024-2043-vacancy-rate,nri-housing2024,main,中位・基準,見込み,housing-surplus,日本,2043,支持,25,,,％（空き家率）,2023年に13.8％（住宅・土地統計調査）。腐朽・破損のある一戸建の空き家は2023年の82万戸から2043年に165万戸
+ostp-biogoals2023-2043-gene-editing-5-million-doses,ostp-biogoals2023,plan,計画・目標,目標,biotech-genomics,米国,2043,支持,5,,,百万回分以上／年（治療用の遺伝子編集の製造量）,
+ostp-biogoals2023-2043-us-chemicals-30pct-biomanufacturing,ostp-biogoals2023,plan,計画・目標,目標,renewable-carbon-feedstock,米国,2043,支持,30,,,%以上（米国の化学品の需要のうちバイオものづくりで賄う割合）,
+usgs-ucerf3-2043-sf-bay-m6-7-earthquake,usgs-ucerf3,main,中位・基準,見込み,geologic-hazards,米国,2043,支持,72,,,%（2014〜2043年の30年間にM6.7以上が1回以上起きる確率）,同じ予測でM7以上は51%、M7.5以上は20%（30年以内）
+ynnu-fenvs2026-2043-china-datacentre-emissions-peak-inertial,ynnu-fenvs2026,s0,現行政策,見込み,compute-demand-growth,中国,2043,支持,274.6,,,百万トンCO2（2043年の中国全国のデータセンターの電力由来の排出。慣性的な拡大の経路）,2023年に139.3百万トン（2016年は31.9百万トン）
+gri-qttr2024-2044-crqc-likelihood-60-82pct,gri-qttr2024,expert,見立て,見込み,quantum,世界,2044,支持,60,60,82,%（20年以内に実現する平均の見込み確率。悲観の解釈60%、楽観の解釈82%）,10年以内は19〜34%、15年以内は39〜62%、30年以内は77〜92%
+insee-proj2021-2044-france-population-peak,insee-proj2021,main,中位・基準,見込み,population-peak,フランス,2044,支持,69.3,,,百万人（ピークの人口）,"2070 年は 6,810 万人で、2021 年よりわずかに多い"
+nistep12-2044-pilotless-airliner,nistep12,expert,見立て,見込み,mobility-transformation,日本,2044,支持,2044,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
+airbus-gmf2026-2045-passenger-fleet-doubles,airbus-gmf2026,main,中位・基準,見込み,transport-demand-growth,世界,2045,支持,45550,,,機（旅客機の機数）,"2025年末に23,310機"
+bmuv-nkws2024-2045-waste-per-capita-minus-20pct,bmuv-nkws2024,plan,計画・目標,目標,circular-economy,ドイツ,2045,支持,20,,,%（1人あたりの廃棄物の削減、2020年比）,2020年（1人あたりの原料の消費は今、年16トン強）
+boeing-cmo2026-2045-fleet-over-50000,boeing-cmo2026,main,中位・基準,見込み,transport-demand-growth,世界,2045,支持,50000,,,機（商用機の機数、下限）,2026年の機数から約80%増
+boeing-wacf2026-2045-air-cargo-traffic-doubles,boeing-wacf2026,main,中位・基準,見込み,transport-demand-growth,世界,2045,支持,2.0,,,倍（2025年に対する2045年の世界の航空貨物の輸送量）,"2025年。年平均3.5%の伸び。貨物機は2045年に4,010機（年2.6%増）"
+ca-eo-n79-20-2045-trucks-zero-emission-operations,ca-eo-n79-20,plan,計画・目標,目標,mobility-transformation,米国,2045,支持,100,,,%（州内の中・大型車の運行に占める排出ゼロの割合。可能な範囲で）,港や鉄道の貨物駅に出入りするドレージのトラックは2035年までに100%排出ゼロ。新しく売る乗用車・小型トラックも2035年に100%排出ゼロ
+cass-naes2019-2045-china-pension-health-fiscal-burden,cass-naes2019,main,中位・基準,見込み,debt,中国,2045,支持,9.46,,,%（一般会計による年金と医療への財政支出の GDP 比）,2020年に3.16%
+comac-mf2026-2045-china-fleet-10306,comac-mf2026,main,中位・基準,見込み,transport-demand-growth,中国,2045,支持,10306,,,機（中国の旅客機の機数）,"2045年の世界の旅客機は51,780機（中国の比率19.9%）"
+de-ksg2021-2045-greenhouse-gas-neutrality,de-ksg2021,plan,計画・目標,目標,carbon-neutrality,ドイツ,2045,支持,88,,,%以上（2040年の温室効果ガスの排出の削減、1990年比）,1990年（2030年は65%以上の削減）
+ec-ar2024-2045-eu-ageing-costs-rise,ec-ar2024,main,中位・基準,見込み,debt,欧州,2045,支持,1.0,,,ポイント（高齢化に伴う公的支出の GDP 比の増加、2022〜2045 年）,2022 年に GDP の 24.4%（年金 11.4%・医療 6.9%・教育 4.4%・介護 1.7%）
+ec-ar2024-2045-eu-fewer-than-two-workers-per-older-person,ec-ar2024,main,中位・基準,見込み,ageing,欧州,2045,支持,20,,,人（65 歳以上 10 人あたりの 20〜64 歳の人数。2045 年にこれを下回る）,2022 年に 30 人近く（老年従属人口比率 36%）
+ec-ar2024-2045-france-greece-latvia-ageing-costs-fall,ec-ar2024,main,中位・基準,見込み,debt,欧州,2045,反対,-0.7,-1.4,-0.4,ポイント（フランスの高齢化に伴う公的支出の GDP 比の変化、2022〜2045 年）,2022 年の GDP 比はフランス 29.9%・ギリシャ 23.4%・ラトビア 17.2%。low はラトビア（−1.4）、high はギリシャ（−0.4）
+eu-fueleu2023-2045-ship-ghg-intensity-minus-62pct,eu-fueleu2023,plan,計画・目標,目標,shipping-fuel-transition,欧州,2045,支持,62,,,%（船で使うエネルギーの温室効果ガスの強度の削減、2020年の平均比）,2020年の平均（2040年は31%減、2050年は80%減）
+innovatekorea2045-2045-body-augmentation-50pct,innovatekorea2045,plan,計画・目標,目標,human-enhancement,韓国,2045,支持,50,,,%（主な5つの障害を補う身体能力拡張技術の普及率）,2017年に韓国の障害者は約270万人
+innovatekorea2045-2045-renewables-30pct-space-solar,innovatekorea2045,plan,計画・目標,目標,energy-transition,韓国,2045,支持,30,,,%（再生可能エネルギーの比率）,2030年に再生可能エネルギーの発電の比率を20%にする政策（再生可能エネルギー3020）
+innovatekorea2045-2045-ultra-high-speed-transport,innovatekorea2045,plan,計画・目標,目標,mobility-transformation,韓国,2045,支持,4,,,"時間（時速6,000kmでソウルから世界のすべての都市に着くまでの時間）","時速1,000kmなら20時間"
+kasa-vision-2045-aerospace-market-share-10pct,kasa-vision,plan,計画・目標,目標,space-economy,韓国,2045,支持,10,,,%（世界の宇宙航空市場に占める韓国のシェア、420兆ウォン超）,2023年に1%未満
+mpa-cos2023-2045-tuas-port-65m-teu-automated,mpa-cos2023,plan,計画・目標,目標,transport-demand-growth,シンガポール,2045,支持,65,,,百万TEU（20フィートのコンテナ換算）／年の取り扱いの能力,
+nistep12-2045-addiction-prevention-relapse,nistep12,expert,見立て,見込み,brain-science-medicine,日本,2045,支持,2045,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2042年
+nistep12-2045-seabed-space-resource-refining,nistep12,expert,見立て,見込み,resource-scarcity,日本,2045,支持,2045,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2041年
+nwmo2026-2045-canada-repository-operations-2040s,nwmo2026,plan,計画・目標,目標,nuclear-waste,カナダ,2045,支持,50,,,年以上（使用済み燃料の取り扱いと定置にかかる期間）,建設の開始は2033年の見込み
+opec-woo2024-2045-oil-demand-118-9mbd-no-peak,opec-woo2024,main,中位・基準,見込み,oil-demand-peak,世界,2045,反対,118.9,,,百万バレル／日（世界の石油需要）,2023年に102.2百万バレル／日（前年の見通しの2045年は116.0）
+pew-religion2022-2045-us-christians-below-half,pew-religion2022,rising-without-limits,別の未来像,幅,secularization,米国,2045,支持,50,,,%（米国の人口に占めるキリスト教徒の割合。2045 年までにこれを下回る）,2020 年にキリスト教徒 64%、無宗教 30%、その他の宗教 約 6%
+setkab-rpjpn2023-2045-indonesia-high-income-top5,setkab-rpjpn2023,plan,計画・目標,目標,economic-power-shift,インドネシア,2045,支持,30300,23000,30300,米ドル（2045 年の 1 人あたり国民総所得の目標の上限）,貧困率は 2023 年の 9.57% から 2045 年に 0.5〜0.8% へ下げる目標
+src-mapt2025-2045-computing-efficiency-1000x,src-mapt2025,plan,計画・目標,目標,computing-limits,米国,2045,支持,1000,1000,1000000,倍（計算のエネルギー効率の向上、下限の目標）,トランジスタ1つ・1ビットあたりのエネルギーは過去50年で27分の1に下がった
+unep-coral2020-2045-annual-severe-bleaching-ssp245,unep-coral2020,main,中位・基準,見込み,ocean-change,海洋,2045,支持,2045,,,年（毎年の深刻な白化が始まる年の世界平均）,高排出の経路（SSP5-8.5）では平均2034年
+cgd2021-2046-covid-scale-pandemic-47-57pct,cgd2021,main,中位・基準,見込み,pandemic-risk,世界,2046,支持,52,47,57,%（25年以内に起きる確率の幅の中央、出典の幅は47〜57%）,新型コロナ級の流行が1年に起きる確率は2.5〜3.3%
+nistep12-2046-mood-disorder-cellular-classification-therapy,nistep12,expert,見立て,見込み,brain-science-medicine,日本,2046,支持,2046,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2043年
+aiimpacts2024-2047-hlmi,aiimpacts2024,expert,見立て,見込み,agi,世界,2047,支持,50,,,%（2047年までに実現する確率）,2027年までに10%。2022年の同じ調査では50%の年は2047年より13年遅かった
+bnef-evo2026-2047-ev-fleet-overtakes-combustion,bnef-evo2026,main,中位・基準,見込み,mobility-transformation,世界,2047,支持,645,,,百万台（2050年に道路を走る、排ガスを出す乗用車）,電動の乗用車の台数がエンジン車を上回るのは2047年
+india-dae-rs2025-2047-npcil-54gw-smr-coal-repurposing,india-dae-rs2025,plan,計画・目標,目標,nuclear-fission,インド,2047,支持,54,,,GW（NPCIL の原子力発電の設備容量）,現在8.78GW（RAPS-1を除く）、2031〜32年に約22GW
+india-nem2025-2047-nuclear-100gw,india-nem2025,plan,計画・目標,目標,nuclear-fission,インド,2047,支持,100,,,GW（原子力発電の設備容量）,"2025年1月30日時点で8,180MW（2014年は4,780MW）"
+motie-chipcluster2024-2047-622-trillion-16-fabs,motie-chipcluster2024,plan,計画・目標,目標,supply-chain-regionalization,韓国,2047,支持,622,,,兆ウォン（2047年までの民間の投資の累計）,新設の工場は16か所（生産用13・研究用3）
+nistep12-2047-fusion-reactor-materials,nistep12,expert,見立て,見込み,fusion,日本,2047,支持,2047,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2041年
+nistep12-2047-quantum-internet-communication-device,nistep12,expert,見立て,見込み,quantum,日本,2047,支持,2047,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
+nistep12-2047-schizophrenia-new-drug,nistep12,expert,見立て,見込み,brain-science-medicine,日本,2047,支持,2047,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2044年
+nistep12-2047-supercritical-geothermal,nistep12,expert,見立て,見込み,energy-transition,日本,2047,支持,2047,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2038年
+au-igr2023-2048-gross-debt-trough-22p5pct,au-igr2023,main,中位・基準,見込み,debt,オーストラリア,2048,反対,22.5,,,%（政府の総債務の GDP 比）,
+nistep12-2048-quantum-computer-industrial-products,nistep12,expert,見立て,見込み,quantum,日本,2048,支持,2048,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2042年。対象は日常の工業製品の約8割
+nistep12-2048-self-sufficient-space-colony,nistep12,expert,見立て,見込み,space-settlement,宇宙,2048,支持,2048,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2045年
+chicagofed-wp202607-2049-us-gdp-growth-2p5pct,chicagofed-wp202607,expert,見立て,見込み,growth-slowdown,米国,2049,反対,2.5,,3.0,%（実質 GDP 成長率、2045〜2049年の年平均。経済学者の予想の中央値）,2021〜2025年の平均で2.39%
+ons-npp2024-2049-uk-growth-only-from-migration,ons-npp2024,main,中位・基準,見込み,migration,英国,2049,条件付き,5.6,,,百万人（2024〜2049 年の国外からの純移入の累計）,"2024 年の人口から 2049 年に 310 万人（4.5%）増えて 7,240 万人。同じ期間の自然減（死亡−出生）は 250 万人"
+pku-inse-lin2025-2049-china-economy-twice-us,pku-inse-lin2025,view,見立て,見込み,china-overtakes-us,中国,2049,支持,50,,,%（米国に対する中国の1人あたりGDP、購買力平価）,2019年に米国の22.6%（購買力平価）
+adb-asia2050-2050-asian-century-52pct,adb-asia2050,asian-century,別の未来像,幅,economic-power-shift,アジア,2050,支持,52,,,%（世界の GDP に占めるアジアの割合、市場為替レート）,2010年のアジアの GDP は17兆ドル。2050年の1人あたり GDP は4万800ドル（購買力平価）
+adb-asia2050-2050-middle-income-trap-31pct,adb-asia2050,middle-income-trap,別の未来像,幅,economic-power-shift,アジア,2050,条件付き,31,,,%（世界の GDP に占めるアジアの割合、市場為替レート）,「アジアの世紀」シナリオでは52%・174兆ドル。2050年の1人あたり GDP は2万600ドル（購買力平価）で、アジアの世紀の4万800ドルの約半分
+adb-asia2050-2050-urban-population-3b,adb-asia2050,asian-century,別の未来像,幅,urbanization,アジア,2050,支持,3.0,,,十億人（アジアの都市人口）,報告書の時点（2011年）で16億人
+ademe-arcep2023-2050-france-connected-objects-x43-self-correction,ademe-arcep2023,pari-reparateur,目標への道筋,目標,connectivity,フランス,2050,支持,43,,,倍（2050年のフランスのつながる機器の数の2020年比）,"2020年の数（うち小型のつながる機器は約2億4,500万台）"
+ademe-arcep2023-2050-france-digital-frugal-minus-45pct,ademe-arcep2023,generation-frugale,目標への道筋,目標,compute-demand-growth,フランス,2050,反対,-45,,,%（2050年のフランスのデジタル部門の温室効果ガスの排出の2020年比。機器・通信網・データセンターの製造から使用までの値）,"2020年に1,720万トンCO2換算"
+ademe-arcep2023-2050-france-green-tech-objects-x15-rural-divide,ademe-arcep2023,technologies-vertes,目標への道筋,目標,connectivity,フランス,2050,条件付き,15,,,倍（2050年のフランスのつながる機器の数の2020年比）,"2020年の数（うち小型のつながる機器は約2億4,500万台）"
+ademe-arcep2023-2050-france-ip-traffic-x200,ademe-arcep2023,main,中位・基準,見込み,data-traffic-growth,フランス,2050,支持,200,,,倍超（2050年のフランスのIP通信量の2020年比）,2020年に87.86エクサバイト（移動6.94、固定80.92）
+amrreview2016-2050-amr-deaths-10m,amrreview2016,no-action,現行政策,見込み,antimicrobial-resistance,世界,2050,支持,10,,,百万人／年（薬剤耐性の感染症による死者）,報告書の時点（2016年）で年70万人。2050年までの累計の経済の損失は100兆ドル
+bgs-cmic2026-2050-eol-battery-ree-supply-share,bgs-cmic2026,fes-ht-lt,シナリオの幅,見込み,circular-economy,英国,2050,条件付き,75,60,75,%（英国の主な電池の金属の需要のうち、使用済みの材料（回収の前）で賄いうる割合、上限）,2020〜2030年の累計ではリチウム1.2%、コバルト2.3%（高い移行の道筋）
+bnu-he2021-2050-urban-water-scarcity-2-billion,bnu-he2021,ssp-set,シナリオの幅,見込み,water-stress,世界,2050,支持,2.065,1.693,2.373,十億人（水不足に直面する世界の都市人口、4つの経路の平均）,2016年に9.33億人（都市人口の32.5%）
+bok2023-2050-korea-negative-growth-68pct,bok2023,main,中位・基準,見込み,growth-slowdown,韓国,2050,支持,68,,,%（韓国の経済成長率が0%を下回る確率）,2023年1〜3月期の合計特殊出生率は0.81で、経済協力開発機構（OECD）の加盟国で最も低い
+cae-oceq2024-2050-deepwater-resource-equipment-3000m,cae-oceq2024,plan,計画・目標,目標,ocean-economy,中国,2050,支持,3000,,,m（海底ノード地震探査の作業の水深）,"2035年の目標は1,500m超"
+cags-yan2023-2050-china-water-demand-declines-505bn-m3,cags-yan2023,main,中位・基準,見込み,water-stress,中国,2050,反対,504.7,,,十億m³（中国の水の需要の総量）,2013年の実績の頭打ちの値が6183億m³。推計の途中では2025年5828億m³、2030年5529億m³
+cags-yan2023-2050-north-china-water-use-intensity-70pct,cags-yan2023,main,中位・基準,見込み,water-stress,中国,2050,支持,70,,,%（華北の水資源の開発の度合い。使う水を水資源の量で割った値）,今（論文の基準の年）に64%。生態の警戒線は40%
+cas-xu2025-2050-china-water-erosion-up-5-11pct,cas-xu2025,ssp126-585,シナリオの幅,見込み,soil-degradation,中国,2050,支持,,5.0,10.8,%（2010年と比べた中国の水による土壌の侵食の総量の増加）,今の侵食は平均で年14.78t/ha、総量で年約140億t（14.0Pg）
+casc2019-2050-earth-moon-economic-zone,casc2019,plan,計画・目標,目標,space-economy,宇宙,2050,支持,10,,,兆米ドル（経済圏が生む経済規模。報道が匿名の専門家の見積もりとして伝えた値）,
+cass-jjxdt2021-2050-china-potential-growth-3p3pct,cass-jjxdt2021,main,中位・基準,見込み,growth-slowdown,中国,2050,支持,3.28,,,%（潜在成長率、年率）,2020年に5.93%
+cast-ssps2022-2050-space-solar-power-2gw,cast-ssps2022,plan,計画・目標,目標,space-economy,中国,2050,支持,2,,,GW（商業運転する宇宙太陽光発電所の出力）,2028年に低軌道の試験衛星（10kW）、2035年に10MW
+ceip-worldorder2050-2050-emerging-six-half-of-g20-gdp,ceip-worldorder2050,main,中位・基準,見込み,economic-power-shift,世界,2050,支持,50.6,,,G20のGDPに占める割合（%）,2009年に19.6%
+ceip-worldorder2050-2050-new-triad-china-us-india,ceip-worldorder2050,main,中位・基準,見込み,multipolarity,世界,2050,支持,70,,,3か国の実質GDPの合計がG20のほかの国の合計を上回る割合（%）,
+cepii-wp2010-2050-china-28pct-world-gdp,cepii-wp2010,main,中位・基準,見込み,economic-power-shift,世界,2050,支持,28,,,世界のGDPに占める中国の割合（%、実質為替レートの変化を織り込んだ値）,2008年に7%
+ch2a-whitepaper2019-2050-hydrogen-10pct-60mt,ch2a-whitepaper2019,view,見立て,見込み,hydrogen,中国,2050,支持,6000,,,万トン（水素の年間の需要量、約）,最終エネルギーに占める水素の割合は10%近く
+chicagofed-wp202607-2050-us-top10-wealth-share-75pct,chicagofed-wp202607,expert,見立て,見込み,inequality,米国,2050,支持,75.0,,80.0,%（上位10%の世帯が持つ富の割合。経済学者の予想の中央値）,2023年に71.2%
+citigps-airobots2024-2050-650m-humanoids,citigps-airobots2024,view,見立て,見込み,automation-robotics,世界,2050,支持,650,,,百万台（働く人型ロボット、約）,2024年の人型ロボットの市場はほぼゼロ
+cn-energy-revolution-2050-non-fossil-over-half,cn-energy-revolution,plan,計画・目標,目標,energy-transition,中国,2050,支持,50,,,%（エネルギー消費に占める非化石エネルギーの比率、超）,2030年に約20%、エネルギー消費の総量を標準炭換算60億トン以内（同じ戦略の目標）
+cn-nc4-2050-daxinganling-wetlands-30pct-lost,cn-nc4,high-ghg,別の未来像,幅,biodiversity-loss,中国,2050,支持,30,,,%（大興安嶺の湿地のうち消える割合）,1961〜1990年の気候を基準にした湿地。同じ想定で2100年には約60%が消える
+cn-nc4-2050-wild-plants-9-34pct-high-endangerment,cn-nc4,main,中位・基準,見込み,biodiversity-loss,中国,2050,支持,,9,34,%（中国の野生植物の種のうち、高い絶滅の危険にさらされる種の割合）,
+cn-population-plan-2050-above-1-3-billion,cn-population-plan,main,中位・基準,見込み,population-decline-developed,中国,2050,条件付き,13,,,億人（以上、今世紀中葉まで）,2030年に約14.5億人（同じ計画の見通し）、その後は減り続ける
+cn-spacesci-plan2024-2050-30-missions-world-leading,cn-spacesci-plan2024,plan,計画・目標,目標,space-exploration-spread,中国,2050,支持,30,,,件余り（2036〜2050年に論証・実施する宇宙科学ミッション）,2027年までに科学衛星5〜8件を立案、2028〜2035年に約15件を論証・実施
+cnpc-etri2025-2050-oil-chemical-feedstock-peak,cnpc-etri2025,main,中位・基準,見込み,oil-to-chemicals,中国,2050,支持,290,,,百万トン（化学原料向けの石油需要）,中国の石油需要全体は2026〜2030年に頭打ち
+costello-nature2020-2050-food-from-sea-21-44mt,costello-nature2020,main,中位・基準,見込み,ocean-economy,海洋,2050,支持,44,21,44,百万トン（2050年までの海からの食用の生産の増加、上限）,"今の海からの食用の生産は5,900万トン。2050年に8,000万〜1億300万トン"
+dhl-logistics2050-2050-customized-lifestyles,dhl-logistics2050,s3,別の未来像,幅,supply-chain-regionalization,世界,2050,支持,3.5,,,℃（今世紀末までの地球の気温の上昇。特注の生産でエネルギーと原料の消費が増えるため）,
+dhl-logistics2050-2050-paralyzing-protectionism,dhl-logistics2050,s4,別の未来像,幅,transport-demand-growth,世界,2050,反対,2,,,倍（21世紀初めに対する2050年のエネルギーの実質価格）,21世紀初め
+dhl-logistics2050-2050-untamed-economy,dhl-logistics2050,s1,別の未来像,幅,transport-demand-growth,世界,2050,支持,40,,,億台超（2050年に世界の道路を走る自動車）,
+dnv-eto2026-2050-electricity-demand-up-80pct,dnv-eto2026,main,中位・基準,見込み,electricity-demand-growth,世界,2050,支持,80,,,%（今からの世界の電力需要の増加）,最終エネルギーに占める電気の割合は今の21%から2045年に33%へ上がる
+dnv-eto2026-2050-fossil-share-51pct,dnv-eto2026,main,中位・基準,見込み,carbon-neutrality,世界,2050,反対,51,,,2050年の世界の一次エネルギーに占める化石燃料の割合（%）,エネルギー起源のCO2の排出は今の390億トンから2050年に220億トン（44%減）
+dnv-mf2026-2050-global-regulation-25pct-less-energy,dnv-mf2026,regulation-two,シナリオの幅,見込み,carbon-neutrality,世界,2050,条件付き,25,,25,2050年の世界の船隊のエネルギー消費の差（%、地域ごとの規制だけのシナリオ比で最大）,地域ごとの規制だけが働くシナリオ
+dnv-mf2026-2050-low-ghg-fuel-demand-33-185-mtoe,dnv-mf2026,regulation-four,シナリオの幅,見込み,shipping-fuel-transition,世界,2050,条件付き,185,33,185,石油換算百万トン（Mtoe）／年（規制が強いシナリオの低排出燃料の需要）,規制が強いシナリオでは2030年に22 Mtoe
+doe-h2strategy2023-2050-us-clean-hydrogen-50mmt,doe-h2strategy2023,plan,計画・目標,目標,hydrogen,米国,2050,支持,50,,,百万トン/年（クリーン水素の生産）,"2030年に年1,000万トン、2040年に年2,000万トン"
+doe-liftoffcm2023-2050-us-co2-capture-storage-400-1800mt,doe-liftoffcm2023,liftoff,目標への道筋,目標,ccus-scale-up,米国,2050,支持,1800,400,1800,百万トン CO2／年（2050年に回収して恒久的に貯留する量。幅の上限）,"今の回収の能力は年2,000万トン超（2050年の必要量の1〜5%）"
+ease-targets2022-2050-eu-storage-600gw,ease-targets2022,plan,計画・目標,目標,storage-batteries,欧州,2050,支持,600,,,GW（EU の蓄エネルギーの設備の出力、少なくとも）,2030年までに約200GWが要り、そのために導入を少なくとも年14GWへ速める必要がある
+ec-climaicm-2050-co2-capture-450mt,ec-climaicm,com2024-63,目標への道筋,目標,ccus-scale-up,欧州,2050,支持,450,,,百万トン CO2（今世紀半ばまでに必要な回収量。年あたりとは明記されていない）,"2040年までに約2億8,000万トン、2030年までに年5,000万トン以上の貯留"
+ec-crma-2050-rare-earth-lithium-demand,ec-crma,main,中位・基準,見込み,resource-scarcity,欧州,2050,支持,21,7,21,倍（EU のリチウムの需要。レアアースは 7 倍）,比較の基準年はページに明記なし（2030 年にはレアアース 6 倍、リチウム 12 倍）
+ec-hydrogen-2050-renewable-hydrogen-10pct,ec-hydrogen,plan,計画・目標,目標,hydrogen,欧州,2050,支持,10,,,%（EU のエネルギー需要に占める再生可能エネルギー由来の水素の割合、約）,2022年は水素が欧州のエネルギー消費の2%未満で、その96%は天然ガスから製造
+ec-mobilitystrategy-2050-zero-emission-transport,ec-mobilitystrategy,plan,計画・目標,目標,mobility-transformation,欧州,2050,支持,90,,,%（運輸の温室効果ガスの排出の削減率）,基準年はページに明記なし
+ec-offshorere-2050-offshore-wind-capacity,ec-offshorere,plan,計画・目標,目標,energy-transition,欧州,2050,支持,366,355,366,GW（EU の洋上風力の設備容量の目標、海域ごとの目標の合計）,2030年の目標は86〜89GW。欧州委員会の2020年の戦略の目標は2050年に300GW
+eca-sr2023-08-2050-rail-freight-target-unrealistic,eca-sr2023-08,expert,見立て,見込み,rail-modal-shift,欧州,2050,反対,2,,,倍（EU が2050年に目指す鉄道の貨物の輸送量。監査院は非現実的と評価）,2010〜2019年の鉄道の貨物の伸びは8%。鉄道と内陸水運の分担率は2010年の約25%から2020年に23%未満へ下がった
+eia-aeo2019-2050-us-bunker-lng-10pct,eia-aeo2019,main,中位・基準,見込み,shipping-fuel-transition,米国,2050,反対,10,,,米国の船舶燃料の補給（バンカリング）に占めるLNGの割合（%）,2030年は7%
+eia-aeo2026-2050-us-data-center-electricity,eia-aeo2026,high-elec-demand,変種,幅,compute-demand-growth,米国,2050,支持,818,,,十億kWh,2020年の16倍超
+eia-aeo2026-2050-us-energy-co2-emissions,eia-aeo2026,main,中位・基準,見込み,carbon-neutrality,米国,2050,反対,,11,38,%（2025年比の減少率）,2025年のエネルギー起源の二酸化炭素の排出量
+eia-aeo2026-2050-us-ev-share-light-duty-stock,eia-aeo2026,main,中位・基準,見込み,mobility-transformation,米国,2050,条件付き,,18,46,%（小型車の保有台数に占める電気自動車の割合）,排出基準が残るケースで40〜46%、除くケースで約18%
+eia-aeo2026-2050-us-industrial-oil-gas-use-grows,eia-aeo2026,cb-and-others,シナリオの幅,見込み,heavy-industry-decarbonization,米国,2050,反対,7.7,6.3,7.7,百万バレル／日（2050年の米国の産業の石油の使用。ケースの幅の上限）,2025年に日量550万バレル
+eia-aeo2026-2050-us-lng-exports,eia-aeo2026,main,中位・基準,見込み,energy-transition,米国,2050,反対,,29.6,37.9,十億立方フィート/日,2025年は14.9
+eia-aeo2026-2050-us-nuclear-share-decline,eia-aeo2026,main,中位・基準,見込み,nuclear-fission,米国,2050,反対,,12,15,%（発電量に占める原子力の割合）,2025年は17%
+eia-aeo2026-2050-us-solar-wind-gas-generation-share,eia-aeo2026,main,中位・基準,見込み,energy-transition,米国,2050,条件付き,80,,,%（太陽光・風力・天然ガスの発電量の合計の割合）,2025年は約60%
+emf-newplastics2016-2050-more-plastic-than-fish,emf-newplastics2016,bau,現行政策,見込み,pollution,海洋,2050,支持,4,,,台/分（海に流れ込むプラスチックをごみ収集車の台数に直した量）,"今は少なくとも年800万トン（毎分1台分）が海に流れ込み、海には1億5,000万トン超のプラスチックがある。2030年には毎分2台分、2025年には魚3トンに対しプラスチック1トンになる"
+env-gwplan2025-2050-net-zero,env-gwplan2025,plan,計画・目標,目標,carbon-neutrality,日本,2050,支持,0,,,億トン（二酸化炭素換算の排出・吸収量）,2013年度に14.1億トン
+esabcc-advice2023-2050-eu-carbon-removals-max-758mt,esabcc-advice2023,filtered-36,目標への道筋,目標,carbon-dioxide-removal,欧州,2050,支持,758,,,百万トン CO2／年（2050年のEUの炭素の除去の最大の可能量。土地の吸収・BECCS・DACCSの合計）,"2019年は土地の吸収による正味の除去が2億3,700万トン"
+escap-mct2026-2050-asia-pacific-freight-60-trillion-tkm,escap-mct2026,main,中位・基準,見込み,transport-demand-growth,アジア,2050,支持,60,,,兆トンキロ（アジア太平洋の貨物の輸送量）,2019年に21兆トンキロ、2030年に29兆トンキロ
+escap-mct2026-2050-asia-pacific-passenger-demand,escap-mct2026,main,中位・基準,見込み,transport-demand-growth,アジア,2050,支持,92,44,,%（2019〜2050年の旅客の移動の需要の増加、南・南西アジア）,東・北東アジア44%、北・中央アジア54%、東南アジアは2倍超の増加
+etc-materials2023-2050-copper-cumulative-demand-exceeds-reserves,etc-materials2023,bd-mer,目標への道筋,目標,critical-mineral-demand,世界,2050,支持,1150,935,1150,百万トン（2022〜2050年の銅の一次需要の累計、上限）,"埋蔵量は8億9,000万トン、資源量は56億トン。2022年の供給は年2,500万トン"
+etc-materials2023-2050-lithium-recycling-halves-primary-demand,etc-materials2023,mer,目標への道筋,目標,critical-mineral-demand,世界,2050,条件付き,11,11,21,百万トン（2022〜2050年のリチウムの一次需要の累計、効率化とリサイクルを最大に進めた場合）,"これまでの傾向のままの上限は2,100万トン。埋蔵量は2,600万トン、資源量は8,600万トン"
+eu-climatelaw-2050-climate-neutrality,eu-climatelaw,plan,計画・目標,目標,carbon-neutrality,欧州,2050,支持,0,,,温室効果ガスの正味の排出量（EU 全体）,1990年比で2030年に少なくとも55%減、2040年に90%減を経由する
+eu-fueleu-2050-ship-ghg-intensity-minus-80pct,eu-fueleu2023,plan,計画・目標,目標,shipping-fuel-transition,欧州,2050,支持,80,31,80,船上で使うエネルギーの温室効果ガスの強度の削減率（%、2020年の平均比）,2020年の平均。途中の段階は2025年2%、2030年6%、2035年14.5%、2040年31%、2045年62%
+eu-naturerestoration-2050-ecosystems-restored,eu-naturerestoration,plan,計画・目標,目標,biodiversity-loss,欧州,2050,反対,100,,,%（回復が必要な EU の生態系のうち 2050 年までに回復させる割合）,2030年に陸と海の20%以上で回復の措置
+eurocontrol-ao2050-2050-electric-hydrogen-aircraft-2pct,eurocontrol-ao2050,main,中位・基準,見込み,mobility-transformation,欧州,2050,反対,2,2,3,%（2050年の二酸化炭素の削減への、電動・水素の機体などの革新的な技術の寄与）,持続可能な航空燃料の寄与は41%、従来型の機体・エンジンの改良は17%、運航の改善は8%
+eurocontrol-ao2050-2050-europe-flights-16-million,eurocontrol-ao2050,main,中位・基準,見込み,transport-demand-growth,欧州,2050,支持,16.0,13.2,19.6,百万便（年間の計器飛行方式の飛行）,"2019年に1,110万便"
+exxonmobil-go2026-2050-oil-gas-majority-energy-mix,exxonmobil-go2026,view,見立て,見込み,energy-transition,世界,2050,反対,50,,,%超（2050年の世界のエネルギー構成に占める石油と天然ガスの割合）,2050年までに電力需要は約65%増え、世界の二酸化炭素の排出は20%減る
+fan-egycc2026-2050-datacentre-1800-5000twh,fan-egycc2026,main,中位・基準,見込み,compute-demand-growth,世界,2050,支持,1800,1800,5000,TWh（2050年の世界のデータセンターの電力の需要。5つのシナリオの幅の下限）,
+fhwa-faf5-2050-us-freight-tonnage-28-7-billion,fhwa-faf5,main,中位・基準,見込み,transport-demand-growth,米国,2050,支持,28.7,,,十億トン（米国の貨物の輸送量。国内・輸入・輸出の合計。米国の統計の慣行からショートトン（約0.907メートルトン）とみられるが、出典に明記は無い）,2017年に197億トン。2017〜2050年の年平均の伸びは基準の見通しで1.1%、高成長で1.3%、低成長で0.8%
+flores-nature2024-2050-amazon-exposed-10-47pct,flores-nature2024,main,中位・基準,見込み,climate-tipping,中南米,2050,支持,,10,47,%（アマゾンの森林のうち、重なった攪乱にさらされる面積の割合）,2020年までに伐採された森林とサバンナを除いた森林の面積
+freitag2021-2050-ict-share-over-one-third-if-flat,freitag2021,flat,変種,幅,ict-emissions-growth,世界,2050,条件付き,33,33,,%（1.5℃に沿う経路（SSP2-1.9）の世界の CO2 排出に対する情報通信技術の排出の比、下限）,今の情報通信技術の排出は、世界の温室効果ガスの排出の1.8〜2.8%（査読済みの推計）、サプライチェーンの数え漏れを補うと2.1〜3.9%。将来の比は温室効果ガスではなく CO2 の経路と比べたもの
+friedman2009-2050-us-japan-turkey-war,friedman2009,view,見立て,見込み,conflict-war,世界,2050,支持,50000,,,人（この戦争で死ぬと見込まれる米国人の目安）,
+gbd2019-2050-dementia-153m,gbd2019,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,152.8,130.8,175.9,百万人,"2019年に5,740万人（5,040万〜6,510万人）"
+gbd2021-2050-adult-overweight-obesity-3-8b,gbd2021-obesity2025,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,3.8,3.39,4.04,十億人（25歳以上の過体重と肥満）,2021年に男性10.0億人・女性11.1億人（成人の45.1%）
+gbd2021-2050-child-adolescent-obesity-360m,gbd2021-obesity2025,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,15.6,12.7,17.2,"%（5〜14歳の肥満の割合、1億8,600万人）","2021年の肥満は5〜14歳で9,310万人、15〜24歳で8,060万人。2050年は15〜24歳で14.2%（1億7,500万人）"
+gbd2021-2050-combined-scenario-dalys-15pct,gbd2021-scenarios2024,combined,変種,幅,chronic-disease-burden,世界,2050,条件付き,15.4,13.5,17.5,%（2050年の障害調整生命年の参照シナリオ比の減少）,2050年の参照シナリオ
+gbd2021-2050-diabetes-1-31b,gbd2021-diabetes2023,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,1.31,1.22,1.39,十億人,"2021年に5億2,900万人（5億〜5億6,400万人）。年齢調整の有病率は6.1%"
+gbd2021-2050-hale-67,gbd2021-scenarios2024,main,中位・基準,見込み,health-longevity,世界,2050,支持,67.5,63.3,71.6,歳（女性の健康寿命）,2022年に女性64.7歳。男性は2022年62.6歳→2050年66.0歳（62.6〜69.3）
+gbd2021-2050-knee-osteoarthritis-642m,gbd2021-diabetes2023,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,642,574,722,百万人（膝の変形性関節症）,"2020年に変形性関節症全体で5億9,500万人（世界人口の7.6%）"
+gbd2021-2050-life-expectancy-78,gbd2021-scenarios2024,main,中位・基準,見込み,health-longevity,世界,2050,支持,78.2,75.2,80.3,歳,2022年に73.6歳
+gbd2021-2050-low-back-pain-843m,gbd2021-diabetes2023,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,843,759,933,百万人,"2020年に6億1,900万人（5億5,400万〜6億9,400万人）"
+gbd2021-2050-ncd-top-causes-yld-41pct,gbd2021-scenarios2024,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,41.1,33.9,48.1,%（障害調整生命年のうち障害生存年数の割合）,2022年に33.8%
+gbd2021fert-2050-global-tfr-1-83,gbd2021fert,main,中位・基準,見込み,population-peak,世界,2050,支持,1.83,1.59,2.08,人（世界の合計特殊出生率。女性1人が生涯に産む子どもの数）,2021年に2.23（1950年は4.84）。人口を保てる水準を上回る国・地域は2021年に94（46.1%）
+gbd2021fert-2050-ssa-share-of-births-41pct,gbd2021fert,main,中位・基準,見込み,africa-population-growth,アフリカ,2050,支持,41.3,39.6,43.1,%（世界の出生数に占めるサハラ以南アフリカの割合）,2021年に29.2%。2100年に54.3%
+gbd2023-2050-cancer-deaths-18-6m,gbd2023,main,中位・基準,見込み,chronic-disease-burden,世界,2050,条件付き,18.6,15.6,21.5,百万人（年間の死亡）,"2024年比で+74.5%。2023年の死亡は1,040万人、新規患者は1,850万人（非黒色腫皮膚がんを除く）"
+geyer2017-2050-plastic-waste-landfill,geyer2017,main,中位・基準,見込み,pollution,世界,2050,支持,12000,,,百万トン（2050 年までに埋立地・自然環境にたまるプラスチックごみの累計）,2015年までに発生したプラスチックごみのうち、約 9% がリサイクル、約 12% が焼却、約 79% が埋立地か自然環境に残った
+gpri-2050-phosphorus-scarcity,gpri,expert,見立て,見込み,resource-scarcity,世界,2050,支持,50,,,%（2050年までのリン肥料の需要の増加、約）,2050年に約90億人を養う前提
+gram2024-2050-amr-deaths-1-91m,gram2024,main,中位・基準,見込み,antimicrobial-resistance,世界,2050,支持,1.91,1.56,2.26,百万人（年間、薬剤耐性に起因する死亡）,2021年に起因する死亡114万人、関連する死亡471万人。2050年の関連する死亡は822万人（685万〜965万人）
+gram2024-2050-better-care-averts-92m,gram2024,better-care,変種,幅,antimicrobial-resistance,世界,2050,条件付き,92.0,82.8,102.0,百万人（2025〜2050年の累計で防げる死亡）,2050年の参照シナリオ（薬剤耐性に起因する死亡が年191万人）
+gram2024-2050-gram-negative-drugs-avert-11m,gram2024,gram-negative-drugs,変種,幅,antimicrobial-resistance,世界,2050,条件付き,11.1,9.08,13.2,百万人（2025〜2050年の累計で防げる薬剤耐性による死亡）,2050年の参照シナリオ（薬剤耐性に起因する死亡が年191万人）
+hao2019-2050-transport-lithium-demand,hao2019,d2,別の未来像,幅,critical-mineral-demand,世界,2050,支持,0.65,,,百万トン（年。電動車向けのリチウムの需要）,
+hao2025-2050-china-copper-import-dependence-falls,hao2025,ipac-targets,目標への道筋,目標,resource-scarcity,中国,2050,反対,48,38,48,%（中国の銅資源の対外依存度、1.5℃の情景）,2023年に70%
+hegre-isq2013-2050-conflict-countries-7pct,hegre-isq2013,main,中位・基準,見込み,conflict-war,世界,2050,反対,7,,,%（国内の武力紛争を抱える国の割合）,2009年に約15%
+hmu-zhang2025-2050-china-ltc-cost-1p77pct-gdp,hmu-zhang2025,medium,中位・基準,見込み,health-spending-growth,中国,2050,支持,1.77,,,%（60歳以上の要介護の高齢者の長期介護の総費用のGDP比、中位の方案）,2025年に1.16%
+holden2016-2050-myopia-4-8b,holden2016,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,4758,3620,6056,百万人（近視、-0.50D以下）,"2000年に14億600万人（世界人口の22.9%）。強度近視（-5.00D以下）は2000年1億6,300万人（2.7%）→2050年9億3,800万人（9.8%）"
+iai-ghgpathways2021-2050-primary-aluminium-demand,iai-ghgpathways2021,main,中位・基準,見込み,material-use-growth,世界,2050,支持,40,,40,%（一次アルミニウムの需要の増加の上限）,報告書の時点の一次アルミニウムの需要（基準年は紹介ページに記載なし）
+iai-ghgpathways2021-2050-recycled-aluminium,iai-ghgpathways2021,recycling-efficiency,目標への道筋,目標,circular-economy,世界,2050,支持,3,,,倍超（使用済み品のスクラップからの再生アルミニウム）,報告書の時点の再生アルミニウムの量。ほぼ全量の回収と資源の効率化で一次アルミニウムの必要量を現状維持（BAU）比で 20% 減らし、排出を年 3 億トン（二酸化炭素換算）追加で減らす
+iarc-globocan2022-2050-cancer-35m,iarc-globocan2022,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,35,,,百万人（年間の新規患者）,"2022年に新規患者約2,000万人、死亡970万人"
+iata-fnz2021-2050-air-passengers-10-billion,iata-fnz2021,view,見立て,見込み,transport-demand-growth,世界,2050,支持,10,,,十億人（年間の航空の旅客の数、下限）,対策を取らない場合の2021〜2050年の二酸化炭素の排出は累計で約212億トン
+iata-fnz2021-2050-net-zero-saf-65pct,iata-fnz2021,plan,計画・目標,目標,carbon-neutrality,世界,2050,支持,65,,,%（2050年の実質排出ゼロに向けた削減に占める持続可能な航空燃料の比率）,電動・水素の新技術13%、排出の相殺と炭素の回収19%、基盤と運航の効率化3%
+idf-atlas11-2050-diabetes-853m,idf-atlas11,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,853,851,856,百万人（20〜79歳）,"2024年に5億8,900万人（有病率11.11%）。2050年の有病率は12.96%"
+iea-cement2018-2050-ccs-clinker-2ds,iea-cement2018,2ds,目標への道筋,目標,heavy-industry-decarbonization,世界,2050,条件付き,24,,,%（セメントの直接の二酸化炭素排出の削減、現在比）,2014年の直接排出は年 22 億トン。2050 年は年 17 億トン
+iea-cement2018-2050-production-emissions-rts,iea-cement2018,rts,現行政策,見込み,heavy-industry-decarbonization,世界,2050,反対,12,12,23,%（世界のセメント生産の増加、2014年比）,2014年の世界のセメント生産。直接の二酸化炭素排出は 2014 年に年 22 億トン。low・high は報告書が示す 2050 年までの生産の増加の幅
+iea-futurecooling2018-2050-space-cooling-energy-triples,iea-futurecooling2018,reference,現行政策,見込み,cooling-demand,世界,2050,支持,3,,,倍（冷房のエネルギー需要、超）,2050年の冷房の電力需要は、いまの中国とインドの電力消費の合計に相当
+iea-gcmo2025-2050-recycling-cuts-new-mining,iea-gcmo2025,steps,現行政策,見込み,circular-economy,世界,2050,条件付き,35,5,40,%（銅・コバルトの新規鉱山の開発の必要量の削減）,リサイクルが広がらない場合の新規鉱山の開発の必要量。low は 2040 年の STEPS での下限（5〜30%）、high は気候の公約を満たすシナリオでの上限（25〜40%）
+iea-istr2020-2050-hydrogen-dri-sds,iea-istr2020,sds,目標への道筋,目標,heavy-industry-decarbonization,世界,2050,支持,15,,,%弱（一次製鋼に占める水素直接還元の比率）,現在は粗鋼 1 トンあたり 1.4 トンの二酸化炭素。2050 年に 0.6 トン（6 割減）
+iea-istr2020-2050-steel-demand-baseline,iea-istr2020,baseline,現行政策,見込み,heavy-industry-decarbonization,世界,2050,反対,33,,,%超（世界の鉄鋼需要の増加、2019年比）,2019年の世界の鉄鋼需要。直接の二酸化炭素排出は現在より約7%多い年27億トン
+iea-istr2020-2050-steel-material-efficiency,iea-istr2020,sds,目標への道筋,目標,circular-economy,世界,2050,支持,20,,,%（2050 年の鉄鋼の生産量の削減、基準の見通し比）,2050 年の基準の見通し（2019 年比で需要が 3 分の 1 超増える）
+iea-nzroadmap2023-2050-nze-fossil-demand-minus-80pct,iea-nzroadmap2023,nze,目標への道筋,目標,energy-transition,世界,2050,支持,80,,,%（化石燃料の需要の減少率）,2022年は石油約100百万バレル/日、天然ガス4兆1500億立方メートル、石炭約58億トン（石炭換算）
+iea-rail2019-2050-base-freight-activity-triples,iea-rail2019,base,現行政策,見込み,transport-demand-growth,世界,2050,支持,400,,,兆トンキロ超（世界の貨物の輸送量、全輸送手段）,2017年の約3倍
+iea-rail2019-2050-base-rail-freight-share-falls,iea-rail2019,base,現行政策,見込み,rail-modal-shift,世界,2050,反対,5,,,%（世界の貨物の輸送量に占める鉄道の割合）,2017年に7%。陸上の貨物（道路と鉄道）に占める割合は2017年の28%から2050年に23%
+iea-rail2019-2050-high-rail-freight-share-flat,iea-rail2019,high-rail,変種,幅,rail-modal-shift,世界,2050,条件付き,27,,,%（海運を除く陸上の貨物に占める鉄道の割合）,2017年に28%、基準シナリオの2050年に23%
+iea-rail2019-2050-high-rail-oil-10mbd-lower,iea-rail2019,high-rail,変種,幅,rail-modal-shift,世界,2050,支持,10,,,百万バレル/日（基準シナリオに対する2050年の石油の使用の減少）,基準シナリオの2050年。交通のエネルギー需要は基準シナリオの約38.7億石油換算トンから33億石油換算トンへ5.65億石油換算トン少ない
+iea-rail2019-2050-high-rail-passenger-15-trillion-pkm,iea-rail2019,high-rail,変種,幅,rail-modal-shift,世界,2050,支持,15,,,兆人キロ（世界の鉄道の旅客の輸送量）,基準シナリオの2050年より約6兆人キロ（約60%）多い
+iea-weo2025-2050-cps-oil-demand-113mbd,iea-weo2025,cps,現行政策,見込み,oil-demand-peak,世界,2050,反対,113,,,百万バレル/日,公表政策シナリオ（STEPS）では2030年ごろに102百万バレル/日で頭打ち
+ieej-outlook2026-2050-lng-demand-growth,ieej-outlook2026,reference,現行政策,見込み,energy-transition,世界,2050,反対,730,,,百万トン（2050年のLNG需要、図からの読み取りによる概数）,2023年に約4億トン。先進技術シナリオでは2030年代半ばの約5億3000万トンを頂点に2050年に約4億7000万トン（いずれも図からの読み取り）
+ieej-outlook2026-2050-power-generation-growth,ieej-outlook2026,main,中位・基準,見込み,electricity-demand-growth,世界,2050,支持,66,66,92,％（2023年比の2050年の発電量の増加、レファレンスシナリオ）,2023年に約30PWh（ペタワット時）。先進技術シナリオでは92％増
+iep-etr2020-2050-1-2b-at-risk-of-displacement,iep-etr2020,main,中位・基準,見込み,migration,世界,2050,支持,1.2,,,十億人（2050年までに住む場所を追われる危険にさらされる人）,"2019年に生態系の脅威で約2,500万人が住む場所を追われた"
+iiasa-wic2023-2050-education-attainment,iiasa-wic2023,main,中位・基準,見込み,education-attainment-rise,世界,2050,支持,64,,,少なくとも後期中等教育を終えた人の世界人口に占める割合（%）,高等教育を終えた人は29%。初等教育を終えていない25歳以上の割合は世界で2020年21%から2050年13%、アフリカで48%から30%
+imf-weo2025apr-2050-ageing-cuts-world-growth-1-1pt,imf-weo2025apr,main,中位・基準,見込み,growth-slowdown,世界,2050,支持,-1.1,,,ポイント（世界の実質経済成長率の低下、2025〜2050年の平均）,2016〜2018年の平均の成長率。健康な高齢化の効果が無ければ1.5ポイント低下
+imf-weo2025apr-2050-labor-policy-offsets-ageing-drag,imf-weo2025apr,policy-package,変種,幅,growth-slowdown,世界,2050,条件付き,0.6,,,ポイント（世界の経済成長率の上乗せ、2025〜2050年の年平均）,健康な高齢化だけで年約0.4ポイント上乗せ
+imo-ghg4-2050-shipping-emissions-90-130pct-of-2008,imo-ghg4,main,中位・基準,見込み,carbon-neutrality,世界,2050,反対,130,90,130,2050年の海運の二酸化炭素の排出（2008年の排出に対する%、上限）,"2018年は2008年の約90%（海運全体の二酸化炭素の排出は2018年に10億5,600万トン）"
+ipcc-ar6-2050-arctic-sea-ice-free-september,ipcc-ar6,main,中位・基準,見込み,polar-arctic,北極・南極,2050,条件付き,1,,,百万km²未満（「ほぼ海氷がない」とする9月の月平均の海氷面積）,1979〜1988年の9月の平均の海氷面積の約15%に当たる
+ipcc-ar6-2050-ssp119-warming-peaks-1-6c,ipcc-ar6,ssp119,別の未来像,幅,climate-warming,世界,2050,反対,1.6,1.2,2.0,℃（1850〜1900年からの世界の地上気温の上昇、20年平均の最良推定）,1850〜1900年の平均。2081〜2100年は同じシナリオで1.4℃（1.0〜1.8℃）
+ipcc-ar6-2050-ssp245-mid-term-warming-2c,ipcc-ar6,ssp245,別の未来像,幅,climate-warming,世界,2050,支持,2.0,1.6,2.5,℃（1850〜1900年からの世界の地上気温の上昇、20年平均の最良推定）,1850〜1900年の平均。2021〜2040年は同じシナリオで1.5℃
+irena-shipping2021-2050-e-ammonia-43pct,irena-shipping2021,15c,目標への道筋,目標,shipping-fuel-transition,世界,2050,支持,43,,43,2050年の海運のエネルギーに占める e-アンモニア（再生可能電力由来の水素からつくるアンモニア）の割合（%、上限）,"グリーン水素由来の燃料の合計は60%、先進バイオ燃料は最大10%、再生可能な燃料は少なくとも70%。e-アンモニアは約1億8,300万トンが必要で、今の世界のアンモニアの生産量に近い"
+irena-weto2024-2050-renewables-91pct-electricity,irena-weto2024,15c,目標への道筋,目標,energy-transition,世界,2050,支持,91,,,%（世界の電力供給に占める再生可能エネルギーの割合）,太陽光と風力の変動する電源で約70%。電気は最終エネルギー消費の52%
+itu-l1470-2050-ict-sector-net-zero,itu-l1470,plan,計画・目標,目標,carbon-neutrality,世界,2050,支持,0,,,Mt CO2e（情報通信技術の部門の温室効果ガスの排出、実質）,2015年は約740 Mt CO2e（電力の供給網と送電の損失を含む）。1.5℃の道筋では2030年に約388 Mt CO2e
+jst-lcs2019-2050-ip-traffic-20200zb,jst-lcs2019,main,中位・基準,見込み,data-traffic-growth,世界,2050,支持,20200,,,"ZB/年（2050年の世界のデータセンターに関わるIPトラフィック。2015年の約4,000倍）",2015年に4.7ZB/年（2030年は170ZB/年の見込み）
+jst-lcs2019-2050-it-electricity-5000pwh,jst-lcs2019,main,中位・基準,見込み,compute-demand-growth,世界,2050,支持,5000,,,PWh/年（世界の情報関連の消費電力）,"2016年の世界の情報関連の消費電力は年約1,170 TWh。今の世界の消費電力は約24 PWh"
+jst-lcs2023-2050-japan-network-power-100-600twh,jst-lcs2023,main,中位・基準,見込み,network-energy-growth,日本,2050,支持,100,100,600,TWh（2050年の日本の通信網の消費電力。光電融合などが大きく効く楽観的なケースの値）,2030年は8〜20TWh（楽観〜控えめ）
+jst-lcs2023-2050-network-power-3000-14000twh,jst-lcs2023,main,中位・基準,見込み,network-energy-growth,世界,2050,支持,3000,3000,14000,TWh（2050年の世界の通信網の消費電力。光電融合などが大きく効く楽観的なケースの値）,今の技術のまま省エネをしなければ2050年に400PWh（同じシリーズの前の提案書）
+kr-cnc2021-2050-scenario-a-renewables-70-8pct,kr-cnc2021,a,目標への道筋,目標,energy-transition,韓国,2050,支持,70.8,,,%（発電量に占める再生可能エネルギーの比率）,2020年に6.6%（原子力は2020年の29%から6.1%へ）
+kr-cnc2021-2050-scenario-b-lng-ccus-renewables-60-9pct,kr-cnc2021,b,目標への道筋,目標,energy-transition,韓国,2050,支持,60.9,,,%（発電量に占める再生可能エネルギーの比率）,2020年に6.6%（原子力は2020年の29%から7.2%へ）
+kuleuven-metals2022-2050-europe-lithium-cobalt-ree-demand,kuleuven-metals2022,eu-cn2050,約束の実現,目標,critical-mineral-demand,欧州,2050,支持,800,,,千トン（年。欧州のクリーンエネルギー向けのリチウムの需要）,"今の欧州の利用量（2050年は約3,500%増）"
+kuleuven-metals2022-2050-recycling-40-75pct,kuleuven-metals2022,eu-cn2050,約束の実現,目標,circular-economy,欧州,2050,条件付き,75,40,75,%（欧州のクリーンエネルギー向けの金属の需要のうち域内のリサイクルで賄える割合、上限）,
+leclere-nature2020-2050-bending-biodiversity-curve,leclere-nature2020,iap,目標への道筋,目標,biodiversity-loss,世界,2050,反対,67,,,%（避けられる将来の生物多様性の損失の割合、これを超える）,保全と回復だけでは、将来の損失のほぼ半分（信頼区間34〜50%）は避けられない
+lowy2022-2050-china-40pct-as-rich-as-us,lowy2022,main,中位・基準,見込み,china-overtakes-us,中国,2050,条件付き,40,,,%（2050年の中国の平均的な人の豊かさ、米国＝100）,
+meadows-bmjgh2023-2050-zoonotic-spillover-deaths-12x,meadows-bmjgh2023,main,中位・基準,見込み,pandemic-risk,世界,2050,支持,12,,,倍（2020年に対する2050年の死者の数）,流出の回数は2020年の4倍。1963〜2019年に回数は年4.98%、死者は年8.7%増えた
+mit-gco2025-2050-current-trends-1-79c,mit-gco2025,current-trends,現行政策,見込み,climate-warming,世界,2050,支持,1.79,,,℃（1850〜1900年からの世界の地上気温の上昇、推計の集まりの中央値）,同じ年の Accelerated Actions（パリ協定の長期目標に沿う削減）では1.62℃
+mlit-kokudo2020-2050-uninhabited-areas,mlit-kokudo2020,main,中位・基準,見込み,population-decline-developed,日本,2050,支持,20,,,%（2015年の居住地域のうち無居住化する割合、約2割）,2015年に居住地域は国土の約5割
+mlit-zeroemission2020-2050-bau-co2-2-3x-2008,mlit-zeroemission2020,main,中位・基準,見込み,carbon-neutrality,世界,2050,反対,2.3,2.3,3.4,2050年の国際海運の二酸化炭素の排出（2008年＝1とした倍数、グラフの読み取り）,2008年は約9.4億トン。国際海事機関（IMO）の第3次温室効果ガス調査（2014）の推計では約3.4倍（グラフの読み取り）
+mlit-zeroemission2020-2050-hydrogen-ammonia-scenario,mlit-zeroemission2020,h2-nh3,目標への道筋,目標,shipping-fuel-transition,世界,2050,支持,45,,,2050年の国際海運の消費エネルギーに占める水素・アンモニアの割合（%）,同じシナリオで LNG 約35%、カーボンリサイクルメタン・バイオメタン約7%
+mlit-zeroemission2020-2050-lng-to-recycled-methane-scenario,mlit-zeroemission2020,lng-to-emethane,目標への道筋,目標,shipping-fuel-transition,世界,2050,条件付き,40,,,2050年の国際海運の消費エネルギーに占めるカーボンリサイクルメタン・バイオメタンの割合（%）,同じシナリオで LNG 約35%、水素・アンモニア約10%
+motie-cnrnd2021-2050-ccus-84-6mt,motie-cnrnd2021,plan,計画・目標,目標,ccus-scale-up,韓国,2050,支持,84.6,,,百万トン CO2（年間の回収・利用・貯留による吸収量）,"2018年はゼロ、2030年の目標は1,030万トン"
+motie-cnrnd2021-2050-electric-naphtha-cracker-65pct,motie-cnrnd2021,plan,計画・目標,目標,heavy-industry-decarbonization,韓国,2050,支持,65,,,%（新設のプラントのうち電気加熱の分解炉を使う割合）,2030年までは電気加熱の分解の原理の技術を開発する段階
+motie-cnrnd2021-2050-hydrogen-steel-replaces-blast-furnace,motie-cnrnd2021,plan,計画・目標,目標,heavy-industry-decarbonization,韓国,2050,支持,100,,,%（石炭を使う高炉・転炉の工程を水素還元製鉄で置き換える割合の目標）,2030年までは水素還元鉄の溶解の基礎技術と試験設備の段階
+motie-cnrnd2021-2050-industry-emissions-51mt,motie-cnrnd2021,plan,計画・目標,目標,heavy-industry-decarbonization,韓国,2050,支持,51.1,,,百万トン CO2 換算（産業部門の年間排出量）,"2018年に2億6,050万トン（80.4%減）"
+motie-cnrnd2021-2050-transport-emissions-minus-91-97pct,motie-cnrnd2021,a-b,目標への道筋,目標,mobility-transformation,韓国,2050,支持,9.2,2.8,9.2,百万トン CO2 換算（輸送部門の年間排出量、B 案）,"2018年に9,810万トン（A 案は280万トンで97.1%減、B 案は920万トンで90.6%減）"
+motie-h2plan1-2050-clean-hydrogen-27-9mt-self-sufficiency-60pct,motie-h2plan1,plan,計画・目標,目標,hydrogen,韓国,2050,支持,2790,,,万トン（年間の水素の供給。すべてクリーン水素）,クリーン水素の比率・自給率は2020年に0%・0%、2030年に75%・34%、2050年に100%・60%
+motie-h2plan1-2050-fcev-capacity-5-26m-stations-2000,motie-h2plan1,plan,計画・目標,目標,hydrogen,韓国,2050,支持,526,,,万台（年間の水素車の生産能力）,"水素ステーションは2022年に310か所、2030年に660か所、2040年に1,200か所、2050年に2,000か所以上が目標"
+motie-h2plan1-2050-hydrogen-largest-energy-source-33pct,motie-h2plan1,plan,計画・目標,目標,hydrogen,韓国,2050,支持,33,,,%（最終エネルギー消費に占める水素の比率）,2020年の最大のエネルギー源は石油（49.3%）。水素の発電量は2020年の3.5TWhから2050年に287.9TWh（約82倍）
+mpa-blueprint2022-2050-harbour-craft-electric-net-zero-fuels,mpa-blueprint2022,plan,計画・目標,目標,shipping-fuel-transition,シンガポール,2050,支持,50,,,港の作業船の排出の絶対量の削減率（%、2030年比、2050年まで）,2030年までに2021年比で15%削減し、すべての作業船が低炭素のエネルギーで動く
+mpa-blueprint2022-2050-port-terminals-net-zero,mpa-blueprint2022,plan,計画・目標,目標,carbon-neutrality,シンガポール,2050,支持,0,,,港のターミナルの温室効果ガスの正味の排出（実質ゼロ）,途中の目標は2030年までに2005年比で絶対量を少なくとも60%削減
+mpa-blueprint2022-2050-srs-fleet-50pct-green-ships,mpa-blueprint2022,plan,計画・目標,目標,shipping-fuel-transition,シンガポール,2050,条件付き,50,,,シンガポール船籍（SRS）の船に占めるグリーン船の割合（%）,
+mri-vision2019-2050-healthy-life-plus7,mri-vision2019,view,見立て,見込み,health-longevity,日本,2050,支持,7,,,歳（2050年までの健康寿命の延び、約）,
+muller-bostrom2016-2050-hlmi-top100-median,muller-bostrom2016,expert,見立て,見込み,agi,世界,2050,支持,50,,,%（2050年までに人間並みの機械知能が存在する確率、回答の中央値）,同じ群の10%の年は2024年、90%の年は2070年。全回答の50%の年の中央値は2040年、平均は2081年
+nea-iaea-redbook2026-2050-uranium-requirements-143900t,nea-iaea-redbook2026,main,中位・基準,見込み,nuclear-fission,世界,2050,支持,143900,84800,143900,トンU/年（2050年の原子炉のウラン必要量、高需要ケース）,2025年1月1日時点で原子炉418基・378ギガワット、年約6万4500トンU
+ngfs2024-2050-net-zero-2050-orderly,ngfs2024,nz2050,目標への道筋,目標,carbon-neutrality,世界,2050,支持,1.4,,,℃（今世紀末の気温上昇、モデルの平均）,ピークは1.7℃。2035年までに二酸化炭素1トンあたり約300ドルの（影の）炭素価格が必要
+nistep12-2050-palm-size-quantum-computer,nistep12,expert,見立て,見込み,quantum,日本,2050,支持,2050,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2046年
+noaa-slr2022-2050-us-coastal-sea-level,noaa-slr2022,fixed,法則・慣性,見込み,sea-level-rise,米国,2050,支持,,10,12,インチ（2020年比の上昇）,2020年の海面
+noaa-slr2022-2050-us-flood-frequency,noaa-slr2022,main,中位・基準,見込み,extreme-weather,米国,2050,支持,10,,,倍（現在と比べた浸水の頻度。平均で10倍超）,現在（2020年ごろ）の浸水の頻度
+nova-rci2024-2050-feedstock-meta-analysis,nova-rci2024,meta-analysis,目標への道筋,目標,renewable-carbon-feedstock,世界,2050,支持,22,,,%（化学産業の 2050 年の原料に占めるバイオマスの比率、シナリオの平均）,化学品・プラスチックの原料の需要は 2050 年に 2020 年の約 2.4 倍（年平均 2.9%、幅 2〜4%）
+nova2023-2050-netzero-chemical-feedstock,nova2023,net-zero-2050,目標への道筋,目標,renewable-carbon-feedstock,世界,2050,支持,20,,,%（化学品・派生材料の原料の炭素に占めるバイオマスの比率）,2020年のバイオ由来の比率は 8%
+nyk-progress2026-2050-net-zero-with-cdr,nyk-progress2026,plan,計画・目標,目標,shipping-fuel-transition,世界,2050,条件付き,1.3,,,2050年度に二酸化炭素除去（CDR）で相殺する残りの排出（百万トン CO2e、Scope 1+2）,"2021年度の Scope 1+2 の排出は1,270万トン。2025年度は1,000万トン（21.2%減）。2030年度に45%減（計画）、2035年度に60%減・2040年度に70%減（目安）"
+opec-woo2026-2050-oil-demand-124mbd-no-peak,opec-woo2026,main,中位・基準,見込み,oil-demand-peak,世界,2050,反対,124,,,百万バレル/日（世界の石油需要）,2025年は105百万バレル/日強
+pbl-glo2-2050-baseline-soil-carbon-loss-32gtc,pbl-glo2,baseline,現行政策,見込み,soil-degradation,世界,2050,支持,32,,,GtC（2015〜2050年に失われる世界の土壌の有機炭素の累計）,過去の土地利用の変化で、すでに土壌の炭素の約7%（約140Gt）が失われた
+pbl-glo2-2050-restoration-scenario-land-condition-improves,pbl-glo2,restoration,目標への道筋,目標,soil-degradation,世界,2050,反対,17,,,GtC（2015〜2050年の土壌と植生の炭素の差し引きの増加）,同じ期間の基準の道筋（Baseline）では土壌の有機炭素が32GtC失われる
+pew-america2050-2050-more-politically-divided-65pct,pew-america2050,view,見立て,見込み,democracy-governance,米国,2050,支持,65,,,%（そう予想する米国の成人の割合）,分断が和らぐと答えたのは26%。共和党支持者の68%、民主党支持者の62%が分断が深まるとみる
+pew-america2050-2050-rich-poor-gap-grows-73pct,pew-america2050,view,見立て,見込み,inequality,米国,2050,支持,73,,,%（そう予想する米国の成人の割合）,同じ調査で54%が経済は弱くなる、60%が米国の世界での重要さは下がる、58%が医療は今より払いにくくなると予想
+pew-america2050-2050-robots-do-much-human-work-82pct,pew-america2050,view,見立て,見込み,work-transformation,米国,2050,支持,82,,,%（そう予想する米国の成人の割合）,働く成人の37%は自分の職業が自動化に直接脅かされるとみる
+pew-religion2015-2050-unaffiliated-share-13pct,pew-religion2015,main,中位・基準,見込み,secularization,世界,2050,反対,13,,,%（世界人口に占める宗教を持たない人の割合）,2010年に16%（約11億人）
+pew-religion2015-2050-us-unaffiliated-26pct,pew-religion2015,main,中位・基準,見込み,secularization,米国,2050,支持,26,,,%（米国の人口に占める宗教を持たない人の割合）,2010年に16%
+pku-lancet2022-2050-china-65plus-395-million,pku-lancet2022,fixed,法則・慣性,見込み,ageing,中国,2050,支持,395,,,百万人（65歳以上の人口）,高齢者の扶養比率（65歳以上÷20〜64歳）は2019年に0.18、2050年に0.55
+pku-zeng2011-2050-china-elderly-care-cost-3p1pct-gdp,pku-zeng2011,medium,中位・基準,見込み,health-spending-growth,中国,2050,支持,3.1,,6.8,%（日常の動作に介助の要る65歳以上の高齢者の世話の現金の費用のGDP比、中位の方案）,2000年に0.4%
+rite-cn2024-2050-emissions-overshoot,rite-cn2024,upside-emission-risk,ストレス,幅,carbon-neutrality,日本,2050,反対,79,,,％（2050年の温室効果ガス排出の2013年比の削減率）,2040年は2013年比61％減。排出量を固定した他の4シナリオは2040年73％減・2050年100％減
+rite-cn2024-2050-power-cost-rise,rite-cn2024,cn-scenarios,目標への道筋,目標,carbon-neutrality,日本,2050,支持,134,134,186,ドル/MWh（2050年の電力平均費用、2000年価格、系統統合費用を含む）,2020年のモデル推計で95ドル/MWh。電力の限界費用は2020年の166ドル/MWhから2050年に197〜287ドル/MWh
+rku-misui2026-2050-japan-truck-freight-tonnage-falls-15pct,rku-misui2026,main,中位・基準,見込み,transport-demand-growth,日本,2050,反対,-14.5,-16.5,13.3,%（2024年度比の営業用トラックの輸送トン数の増減。中位）,2024年度は25.09億トン。中位で2030年度24.30億トン（-3.1%）、2040年度22.92億トン（-8.7%）、2050年度21.45億トン（-14.5%）
+rku-misui2026-2050-japan-truck-shortfall-persists-with-measures,rku-misui2026,target-achieved,約束の実現,目標,labor-shortage,日本,2050,支持,28.2,17.1,52.1,%（2050年度の営業用トラックの輸送力の不足の割合）,2024年度は需要と供給が一致すると置く。同じシナリオで2040年度は8.0%不足。対策を重ねない現状維持のシナリオでは2050年度に41.6%不足
+rolandberger2020-2050-passenger-drones-160000,rolandberger2020,view,見立て,見込み,urban-air-mobility,世界,2050,支持,160000,,160000,機（商業運航する旅客用ドローンの数、最大）,旅客の都市航空の収入は2050年に年約900億ドル。その約9割を空港への送迎と都市間の運航が占める
+rte-fe2026-2050-m0-nuclear-exit,rte-fe2026,m0,目標への道筋,目標,nuclear-fission,フランス,2050,反対,95,,,2050年の発電量に占める再生可能エネルギーの割合（%）,2025年末の設備は太陽光30GW・陸上風力24GW・洋上風力2GW・原子力63GW
+rte-fe2026-2050-mediane-electricity-810twh,rte-fe2026,median-trajectory,中位・基準,見込み,electricity-demand-growth,フランス,2050,支持,810,682,919,2050年のフランスの電力の消費（TWh）,2021年版の見通しでは650TWh。幅は「節度（sobriété）」682TWhから「深い再工業化」919TWhまで
+rte-fe2026-2050-n4-nuclear-68pct,rte-fe2026,n4,目標への道筋,目標,nuclear-fission,フランス,2050,支持,68,,,2050年の発電量に占める原子力の割合（%）,新設の原子力は約38GW（EPR2 22基と小型モジュール炉の一部）と既存の約50GW。2060年にEPR2 32基
+sg-nhs2022-2050-hydrogen-half-of-power,sg-nhs2022,plan,計画・目標,目標,hydrogen,シンガポール,2050,支持,50,,50,%（予想される電力需要に占める水素の割合の上限）,
+sg-nhs2022-2050-solar-potential-10pct-of-demand,sg-nhs2022,main,中位・基準,見込み,energy-transition,シンガポール,2050,条件付き,10,,,%（2050年に予想される電力需要に占める太陽光の割合）,技術的な導入の上限 約8.6GWp
+smith-stephenson2013-2050-transarctic-routes-navigable,smith-stephenson2013,main,中位・基準,見込み,polar-arctic,北極・南極,2050,支持,94,94,98,9月に耐氷構造のない普通の船が北極海航路（NSR）を通れる年の割合（%、RCP4.5）,1979〜2005年は約40%。北西航路は約15%から53%（RCP4.5）〜60%（RCP8.5）へ
+squ-shojaeezadeh2024-2050-us-soil-erosion-up-8-21pct,squ-shojaeezadeh2024,ssp-set,シナリオの幅,見込み,soil-degradation,米国,2050,支持,,8,21,%（2020年と比べた米国本土の水による土壌の侵食の増加）,2020年に年2.32t/ha（今の保全の取り組みのもと）
+stateofcdr2026-2050-cdr-gap-5-2gt,stateofcdr2026,plan,計画・目標,目標,carbon-dioxide-removal,世界,2050,条件付き,5.2,,,GtCO2/年（パリ協定に沿う最も野心的なシナリオと各国の公約の除去の量の差）,各国の公約の除去は2050年に年3.60 GtCO2、1.5℃の最も野心的なシナリオの中央値は年8.75 GtCO2。差は2030年に0.3、2035年に1.2 GtCO2
+stateofcdr2026-2050-cdr-need-8-75gt,stateofcdr2026,highest-ambition,目標への道筋,目標,carbon-dioxide-removal,世界,2050,支持,8.75,,,GtCO2/年（大気からの二酸化炭素の除去の量、シナリオの中央値）,現在の除去は年2.2 GtCO2で、その99.9%が森林・土壌などの従来の方法。新しい方法は年0.002 GtCO2
+step-futureewaste2019-2050-ewaste-baseline,step-futureewaste2019,bau,現行政策,見込み,circular-economy,世界,2050,反対,111,,,百万トン/年（電子ごみの発生量）,2000年以降に年2000万トンから年5000万トンへ増えた。回収率は平均で約 20%
+su-bmj2025-2050-parkinsons-25m,su-bmj2025,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,25.2,21.7,30.1,百万人,2021年比で+112%（+71〜+152%）
+thales-ascend2024-2050-space-data-centers-1gw,thales-ascend2024,plan,計画・目標,目標,compute-demand-growth,宇宙,2050,支持,1,,,GW（軌道上に置くデータセンターの規模）,データセンターの市場は2030年に計23 GWの規模と見込む
+tsinghua-iccsd2021-2050-1p5c-energy-investment-174-trillion-yuan,tsinghua-iccsd2021,15c,目標への道筋,目標,energy-transition,中国,2050,支持,174,71,174,兆元（2020〜2050年の供給側と需要側のエネルギー投資の累計）,政策シナリオで71兆元、2℃シナリオで127兆元
+tsinghua-iccsd2021-2050-1p5c-path-net-zero-co2,tsinghua-iccsd2021,15c,目標への道筋,目標,carbon-neutrality,中国,2050,支持,0.6,,,億トン（経済全体の二酸化炭素の正味の排出）,同じ道筋で2030年にエネルギー消費がピーク（58.7億トン標準炭未満が望ましい）
+tsinghua-iccsd2021-2050-1p5c-power-sector-negative-emissions,tsinghua-iccsd2021,15c,目標への道筋,目標,carbon-neutrality,中国,2050,支持,-0.16,,,十億トン（電力部門の二酸化炭素の排出）,2023年にピークの42.1億トン
+tsinghua-iccsd2021-2050-2c-path-nonfossil-73pct,tsinghua-iccsd2021,2c,目標への道筋,目標,energy-transition,中国,2050,支持,73.2,,,%（一次エネルギーに占める非化石エネルギーの割合）,同じ道筋の2030年に25%
+tsinghua-iccsd2021-2050-policy-scenario-power-co2-3p3gt,tsinghua-iccsd2021,policy,現行政策,見込み,carbon-neutrality,中国,2050,反対,3.29,,,十億トン（電力部門の二酸化炭素の排出）,2025年にピークの42.5億トン。1.5℃シナリオでは2050年にマイナス1.6億トン
+tsinghua3e-kjdb2025-2050-china-ocean-shipping-zero-carbon-fuels-40-45pct,tsinghua3e-kjdb2025,cng2055-2050,目標への道筋,目標,shipping-fuel-transition,中国,2050,条件付き,45,40,45,%（2050年の中国の外航の船の燃料に占めるゼロ・ほぼゼロ炭素の燃料の割合。幅の上限）,2035年は約5%（標準炭換算で約150万トン）
+tsinghua3e-kjdb2025-2050-china-waterway-co2-bau-120mt,tsinghua3e-kjdb2025,bau,現行政策,見込み,shipping-fuel-transition,中国,2050,反対,1.2,,,億トン CO2／年（2050年の中国の水運の排出。基準のシナリオ）,2035年ごろの頂点で年1.4億〜1.6億トン
+tsinghua3e-kjdb2025-2050-china-waterway-energy-mix-policy,tsinghua3e-kjdb2025,cng2055,目標への道筋,目標,shipping-fuel-transition,中国,2050,支持,38,,,%（2050年の中国の水運の最終エネルギーに占める電気の割合。政策シナリオ）,2015年は電気・天然ガス・クリーン燃料ともほぼ0%。政策シナリオの2030年は電気8%、天然ガス約15%
+tw-netzero2050-2050-low-carbon-industrial-process,tw-netzero2050,plan,計画・目標,目標,heavy-industry-decarbonization,台湾,2050,支持,80,80,90,%（2050 年に鉄鋼業で置き換える設備の割合。計画の幅は 80〜90%、繊維業は 100%）,
+tw-netzero2050-2050-power-renewables-60-70pct,tw-netzero2050,plan,計画・目標,目標,energy-transition,台湾,2050,支持,60,60,70,%（2050 年の発電に占める再生可能エネルギーの割合。計画の幅は 60〜70%）,
+tyut-egyr2023-2050-china-steel-co2-0-78gt,tyut-egyr2023,baseline,現行政策,見込み,heavy-industry-decarbonization,中国,2050,支持,0.78,,,十億トン CO2／年（2050年の中国の鉄鋼業の排出。基準のシナリオ）,2020年は20.8億トン
+ubs-humanoids2025-2050-300-million,ubs-humanoids2025,view,見立て,見込み,automation-robotics,世界,2050,支持,300,,,百万台（稼働する人型ロボット）,今後10年で約200万台（2035年ごろ）
+ucs-killerheat2019-2050-90-million-30-days-heat-index-105f,ucs-killerheat2019,no-action,別の未来像,幅,heat-exposure,米国,2050,支持,90,,,百万人（熱指数が華氏105度を超える日が年30日以上ある人。2010年の人口で固定）,1971〜2000年の平均で90万人弱
+ujs-est2026-2050-china-datacentre-cumulative-3p2gt,ujs-est2026,main,中位・基準,見込み,compute-demand-growth,中国,2050,支持,3.2,1.4,7.9,十億トンCO2（2024〜2050年の中国のデータセンターの累計の排出）,"2006〜2023年の累計で8.12億トン（年の排出は2006年の410万トンから2023年の9,630万トンへ）"
+uk-dft-mds2025-2050-domestic-maritime-zero-ghg,uk-dft-mds2025,plan,計画・目標,目標,carbon-neutrality,英国,2050,支持,100,80,100,国内の海運の温室効果ガスの削減率（%、2008年比。燃料の製造から燃焼までの一生で数える）,2008年の排出。途中の目標は2030年に少なくとも30%減、2040年に80%減
+un-wup2025-2050-cities-absorb-two-thirds-growth,un-wup2025,main,中位・基準,見込み,urbanization,世界,2050,支持,37,,,"都市（人口1,000万人超の巨大都市の数）",2025年に33都市。都市に住む人は2025年に世界人口82億人の45%
+un-wup2025-2050-rural-countries-decline,un-wup2025,main,中位・基準,見込み,urbanization,世界,2050,支持,44,,,か国（農村が最も多い居住地である国）,2025年に62か国、1975年に116か国
+unicef-sowc2024-2050-primary-education-96pct,unicef-sowc2024,wic-2050s,中位・基準,見込み,education-attainment-rise,世界,2050,支持,96,,,%（少なくとも初等教育の学歴を持つ子どもの割合、世界）,2000年代に80%
+us-lts2021-2050-carbon-removals-1-0-1-8gt,us-lts2021,nz2050-removal,目標への道筋,目標,carbon-dioxide-removal,米国,2050,支持,1400,1000,1800,百万トン CO2／年（土地の正味の吸収と、BECCS・直接空気回収などの除去の技術の合計。中位のケース）,"2019年の土地の正味の吸収は8億1,300万トン CO2 換算（経済全体の排出の約12.4%を相殺）"
+us-lts2021-2050-industry-co2-minus-69-95pct,us-lts2021,nz2050-12,目標への道筋,目標,heavy-industry-decarbonization,米国,2050,支持,95,69,95,%（2050年までの産業部門の二酸化炭素の排出の削減率。幅の上限）,削減の基準の年は本文に明記なし。産業部門は米国の温室効果ガス排出の約23%、エネルギー由来の排出の約30%を占める
+valour2026-2050-evtol-air-taxi-fleet-6824,valour2026,view,見立て,見込み,urban-air-mobility,世界,2050,反対,6824,,,機（旅客用の電動垂直離着陸機の世界の保有）,"地域間の旅客機・貨物・特殊用途を含む先進航空モビリティ（AAM）の機体は2050年に1万9,500機超"
+vleg2021-2050-blindness-61m,vleg2021,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,61.0,52.9,69.3,百万人（失明）,"2020年に失明4,330万人、中等度・重度の視覚障害2億9,500万人、軽度2億5,800万人、近見障害5億1,000万人"
+wb-groundswell2021-2050-216m-internal-climate-migrants,wb-groundswell2021,pessimistic,現行政策,見込み,migration,世界,2050,支持,216,,,百万人（国内の気候移住者、6地域の合計）,移住の多発地域は早ければ2030年に現れ、2050年に向けて広がる
+wb-groundswell2021-2050-early-action-cuts-migration-80pct,wb-groundswell2021,climate-friendly,目標への道筋,目標,migration,世界,2050,条件付き,80,,,%（国内の気候移住の規模の最大の減少率）,対策を急がない場合は2050年に最大2億1600万人
+wb-mineralsclimate2020-2050-graphite-lithium-cobalt-up-500pct,wb-mineralsclimate2020,below2c,目標への道筋,目標,resource-scarcity,世界,2050,支持,500,,,%（黒鉛・リチウム・コバルトの生産の増加率、ほぼ）,風力・太陽光・地熱・蓄電に必要な鉱物と金属は2050年までに30億トン超
+wbf2022-2050-global-bioeconomy-30-trillion,wbf2022,view,見立て,見込み,biotech-genomics,世界,2050,支持,30,,,兆ドル（世界のバイオエコノミーの価値）,各国の発表から積み上げた今の価値は約4兆ドル
+whitehouse-eo14300-2050-us-nuclear-400gw,whitehouse-eo14300,plan,計画・目標,目標,nuclear-fission,米国,2050,支持,400,,,GW（原子力の設備容量）,2024年は約100GW
+who-ageing-2050-older-population-double,who-ageing,main,中位・基準,見込み,ageing,世界,2050,支持,2.1,,,十億人（60歳以上）,2020年に10億人。人口に占める割合は2015年の12%から2050年に22%へ
+who-factsheet-2050-hearing-loss-2-5b,who-factsheet,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,2.5,,,十億人（何らかの難聴）,"現在、リハビリが必要な難聴の人は4億3,000万人（世界人口の5%超、うち子ども3,400万人）。2050年にリハビリが必要な人は7億人超"
+wir2018-2050-eu-path-bottom50-income-9100eur,wir2018,european-path,別の未来像,幅,inequality,世界,2050,条件付き,9100,4500,9100,ユーロ（世界の下位50%の成人1人あたりの年間の平均の所得、購買力平価）,"2016年に3,100ユーロ。各国が自国の傾向を続ければ6,300ユーロ、米国の道なら4,500ユーロ"
+wir2018-2050-top1-wealth-share-39pct,wir2018,bau,現行政策,見込み,inequality,世界,2050,支持,39,,,%（世界の個人の資産に占める上位1%の割合）,2016年に33%。2050年に上位0.1%が26%、中間の40%が27%
+worldbank-whatawaste3-2050-msw-bau,worldbank-whatawaste3,bau,現行政策,見込み,circular-economy,世界,2050,反対,3.86,,,十億トン/年（都市ごみの発生量）,2022年に年25.6億トン
+worldbank-whatawaste3-2050-msw-high-ambition,worldbank-whatawaste3,high-ambition,目標への道筋,目標,circular-economy,世界,2050,支持,2.56,,,十億トン/年（都市ごみの発生量、2022 年の水準で頭打ち）,これまでどおりなら 2050 年に年 38.6 億トン。低い野心のシナリオでは年 31.2 億トン
+wri-aqueduct2023-2050-extreme-water-stress,wri-aqueduct2023,main,中位・基準,見込み,water-stress,世界,2050,支持,1,,,十億人（極めて高い水ストレスの下で暮らす人の増加）,2050年に高い水ストレスにさらされる国内総生産は約70兆ドル（世界の31%）。2010年は15兆ドル（24%）
+wri-sff2019-2050-food-gap,wri-sff2019,main,中位・基準,見込み,food-system,世界,2050,支持,56,,,%（2050年に必要な作物のカロリーの2010年からの増加）,"農地の不足は5億9,300万ヘクタール、温室効果ガスの削減の不足は110億トン（気温の上昇を2℃未満に抑える水準との差）"
+wso-lancetneurol2023-2050-stroke-deaths-9-7m,wso-lancetneurol2023,main,中位・基準,見込み,chronic-disease-burden,世界,2050,支持,9.7,,,百万人（年間の脳卒中の死亡）,2020年に660万人（低・中所得国570万人＝86%、高所得国約90万人）
+zeng2022-2050-ev-cobalt-demand-baseline,zeng2022,s1,現行政策,見込み,critical-mineral-demand,世界,2050,支持,1258,,,千トン（年。プラグイン型の電動車の電池向けのコバルトの需要）,
+zeng2022-2050-lfp-scenario-cobalt-demand-falls,zeng2022,s3,別の未来像,幅,critical-mineral-demand,世界,2050,反対,6,,,千トン（年。プラグイン型の電動車の電池向けのコバルトの需要）,同じ年の基準のシナリオ（S1）では年125.8万トン
+nistep12-2051-human-connectome-synchrotron,nistep12,expert,見立て,見込み,brain-science-medicine,日本,2051,支持,2051,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2043年
+nistep12-2051-lunar-mars-habitat,nistep12,expert,見立て,見込み,space-settlement,宇宙,2051,支持,2051,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2049年
+kostat-hh2024-2052-korea-households-decline-after-2041,kostat-hh2024,main,中位・基準,見込み,housing-surplus,韓国,2052,支持,2327,,,万世帯（2052年の韓国の世帯数）,"2022年に2,166万世帯。2041年に2,437万世帯で頂点"
+mnr-sealevel2021-2052-china-coastal-rise,mnr-sealevel2021,main,中位・基準,見込み,sea-level-rise,中国,2052,支持,,68,170,mm（今後30年の沿岸の海面の上昇幅）,2022年の公表時点から30年。1980〜2021年の上昇は平均で年3.4mm
+nistep12-2053-space-infrastructure-maintenance,nistep12,expert,見立て,見込み,space-economy,宇宙,2053,支持,2053,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2043年
+nistep12-2053-space-solar-power-energy,nistep12,expert,見立て,見込み,space-economy,日本,2053,支持,2053,,,年（社会的実現時期の代表値。回答の中央）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2045年
+gri-qttr2024-2054-crqc-likelihood-77-92pct,gri-qttr2024,expert,見立て,見込み,quantum,世界,2054,支持,77,77,92,%（30年以内に実現する平均の見込み確率。悲観の解釈77%、楽観の解釈92%）,20年以内は60〜82%、10年以内は19〜34%
+undesa-pb167-2054-sub-saharan-africa-2-2b,undesa-pb167,main,中位・基準,見込み,africa-population-growth,アフリカ,2054,支持,2.2,,,十億人（サハラ以南アフリカの総人口）,2024年から79%の増加。今世紀末にはさらに51%増えて33億人
+vanhooidonk-scirep2016-2054-coral-annual-severe-bleaching-rcp45,noaa-vanhooidonk2016,rcp45,別の未来像,幅,ocean-change,海洋,2054,支持,2054,,,年（毎年の深刻な白化が始まる年の、世界のサンゴ礁の平均）,排出が多い経路（RCP8.5）では平均2043年で、RCP4.5はそれより11年遅い
+herp-2026-2055-nankai-trough-30yr-probability,herp-2026,main,中位・基準,見込み,geologic-hazards,日本,2055,支持,60,20,90,%（今後30年以内の発生確率、すべり量依存BPTモデルの下限。上限は90%程度以上）,2026年1月1日の時点で算定。平均の発生間隔は96.5年（すべり量依存BPTモデル）と117.4年（BPTモデル）、前回の地震からの経過率は0.83と0.68
+uk-gst2055-2055-food-yields-minus-30pct,uk-gst2055,expert,見立て,見込み,food-system,世界,2055,支持,-30,,,食料の収量の変化（%）,
+uk-gst2055-2055-water-stress-60pct,uk-gst2055,expert,見立て,見込み,water-stress,世界,2055,支持,60,,,何らかの水ストレスにさらされる人の世界人口に占める割合（%）,
+gao-fiscalhealth2026-2056-federal-health-outlays-8p7pct,gao-fiscalhealth2026,main,中位・基準,見込み,health-spending-growth,米国,2056,支持,8.7,,,%（連邦政府の医療の支出のGDP比）,2025会計年度（実績）に6.0%
+gao-fiscalhealth2026-2056-us-debt-251pct,gao-fiscalhealth2026,main,中位・基準,見込み,debt,米国,2056,支持,251,,,%（連邦政府の市中保有の債務の GDP に対する比率）,2026年4月に31.3兆ドルで、経済の規模とほぼ同じ
+ipss2023-2056-japan-population-below-100m,ipss2023,main,中位・基準,見込み,population-decline-developed,日本,2056,支持,10000,,,万人（総人口が下回る節目）,"2020年に1億2,615万人。2044年に1億1千万人を、2067年に9千万人を下回る"
+nistep12-2056-fusion-power,nistep12,expert,見立て,見込み,fusion,日本,2056,支持,2056,,,年（社会的実現時期の代表値。最後の区分「2056年以降」）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2047年
+nistep12-2056-m8-earthquake-prediction,nistep12,expert,見立て,見込み,geologic-hazards,日本,2056,支持,2056,,,年（社会的実現時期の代表値。最後の区分「2056年以降」）,科学技術的実現時期（世界のどこかで技術的に実現する時期）は2052年。日本にとっての重要度の指数は1.76（−2〜+2）
+aiimpacts2024-2060-hlmi-2022-survey,aiimpacts2024,expert,見立て,見込み,agi,世界,2060,支持,50,,,%（2060年までに実現する確率）,2029年までに10%。2016年の同じ調査では50%の年は2061年
+bofa-physicalai2026-2060-3bn-humanoids,bofa-physicalai2026,view,見立て,見込み,automation-robotics,世界,2060,支持,3000,,,百万台（世界で稼働する人型ロボット）,2025年の年の出荷は2万台
+cao-lt2024-2060-baseline-growth-0p2pct,cao-lt2024,baseline,現行政策,見込み,growth-slowdown,日本,2060,支持,0.2,,,%（2025〜2060年度の平均の実質成長率）,同じ試算の成長実現シナリオでは1.7%程度
+cao-lt2024-2060-baseline-public-debt-290pct,cao-lt2024,baseline,現行政策,見込み,debt,日本,2060,支持,290,,,%（国・地方の公債等残高の名目GDP比。グラフから読み取った概数）,2020年代半ばに約200%（同じグラフの読み取り）
+cao-lt2024-2060-growth-scenario-1p7pct,cao-lt2024,growth,目標への道筋,目標,growth-slowdown,日本,2060,条件付き,1.7,,,%（2025〜2060年度の平均の実質成長率）,同じ試算の現状投影シナリオでは0.2%程度
+cao-lt2024-2060-growth-scenario-public-debt-falls,cao-lt2024,growth,目標への道筋,目標,debt,日本,2060,反対,135,,145,%（国・地方の公債等残高の名目GDP比。グラフから読み取った概数）,2020年代前半に約210%（同じグラフの読み取り）
+cao-lt2024-2060-health-care-benefits-gdp-share,cao-lt2024,three,シナリオの幅,見込み,health-spending-growth,日本,2060,支持,13.3,9.7,16.1,%（医療・介護の給付費の名目GDP比。現状投影シナリオ、医療の高度化などの伸びが年1%の場合）,2019年度に8.2%
+cdc-adrd2018-2060-us-dementia-13p9-million,cdc-adrd2018,main,中位・基準,見込み,chronic-disease-burden,米国,2060,支持,13.9,,,百万人（65歳以上でアルツハイマー病と関連する認知症のある人）,2014年に約500万人（人口の1.6%）
+census-livinglonger2020-2060-us-life-expectancy-85p6,census-livinglonger2020,main,中位・基準,見込み,health-longevity,米国,2060,支持,85.6,83.9,87.3,歳（出生時の平均寿命、男女計）,2017年に79.7歳
+census-turningpoints2020-2060-us-65plus-95-million,census-turningpoints2020,main,中位・基準,見込み,ageing,米国,2060,支持,94.7,,,百万人（65歳以上の人口）,"2016年に4,920万人（人口の15%）"
+census-turningpoints2020-2060-us-foreign-born-17pct,census-turningpoints2020,main,中位・基準,見込み,migration,米国,2060,支持,17,,,%（米国の人口に占める外国生まれの人の割合）,"2016年に約14%（4,400万人）"
+cgn2023-2060-china-nuclear-400gw,cgn2023,view,見立て,見込み,nuclear-fission,中国,2060,支持,400,,,GW（原子力発電の設備容量）,2023年の設備の約7倍。発電量に占める割合は現在約5%
+cn-dualcarbon-2060-non-fossil-80pct,cn-dualcarbon,plan,計画・目標,目標,energy-transition,中国,2060,支持,80,,,%（非化石エネルギーの消費比率、以上）,2030年に約25%（同じ意見の中間目標）
+cnea2024-2060-nuclear-generation-share-18pct,cnea2024,expert,見立て,見込み,nuclear-fission,中国,2060,支持,18,,,%（発電量に占める原子力の割合）,2021年に5%、2035年に10%（同じ報告）
+cnpc-etri2025-2060-china-electricity-20-trillion-kwh,cnpc-etri2025,main,中位・基準,見込み,electricity-demand-growth,中国,2060,支持,20,,,兆kWh超（中国の電力需要）,2025年の電力需要の2倍
+dnv-eto2026-2060-data-centre-electricity,dnv-eto2026,main,中位・基準,見込み,compute-demand-growth,世界,2060,支持,5700,,,2060年の世界のデータセンターの電力の需要（TWh）,"2025年に約400TWh（世界の電力消費の1.2%）、2030年1,100TWh（2.7%）、2040年2,700TWh"
+dnv-eto2026-2060-energy-co2-12gt-net-zero-2098,dnv-eto2026,main,中位・基準,見込み,carbon-neutrality,世界,2060,反対,12,,,十億トン（2060年の世界のエネルギー由来の二酸化炭素の排出）,現在は39Gt
+dnv-eto2026-2060-nuclear-capacity-up-170pct,dnv-eto2026,main,中位・基準,見込み,nuclear-fission,世界,2060,支持,170,,,%（今から2060年までの世界の原子力の設備容量の増加）,今後10年では30%増
+dnv-eto2026-2060-solar-wind-electricity,dnv-eto2026,main,中位・基準,見込み,energy-transition,世界,2060,支持,77,,,2060年の世界の発電量に占める太陽光と風力の合計の割合（%、太陽光46%・風力31%）,
+eri-ceto2024-2060-end-use-electricity-79-84pct,eri-ceto2024,bcns-icns,目標への道筋,目標,energy-transition,中国,2060,支持,79,79,84,%（最終エネルギー消費に占める電気の割合）,2060年の最終エネルギー消費はピークより約30%少ない
+eri-ceto2024-2060-wind-solar-10000gw,eri-ceto2024,bcns-icns,目標への道筋,目標,energy-transition,中国,2060,支持,10000,,,GW（風力・太陽光の設備容量）,"2060年の発電設備の総量は10,530〜11,820GWで、2023年の約4倍"
+eri-ceto2026-2060-oil-import-dependence-24pct,eri-ceto2026,bcns-icns,目標への道筋,目標,energy-self-sufficiency,中国,2060,支持,24,0,24,%（石油の輸入依存度）,現在は73%
+hfut-commsustain2026-2060-china-ai-electricity-2513twh,hfut-commsustain2026,id,現行政策,見込み,compute-demand-growth,中国,2060,支持,2513,1905,2513,TWh/年（2060年の中国のAIの電力消費。慣性的な発展（ID）のシナリオ）,
+iab-kb2021-2060-germany-labour-force-38-million,iab-kb2021,main,中位・基準,見込み,labor-shortage,ドイツ,2060,支持,38.3,31.3,47.9,百万人（ドイツの労働力の潜在的な供給。就業者・失業者・潜在的な求職者の合計）,"2020年に4,742万人"
+iab-kb2021-2060-germany-labour-force-stable-high-migration,iab-kb2021,s4,変種,幅,labor-shortage,ドイツ,2060,条件付き,47.87,,,百万人（ドイツの労働力の潜在的な供給）,"2020年に4,742万人。年10万人の純移入の参照シナリオでは2060年に3,832万人"
+iea-etp2017-2060-2ds-power-net-zero-74pct-renewables,iea-etp2017,2ds,目標への道筋,目標,energy-transition,世界,2060,支持,74,,,%（2060年の世界の発電量に占める再生可能エネルギー。BECCS の2%を含む）,
+iea-etp2017-2060-b2ds-90pct-cars-electric,iea-etp2017,b2ds,目標への道筋,目標,mobility-transformation,世界,2060,支持,90,,,%（2060年の乗用車の保有台数に占める電動車の割合）,2016年ごろの電気自動車の保有は約200万台
+iea-etp2017-2060-b2ds-energy-carbon-neutral-beccs-5gt,iea-etp2017,b2ds,目標への道筋,目標,carbon-neutrality,世界,2060,支持,5,,,十億トン/年（2060年のBECCSによる負の排出）,
+iea-etp2017-2060-rts-electricity-share-26pct,iea-etp2017,rts,現行政策,見込み,energy-transition,世界,2060,反対,26,,,%（2060年の世界の最終エネルギーに占める電気の割合）,報告書の時点で18%
+iea-indonesia2022-2060-net-zero-ccus-hydrogen,iea-indonesia2022,aps,約束の実現,目標,carbon-neutrality,インドネシア,2060,支持,190,,,百万トン/年（2060年の二酸化炭素の回収量）,回収量は今の排出の約3分の1に当たる
+iiasa-cepam2019-2060-eu-south-east-shrink-30pct,iiasa-cepam2019,main,中位・基準,見込み,population-decline-developed,欧州,2060,支持,30,,,%以上（EU の南部・東部の一部の加盟国の2060年までの人口の減少率）,
+li2025-2060-china-copper-demand-energy-transition,li2025,transition-range,目標への道筋,目標,critical-mineral-demand,中国,2060,支持,32.0,21.9,32.0,百万トン（年。中国の銅の需要、幅の上限）,2022年に14.3百万トン
+li2025-2060-china-copper-supply-gap,li2025,current-rates,現行政策,見込み,resource-scarcity,中国,2060,支持,314.3,75.9,314.3,百万トン（2060年までの中国の銅の累計の需給ギャップ）,
+mhlw-dementia2024-2060-dementia-mci-12-million,mhlw-dementia2024,main,中位・基準,見込み,chronic-disease-burden,日本,2060,支持,645.1,,,万人（認知症の65歳以上の人数）,2022年に443.2万人（高齢者の有病率12.3%）
+mhlw-newvision2013-2060-water-demand-down-40pct,mhlw-newvision2013,main,中位・基準,見込み,infrastructure-renewal,日本,2060,支持,40,,,%（2060年の水道の水需要の、2013年ごろからの減少の割合（程度））,2013年ごろの水需要。人口は2060年に8600万人程度へ3割ほど減る
+mohebi-jacc2022-2060-us-cardiovascular-disease-rise,mohebi-jacc2022,main,中位・基準,見込み,chronic-disease-burden,米国,2060,支持,54.6,,,百万人（糖尿病のある成人）,"2025年に3,920万人"
+nea-newpowersystem-2060-seasonal-storage,nea-newpowersystem,plan,計画・目標,目標,storage-batteries,中国,2060,支持,10,,,時間以上（2045年までに突破を見込む長時間の蓄エネルギーの持続時間）,
+ng-etp2022-2060-carbon-neutrality,ng-etp2022,plan,計画・目標,目標,carbon-neutrality,ナイジェリア,2060,支持,84,,,万人（2060年までに生まれる雇用の最大）,2020年のエネルギー由来の排出は88.6Mt（二酸化炭素換算）
+oecd-ecowp1844-2060-oecd-net-debt-230pct,oecd-ecowp1844,with-ageing-costs,中位・基準,見込み,debt,世界,2060,支持,230,,,%（OECD 加盟国全体の政府の純債務の GDP に対する比率）,同じ2060年に、高齢化の費用を含めない道筋では150%弱（図から読んだ値）
+oecd-gmro2019-2060-materials-ghg-50gt,oecd-gmro2019,main,中位・基準,見込み,climate-warming,世界,2060,支持,50,,,十億トン CO2換算（2060年の物質の管理に関わる温室効果ガスの排出）,2060年の世界の総排出 750億トン（CO2換算）のうちの量
+oecd-gmro2019-2060-materials-use-167gt,oecd-gmro2019,main,中位・基準,見込み,material-use-growth,世界,2060,支持,167,,,十億トン（年間の世界の物質の使用量）,2011年に790億トン
+oecd-gmro2019-2060-secondary-metals-share-stalls,oecd-gmro2019,main,中位・基準,見込み,circular-economy,世界,2060,反対,3.7,,,倍（2011〜2060年のリサイクル部門の生産の伸び。採掘部門は2.6倍）,2017年に多くの国でリサイクルはGDPの0.25%未満、採掘は1%未満
+oecd-gpo2022-2060-global-ambition-leakage-cut-85pct,oecd-gpo2022,global-ambition,目標への道筋,目標,pollution,世界,2060,条件付き,6,,,百万トン/年（2060年のプラスチックの環境への流出）,2019年は2200万トン、2060年の基準シナリオでは4400万トン
+oecd-gpo2022-2060-plastics-use-triples-1231mt,oecd-gpo2022,baseline,現行政策,見込み,pollution,世界,2060,支持,1231,,,百万トン/年（プラスチックの使用量）,2019年は4億6000万トン。環境への流出はマクロプラスチックが1940万トンから3800万トンへ、マイクロプラスチックは2倍の600万トンへ
+oecd-longgame2021-2060-oecd-g20-growth-halves,oecd-longgame2021,main,中位・基準,見込み,growth-slowdown,世界,2060,支持,1.5,,,%（実質経済成長率、年率）,推計の時点で約3%
+oecd-shiftinggear2014-2060-earnings-inequality-up-30pct,oecd-shiftinggear2014,baseline,中位・基準,見込み,inequality,世界,2060,支持,30,,,%（OECD の平均的な国の税・移転の前の賃金格差の上昇。上位10%の境の賃金を下位10%の境の賃金で割った比）,2010年の OECD の平均の比
+oecd-shiftinggear2014-2060-less-immigration-labour-force,oecd-shiftinggear2014,less-immigration,変種,幅,migration,欧州,2060,反対,20,,,%（移民が細ることによる2060年のユーロ圏の労働力の減り幅。基準の姿と比べた値）,"基準の姿の2060年のユーロ圏の労働力（図から読むと約1億5,000万人）"
+oecd-shiftinggear2014-2060-non-oecd-share-exceeds-oecd,oecd-shiftinggear2014,baseline,中位・基準,見込み,economic-power-shift,世界,2060,支持,7,,,倍（インドや一部のアフリカの国の1人当たり GDP の今後50年の伸び）,2010年代前半の水準
+pew2017-2060-christians-sub-saharan-africa-42pct,pew2017,main,中位・基準,見込み,africa-population-growth,アフリカ,2060,支持,42,,,%（世界のキリスト教徒に占めるサハラ以南のアフリカに住む人の割合）,2015年に26%
+pew2017-2060-unaffiliated-share-13pct,pew2017,main,中位・基準,見込み,secularization,世界,2060,反対,13,,,%（世界人口に占める無宗教の人の割合）,2015年に16%（12億人弱）
+pew2022-2060-us-christians-below-half-steady-switching,pew-religion2022,steady-switching,別の未来像,幅,secularization,米国,2060,支持,50,,,%（米国の人口に占めるキリスト教徒の割合。2060年までにこの値を下回る）,2020年に64%（無宗教30%）。同じシナリオで2070年に46%
+rte-fe2026-2060-slow-decarbonisation,rte-fe2026,slow-decarbonisation,ストレス,幅,carbon-neutrality,フランス,2060,反対,100,95,,2050年の温室効果ガスの純排出（百万トン CO2 換算、約）,"中央の道筋では2050年に0。総排出は約1億5,000万トン"
+sgeri2023-2060-china-primary-energy-5p3-billion-tce,sgeri2023,main,中位・基準,見込み,energy-demand-peak,中国,2060,支持,5.3,,,十億トン（標準炭換算のエネルギー消費の総量）,2035年に64億トン。電力消費は2035年に14.1兆kWh、2060年に16.9兆kWh
+sgeri2025-2060-china-electricity-21p8-trillion-kwh,sgeri2025,main,中位・基準,見込み,electricity-demand-growth,中国,2060,支持,21.8,,,兆kWh（中国の電力需要の総量）,2030年に13.3兆kWh（同じ見通し）
+sgeri2025-2060-electrolysis-hydrogen-4-trillion-kwh,sgeri2025,main,中位・基準,見込み,hydrogen,中国,2060,支持,4,,,兆kWh超（水電解で水素に変える再生可能エネルギーの電気）,2060年の電力需要の総量21.8兆kWh（同じ見通し）
+sjtu-jmse2025-2060-china-inland-electric-ships-25pct,sjtu-jmse2025,adoption-3,目標への道筋,目標,shipping-fuel-transition,中国,2060,条件付き,25.36,,,%（中国の内陸の水運の船に占める電動船の割合）,2025年に0.05%
+starshot2016-2060-alpha-centauri-flyby,starshot2016,plan,計画・目標,目標,interstellar,宇宙,2060,支持,20,,,年（打ち上げから到着まで、強）,速さは最大で時速1億マイル
+tsinghua-iccsd2023-2060-china-ccus-demand-1-2-5gt,tsinghua-iccsd2023,cn2060-studies,目標への道筋,目標,ccus-scale-up,中国,2060,支持,25,10,25,億トン CO2／年（2060年の回収の需要。各機関の研究の幅の上限）,2023年の中国の回収能力は年約400万トンで、2060年の需要の約0.17%
+tsinghua3e-natcommun2024-2060-china-biochar-removal-0-92gt,tsinghua3e-natcommun2024,cn2060-pathways,目標への道筋,目標,carbon-dioxide-removal,中国,2060,支持,0.92,0.43,1.29,十億トン CO2／年（中国のバイオ炭による負の排出の持続可能な技術的な可能量）,2050〜2060年の中国の負の排出の需要は既存の推計の中央値で年1.43十億トン（幅は年0.01〜2.91十億トン）
+unep-gro2024-2060-resource-use-historical-trends,unep-gro2024,historical-trends,現行政策,見込み,material-use-growth,世界,2060,支持,160,,,十億トン（年間の資源の採掘量）,"2020年に1,000億トン"
+unep-gro2024-2060-sustainability-transition,unep-gro2024,sustainability-transition,目標への道筋,目標,circular-economy,世界,2060,支持,30,,,%（2060年の世界の資源の消費量の、これまでの傾向のシナリオに対する減少）,Historical Trends シナリオの2060年
+vtpi-avip2026-2060-half-fleet-autonomous,vtpi-avip2026,view,見立て,見込み,mobility-transformation,世界,2060,条件付き,50,,,%（保有する車に占める自動運転車の比率）,新車の販売に占める比率が50%に達するのは早くても2045年
+worldbank-tdth2012-2060-4c-warming-as-early-as-2060s,worldbank-tdth2012,pledges-not-met,ストレス,幅,climate-warming,世界,2060,支持,4,,,℃（産業革命前からの世界の平均気温の上昇）,2012年時点で約0.8℃
+worldbank-tdth2012-2060-coral-reefs-start-dissolving,worldbank-tdth2012,pledges-not-met,ストレス,幅,ocean-change,海洋,2060,支持,550,,,ppm（大気中の二酸化炭素の濃度）,2012年9月に391ppm超
+ynnu-fenvs2026-2060-china-datacentre-coordinated-minus-28pct,ynnu-fenvs2026,s3,目標への道筋,目標,compute-demand-growth,中国,2060,条件付き,133.1,,,百万トンCO2（2060年の中国全国のデータセンターの電力由来の排出。協調実施の経路）,同じ年の慣性的な拡大（S0）で184.3百万トン
+nasa-2061-halley-return,nasa,fixed,法則・慣性,見込み,astronomical-events,宇宙,2061,支持,76,,,年（平均の公転周期）,前回の近日点通過は1986年2月9日
+au-igr2023-2062-australia-growth-2p2pct,au-igr2023,main,中位・基準,見込み,growth-slowdown,オーストラリア,2062,支持,2.2,,,%（経済成長率、2062〜63年度までの40年間の年平均）,
+un-wpp2024-2062-india-population-peak,un-wpp2024,main,中位・基準,見込み,population-peak,インド,2062,支持,1.7,,,十億人,"2024年に14億5,100万人、2100年に15億500万人（頂点から12%減）"
+ihme-lancet2020-2064-world-population-peak,ihme-lancet2020,main,中位・基準,見込み,population-peak,世界,2064,支持,9.73,8.84,10.9,十億人,2100年に8.79十億人（95%不確実性区間 6.83〜11.8）
+cass2019-2065-china-population-1p17-billion,cass2019,main,中位・基準,見込み,china-trajectory,中国,2065,反対,1.17,,,十億人（中国の総人口）,2029年に14.4億人でピーク、今世紀半ばに13.6億人（同じ推計）
+ipss2023-2065-ageing-rate-38pct,ipss2023,main,中位・基準,見込み,ageing,日本,2065,支持,38.4,35.5,41.0,%（総人口に占める65歳以上の割合）,2020年に28.6%
+ipss2023-2065-japan-population-91-million,ipss2023,main,中位・基準,見込み,population-decline-developed,日本,2065,支持,9159,8570,9885,万人（日本の総人口）,"2020年に1億2,615万人"
+ipss2023-2065-working-age-population-48-million,ipss2023,main,中位・基準,見込み,labor-shortage,日本,2065,支持,4809,4437,5244,万人（15〜64歳人口）,"2020年に7,509万人（総人口の59.5%）"
+pew2015-2065-us-immigrant-share-18pct,pew2015,main,中位・基準,見込み,migration,米国,2065,支持,18,,,%（総人口に占める外国生まれの人の割合）,2015年に14%
+ons-livinglonger2018-2066-uk-65plus-26pct,ons-livinglonger2018,main,中位・基準,見込み,ageing,英国,2066,支持,26,,,%（総人口に占める65歳以上の割合）,"2016年に1,180万人・18%"
+ipss2023-2067-centenarians-exceed-births,ipss2023,main,中位・基準,見込み,health-longevity,日本,2067,支持,50,,,万人（100歳以上人口）,同じ推計で2024年に10万人を超える
+nasa-jpl-2068-apophis-impact-ruled-out,nasa-jpl,fixed,法則・慣性,見込み,space-hazards,世界,2068,反対,100,,,年（衝突の危険が無いとされる期間、少なくとも）,2021年3月のレーダー観測で2029年の位置の不確かさが数百kmから数kmに縮んだ
+bmf-tragfaehigkeit2024-2070-germany-debt-ratio,bmf-tragfaehigkeit2024,main,中位・基準,見込み,debt,ドイツ,2070,支持,140,140,365,%（2070年の一般政府債務の国内総生産比、有利な変種）,有利な変種では2031年に65.3%まで下がったあと上がり続ける
+ceew2022-2070-india-electric-vehicle-share,ceew2022,2040-2070-noccs-highh2,目標への道筋,目標,mobility-transformation,インド,2070,支持,84,,,%（乗用車の販売に占める電気自動車の割合）,貨物トラックの電気自動車の割合は2070年に79%（残りは主に水素）。乗用車・トラック・航空機の燃料に混ぜるバイオ燃料は84%
+ceew2022-2070-india-industry-hydrogen-share,ceew2022,2040-2070-noccs-highh2,目標への道筋,目標,hydrogen,インド,2070,支持,19,,,%（産業のエネルギー使用（熱と原料）に占める水素の割合）,2050年に15%
+ceew2022-2070-india-nuclear-225gw,ceew2022,2040-2070-noccs-highh2,目標への道筋,目標,nuclear-fission,インド,2070,支持,225,,,GW（原子力の発電設備の容量）,2050年に68GW。2015年の発電に占める原子力の割合は2.8%
+ceew2022-2070-india-solar-wind-capacity,ceew2022,2040-2070-noccs-highh2,目標への道筋,目標,energy-transition,インド,2070,支持,5630,,,GW（太陽光の発電設備の容量）,"2050年に1,689GW。風力は2050年に557GW、2070年に1,792GW"
+destatis-bevproj16-2070-germany-high-migration-growth,destatis-bevproj16,high-variant,変種,幅,population-decline-developed,ドイツ,2070,反対,86.5,,,百万人（2070年の総人口、27通りの仮定の上限）,"中位の仮定では2070年に7,470万人"
+destatis-bevproj16-2070-germany-population-decline,destatis-bevproj16,main,中位・基準,見込み,population-decline-developed,ドイツ,2070,支持,74.7,63.9,86.5,百万人（2070年の総人口、中位の仮定）,2024年の人口（すべての仮定の幅のうち、今より増えるのは2通りだけ）
+destatis-bevproj16-2070-germany-working-age-decline,destatis-bevproj16,main,中位・基準,見込み,labor-shortage,ドイツ,2070,支持,41.2,37.1,45.3,百万人（2070年の20〜66歳人口、純移民が中位）,"2024年に5,120万人"
+ec-ageingreport2024-2070-age-related-spending,ec-ar2024,main,中位・基準,見込み,debt,欧州,2070,支持,25.6,25.6,28.3,%（年金・医療・長期介護・教育の公的支出の GDP 比、EU 平均）,2022年に24.4%
+ec-ageingreport2024-2070-labour-force-decline,ec-ar2024,main,中位・基準,見込み,growth-slowdown,欧州,2070,支持,25,,,百万人（2022〜2070年の労働力人口の減少、12%減）,2022年
+ec-ageingreport2024-2070-life-expectancy,ec-ar2024,main,中位・基準,見込み,health-longevity,欧州,2070,支持,86.1,,,歳（男性の出生時の平均寿命。女性は 90.4 歳）,2022年に男性78.4歳、女性84.0歳
+ec-ageingreport2024-2070-pension-benefit-ratio,ec-ar2024,main,中位・基準,見込み,pension-strain,欧州,2070,支持,36,,,%（公的年金の給付率＝平均年金÷平均賃金、EU 平均）,2022年に43%
+ec-ar2024-2070-eu-health-care-healthy-ageing-no-increase,ec-ar2024,healthy-ageing,変種,幅,health-spending-growth,欧州,2070,反対,0,,,ポイント（2022〜2070年の医療の公的支出のGDP比の変化、EU 全体）,2070年の基準の推計で7.3%（2022年は6.9%）
+ec-ar2024-2070-eu-health-care-spending-7p3pct,ec-ar2024,baseline,中位・基準,見込み,health-spending-growth,欧州,2070,支持,7.3,,,%（医療の公的支出のGDP比、EU 全体。長期介護は含まない）,2022年に6.9%
+ec-ar2024-2070-eu-long-term-care-spending-2p6pct,ec-ar2024,baseline,中位・基準,見込み,health-spending-growth,欧州,2070,支持,2.6,,,%（長期介護の公的支出のGDP比、EU 全体）,2022年に1.7%
+iarc-soerjomataram2021-2070-cancer-incidence-doubles,iarc-soerjomataram2021,main,中位・基準,見込み,chronic-disease-burden,世界,2070,支持,2,,,倍（全がんの新規患者数、2020年比）,2020年の新規患者数
+ibge-projpop2024-2070-brazil-elderly-share,ibge-projpop2024,main,中位・基準,見込み,ageing,ブラジル,2070,支持,37.8,,,%（2070年の60歳以上の割合）,2000年に8.7%、2023年に15.6%
+ibge-projpop2024-2070-brazil-life-expectancy,ibge-projpop2024,main,中位・基準,見込み,health-longevity,ブラジル,2070,支持,83.9,,,歳（2070年の出生時の平均寿命、男女計）,2000年に71.1歳、2023年に76.4歳
+ibge-projpop2024-2070-brazil-population-after-peak,ibge-projpop2024,main,中位・基準,見込み,population-peak,ブラジル,2070,支持,199.23,,,百万人（2070年の総人口）,"2041年に2億2,043万人で頂点"
+iea-ccus2020-2070-residual-emissions-offset-removal,iea-ccus2020,sds,目標への道筋,目標,carbon-dioxide-removal,世界,2070,支持,2.9,,,十億トン（実質ゼロの時点で残り、炭素の除去で相殺する二酸化炭素の排出）,
+iea-etp2020-2070-electrolysers-3300gw,iea-etp2020,sds,目標への道筋,目標,hydrogen,世界,2070,支持,3300,,,GW（水電解装置の容量）,2020年に0.2GW
+insee-proj2021-2070-france-high-scenario-growth,insee-proj2021,high,変種,幅,population-peak,フランス,2070,反対,79.1,,,百万人（2070年の総人口）,"2021年に約6,740万人（中央シナリオでは2070年に6,810万人）"
+insee-proj2021-2070-france-population-after-peak,insee-proj2021,main,中位・基準,見込み,population-peak,フランス,2070,支持,68.1,58.0,79.1,百万人（2070年の総人口）,"2021年に約6,740万人、2044年に6,930万人で頂点"
+ipss2023-2070-ageing-rate,ipss2023,main,中位・基準,見込み,ageing,日本,2070,支持,38.7,35.3,42.0,%,2020年に28.6%
+ipss2023-2070-japan-population,ipss2023,main,中位・基準,見込み,population-decline-developed,日本,2070,支持,8700,8024,9549,万人,"2020年に1億2,615万人"
+ipss2023-2070-life-expectancy,ipss2023,main,中位・基準,見込み,health-longevity,日本,2070,支持,91.94,,,年（女性の平均寿命。男性は85.89年）,2020年に女性87.72年・男性81.58年
+ipss2023-2070-working-age-population,ipss2023,main,中位・基準,見込み,population-decline-developed,日本,2070,支持,4535,4087,5067,万人,"2020年に7,509万人（総人口の59.5%）"
+jcer-ltf2025-2070-reform-agi-gdp-4th,jcer-ltf2025,reform,変種,幅,agi,日本,2070,支持,4,,,位（2070年代の日本のGDPの世界順位）,総人口は1億人規模。標準シナリオでは2075年に11位
+lbnl-globus2024-2070-building-stock-growth,lbnl-globus2024,no-retrofit,現行政策,見込み,material-use-growth,世界,2070,支持,313,,,十億m²（2070年の途上国の6つの経済の建物の床面積。2020年の約2.2倍）,"2020年。先進国の8つの経済は2070年に約1.4倍の1,000億m²。世界全体は2070年に5,404億m²"
+lbnl-globus2024-2070-renovation-cuts-new-construction,lbnl-globus2024,tech-econ-potential,目標への道筋,目標,material-use-growth,世界,2070,条件付き,57,,,十億m²（2021〜2070年に改修によって減る世界の新築の床面積）,
+lshtm-colongonzalez2021-2070-malaria-dengue-risk,lshtm-colongonzalez2021,main,中位・基準,見込み,vector-borne-disease-spread,世界,2070,支持,4.7,,,十億人（1970〜1999年と比べて増える、危険にさらされる人）,1970〜1999年。マラリアは2071〜2078年に最大約47億人増
+metoffice-ukcp18-2070-uk-hot-spells,metoffice-ukcp18,main,中位・基準,見込み,extreme-weather,英国,2070,支持,4.1,,,回／年（最高気温30℃超が2日以上続く熱波の起こる回数）,今は年0.20回。2070年の夏の降水は-45〜+5%、冬は-3〜+39%
+metoffice-ukcp18-2070-uk-summer-warming,metoffice-ukcp18,main,中位・基準,見込み,climate-warming,英国,2070,支持,5.1,1.3,5.1,℃（2070年の英国の夏の平均気温の上昇。10〜90%の確率の幅の上端）,冬は0.6〜3.8℃。2070年代の暑い夏の日の気温は3.8〜6.8℃上昇
+mullerbostrom2016-2070-superintelligence-within-30-years,muller-bostrom2016,expert,見立て,見込み,agi,世界,2070,支持,75,10,,%（人並みの機械知能の実現から30年以内に超知能が現れる確率、全回答者の中央値）,2年以内の確率は中央値10%
+noaa-vanhooidonk2016-2070-coral-annual-severe-bleaching,noaa-vanhooidonk2016,main,中位・基準,見込み,ocean-change,海洋,2070,支持,75,,,%（2070年より前に毎年の深刻な白化の状態に入るサンゴ礁の割合の下限）,排出が中程度の経路（RCP4.5）は、多い経路（RCP8.5）より毎年の深刻な白化の始まりを世界平均で11年遅らせる
+pew2026-2070-europe-muslim-share-migration,pew2026,main,中位・基準,見込み,migration,欧州,2070,支持,13,,,%（欧州の人口に占めるイスラム教徒の割合）,2020年に6%。移住がない場合の2070年は9%
+pew2026-2070-muslims-largest-religious-group,pew2026,main,中位・基準,見込み,africa-population-growth,世界,2070,支持,36,,,%（世界人口に占めるイスラム教徒の割合）,2020年に26%。2070年のイスラム教徒は36億人超、キリスト教徒は30億人弱（29%）
+pew2026-2070-unaffiliated-share-declines,pew2026,main,中位・基準,見込み,secularization,世界,2070,反対,17,,,%（世界人口に占める無宗教の人の割合）,2020年に24%
+pew2026-2070-us-christians-below-half,pew2026,main,中位・基準,見込み,secularization,米国,2070,支持,41,,,%（米国の人口に占める無宗教の人の割合）,北米のキリスト教徒の割合は2020年の63%から2070年に46%へ
+pku-qiao2024-2070-china-ageing-dependency,pku-qiao2024,main,中位・基準,見込み,ageing,中国,2070,支持,41.3,,,%（2070年の65歳以上の割合、中位）,2020年に13.5%
+pku-qiao2024-2070-china-life-expectancy,pku-qiao2024,main,中位・基準,見込み,health-longevity,中国,2070,支持,93.63,89.01,94.51,歳（2070年の女性の出生時の平均寿命、中位）,2020年に女性80.88歳・男性75.37歳
+pku-qiao2024-2070-china-population-decline,pku-qiao2024,main,中位・基準,見込み,population-decline-developed,中国,2070,支持,1045.76,959.92,1207.97,百万人（2070年の総人口、中位）,"2020年11月に14億1,178万人"
+uarizona-romanpalacios2020-2070-species-loss,uarizona-romanpalacios2020,main,中位・基準,見込み,biodiversity-loss,世界,2070,支持,30,16,30,%（538種のうち、調査地の範囲で絶滅すると見込まれる種の割合。排出が多い場合）,移動による逃げ方だけを考えると57〜70%。最も極端な気候モデルでは55%
+unibas-borrelli2020-2070-global-soil-erosion,unibas-borrelli2020,main,中位・基準,見込み,soil-degradation,世界,2070,支持,66,30,66,%（2015年と比べた世界の水による土壌の侵食の増加。気候の変化による分の上端）,2015年。土地利用の変化だけでは SSP1-RCP2.6 で10%減、SSP2-RCP4.5 で2%増、SSP5-RCP8.5 で10%増
+xu2020-2070-human-climate-niche-3-5-billion,xu2020,rcp85-ssp3,別の未来像,幅,heat-exposure,世界,2070,支持,3.5,,,十億人（年平均気温29℃以上の土地に暮らす人）,年平均気温29℃以上の土地は現在の陸地の0.8%（主にサハラ）で、2070年に19%へ広がる
+xu2020-2070-human-climate-niche-rcp26-1-5-billion,xu2020,rcp26-ssp3,別の未来像,幅,heat-exposure,世界,2070,条件付き,1.5,,,十億人（人の住む気候の範囲に収まるために理論上移る必要がある人）,排出が多い経路（RCP8.5）では約35億人
+abs-popproj2023-2071-australia-ageing,abs-popproj2023,main,中位・基準,見込み,ageing,オーストラリア,2071,支持,25,25,27,%（2071年の65歳以上の割合、下限）,2022年に17%
+abs-popproj2023-2071-australia-population-growth,abs-popproj2023,main,中位・基準,見込み,population-peak,オーストラリア,2071,反対,39.2,34.3,45.9,百万人（2071年の総人口、中位）,"2022年6月末に2,601万人"
+abs-popproj2023-2071-australia-zero-migration-decline,abs-popproj2023,zero-nom,変種,幅,population-peak,オーストラリア,2071,支持,23.93,,,百万人（2071年の総人口、純海外移動ゼロ）,"2022年6月末に2,601万人（中位の系列では2071年に3,920万人）"
+usfs-brown2019-2071-us-water-shortage-basins,usfs-brown2019,main,中位・基準,見込み,water-stress,米国,2071,支持,96,,,流域（全米204の流域のうち、月ごとの水不足が見込まれる数の上限）,全米48州の204の流域
+ipcc-ar6wg3-2070-net-zero-co2-2c-pathways,ipcc-ar6wg3,c3,目標への道筋,目標,carbon-neutrality,世界,2072,条件付き,890,640,1160,十億トン（2020年から実質ゼロまでの二酸化炭素の累積の純排出）,"1.5℃に抑える経路（C1）では2050年代前半に実質ゼロ、累積の純排出は5,100億トン"
+kostat-popproj2023-2072-korea-elderly-share,kostat-popproj2023,main,中位・基準,見込み,ageing,韓国,2072,支持,47.7,,,%（2072年の65歳以上の割合、中位）,2022年に17.4%
+kostat-popproj2023-2072-korea-life-expectancy,kostat-popproj2023,main,中位・基準,見込み,health-longevity,韓国,2072,支持,91.1,89.7,92.2,歳（2072年の出生時の平均寿命、男女計、中位）,2022年に82.7歳
+kostat-popproj2023-2072-korea-population-decline,kostat-popproj2023,main,中位・基準,見込み,population-decline-developed,韓国,2072,支持,36.22,30.17,42.82,百万人（2072年の総人口、中位）,"2022年に5,167万人"
+nabo-ltfo2025-2072-korea-national-debt,nabo-ltfo2025,main,中位・基準,見込み,debt,韓国,2072,支持,173.0,,,%（2072年の国家債務の国内総生産比）,2025年に47.8%
+nabo-ltfo2025-2072-korea-pension-funds-deficit,nabo-ltfo2025,main,中位・基準,見込み,pension-strain,韓国,2072,支持,63.3,,,%（2072年の国民年金基金と私学年金基金の累積赤字の国内総生産比）,
+gs-path2075-2075-china-largest-economy,gs-path2075,main,中位・基準,見込み,china-overtakes-us,世界,2075,支持,52.5,,,兆米ドル（2075年のインドの実質国内総生産）,
+jcer-ltf2025-2075-dac-cost-floor,jcer-ltf2025,reform,変種,幅,carbon-neutrality,日本,2075,条件付き,13000,,,円/トン-CO2（2075年のDAC費用の下限）,
+jcer-ltf2025-2075-japan-gdp-11th,jcer-ltf2025,standard,中位・基準,見込み,population-decline-developed,日本,2075,支持,11,,,位（2075年の日本の実質GDPの世界順位）,1人当たりGDPの順位は45位
+jcer-ltf2025-2075-no-us-china-reversal,jcer-ltf2025,standard,中位・基準,見込み,china-overtakes-us,世界,2075,反対,1.4,,,倍（2075年のBRICS10の実質GDPの米国に対する比）,
+mri-humanoid2026-2075-household-humanoid-half,mri-humanoid2026,main,中位・基準,見込み,automation-robotics,日本,2075,支持,2400,,,万台（国内で稼働する家庭用ヒューマノイドロボット）,2050年ごろに稼働約500万台・全世帯の約1割（年間販売80万台）。成熟期の年間新規販売は約260万台
+obr-frs2026-2075-ai-reduced-labour-share-20pct,obr-frs2026,reduced-labour-share,変種,幅,work-transformation,英国,2075,支持,20,,,%（GDP に占める賃金・給与の割合、2075-76 年度）,2030-31年度は40%。基準のシナリオでは2075-76年度も40%
+pwbm-genai2025-2075-gdp-level-3-7pct,pwbm-genai2025,baseline,中位・基準,見込み,ai-diffusion,米国,2075,条件付き,3.7,,4.4,%（生成AIが無い道筋に対するGDP・全要素生産性の水準の上乗せ）,生成AIが無い道筋（上乗せ0%）
+tsukuba-kusaka2012-2075-tokyo-osaka-nagoya-heat-stress,tsukuba-kusaka2012,main,中位・基準,見込み,heat-exposure,日本,2075,支持,62,54,67,%（東京で暑さ指数（WBGT）により激しい屋外の運動を控えるべき日中の時間の割合）,2000年代は30%。8月の平均気温の上昇は約2.3℃
+herp-2076-chishima-trench-m8-8,herp,main,中位・基準,見込み,geologic-hazards,日本,2076,支持,60,10,60,%（今後50年以内の発生確率の上限）,今後10年以内は2%〜10%、30年以内は7%〜40%。算定基準日は2026年1月1日
+herp-2076-nankai-trough-m8-9,herp,main,中位・基準,見込み,geologic-hazards,日本,2076,支持,90,60,,%（今後50年以内の発生確率）,今後30年以内は60%〜90%程度以上（すべり量依存BPTモデル）、20%〜50%（BPTモデル）。算定基準日は2026年1月1日
+herp-2076-sagami-trough-m7,herp,main,中位・基準,見込み,geologic-hazards,日本,2076,支持,80,,,%（今後50年以内の発生確率）,今後10年以内は30%程度、30年以内は70%程度。算定基準日は2026年1月1日
+sass2024-2077-china-elderly-outnumber-working-age,sass2024,main,中位・基準,見込み,china-trajectory,中国,2077,反対,137,,,人（2100年の生産年齢人口100人あたりの高齢者）,現在は生産年齢人口100人あたり21人
+un-wpp2024-2078-older-persons-outnumber-children,un-wpp2024,main,中位・基準,見込み,ageing,世界,2078,支持,2.2,,,十億人（65歳以上）,同じ時期の18歳未満の人数
+microsoft-sqlserver-2079-smalldatetime-limit,microsoft-sqlserver,fixed,法則・慣性,見込み,digital-time-limits,世界,2079,支持,2079,,,年（表せる最後の日は6月6日）,表せる範囲は1900年1月1日〜2079年6月6日
+census2023-2080-us-population-peak,census2023,main,中位・基準,見込み,population-peak,米国,2080,支持,370,,,百万人,2100年は366百万人。2022年から2100年までの増加は9.7%
+iiasa-wic2023-2080-world-population-peak,iiasa-wic2023,main,中位・基準,見込み,population-peak,世界,2080,支持,10.13,,,十億人,"2100年に98億8,000万人。2018年版（WIC2018）は2070年に97億人で頂点、2100年に93億人"
+marani2021-2080-covid-scale-pandemic-likely,marani2021,main,中位・基準,見込み,pandemic-risk,世界,2080,支持,2,,,%（新型コロナ級の流行が1年に起きる確率）,スペインかぜ級の流行は1600年以降で年0.27〜1.9%、現在の平均の再来間隔は400年（332〜489年）
+nea-iaea-redbook2024-2080-cumulative-uranium-demand-exceeds-resources,nea-iaea-redbook2024,main,中位・基準,見込み,resource-scarcity,世界,2080,支持,7934500,,,トンU（2023年1月1日時点の確認された回収可能資源、1キログラムあたり260ドル以下）,低需要ケースでは2110年代に上回る
+shell-ess2026-2080-surge,shell-ess2026,surge,別の未来像,幅,carbon-neutrality,世界,2080,支持,2.0,,,2100年の産業革命前からの気温の上昇（℃）,産業革命前
+un-wpp2024-2084-world-population-peak,un-wpp2024,main,中位・基準,見込み,population-peak,世界,2084,支持,10.3,,,十億人,2024年に82億人
+skb-forsmark-2085-spent-fuel-repository-fully-extended,skb-forsmark,plan,計画・目標,目標,nuclear-waste,スウェーデン,2085,支持,60,,,km超（完成時の坑道の長さ）,
+ucs-killerheat2019-2085-180-million-30-days-heat-index-105f,ucs-killerheat2019,no-action,別の未来像,幅,heat-exposure,米国,2085,支持,180,,,百万人（熱指数が華氏105度を超える日が年30日以上ある人。2010年の人口で固定）,1971〜2000年の平均で100万人未満
+ucs-killerheat2019-2085-rapid-action-halves-105f-days,ucs-killerheat2019,rapid-action,目標への道筋,目標,heat-exposure,米国,2085,条件付き,85,,,都市圏（人口5万人以上の481都市圏のうち、熱指数が華氏105度を超える日が年30日以上ある都市圏）,1971〜2000年の平均で3都市圏。行動しない場合（RCP8.5）の今世紀後半は292都市圏
+musk2017-2093-mars-self-sustaining-city,musk2017,plan,計画・目標,目標,space-mass-settlement,宇宙,2093,支持,1000000,,,人（自立した都市・文明に要るとする火星の人口）,1隻100人、2年に1度の打ち上げの機会
+cn-nc4-2095-crop-yield-decline,cn-nc4,main,中位・基準,見込み,food-system,中国,2095,支持,20,,,%以上（2090年代の作物の収量の減少、二酸化炭素の施肥効果を考えない場合）,2020年代に4%、2050年代に10%の減少（同じ条件）
+jnu-yang2021-2095-china-heat-mortality-rcp85,jnu-yang2021,rcp85,別の未来像,幅,heat-exposure,中国,2095,支持,5.5,0.5,9.9,%（非事故死のうち暑さによる超過死亡の割合）,2010年代に1.9%
+medicare-tr2025-2099-medicare-cost-illustrative-alternative,medicare-tr2025,illustrative-alternative,変種,幅,ageing,米国,2099,支持,8.8,,,%（メディケアの支出のGDP比）,2049年は6.7%。現行の法律どおりの推計では2099年に約6.7%
+medicare-tr2025-2099-medicare-cost-share-gdp,medicare-tr2025,main,中位・基準,見込み,ageing,米国,2099,支持,6.7,,,%（メディケアの支出のGDP比）,2024年は3.8%、2049年は6.2%
+cas-xu2025-2100-china-water-erosion-up-26pct-ssp585,cas-xu2025,ssp585,別の未来像,幅,soil-degradation,中国,2100,支持,25.9,,,%（2010年と比べた中国の水による土壌の侵食の総量の増加、SSP5-8.5）,同じ年の排出が少ない経路（SSP1-2.6）では9.9%の増加。今の侵食は総量で年約140億t（14.0Pg）
+census2023-2100-us-ageing-65plus-share,census2023,main,中位・基準,見込み,ageing,米国,2100,支持,29.1,27.4,35.6,%（65歳以上の人口の割合）,年齢の中央値は2022年の38.9歳から2100年に47.9歳へ
+census2023-2100-us-foreign-born-share,census2023,main,中位・基準,見込み,migration,米国,2100,支持,19.5,0.3,24.4,%（外国生まれの人の割合）,2022年は13.9%
+census2023-2100-us-population-high-immigration,census2023,high-immigration,変種,幅,population-peak,米国,2100,反対,435,,,百万人,中位推計の2100年は366百万人
+census2023-2100-us-population-zero-immigration,census2023,zero-immigration,変種,幅,population-decline-developed,米国,2100,支持,226,,,百万人,2022年の推計人口より約107百万人少ない
+christensen2009-2100-most-babies-reach-100,christensen2009,main,中位・基準,見込み,radical-life-extension,世界,2100,支持,50,,,%超（2000年以降に生まれた子のうち100歳を迎える割合）,
+clare-crm2026-2100-subsea-cable-trawling-exposure,clare-crm2026,main,中位・基準,見込み,subsea-cable-risk,海洋,2100,支持,34600,,,km（2100年までに新たに底引き網漁にさらされる既存の海底ケーブルの長さ。SSP4-6.0）,"底引き網漁の頻度が上がる区間は約15万7,000km。ケーブルの長さで重みを付けた底引き網漁の頻度は世界全体で11.2%下がる"
+cn-nc4-2100-china-extremes-precipitation,cn-nc4,main,中位・基準,見込み,extreme-weather,中国,2100,支持,,2,10,%（21世紀末の全国平均の年降水量の増加幅）,極端現象の変化は1995〜2014年の平均との比較（高排出の経路の図）
+cn-nc4-2100-china-warming-by-scenario,cn-nc4,main,中位・基準,見込み,climate-warming,中国,2100,支持,,2.2,3.4,℃（2081〜2100年の年平均気温の変化、中位の経路SSP2-4.5、図の色の目盛りの範囲）,基準の期間は図に明記なし。SSP1-2.6では約1.3〜2.0℃、SSP5-8.5では約4〜6.8℃（同じ図の目盛り）
+dnv-eto2026-2100-warming-2-3c,dnv-eto2026,main,中位・基準,見込み,climate-warming,世界,2100,支持,2.3,,,2100年の産業革命前からの気温の上昇（℃）,産業革命前
+earth4all2025-2100-giant-leap-below-2c,earth4all2025,giant-leap,目標への道筋,目標,climate-warming,世界,2100,反対,2.0,,,産業革命前からの気温の上昇（℃、これ未満に抑える）,産業革命前
+earth4all2025-2100-tltl-warming-above-2c,earth4all2025,tltl,現行政策,見込み,climate-warming,世界,2100,支持,2.0,,,産業革命前からの気温の上昇（℃、これを大きく上回る）,産業革命前
+eurostat-europop2025-2100-eastern-southern-decline,eurostat-europop2025,main,中位・基準,見込み,population-decline-developed,欧州,2100,支持,-33.9,-33.9,36.4,%（2025年比の人口の増減。減少が最も大きいラトビア）,2025年（増加が最も大きいのはルクセンブルクの +36.4%）
+eurostat-europop2025-2100-eu-population,eurostat-europop2025,main,中位・基準,見込み,population-decline-developed,欧州,2100,支持,398.8,,,百万人（EU 27 か国の人口）,2025年に451.8百万人（2050年は445.0百万人）
+eurostat-europop2025-2100-old-age-dependency,eurostat-europop2025,main,中位・基準,見込み,ageing,欧州,2100,支持,61.9,,,%（老年人口指数＝65歳以上の人口÷15〜64歳の人口）,2025年に34.4%
+fhi-gcrsurvey2008-2100-extinction-19pct,fhi-gcrsurvey2008,expert,見立て,見込み,existential-risk,世界,2100,支持,19,,,%（2100年までに人類が絶滅する確率、中央値）,
+gerland-raftery-science2014-2100-population-stabilization-unlikely,gerland-raftery-science2014,main,中位・基準,見込み,population-peak,世界,2100,反対,80,,,%（2100年の世界人口が96億〜123億人の間に入る確率）,2014年に72億人
+hao2019-2100-lithium-cumulative-demand-exceeds-reserves,hao2019,d2,別の未来像,幅,resource-scarcity,世界,2100,支持,39.9,,,百万トン（2000〜2100年のリチウムの正味の累積需要。回収・リサイクルで賄う分を除く）,"埋蔵量は1,400万トン、特定された資源量は6,200万トン"
+iea-nzroadmap2023-2100-delayed-action-5gt-removal,iea-nzroadmap2023,delayed-action,ストレス,幅,carbon-dioxide-removal,世界,2100,条件付き,5,,,ギガトン二酸化炭素/年（除去量、ほぼ）,
+iea-weo2025-2100-cps-warming-near-3c,iea-weo2025,cps,現行政策,見込み,carbon-neutrality,世界,2100,反対,3,,,℃（産業革命前からの気温上昇、ほぼ）,2024年のエネルギー由来の二酸化炭素排出は約38ギガトン
+iea-weo2025-2100-nze-warming-back-below-1-5c,iea-weo2025,nze,目標への道筋,目標,carbon-neutrality,世界,2100,支持,1.5,,,℃（2100年の気温上昇の上限）,ピークの気温上昇は数十年にわたり1.5℃を超える
+iea-weo2025-2100-steps-warming-2-5c,iea-weo2025,steps,現行政策,見込み,carbon-neutrality,世界,2100,反対,2.5,,,℃（産業革命前からの気温上昇）,2024年のエネルギー由来の二酸化炭素排出は約38ギガトン、2050年に30ギガトン未満
+ihme-lancet2020-2100-countries-population-halve,ihme-lancet2020,main,中位・基準,見込み,population-decline-developed,世界,2100,支持,23,,,か国（2017年比で人口が50%以上減る国）,2017年の各国の人口
+ihme-lancet2020-2100-slower-scenario-population-growth,ihme-lancet2020,slower-sdg,変種,幅,population-peak,世界,2100,反対,13.6,10.7,17.7,十億人,参照シナリオでは2100年に8.79十億人
+ihme-lancet2020-2100-sub-saharan-africa-population,ihme-lancet2020,main,中位・基準,見込み,africa-population-growth,アフリカ,2100,支持,3.07,2.48,3.84,十億人（サハラ以南アフリカ）,ナイジェリアは2100年に7.91億人（95%不確実性区間 5.94億〜10.56億人）
+ihme-lancet2024-2100-fertility-below-replacement,ihme-lancet2024,main,中位・基準,見込み,population-peak,世界,2100,支持,1.59,1.25,1.96,合計特殊出生率（世界）,2050年に1.83（1.59〜2.08）。人口置換水準を上回る国は2050年に49（24.0%）、2100年に6（2.9%）
+ihme-lancet2024-2100-sub-saharan-africa-births-share,ihme-lancet2024,main,中位・基準,見込み,africa-population-growth,アフリカ,2100,支持,54.3,47.1,59.5,%（世界の出生数に占めるサハラ以南アフリカの割合）,2050年に41.3%。南アジアは2021年の24.8%から2100年に7.1%へ
+imf-weo2025apr-2100-growth-2pt-lower-india-largest-drag,imf-weo2025apr,main,中位・基準,見込み,growth-slowdown,世界,2100,支持,-2,,,ポイント（世界の実質経済成長率の低下、2025〜2100年）,2016〜2018年の平均の成長率。うち人口の要因は1.1ポイント。インドの人口の要因による押し下げは約2.8ポイント
+ipbes-ga2019-2100-fish-biomass-decline,ipbes-ga2019,main,中位・基準,見込み,ocean-change,海洋,2100,支持,,3,25,%（魚類の生物量の減少率）,現在の魚類の生物量
+ipcc-ar6-2100-extreme-sea-level-annual,ipcc-ar6,main,中位・基準,見込み,sea-level-rise,世界,2100,支持,50,,,%超（100年に1度の極端な高海面が毎年起きる検潮所の割合）,最近まで100年に1度の頻度
+ipcc-ar6-2100-extremes-at-1-5c,ipcc-ar6,gwl15,別の未来像,幅,extreme-weather,世界,2100,支持,8.6,4.3,10.7,倍（50年に1度の陸の猛暑の頻度、1850〜1900年比）,現在（約1°Cの昇温）で4.8倍
+ipcc-ar6-2100-extremes-at-4c,ipcc-ar6,gwl4,別の未来像,幅,extreme-weather,世界,2100,支持,39.2,27.0,41.4,倍（50年に1度の陸の猛暑の頻度、1850〜1900年比）,現在（約1°Cの昇温）で4.8倍
+ipcc-ar6-2100-sea-level-ssp1-19,ipcc-ar6,ssp119,別の未来像,幅,sea-level-rise,世界,2100,支持,,0.28,0.55,m,1995〜2014年の平均の海面
+ipcc-ar6-2100-sea-level-ssp5-85,ipcc-ar6,ssp585,別の未来像,幅,sea-level-rise,世界,2100,支持,,0.63,1.01,m,1995〜2014年の平均の海面
+ipcc-ar6-2100-warming-ssp1-19,ipcc-ar6,ssp119,別の未来像,幅,climate-warming,世界,2100,反対,1.4,1.0,1.8,°C（1850〜1900年比、2081〜2100年の平均）,2041〜2060年に1.6°C
+ipcc-ar6-2100-warming-ssp1-26,ipcc-ar6,ssp126,別の未来像,幅,climate-warming,世界,2100,条件付き,1.8,1.3,2.4,°C（1850〜1900年比、2081〜2100年の平均）,2041〜2060年に1.7°C
+ipcc-ar6-2100-warming-ssp2-45,ipcc-ar6,ssp245,別の未来像,幅,climate-warming,世界,2100,支持,2.7,2.1,3.5,°C（1850〜1900年比、2081〜2100年の平均）,2041〜2060年に2.0°C
+ipcc-ar6-2100-warming-ssp3-70,ipcc-ar6,ssp370,別の未来像,幅,climate-warming,世界,2100,支持,3.6,2.8,4.6,°C（1850〜1900年比、2081〜2100年の平均）,2041〜2060年に2.1°C
+ipcc-ar6-2100-warming-ssp5-85,ipcc-ar6,ssp585,別の未来像,幅,climate-warming,世界,2100,支持,4.4,3.3,5.7,°C（1850〜1900年比、2081〜2100年の平均）,2041〜2060年に2.4°C
+ipcc-ar6-wg1-2100-large-volcanic-eruption,ipcc-ar6-wg1,main,中位・基準,見込み,geologic-hazards,世界,2100,支持,,66,100,%（21世紀中に少なくとも1回起きる確率。IPCCの「可能性が高い」＝66〜100%）,過去2500年の復元では、-1 W/m²より強い負の放射強制力をもたらす噴火は平均して百年に2回
+jinkosenryaku-vision2100-2100-ageing-reversal,jinkosenryaku-vision2100,case-b,目標への道筋,目標,ageing,日本,2100,反対,30,,,％（2100年の高齢化率）,頂点は2054年の36％。出生率が現状程度（1.36）のままなら2100年も40％で高止まり
+jinkosenryaku-vision2100-2100-population-80m,jinkosenryaku-vision2100,plan,計画・目標,目標,population-decline-developed,日本,2100,条件付き,8000,,,万人（2100年の総人口の目標）,現状の傾向が続く場合（将来推計の中位、合計特殊出生率1.36）は2100年に6300万人。2023年は1億2400万人
+jma-ccj2025-2100-heavy-rain,jma-ccj2025,main,中位・基準,見込み,extreme-weather,日本,2100,支持,3.0,1.8,,倍（1時間降水量50mm以上の年間発生回数）,20世紀末の年間発生回数
+jma-ccj2025-2100-ocean-acidification,jma-ccj2025,main,中位・基準,見込み,ocean-change,日本,2100,支持,-0.29,-0.36,-0.29,pH の変化（20世紀末との比較）,20世紀末の日本周辺海域の表面海水のpH
+jma-ccj2025-2100-sea-level,jma-ccj2025,main,中位・基準,見込み,sea-level-rise,日本,2100,支持,0.68,0.4,,m,1986〜2005年の平均
+jma-ccj2025-2100-temperature-2c,jma-ccj2025,main,中位・基準,見込み,climate-warming,日本,2100,条件付き,1.4,,,℃（20世紀末からの上昇）,20世紀末の日本の年平均気温。同じシナリオの世界の年平均気温の上昇は約1.1℃
+jma-ccj2025-2100-temperature-4c,jma-ccj2025,main,中位・基準,見込み,climate-warming,日本,2100,支持,4.5,,,℃（20世紀末からの上昇）,20世紀末の日本の年平均気温。同じシナリオの世界の年平均気温の上昇は約3.7℃
+jrc-pesetaiv-2100-coastal-flood-damage,jrc-pesetaiv,main,中位・基準,見込み,sea-level-rise,欧州,2100,支持,240,,,十億ユーロ／年（EU と英国の沿岸洪水の被害額）,現在は年14億ユーロ
+jrc-pesetaiv-2100-heatwave-exposure,jrc-pesetaiv,main,中位・基準,見込み,heat-exposure,欧州,2100,支持,300,100,300,百万人／年（今の基準で「強い」熱波にさらされる欧州の人、3℃の場合）,"現在の気候で年約1,000万人"
+jrc-pesetaiv-2100-river-flood-damage,jrc-pesetaiv,main,中位・基準,見込み,extreme-weather,欧州,2100,支持,6,,,倍（河川洪水の直接の被害額、現在比）,現在（金額はページに示されていない）
+mit-gco2025-2100-accelerated-actions-1-56c,mit-gco2025,accelerated-actions,目標への道筋,目標,climate-warming,世界,2100,反対,1.56,,,℃（1850〜1900年からの世界の地上気温の上昇、推計の集まりの中央値）,同じ年の Current Trends（今の措置をそのまま延ばす道筋）では2.74℃
+mit-gco2025-2100-current-trends-2-74c,mit-gco2025,current-trends,現行政策,見込み,climate-warming,世界,2100,支持,2.74,,,℃（1850〜1900年からの世界の地上気温の上昇、推計の集まりの中央値）,同じ年の Accelerated Actions（パリ協定の長期目標に沿う削減）では1.56℃
+morris2011-2100-east-retakes-lead,morris2011,view,見立て,見込み,economic-power-shift,世界,2100,支持,5000,,,点（今世紀末の社会発展指数の見込み）,過去1万5000年で指数は900点まで上がった
+ngfs2024-2100-current-policies-3c,ngfs2024,current-policies,現行政策,見込み,carbon-neutrality,世界,2100,反対,3.0,,,℃（今世紀末の気温上昇、モデルの平均）,ピークも3.0℃
+ngfs2024-2100-delayed-transition-1-7c,ngfs2024,delayed-transition,ストレス,幅,carbon-neutrality,世界,2100,条件付き,1.7,,,℃（今世紀末の気温上昇、モデルの平均）,ピークは1.8℃
+ngfs2024-2100-fragmented-world-2-4c,ngfs2024,fragmented-world,ストレス,幅,carbon-neutrality,世界,2100,反対,2.4,,,℃（今世紀末の気温上昇、モデルの平均）,ピークも2.4℃
+ngfs2024-2100-low-demand-1-1c,ngfs2024,low-demand,目標への道筋,目標,carbon-neutrality,世界,2100,支持,1.1,,,℃（今世紀末の気温上昇、モデルの平均）,ピークは1.6℃
+ngfs2024-2100-ndcs-2-3c,ngfs2024,ndcs,約束の実現,目標,carbon-neutrality,世界,2100,反対,2.3,,,℃（今世紀末の気温上昇、モデルの平均）,ピークも2.3℃
+noaa-slr2022-2100-us-sea-level-warming-levels,noaa-slr2022,main,中位・基準,見込み,sea-level-rise,米国,2100,支持,0.5,,,メートル（2000年比の米国の平均の海面上昇）,2000年の海面。超える確率は2℃で50%、3℃超で82%、5℃超で99%超
+olshansky-natureaging2024-2100-radical-life-extension-implausible,olshansky-natureaging2024,main,中位・基準,見込み,radical-life-extension,世界,2100,反対,15,,,%（2019年生まれの女性のうち100歳まで生きる人の割合の上限の目安）,男性は5%。調べた集団の平均は女性5.1%・男性1.8%
+parker-natsustain2025-2100-leo-carrying-capacity-minus-50-66pct,parker-natsustain2025,main,中位・基準,見込み,space-hazards,宇宙,2100,支持,50,50,66,"%（2100年の高度200〜1,000kmの衛星の収容力の減少の幅の下限。温室効果ガスが2000年の水準のままの場合との比較）",温室効果ガスの濃度が2000年の水準のまま変わらない場合の収容力
+rhg-rco2026-2100-warming-2-9c-baseline,rhg-rco2026,baseline,現行政策,見込み,climate-warming,世界,2100,支持,2.9,2.3,3.4,℃（今世紀末の世界の平均気温の上昇、確率的な推計の平均）,
+sass2024-2100-china-population-525-million,sass2024,low,変種,幅,china-trajectory,中国,2100,反対,525,,,百万人（中国の総人口）,現在の約14億人。生産年齢人口は2014年のピークの約5分の1の2.1億人へ
+shell-ess2026-2100-archipelagos,shell-ess2026,archipelagos,別の未来像,幅,climate-warming,世界,2100,支持,2.5,,,2100年の産業革命前からの気温の上昇（℃）,産業革命前
+shell-ess2026-2100-horizon,shell-ess2026,horizon,目標への道筋,目標,climate-warming,世界,2100,反対,1.5,,1.7,2100年の産業革命前からの気温の上昇（℃、これを大きく下回る）,産業革命前（頭打ちの水準は約1.7℃）
+treasury-fr2025-2100-us-debt-to-gdp,treasury-fr2025,main,中位・基準,見込み,debt,米国,2100,支持,576,,,%（市中保有の連邦債務のGDP比）,2025会計年度末は99%
+un-wpp2024-2100-china-population,un-wpp2024,main,中位・基準,見込み,population-decline-developed,中国,2100,支持,633,,,百万人,"2024年に14億1,900万人、2054年に12億1,500万人"
+un-wpp2024-2100-europe-population,un-wpp2024,main,中位・基準,見込み,population-decline-developed,欧州,2100,支持,592,,,百万人,"2024年に7億4,500万人、2054年に6億9,300万人"
+un-wpp2024-2100-japan-population,un-wpp2024,main,中位・基準,見込み,population-decline-developed,日本,2100,支持,77,,,百万人,"2024年に約1億2,400万人"
+un-wpp2024-2100-sub-saharan-africa-population,un-wpp2024,main,中位・基準,見込み,africa-population-growth,アフリカ,2100,支持,3.3,2.7,4.5,十億人,2054年に22億人（2024年から79%増）
+vu-sspineq2026-2100-east-asia-gini-rises,vu-sspineq2026,ssp-set,シナリオの幅,見込み,inequality,アジア,2100,支持,38,31,,東アジアの所得のジニ係数（0〜100。SSP4 の値、図から読んだ値）,2020年代に約28（図から読んだ値）
+vu-sspineq2026-2100-median-country-gini-falls,vu-sspineq2026,ssp-set,シナリオの幅,見込み,inequality,世界,2100,反対,38,33,43,各国の所得のジニ係数の中央値（0〜100）,2010年以降の実績の中央値は約43（図から読んだ値）
+wei2020-2100-arctic-routes-year-round-ssp585,wei2020,main,中位・基準,見込み,polar-arctic,北極・南極,2100,支持,12,,,1年のうち中程度の耐氷船（PC6相当）が北極海の航路を通れる月数,2015年は約5か月（おおむね8〜12月）
+wei2020-2100-arctic-season-7-5-months-ssp126,wei2020,main,中位・基準,見込み,polar-arctic,北極・南極,2100,条件付き,7.5,7.5,9,1年のうち中程度の耐氷船（PC6相当）が北極海の航路を通れる月数,2015年は約5か月。中間的な SSP2-4.5 では約9か月。北極点の近くを通る航路を9月に通れる確率は SSP1-2.6 で14.7%、SSP2-4.5 で29.2%
+xpt2023-2100-extinction-experts,xpt2023,expert,見立て,見込み,existential-risk,世界,2100,支持,6,,,%（2100年までに人類が絶滅する確率、中央値）,同じ大会の超予測者は1%
+xpt2023-2100-extinction-superforecasters,xpt2023,expert,見立て,見込み,existential-risk,世界,2100,反対,1,,,%（2100年までに人類が絶滅する確率、中央値）,同じ大会の分野の専門家は6%
+microsoft-exfat-2107-timestamp-limit,microsoft-exfat,fixed,法則・慣性,見込み,digital-time-limits,世界,2107,支持,2107,,,年（年の欄で表せる最後の年）,年の欄は1980年を0とする7ビット（0〜127）
+innovatekorea2045-2110-nuclear-decommissioning-market,innovatekorea2045,view,見立て,見込み,nuclear-waste,世界,2110,支持,440,,,"兆ウォン（約4,000億ドル）",
+futurelibrary-2114-publication,futurelibrary,plan,計画・目標,目標,long-term-thinking,ノルウェー,2114,支持,1000,,,本（刊行用の紙のために植えたトウヒの木）,2014年に植樹し、同年から毎年1人の作家が原稿を寄せる
+aiimpacts2024-2116-full-automation-of-labor,aiimpacts2024,expert,見立て,見込み,work-transformation,世界,2116,支持,50,,,%（2116年までに実現する確率）,2037年までに10%。2022年の同じ調査では50%の年は2164年
+hanson2016-2116-em-era,hanson2016,view,見立て,見込み,whole-brain-emulation,世界,2116,条件付き,1,1,2,年〜2年（エムの時代が続く客観的な期間）,世界経済が数週間ごとに倍になる
+nasa-eclipse-2117-venus-transit,nasa-eclipse,fixed,法則・慣性,見込み,astronomical-events,宇宙,2117,支持,2,,,回（2117年と2125年の1組）,前回の組は2004年と2012年
+ipss2023-2120-conditional-fertility-2-2,ipss2023,cond-tfr220,変種,幅,population-decline-developed,日本,2120,反対,13015,,,万人,"2020年に1億2,615万人。基本推計（出生中位）の2120年は4,973万人"
+ipss2023-2120-long-range,ipss2023,main,中位・基準,見込み,population-decline-developed,日本,2120,支持,4973,3587,7062,万人,"2020年に1億2,615万人、2070年に8,700万人（基本推計）"
+ord2020-2120-existential-risk,ord2020,view,見立て,見込み,existential-risk,世界,2120,支持,17,,,%（今後100年に存亡の破局が起きる確率。原文は6分の1）,自然由来の危険だけなら1世紀あたり約1万分の1
+ord2020-2120-natural-risk-one-in-10000,ord2020,view,見立て,見込み,existential-risk,世界,2120,条件付き,0.01,,,%（自然由来の危険による存亡の破局の確率、1世紀あたり。原文は約1万分の1）,人為的な危険を含めた全体では今後100年で約6分の1
+wnn-2120-posiva-onkalo-closure,wnn,fixed,法則・慣性,見込み,nuclear-waste,欧州,2120,支持,6500,,,トン（ウラン換算の使用済み燃料の処分量の上限）,"容器は約3,300本、1年に最大60本、深さ約450m"
+uob-cassidymani2022-2122-magnitude7-eruption-one-in-six,uob-cassidymani2022,main,中位・基準,見込み,geologic-hazards,世界,2122,支持,16.7,,,%（6分の1。今後100年にマグニチュード7級の噴火が起きる確率）,
+spears-pwi2023-2125-fertility-rebound-stationary-population,spears-pwi2023,rebound,変種,幅,long-run-depopulation,世界,2125,条件付き,8,2,4,十億人（回復が2125年に始まる場合の長期の定常人口）,low・high は回復の開始が2175年に遅れた場合の定常人口（十億人）
+bipm-cgpm2022-2135-utc-continuity,bipm-cgpm2022,plan,計画・目標,目標,calendar-time,世界,2135,支持,100,,,年（協定世界時を途切れさせない期間、少なくとも）,2035年以前に世界時（UT1）と協定世界時（UTC）の差の上限を広げる
+gpsgov-2137-cnav-week-number-rollover,gpsgov,fixed,法則・慣性,見込み,digital-time-limits,世界,2137,支持,13,,,ビット（CNAVの週番号の幅）,従来の信号（C/Aコード・LNAV）は10ビットで約19.7年ごとに一巡し、次は2038年11月20日
+ipcc-ar6-wg1-2150-sea-level-high-emissions,ipcc-ar6-wg1,main,中位・基準,見込み,sea-level-rise,世界,2150,支持,,0.98,1.88,m（2150年の世界平均海面水位の上昇、可能性が高い範囲）,1995〜2014年の平均を基準
+ipcc-ar6-wg1-2150-sea-level-very-low-emissions,ipcc-ar6-wg1,main,中位・基準,見込み,sea-level-rise,世界,2150,支持,,0.37,0.86,m（2150年の世界平均海面水位の上昇、可能性が高い範囲）,1995〜2014年の平均を基準
+mit-gco2025-2150-current-trends-3-72c,mit-gco2025,current-trends,現行政策,見込み,climate-warming,世界,2150,支持,3.72,,,℃（1850〜1900年からの世界の地上気温の上昇、推計の集まりの中央値）,同じ道筋で2100年に2.74℃。同じ年の Accelerated Actions では1.50℃
+noaa-slr2022-2150-global-sea-level-high-scenario,noaa-slr2022,high,別の未来像,幅,sea-level-rise,世界,2150,支持,12.2,,,フィート（2000年比の世界の平均の海面上昇）,高位シナリオの値は2050年1.4フィート、2100年6.6フィート
+noaa-slr2022-2150-global-sea-level-intermediate-scenario,noaa-slr2022,intermediate,別の未来像,幅,sea-level-rise,世界,2150,支持,6.2,,,フィート（2000年比の世界の平均の海面上昇）,中位シナリオの値は2050年1.0フィート、2100年3.3フィート
+noaa-slr2022-2150-global-sea-level-low-scenario,noaa-slr2022,low,別の未来像,幅,sea-level-rise,世界,2150,支持,1.4,,,フィート（2000年比の世界の平均の海面上昇）,低位シナリオの値は2050年0.5フィート、2100年1.0フィート
+kaku2010-2160-kardashev-type1,kaku2010,view,見立て,見込み,long-term-civilization,世界,2160,支持,3,,,%（前提とするエネルギー利用の年あたりの伸び）,現在の人類は化石燃料に頼るタイプ0の文明
+jpl-sentry-2182-bennu,jpl-sentry,main,中位・基準,見込み,space-hazards,世界,2182,支持,0.037,,,%（2182年9月24日の衝突確率）,"衝突時のエネルギーはTNT換算で約1,421メガトン"
+iiasa-basten2013-2200-replacement-fertility-near-11-billion,iiasa-basten2013,tfr20,変種,幅,long-run-depopulation,世界,2200,反対,10.86,9.94,11.48,十億人（2200年の世界人口。最長の平均寿命を100歳と置く場合）,2000年に60.5億人
+iiasa-basten2013-2200-tfr2p5-population-33-37-billion,iiasa-basten2013,tfr25,変種,幅,long-run-depopulation,世界,2200,反対,35.59,33.45,36.83,十億人（2200年の世界人口。最長の平均寿命を100歳と置く場合）,2000年に60.5億人
+iiasa-basten2013-2200-ultra-low-fertility-150-million,iiasa-basten2013,tfr075,変種,幅,long-run-depopulation,世界,2200,支持,0.15,0.12,0.19,十億人（2200年の世界人口。最長の平均寿命を100歳と置く場合）,2000年に60.5億人
+iiasa-basten2013-2200-world-population-tfr1p5-below-3-billion,iiasa-basten2013,tfr15,変種,幅,long-run-depopulation,世界,2200,支持,2.67,2.34,2.93,十億人（2200年の世界人口。最長の平均寿命を100歳と置く場合）,2000年に60.5億人
+millis2010-2200-colony-ship-earliest-launch,millis2010,view,見立て,見込み,interstellar,宇宙,2200,条件付き,10000000,,,kg（移住船の質量）,最初の恒星間の任務は約2世紀後、最も早くて1世紀後
+iadc-2209-leo-debris-growth,iadc,main,中位・基準,見込み,space-hazards,宇宙,2209,支持,30,,,%（200年間の低軌道の宇宙ごみの数の平均の増加、6つのモデルの平均）,2009年5月の宇宙ごみの数を起点
+esa-ser2025-2225-leo-debris-extrapolation-risk-4x,esa-ser2025,extrapolation,現行政策,見込み,space-hazards,宇宙,2225,支持,4,,,倍（低軌道の危険度の指数。持続可能とみなす目標の環境に対する比）,持続可能とみなす目標の環境（2014年の打ち上げの量で、25年以内の廃棄を90%守る状態）を1とする
+esa-ser2025-2225-leo-debris-no-launch-still-grows,esa-ser2025,no-launches,変種,幅,space-hazards,宇宙,2225,支持,60,,,回（2025〜2225年の低軌道の壊滅的な衝突の累計。図からの読み取り）,同じ報告の外挿のシナリオ（今のやり方が続く場合）では約770回
+lloyd2000-2250-ultimate-laptop-moores-law,lloyd2000,view,見立て,見込み,computing-limits,世界,2250,支持,1e+51,,,回/秒（質量1kg・体積1リットルの「究極のノートパソコン」の演算の速さの上限。記憶は約10^31ビット）,2000年ごろの計算機は約10^10ビットに毎秒約10^10回の演算。差は約40桁
+pandas-2262-timestamp-limit,pandas,fixed,法則・慣性,見込み,digital-time-limits,世界,2262,支持,584,,,年（ナノ秒精度で表せる期間の幅、約）,表せる範囲は1677年9月21日〜2262年4月11日23時47分16.854775807秒
+jpl-sentry-2290-bennu-cumulative-impact,jpl-sentry,main,中位・基準,見込み,space-hazards,世界,2290,支持,0.057,,,%（2178〜2290年の累積衝突確率）,衝突の可能性がある日付は157通り
+ipcc-ar6-wg1-2300-sea-level-high-emissions,ipcc-ar6-wg1,main,中位・基準,見込み,sea-level-rise,世界,2300,支持,,1.7,6.8,m（2300年の世界平均海面水位の上昇）,1995〜2014年を基準。海洋性氷崖不安定を考慮した場合は最大16m
+ipcc-ar6-wg1-2300-sea-level-low-emissions,ipcc-ar6-wg1,main,中位・基準,見込み,sea-level-rise,世界,2300,支持,,0.3,3.1,m（2300年の世界平均海面水位の上昇）,1995〜2014年を基準
+un-pop2300-2300-high,un-pop2300,high,変種,幅,population-peak,世界,2300,反対,36.4,,,十億人,2004年に64億人。中位シナリオでは2300年に90億人
+un-pop2300-2300-life-expectancy,un-pop2300,main,中位・基準,見込み,health-longevity,世界,2300,支持,95,,,歳（平均寿命、世界）,日本は2300年に106歳超
+un-pop2300-2300-low,un-pop2300,low,変種,幅,population-peak,世界,2300,支持,2.3,,,十億人,2004年に64億人。中位シナリオでは2300年に90億人
+un-pop2300-2300-medium,un-pop2300,medium,中位・基準,見込み,population-peak,世界,2300,条件付き,9,,,十億人,2004年に64億人
+vopson2020-2305-information-power-exceeds-planetary-power,vopson2020,view,見立て,見込み,compute-demand-growth,世界,2305,支持,285,,,年（2020年から数えて、デジタル情報の書き込みに要る電力が今の世界の消費電力を上回るまで。年20%の伸び）,2020年ごろのデジタル情報の生産は年約7.3×10^21ビット。今の世界の消費電力は論文の表記で18.5 TW
+nrc-10cfr61-2325-waste-form-300-years,nrc-10cfr61,plan,計画・目標,目標,nuclear-waste,米国,2325,支持,300,,,年（廃棄体・容器が安定を保つよう設計する期間）,敷地への立ち入りの管理は最長100年
+spears-pwi2023-2340-world-population-below-1-billion,spears-pwi2023,tfr12,変種,幅,long-run-depopulation,世界,2340,支持,1,,,十億人（2340年に下回る水準）,"2022年の出生数は約1億3,500万人。合計特殊出生率が1.5（今の欧州並み）なら10億人を下回るのは60年遅く、5億人は90年遅い"
+ifdc-2360-phosphate-reserves-300-400-years,ifdc,main,中位・基準,見込み,resource-scarcity,世界,2360,反対,60000,,,百万トン（リン鉱石の精鉱の埋蔵量の推定）,"資源量は約2,900億トン、未確認の分を含めると約4,600億トン"
+nasa-eclipse-2360-venus-transit,nasa-eclipse,fixed,法則・慣性,見込み,astronomical-events,宇宙,2360,支持,2,,,回（2360年と2368年の1組）,前の組は2247年と2255年の6月
+vopson2020-2360-digital-bits-exceed-earth-atoms,vopson2020,view,見立て,見込み,compute-demand-growth,世界,2360,支持,1e+50,,,ビット（作られたデジタル情報の累計。地球の原子の数に相当）,2020年ごろのデジタル情報の生産は年約7.3×10^21ビット
+uw-2364-thwaites-glacier-collapse,uw,main,中位・基準,見込み,climate-tipping,北極・南極,2364,支持,0.6,,,m（スウェイツ氷河による世界の海面上昇、約）,崩壊は西南極氷床の残りに広がり、さらに3〜4mの上昇につながりうる
+jiang2022-2371-kardashev-type1,jiang2022,view,見立て,見込み,long-term-civilization,世界,2371,支持,1.0,,,カルダシェフ尺度の値（K）,2019年に約0.729（世界のエネルギー供給 約1.93×10^13 W）。タイプ I の基準は10^16 W
+kernel-ext4-2446-timestamp-limit,kernel-ext4,fixed,法則・慣性,見込み,digital-time-limits,世界,2446,支持,34,,,ビット（秒を数える幅。32ビット＋拡張の2ビット）,拡張の欄を持たない128バイトのinodeでは2038年1月が上限
+xfsprogs-2486-xfs-bigtime-limit,xfsprogs,fixed,法則・慣性,見込み,digital-time-limits,世界,2486,支持,2486,,,年（bigtimeで表せる時刻の上限、7月）,bigtimeを使わない場合は2038年が上限
+fri2025-2500-ai-extreme-outcomes-30-40pct,fri2025,expert,見立て,見込み,existential-risk,世界,2500,支持,35,30,40,%（AI による極端に悪い結末の確率、両群の幅の中間）,2100年までの見通しでは、AI の専門家の方が予測者よりはるかに高い危険を見込み、差は縮まらなかった
+millis2010-2500-interstellar-probe-earliest-launch,millis2010,view,見立て,見込み,interstellar,宇宙,2500,条件付き,10000,,,kg（探査機の質量）,75年でアルファ・ケンタウリに着く速さが必要
+vopson2020-2515-digital-mass-half-of-earth,vopson2020,view,見立て,見込み,compute-demand-growth,世界,2515,支持,3e+24,,,kg（蓄えられたデジタル情報の質量の累計。地球の質量約6×10^24 kgの半分）,室温で蓄えた1ビットの静止質量を約3.19×10^-38 kgと置く。2020年ごろに1年で作られる情報の質量は約2.3×10^-16 kg
+mason2021-2521-reengineer-life-other-worlds,mason2021,view,見立て,見込み,space-settlement,宇宙,2521,支持,500,,,年（計画の期間）,10の段階に分けた計画
+cornell-2525-microfilm-500-years,cornell,main,中位・基準,見込み,long-term-archiving,世界,2525,支持,500,,,年（寿命の推定、少なくとも）,保存用の原版は18℃・相対湿度35%の一定の環境で保管
+nrc-10cfr61-2525-class-c-intruder-barrier,nrc-10cfr61,plan,計画・目標,目標,nuclear-waste,米国,2525,支持,500,,,年（侵入を防ぐ障壁の有効な期間）,敷地への立ち入りの管理は最長100年、廃棄体と容器は300年の安定を求める
+hawking2017-2600-earth-overheating,hawking2017,view,見立て,見込み,long-term-civilization,世界,2600,条件付き,600,,,年以内（2017年の講演から）,
+nasa-eclipse-2603-venus-transit,nasa-eclipse,fixed,法則・慣性,見込み,astronomical-events,宇宙,2603,支持,2,,,回（2603年と2611年の1組）,前の組は2490年と2498年の6月で、2501〜2600年には通過が無い
+krauss-starkman2004-2604-moores-law-600-year-limit,krauss-starkman2004,view,見立て,見込み,computing-limits,宇宙,2604,支持,600,,600,年（ムーアの法則が続きうる長さの上限。2004年から数える）,将来に処理できる情報の総量は約1.35×10^120ビット、集められるエネルギーは約3.5×10^67 J
+aslsp-2640-halberstadt-organ-performance-ends,aslsp,plan,計画・目標,目標,long-term-thinking,ドイツ,2640,支持,4,,,%（2026年までの25年が全演奏期間に占める割合、約）,2026年が演奏の25年目
+nasa-eclipse-2733-venus-transit,nasa-eclipse,fixed,法則・慣性,見込み,astronomical-events,宇宙,2733,支持,2,,,回（2733年と2741年の1組）,前の組は2603年と2611年の12月
+hgss-2800-revised-julian-gregorian-divergence,hgss,fixed,法則・慣性,見込み,calendar-time,世界,2800,支持,1,,,日（2800年に生じる両暦の日付の差）,2800年より前は両暦の閏年の規則が同じ結果になる
+nasa-eclipse-2846-venus-transit,nasa-eclipse,fixed,法則・慣性,見込み,astronomical-events,宇宙,2846,支持,2,,,回（2846年と2854年の1組、2854年はかすめる通過）,前の組は2733年と2741年の6月
+jpl-sentry-2880-1950-da,jpl-sentry,main,中位・基準,見込み,space-hazards,世界,2880,支持,0.033,,,%（2880年3月16日の衝突確率）,"衝突時のエネルギーはTNT換算で約75,200メガトン"
+longplayer-2999-thousand-year-composition,longplayer,plan,計画・目標,目標,long-term-thinking,英国,2999,支持,1000,,,年（同じ組み合わせを繰り返さない演奏の長さ）,1999年12月31日の真夜中に演奏開始
+epa-40cfr192-3000-uranium-tailings-1000-years,epa-40cfr192,plan,計画・目標,目標,nuclear-waste,米国,3000,支持,1000,200,1000,年（合理的に達成できる範囲で有効にする期間、最長）,いかなる場合も少なくとも200年
+ipcc-ar5-wg1-3000-co2-persistence,ipcc-ar5-wg1,fixed,法則・慣性,見込み,climate-warming,世界,3000,条件付き,,15,40,"%（排出されたCO2のうち1,000年以上大気中に残る割合）","2011年までに約515GtC（1,890GtCO2）が排出済み"
+nasa-eclipse-3000-delta-t-uncertainty,nasa-eclipse-deltat,main,中位・基準,見込み,calendar-time,世界,3000,支持,1885,,,秒（3000年のΔTの標準誤差の推定）,2500年は612秒（経度で2.6度）
+github-3020-arctic-code-vault,github,plan,計画・目標,目標,long-term-archiving,北極・南極,3020,支持,1000,,,年（保管の設計上の寿命）,2020年2月2日時点の公開リポジトリの写し、21TB、186巻のフィルム
+ipcc-ar6-wg1-4000-sea-level-5c-warming,ipcc-ar6-wg1,main,中位・基準,見込み,sea-level-rise,世界,4000,支持,,19,22,m（今後2000年の世界平均海面水位の上昇、5℃の場合）,1.5℃に抑えた場合は約2〜3m
+ipcc-ar6-wg1-4000-sea-level-commitment-1p5c,ipcc-ar6-wg1,fixed,法則・慣性,見込み,sea-level-rise,世界,4000,支持,,2,3,m（今後2000年の世界平均海面水位の上昇、1.5℃の場合）,2℃に抑えた場合は2〜6m
+grass2015-4015-dna-in-silica-2000-years,grass2015,main,中位・基準,見込み,long-term-archiving,世界,4015,支持,2000,,,年（中欧の気温で保存した場合に相当する期間。誤りなく読み出せる長さ）,紙やマイクロフィルムの情報は500年を超えて残るが、デジタルの情報を50年を超えて保つのは難しい
+epa-12000-wipp-permanent-markers,epa,plan,計画・目標,目標,long-term-archiving,米国,12000,支持,10000,,,年（処分の規制の期間）,標識の設置は閉鎖の約100年後
+longnow-12000-ten-thousand-year-clock,longnow,plan,計画・目標,目標,long-term-thinking,米国,12000,支持,10000,,,年（設計上の稼働期間）,太陽熱による巻き上げで、人の手を借りずに振り子を500年動かせる設計
+pik-102000-next-ice-age-postponed,pik,main,中位・基準,見込み,climate-warming,世界,102000,支持,100000,50000,,年（次の氷期の始まりが先送りされる期間、少なくとも）,人の影響が無くても次の氷期は約5万年来ないと見込まれる

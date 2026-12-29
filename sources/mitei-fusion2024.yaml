@@ -1,0 +1,20 @@
+id: mitei-fusion2024
+title: 'Study: Fusion energy could play a major role in the global response to climate change'
+publisher: マサチューセッツ工科大学 エネルギー・イニシアティブ（MITEI）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2024
+series: MIT News
+edition: null
+url: https://news.mit.edu/2024/fusion-energy-could-play-major-role-global-response-climate-change-1024
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: deep-decarb
+  type: 目標への道筋
+  name: 深い脱炭素のシナリオ（核融合の発電所の費用の高低で比べた試算）

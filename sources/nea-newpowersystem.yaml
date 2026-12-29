@@ -1,0 +1,20 @@
+id: nea-newpowersystem
+title: 新型电力系统发展蓝皮书
+publisher: 国家能源局（NEA）
+publisher_type: 政府
+region: 中国
+country: null
+year: 2023
+series: null
+edition: null
+url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

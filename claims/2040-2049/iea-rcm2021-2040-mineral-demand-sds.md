@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年のクリーンエネルギー技術向けの鉱物需要
 conditions: 持続可能な開発シナリオ（SDS）。パリ協定の目標に沿って電気自動車・蓄電池・再生可能エネルギーが急速に広がる前提
-scenario: IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）
 trend_keys: [critical-mineral-demand, material-use-growth, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [リチウム・ニッケル・コバルト・黒鉛の大幅な増産, 使用済み電池からの金属の回収, 鉱物を多く使わない電池・電機の設計]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: The Role of Critical Minerals in Clean Energy Transitions - Executive summary
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IEA World Energy Outlook Special Report
-  url: https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rcm2021
+scenario_id: sds
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

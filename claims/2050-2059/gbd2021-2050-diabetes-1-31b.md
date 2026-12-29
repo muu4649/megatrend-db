@@ -17,24 +17,14 @@ quantity:
   high: 1.39
   baseline: 2021年に5億2,900万人（5億〜5億6,400万人）。年齢調整の有病率は6.1%
 conditions: 参照の予測。2021年時点で2型糖尿病が症例の96.0%、2型の障害調整生命年の52.2%が高い体格指数（BMI）に起因する
-scenario: null
 trend_keys: [chronic-disease-burden]
 stance: 支持
 trend_keys_proposed: []
 needs: [血糖の継続的な測定と管理, 肥満と2型糖尿病の治療薬, 合併症（腎臓・目・足）の早期発見]
 functions: [diagnose, treat-prevent, sense-measure]
 tech_domains: [医療機器・診断, 医薬・バイオ, センサ・計測]
-source:
-  title: "Global, regional, and national burden of diabetes from 1990 to 2021, with projections of prevalence to 2050: a systematic analysis for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2023
-  series: 'Global Burden of Disease Study（GBD 2021 Diabetes Collaborators、The Lancet）'
-  url: https://pubmed.ncbi.nlm.nih.gov/37356446/
-  accessed: 2026-12-10
-  language: en
+source_id: gbd2021-diabetes2023
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

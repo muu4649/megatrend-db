@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今は約250TWhで、ほとんどが域内の生産で原料に使われる
 conditions: 欧州の送電と都市ガスの系統の運用者による系統整備の計画（TYNDP 2024）のシナリオのうち、各国のエネルギーと気候の計画を積み上げた National Trends+。他のシナリオでは量が変わる
-scenario: TYNDP 2024 Scenarios の National Trends+（NT+）
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [水素の輸入の受け入れ基地とパイプライン, 大量の水素の地下貯蔵, 水電解と水素を使う産業の設備]
 functions: [energy-store, energy-transmit, resource-secure]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: TYNDP 2024 Scenarios Final Report - Scenario Results
-  publisher: 欧州送電系統運用者ネットワーク・欧州ガス輸送系統運用者ネットワーク（ENTSO-E・ENTSOG）
-  publisher_type: 企業
-  region: 欧州
-  country: null
-  year: 2025
-  series: TYNDP Scenarios
-  url: https://2024.entsos-tyndp-scenarios.eu/scenario-results/
-  accessed: 2026-12-11
-  language: en
+source_id: entsos-tyndp2024
+scenario_id: nt-plus
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: 40
   baseline: 2011年までに約515GtC（1,890GtCO2）が排出済み
 conditions: シナリオによって割合は異なる。年は2000〜2100年の排出から1,000年後の目安
-scenario: null
 trend_keys: [climate-warming, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [大気中の二酸化炭素を取り除き長く固定する手段, 数世紀続く高温への適応]
 functions: [carbon-capture, climate-adapt]
 tech_domains: [水処理・環境, 防災・気候適応]
-source:
-  title: IPCC 第5次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2015年12月1日修正版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2013
-  series: IPCC Assessment Report（AR5 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar5/ipcc_ar5_wg1_spm_jpn.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar5-wg1
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

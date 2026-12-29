@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年の各国の人口
 conditions: 参照シナリオ。出生率が人口置換水準を下回ったまま続き、移民の受け入れが過去の傾向に沿う前提
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が半減する国での働き手の確保, 縮む地域の社会基盤の維持]
 functions: [automate-labor, structure-durable]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source:
-  title: "Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: Global Burden of Disease Study
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2020
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

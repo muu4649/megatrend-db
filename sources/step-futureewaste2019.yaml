@@ -1,0 +1,20 @@
+id: step-futureewaste2019
+title: Future E-waste Scenarios（Global E-waste Monitor のサイトの紹介ページ「E-waste will double by 2050」）
+publisher: StEP イニシアティブ・国連大学（UNU）ViE-SCYCLE・国連環境計画 国際環境技術センター（UNEP IETC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2019
+series: null
+edition: null
+url: https://ewastemonitor.info/e-waste-will-double-by-2050/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: Future E-waste Scenarios（2019）の基準のシナリオ（business-as-usual の直線的な成長）

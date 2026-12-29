@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に13.5%
 conditions: 中位推計。合計特殊出生率は2070年に1.46へ戻り、2070年の平均寿命は男性85.79歳・女性93.63歳とする
-scenario: null
 trend_keys: [ageing, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の長期の介護と医療, 家族に頼れない高齢者の生活支援, 年金の財源の確保]
 functions: [assist-body, automate-labor, extend-healthspan, sense-measure]
 tech_domains: [医療機器・診断, ロボット・自動化, センサ・計測]
-source:
-  title: 中国人口老龄化的过去、现在和未来（『社会政策研究』2024年第1期）
-  publisher: 北京大学（PKU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.caoss.org.cn/upload/news/20240731/c43ccdd4a75c44fa9c783f67af137dd4.pdf
-  accessed: 2026-12-11
-  language: zh
+source_id: pku-qiao2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

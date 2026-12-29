@@ -17,24 +17,16 @@ quantity:
   high: 80
   baseline: 2020年の平均。途中の段階は2025年2%、2030年6%、2035年14.5%、2040年31%、2045年62%
 conditions: 規則（EU）2023/1805（FuelEU Maritime）の義務。5,000総トンを超え欧州の港に寄る船が対象で、旗国を問わない。二酸化炭素・メタン・一酸化二窒素を、燃料の製造から船での燃焼まで（well-to-wake）で数える
-scenario: null
 trend_keys: [shipping-fuel-transition, carbon-neutrality, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [欧州の港で補給できる低排出の船舶燃料, 停泊中の船への陸上からの電力の供給, 燃料の製造から燃焼までの排出の計測と証明]
 functions: [move-transport, energy-transmit, sense-measure]
 tech_domains: [輸送機器・モビリティ, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
+source_id: eu-fueleu2023
+scenario_id: plan
+locator:
   title: Decarbonising maritime transport - FuelEU Maritime（Regulation (EU) 2023/1805）
-  publisher: 欧州委員会 運輸総局（DG MOVE）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

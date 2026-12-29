@@ -17,24 +17,14 @@ quantity:
   high: 87.3
   baseline: 2017年に79.7歳
 conditions: 国勢調査局の2017年の全国人口推計の死亡率の仮定。近年の平均寿命の低下（薬物の過剰摂取など）にかかわらず、改善が続くと置く。low・high は男性・女性の値
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [伸びる老後を支える医療と生活の支援, 健康の格差を縮める予防]
 functions: [extend-healthspan, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 'Living Longer: Historical and Projected Life Expectancy in the United States, 1960 to 2060（Current Population Reports P25-1145）'
-  publisher: 国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2020
-  series: Current Population Reports
-  url: https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1145.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: census-livinglonger2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

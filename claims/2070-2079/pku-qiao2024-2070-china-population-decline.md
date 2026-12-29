@@ -17,24 +17,14 @@ quantity:
   high: 1207.97
   baseline: 2020年11月に14億1,178万人
 conditions: 中位推計。合計特殊出生率は2025年に1.01まで下がったあと2070年に1.46へ戻り、2070年の平均寿命は男性85.79歳・女性93.63歳とする。国際移動の仮定は示されていない
-scenario: null
 trend_keys: [population-decline-developed, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る地域の社会基盤の縮小と再編, 少ない働き手で生産を保つ自動化]
 functions: [automate-labor, structure-durable, decide-autonomy]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source:
-  title: 中国人口老龄化的过去、现在和未来（『社会政策研究』2024年第1期）
-  publisher: 北京大学（PKU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.caoss.org.cn/upload/news/20240731/c43ccdd4a75c44fa9c783f67af137dd4.pdf
-  accessed: 2026-12-11
-  language: zh
+source_id: pku-qiao2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

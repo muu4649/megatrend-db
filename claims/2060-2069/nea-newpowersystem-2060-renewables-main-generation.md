@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 転換
 quantity: null
 conditions: 蓄電、系統を形成する制御（構網制御）、仮想同期機、長期の資源評価と出力予測などの技術の突破により、新エネルギーが安定した電力の供給と調整の機能を備える前提
-scenario: null
 trend_keys: [energy-transition, nuclear-fission]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動電源で系統の安定を保つ制御, 石炭火力の調整用への改造, 次世代原子力の導入]
 functions: [energy-generate, energy-transmit, decide-autonomy]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 原子力・核融合]
-source:
-  title: 新型电力系统发展蓝皮书
-  publisher: 国家能源局（NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

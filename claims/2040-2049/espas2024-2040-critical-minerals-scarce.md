@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年
 conditions: 6 倍は世界が 2050 年に実質ゼロ排出に達する場合（国際エネルギー機関の推計を引用）。破壊的な技術の登場が速まれば、どの鉱物が「重要」かの評価はすぐに変わりうる
-scenario: null
 trend_keys: [resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [重要鉱物の調達先の多様化, 使用量の少ない代替材料と電池, 使用済み製品からの回収]
 functions: [resource-secure, material-substitute, material-recover]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: espas2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2040年の需要約4200万トンの約25%。鉱山からの一次供給は大きな投資がなければ 2040 年に 2200 万トンと現在より約 100 万トン少なく、リサイクルの銅は現在の 400 万トンから 1000 万トンへ増える
 conditions: 鉱山の供給を大きく増やす投資が行われない前提。リサイクルが 2 倍超に増えても不足は残り、追加で約 1000 万トンの一次供給が必要になる
-scenario: null
 trend_keys: [resource-scarcity, critical-mineral-demand]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい銅の鉱山の開発, スクラップの銅の回収の拡大, 製錬の調達先の分散]
 functions: [resource-secure, material-recover, supply-localize]
 tech_domains: [金属・鉱業]
-source:
-  title: "Copper in the Age of AI: The Challenges of Electrification（報道発表）"
-  publisher: S&P グローバル（S&P Global）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: null
-  url: https://press.spglobal.com/2026-01-08-Substantial-Shortfall-in-Copper-Supply-Widens-as-the-Race-for-AI-and-Growing-Defense-Spending-Add-to-Accelerating-Demand,-New-S-P-Global-Study-Finds
-  accessed: 2026-12-10
-  language: en
+source_id: spglobal-copperai2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に1.7%
 conditions: 今の制度のまま（政策を変えない）基準の推計。延びた寿命の半分を健康に過ごし、半分を障害を抱えて過ごすと置く。延びた寿命をすべて健康に過ごすシナリオでは0.7ポイント増、給付の範囲と費用の水準が EU の平均に近づく（人口と健康状態以外の要因を加える）危険のシナリオでは2.7ポイント増（報告は増加の幅だけを示す）
-scenario: 2024年高齢化報告書の基準の推計
 trend_keys: [health-spending-growth, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [介護の担い手の不足を補う省力化, 在宅での見守りと生活の支え, 要介護を減らす予防]
 functions: [assist-body, automate-labor, extend-healthspan]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: "2024 Ageing Report: Economic and Budgetary Projections for the EU Member States (2022-2070)"
-  publisher: 欧州委員会 経済・財務総局（DG ECFIN）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: EU Ageing Report
-  url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ec-ar2024
+scenario_id: baseline
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

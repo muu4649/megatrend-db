@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 海運の排出は2023年の1,120万トンから2040年に540万トン（二酸化炭素換算、52%減）
 conditions: 気候変動委員会が第7次炭素予算（2038〜2042年）の助言で示した Balanced Pathway。英国が受け持つ国際海運の排出を含む。燃料の供給と国際的な規制の進み方で変わる
-scenario: 英国気候変動委員会 第7次炭素予算の Balanced Pathway
 trend_keys: [shipping-fuel-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [アンモニア燃料の船と機関, 港でのアンモニアと合成燃料の補給, 合成燃料をつくる水素と二酸化炭素の確保]
 functions: [move-transport, energy-store, carbon-capture]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: The Seventh Carbon Budget
-  publisher: 英国気候変動委員会（CCC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2025
-  series: UK Carbon Budget advice
-  url: https://www.theccc.org.uk/publication/the-seventh-carbon-budget/
-  accessed: 2026-12-11
-  language: en
+source_id: ccc-cb7-2025
+scenario_id: balanced-pathway
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在は生産年齢人口100人あたり21人
 conditions: 出生率が低い水準にとどまる前提の推計。前回の推計より3年早まった（記事にどのシナリオかの明記はない）
-scenario: null
 trend_keys: [china-trajectory, ageing, population-decline-developed]
 stance: 反対
 trend_keys_proposed: []
 needs: [年金と医療の財源の確保, 高齢の働き手を支える仕組み, 介護の担い手不足への対応]
 functions: [assist-body, automate-labor, extend-healthspan]
 tech_domains: [医療機器・診断, ロボット・自動化, 医薬・バイオ]
-source:
-  title: China's population could more than halve by 2100（The Conversation の記事を Phys.org が転載。上海社会科学院とビクトリア大学 政策研究センターの研究チームの推計）
-  publisher: 上海社会科学院（SASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://phys.org/news/2024-01-china-population-halve.html
-  accessed: 2026-12-10
-  language: en
+source_id: sass2024
+scenario_id: main
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

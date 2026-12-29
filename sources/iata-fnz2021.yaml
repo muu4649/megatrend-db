@@ -1,0 +1,23 @@
+id: iata-fnz2021
+title: Fly Net Zero（Our Commitment to Fly Net Zero by 2050）
+publisher: 国際航空運送協会（IATA）
+publisher_type: 企業
+region: 国際
+country: null
+year: 2021
+series: null
+edition: null
+url: https://www.iata.org/en/programs/sustainability/flynetzero/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標
+- id: view
+  type: 見立て
+  name: 見立て

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に約14.5億人（同じ計画の見通し）、その後は減り続ける
 conditions: 2016年の計画策定時の見通し。合計特殊出生率が2020年・2030年に1.8へ上がる想定（計画の予期目標）
-scenario: null
 trend_keys: [population-decline-developed, resource-scarcity]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [食料・水・エネルギーの安定供給, 人口減少期の労働力の確保]
 functions: [food-produce, water-supply, automate-labor]
 tech_domains: [農業・食品, 水処理・環境, ロボット・自動化]
-source:
-  title: 国务院关于印发国家人口发展规划（2016—2030年）的通知（国发〔2016〕87号）
-  publisher: 国務院（国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2017
-  series: null
-  url: http://www.gov.cn/zhengce/content/2017-01/25/content_5163309.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-population-plan
+scenario_id: main
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: carbonbrief2020
+title: 'Analysis: When might the world exceed 1.5C and 2C of global warming?'
+publisher: カーボン・ブリーフ（Carbon Brief）
+publisher_type: シンクタンク
+region: 欧州
+country: 英国
+year: 2020
+series: null
+edition: null
+url: https://www.carbonbrief.org/analysis-when-might-the-world-exceed-1-5c-and-2c-of-global-warming/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

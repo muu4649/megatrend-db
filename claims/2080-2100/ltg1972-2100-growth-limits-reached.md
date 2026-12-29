@@ -12,24 +12,14 @@ domain: [環境, 経済]
 direction: 頂点
 quantity: null
 conditions: 人口・食料生産・再生できない資源の枯渇・工業生産・汚染の5つの要素の成長がそのまま続く場合。高度な技術を前提にしても同じ結論とされる
-scenario: null
 trend_keys: [resource-scarcity, growth-slowdown, population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [資源の使用量を減らす経済の仕組み, 汚染の負荷の抑制]
 functions: [material-recover, material-substitute, pollutant-remove]
 tech_domains: [材料・化学, 水処理・環境, 金属・鉱業]
-source:
-  title: The Limits to Growth
-  publisher: Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 1972
-  series: Limits to Growth
-  url: https://www.clubofrome.org/publication/the-limits-to-growth/
-  accessed: 2026-12-10
-  language: en
+source_id: ltg1972
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

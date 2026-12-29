@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 出現
 quantity: null
 conditions: 2035 年前後にロケットの完全な再使用を実現し、2030 年前後に大型ロケットを初飛行させることが前の段階として置かれている。国有企業である中国航天科技集団の路線図で、国の予算が保証された計画ではない
-scenario: null
 trend_keys: [space-economy, space-settlement]
 stance: 支持
 trend_keys_proposed: []
 needs: [地球と月・火星を往復する大量の輸送, 宇宙輸送の費用の低減, 長期間の深宇宙の飛行を支える推進と生命維持]
 functions: [space-operate, move-transport]
 tech_domains: [宇宙, 輸送機器・モビリティ]
-source:
-  title: 我国构建未来航天运输系统路线图：2045年全面建成航天强国（新華網）
-  publisher: 中国航天科技集団（CASC）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2017
-  series: null
-  url: https://www.xinhuanet.com/politics/2017-11/16/c_1121967211.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: casc-stsroadmap2017
+scenario_id: plan
 verification: 一部未検証
 collected_by: cnkr-a
 updated: 2026-12-10

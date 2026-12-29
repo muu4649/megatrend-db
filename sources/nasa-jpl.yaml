@@ -1,0 +1,20 @@
+id: nasa-jpl
+title: 'NASA Analysis: Earth Is Safe From Asteroid Apophis for 100-Plus Years'
+publisher: 航空宇宙局 ジェット推進研究所（NASA JPL）
+publisher_type: 公的研究機関
+region: 米国
+country: null
+year: 2021
+series: null
+edition: null
+url: https://www.jpl.nasa.gov/news/nasa-analysis-earth-is-safe-from-asteroid-apophis-for-100-plus-years
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

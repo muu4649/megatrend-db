@@ -3,7 +3,7 @@ id: rte-fe2026-2050-mediane-electricity-810twh
 title: フランスが2050年にカーボンニュートラルを達成する中央の道筋では、電力の消費は810TWhに増え、最終エネルギーの61%を電力が担い、化石燃料は1%に下がる
 title_en: In RTE's median carbon-neutrality trajectory, France's electricity consumption rises to 810 TWh in 2050, covering 61% of final energy while fossil fuels fall to 1%
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059
@@ -12,14 +12,14 @@ domain: [技術, 環境]
 direction: 増加
 quantity: {value: 810, unit: 2050年のフランスの電力の消費（TWh）, low: 682, high: 919, baseline: 2021年版の見通しでは650TWh。幅は「節度（sobriété）」682TWhから「深い再工業化」919TWhまで}
 conditions: 2050年のカーボンニュートラルの達成を前提に逆算した道筋。経済成長は年0.9%、暮らし方は今に近いまま、電化が急速に進む場合（予測ではない）
-scenario: RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の「中央の道筋（trajectoire médiane）」
 trend_keys: [electricity-demand-growth, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [電化に伴う発電と送電の増強, ヒートポンプと電気自動車の普及]
 functions: [energy-generate, energy-transmit, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 輸送機器・モビリティ]
-source: {title: Actualisation des Futurs énergétiques - Point d'étape (décembre 2026), publisher: フランス送電会社（RTE）, publisher_type: 企業, region: 欧州, country: フランス, year: 2026, series: RTE Futurs énergétiques 2050, url: 'https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf', accessed: 2026-12-10, language: fr}
+source_id: rte-fe2026
+scenario_id: median-trajectory
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

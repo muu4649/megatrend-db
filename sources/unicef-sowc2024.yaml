@@ -1,0 +1,20 @@
+id: unicef-sowc2024
+title: 'The State of the World''s Children 2024: The Future of Childhood in a Changing World'
+publisher: ウィトゲンシュタイン人口・世界人的資本センター（WIC）
+publisher_type: 学術
+region: 国際
+country: null
+year: 2024
+series: The State of the World's Children（国連児童基金（UNICEF）の報告のための分析）
+edition: null
+url: https://www.unicef.org/press-releases/challenging-future-projected-children-2050-world-transformed-extreme-climate-0
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: wic-2050s
+  type: 中位・基準
+  name: 世界子供白書2024の2050年代のシナリオ（ウィトゲンシュタイン・センターの分析）

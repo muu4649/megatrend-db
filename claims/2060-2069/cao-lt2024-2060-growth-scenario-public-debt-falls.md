@@ -17,24 +17,14 @@ quantity:
   high: 145
   baseline: 2020年代前半に約210%（同じグラフの読み取り）
 conditions: 全要素生産性（TFP）の伸び1.4%、2045年度まで労働参加が大きく進む（高齢層の5歳若返り）、出生率1.8程度まで上がる前提。医療・介護の高度化などによる費用の伸び（その他要因）を年1%、長期金利を名目成長率＋0.6ポイントと置く。その他要因が年2%なら約145%（高い値）
-scenario: 内閣府「中長期的に持続可能な経済社会の検討に向けて②」の成長実現シナリオ（ほかに現状投影シナリオ・長期安定シナリオ）
 trend_keys: [debt, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [生産性を高める投資と新技術の社会実装, 高齢者が長く働ける職場と健康の維持]
 functions: [automate-labor, decide-autonomy, extend-healthspan]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, 医療機器・診断]
-source:
-  title: 中長期的に持続可能な経済社会の検討に向けて②（経済財政諮問会議 2024年4月2日 資料5）
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2024/0402/shiryo_05.pdf
-  accessed: 2026-12-14
-  language: ja
+source_id: cao-lt2024
+scenario_id: growth
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

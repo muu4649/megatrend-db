@@ -17,24 +17,14 @@ quantity:
   high: 7.9
   baseline: 2006〜2023年の累計で8.12億トン（年の排出は2006年の410万トンから2023年の9,630万トンへ）
 conditions: 要旨にある将来のシナリオの推計の幅（シナリオの名前と中央の値の決め方は要旨に無い）。データセンターの所在を地図の上で積み上げ、全国の発電と送電の網に組み込んだモデル。計画された送電の増強で1.9億〜13.35億トンの排出が避けられるとする
-scenario: null
 trend_keys: [compute-demand-growth, ict-emissions-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [東部に集まるデータセンターの電源の脱炭素, 再生可能エネルギーを運ぶ送電の増強, データセンターの立地の見直し]
 functions: [compute, energy-transmit, energy-efficiency]
 tech_domains: [計算・AI・ソフトウェア, 送配電・パワーエレクトロニクス]
-source:
-  title: "From Gigabytes to Gigatons: China's Data Centers and Their Carbon Footprint from 2006 to 2050"
-  publisher: 江蘇大学（UJS）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2026
-  series: Environmental Science & Technology
-  url: https://doi.org/10.1021/acs.est.6c03248
-  accessed: 2026-12-14
-  language: en
+source_id: ujs-est2026
+scenario_id: main
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

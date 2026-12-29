@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 東・北東アジア44%、北・中央アジア54%、東南アジアは2倍超の増加
 conditions: 国際交通フォーラム（ITF）の Transport Outlook 2023 の推計を、国連アジア太平洋経済社会委員会（ESCAP）の事務局が引いたもの。都市化、人口の増加（2025年48億人→2050年51億人）、所得の上昇、経済活動の拡大が続く前提
-scenario: null
 trend_keys: [transport-demand-growth, urbanization]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の公共交通の拡充, 低排出の移動手段, 交通の基盤とエネルギーの供給の増強]
 functions: [move-transport, energy-efficiency, decide-autonomy]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア]
-source:
-  title: "Shaping the future of low-emission mobility and logistics: Note by the secretariat (ESCAP/MCT/2026/4)"
-  publisher: 国連アジア太平洋経済社会委員会（ESCAP）事務局
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: null
-  url: https://www.unescap.org/sites/default/d8files/event-documents/ESCAP_MCT_2026_4_EN.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: escap-mct2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

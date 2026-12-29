@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: シンガポール海事港湾庁（MPA）の計画。完成の時期は「2040年代」とだけ示され、年は特定されていない
-scenario: null
 trend_keys: [transport-demand-growth, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [コンテナの荷役の全自動化, 大規模な港の電力と通信の基盤, 中継の貨物の集約と効率化]
 functions: [move-transport, automate-labor, decide-autonomy]
 tech_domains: [ロボット・自動化, 輸送機器・モビリティ, 計算・AI・ソフトウェア]
-source:
-  title: "Media Factsheet: Strengthening Singapore's Competitiveness as a Hub Port and International Maritime Centre"
-  publisher: シンガポール海事港湾庁（MPA）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2023
-  series: null
-  url: https://www.mpa.gov.sg/media-centre/details/strenghtening-singapore-s-competitveness-as-a-hub-port-and-international-maritime-centre
-  accessed: 2026-12-10
-  language: en
+source_id: mpa-cos2023
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

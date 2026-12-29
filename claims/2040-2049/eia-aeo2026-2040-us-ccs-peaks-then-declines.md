@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 頂点
 quantity: null
 conditions: 2025年12月時点で施行されている法律と規制のまま（AEO2026 のほとんどのケース）。回収の中心は、引退する石炭火力を置き換える回収つきの天然ガス火力。二酸化炭素の回収・貯留の税額控除（45Q）が切れる前提
-scenario: EIA Annual Energy Outlook 2026（ほとんどのケース）
 trend_keys: [ccus-scale-up, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [税額控除に頼らない回収の費用の低下, 回収した二酸化炭素の売り先・使い道]
 functions: [carbon-capture, exchange-value]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-14
-  language: en
+source_id: eia-aeo2026
+scenario_id: most-cases
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

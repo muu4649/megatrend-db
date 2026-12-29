@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 論文の別の箇所では、記憶の需要（約3×10^24ビット）をフラッシュメモリで蓄えると約10^9kgのシリコンウェハーが要るとする
 conditions: 2040年の世界の保存の需要を約2×10^24ビットとする論文の値と、DNA の情報の密度からの試算。同じ論文は、シリコンの供給と比べる箇所では記憶の需要を約3×10^24ビットとし、2つの値の違いを説明していない。DNA の合成と読み出しの費用・速さは問わない
-scenario: null
 trend_keys: [molecular-data-storage, compute-demand-growth, long-term-archiving]
 stance: 支持
 trend_keys_proposed: []
 needs: [DNA の合成（書き込み）と読み出しの低コスト化, 分子の記憶に合わせた符号化と誤り訂正, 少ない場所と電力で大量のデータを保管する仕組み]
 functions: [data-store, preserve-record, energy-efficiency]
 tech_domains: [記録・保存, 医薬・バイオ]
-source:
-  title: Nucleic acid memory
-  publisher: Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2016
-  series: null
-  url: https://doi.org/10.1038/nmat4594
-  accessed: 2026-12-10
-  language: en
+source_id: zhirnov2016
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-13

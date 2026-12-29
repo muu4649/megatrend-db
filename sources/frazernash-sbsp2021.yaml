@@ -1,0 +1,20 @@
+id: frazernash-sbsp2021
+title: 'Space Based Solar Power: De-risking the pathway to Net Zero'
+publisher: フレーザー・ナッシュ・コンサルタンシー（Frazer-Nash Consultancy）
+publisher_type: 企業
+region: 欧州
+country: 英国
+year: 2021
+series: 英国ビジネス・エネルギー・産業戦略省（BEIS）の委託調査
+edition: null
+url: https://assets.publishing.service.gov.uk/media/61517f12d3bf7f71919a7f8f/space-based-solar-power-derisking-pathway-to-net-zero.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: programme
+  type: 約束の実現
+  name: 段階的な技術開発と実証の計画が進む場合（5基×2GW、CASSIOPeiA 方式）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年。年平均3.5%の伸び。貨物機は2045年に4,010機（年2.6%増）
 conditions: ボーイングの2026〜2045年の見通し。電子商取引と消費者への直送、人工知能（AI）関連の機器の輸送の需要が伸びる前提
-scenario: null
 trend_keys: [transport-demand-growth, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [貨物機の新造と旅客機からの改造, 空港の貨物の取り扱いの拠点, 時間を指定した速達の物流]
 functions: [move-transport, energy-efficiency, lightweight]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: World Air Cargo Forecast 2026–2045
-  publisher: ボーイング（Boeing）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: Boeing World Air Cargo Forecast
-  url: https://www.boeing.com/commercial/market/cargo-forecast
-  accessed: 2026-12-10
-  language: en
+source_id: boeing-wacf2026
+scenario_id: main
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

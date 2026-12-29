@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2100年までの気温上昇を1.75℃に抑えるために、開発中の技術を含めて利用できる技術を最大限に使うと仮定した道筋
-scenario: IEA Energy Technology Perspectives 2017 の Beyond 2°C Scenario（B2DS、2℃を下回るシナリオ）
 trend_keys: [carbon-neutrality, carbon-dioxide-removal]
 stance: 支持
 trend_keys_proposed: []
 needs: [バイオマスの発電と二酸化炭素の回収・貯留の組み合わせ, 持続可能なバイオマスの供給, 二酸化炭素の輸送と貯留の基盤]
 functions: [carbon-capture, energy-generate]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: Energy Technology Perspectives 2017
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2017
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/energy-technology-perspectives-2017
-  accessed: 2026-12-11
-  language: en
+source_id: iea-etp2017
+scenario_id: b2ds
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

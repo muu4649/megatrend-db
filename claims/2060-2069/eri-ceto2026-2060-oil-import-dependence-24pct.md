@@ -17,24 +17,14 @@ quantity:
   high: 24
   baseline: 現在は73%
 conditions: low は理想カーボンニュートラル・シナリオ（ICNS）、value と high は基準カーボンニュートラル・シナリオ（BCNS）。2060年の総発電量は21,800〜23,600TWhで、その95%超を非化石が担う
-scenario: 中国エネルギー転換展望2026（CETO 2026）の基準カーボンニュートラル・シナリオ（BCNS）と理想カーボンニュートラル・シナリオ（ICNS）
 trend_keys: [energy-self-sufficiency, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [運輸と産業の電化による石油の置き換え, 電源の調整力の大幅な増強, 省・地域をまたぐ送電の拡大]
 functions: [energy-store, energy-transmit, supply-localize]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス, 輸送機器・モビリティ]
-source:
-  title: "China: Solar PV & Wind To Lead Power Generation By 2060（TaiyangNews。中国エネルギー転換展望2026の要約版を報道）"
-  publisher: 国家発展改革委員会 エネルギー研究所（NDRC ERI）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2026
-  series: China Energy Transformation Outlook（中国能源转型展望）
-  url: https://taiyangnews.info/markets/china-energy-transformation-outlook-2026
-  accessed: 2026-12-10
-  language: en
+source_id: eri-ceto2026
+scenario_id: bcns-icns
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

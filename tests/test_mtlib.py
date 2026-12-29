@@ -1,6 +1,8 @@
 """mtlib・fix_yaml のテスト. 本物の vocab と、仮の見通しを使う."""
 from __future__ import annotations
 
+import hashlib
+import json
 import shutil
 import sys
 from pathlib import Path
@@ -17,7 +19,14 @@ import retag  # noqa: E402
 V = mtlib.load_vocab(ROOT)
 
 
+# シナリオの型ごとの、仮のシナリオの id
+SCENARIO_IDS = {"中位・基準": "main", "現行政策": "cps", "見立て": "expert", "法則・慣性": "fixed", "シナリオの幅": "range",
+                "変種": "variant", "別の未来像": "alt", "ストレス": "stress", "約束の実現": "pledges",
+                "目標への道筋": "pathway", "計画・目標": "plan"}
+
+
 def make_claim(**over):
+    """仮の見通し. source は出典の中身（write が sources/ に書く）、scenario_type はシナリオの型."""
     meta = {
         "id": "test-src-2050-example",
         "title": "テストの見通し",
@@ -71,6 +80,20 @@ def repo(tmp_path):
 
 
 def write(repo: Path, meta: dict, body: str = BODY) -> Path:
+    """見通しを書く. 出典は中身から id を決めて sources/ に書き、シナリオを足す."""
+    meta = dict(meta)
+    src = meta.pop("source")
+    stype = meta.pop("scenario_type", None) or ("計画・目標" if meta.get("certainty") == "計画・目標" else "中位・基準")
+    scid = meta.pop("scenario_id", None) or SCENARIO_IDS[stype]
+    sid = meta.pop("source_id", None) or "src-" + hashlib.md5(
+        json.dumps(src, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
+    sp = repo / "sources" / f"{sid}.yaml"
+    sp.parent.mkdir(exist_ok=True)
+    rec = yaml.safe_load(sp.read_text(encoding="utf-8")) if sp.exists() else {"id": sid, **src, "scenarios": []}
+    if not any(x["id"] == scid for x in rec["scenarios"]):
+        rec["scenarios"].append({"id": scid, "type": stype, "name": f"テストの{stype}（{scid}）"})
+    sp.write_text(yaml.safe_dump(rec, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    meta["source_id"], meta["scenario_id"] = sid, scid
     p = repo / "claims" / meta["bucket"] / f"{meta['id']}.md"
     p.write_text("---\n" + yaml.safe_dump(meta, allow_unicode=True, sort_keys=False) + "---\n\n" + body, encoding="utf-8")
     return p
@@ -115,7 +138,32 @@ def test_validate_errors(repo):
     text = "\n".join(errors)
     assert "bucket が target_year と合いません" in text
     assert "functions の値が vocab にありません" in text
-    assert "scenario" in text
+    assert "確度がシナリオなのに" in text  # 中位・基準のシナリオに確度シナリオは付けない
+
+
+def test_validate_sources(repo):
+    """出典とシナリオの指し先の誤り、古い形（source の埋め込み）、確度と型の食い違いを誤りにする."""
+    v = mtlib.load_vocab(repo)
+    write(repo, make_claim(id="ok-2050-x"))
+    write(repo, make_claim(id="plan-2050-x", certainty="計画・目標", scenario_type="中位・基準"))
+    p = write(repo, make_claim(id="lost-2050-x"))
+    p.write_text(p.read_text(encoding="utf-8").replace("scenario_id: main", "scenario_id: nowhere"), encoding="utf-8")
+    old = repo / "claims" / "2050-2059" / "old-2050-x.md"
+    meta = make_claim(id="old-2050-x")
+    old.write_text("---\n" + yaml.safe_dump(meta, allow_unicode=True, sort_keys=False) + "---\n\n" + BODY, encoding="utf-8")
+    (repo / "sources" / "bad.yaml").write_text("id: other\ntitle: x\nscenarios:\n- id: Bad_ID\n  type: 予想\n",
+                                               encoding="utf-8")
+    claims, perr = mtlib.load_claims(repo)
+    errors, warnings = mtlib.validate(claims, v, repo)
+    text = "\n".join(errors)
+    assert perr == []
+    assert "確度が計画・目標なのに" in text
+    assert "scenario_id が出典" in text and "nowhere" in text
+    assert "source は使いません" in text and "必須の source_id がありません" in text
+    assert "sources/bad.yaml: id とファイル名が違います" in text
+    assert "type が vocab/scenario_types.yaml にありません: 予想" in text
+    assert "シナリオの id は英小文字" in text
+    assert any("この出典を指す見通しがありません" in w for w in warnings)
 
 
 def test_publisher_note_warning(repo):
@@ -124,7 +172,7 @@ def test_publisher_note_warning(repo):
     claims, _ = mtlib.load_claims(repo)
     errors, warnings = mtlib.validate(claims, v, repo)
     assert errors == []
-    assert any("source.publisher に注記があります" in x for x in warnings)
+    assert any("publisher に注記があります" in x for x in warnings)
     assert mtlib.normalize_publisher("中国工程院（CAE）") == "CAE"
 
 
@@ -140,13 +188,14 @@ def test_cdm_same_institution_counts_once(repo):
 
 def test_cdm_within_source_dissent(repo):
     v = mtlib.load_vocab(repo)
-    # 同じ発行元の中位（支持）と高位（反対）だけなら、分岐だが発行元どうしは割れていない
-    write(repo, make_claim(id="insee-mid-2070-ageing", target_year=2070, source={"publisher": "フランス国立統計経済研究所（INSEE）"}))
-    write(repo, make_claim(id="insee-high-2070-ageing", target_year=2070, stance="反対",
-                           source={"publisher": "フランス国立統計経済研究所（INSEE）"}))
+    insee = {"publisher": "フランス国立統計経済研究所（INSEE）"}
+    # 同じ発行元の見込みどうし（対象の範囲の違いなど）で向きが分かれるだけなら、分岐だが発行元どうしは割れていない
+    write(repo, make_claim(id="insee-mid-2070-ageing", target_year=2070, source=insee))
+    write(repo, make_claim(id="insee-reg-2070-ageing", target_year=2070, stance="反対", scope="フランスの地方", source=insee))
     claims, _ = mtlib.load_claims(repo)
     e = mtlib.cdm_table(claims, v)[("ageing", "2070-2079")]
     assert e["label"] == "分岐" and e["within_source"] is True
+    assert e["votes"]["INSEE"]["side"] == "混在" and e["n_votes"] == 1
     # 別の発行元が反対すれば、発行元どうしの分岐
     write(repo, make_claim(id="other-2070-ageing", target_year=2070, stance="反対", source={"publisher": "Other（OTH）"}))
     claims, _ = mtlib.load_claims(repo)
@@ -204,11 +253,74 @@ def test_cdm_labels(repo):
 def test_cdm_weak_basis(repo):
     v = mtlib.load_vocab(repo)
     for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
-        write(repo, make_claim(id=f"t{i}-2050-fusion", trend_keys=["fusion"], certainty="計画・目標",
+        write(repo, make_claim(id=f"t{i}-2050-fusion", trend_keys=["fusion"], certainty="推測", scenario_type="見立て",
                                source={"publisher": pub, "region": region}))
     claims, _ = mtlib.load_claims(repo)
     e = mtlib.cdm_table(claims, v)[("fusion", "2050-2059")]
     assert e["label"] == "合意" and e["weak_basis"] is True
+
+
+def test_cdm_targets_are_not_votes(repo):
+    """目標は票にしない. 見込みが無ければ見込みなしで、目標と見込みのずれに出る. v1 の規則では合意."""
+    v = mtlib.load_vocab(repo)
+    for i, (pub, region) in enumerate([("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州")]):
+        write(repo, make_claim(id=f"g{i}-2050-fusion", trend_keys=["fusion"], certainty="計画・目標",
+                               source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("fusion", "2050-2059")]
+    assert e["label"] == "見込みなし" and e["n_votes"] == 0 and e["box"] is None
+    assert e["goal"]["support"] == ["A", "B", "C"] and e["goal_gap"] is True
+    assert e["label_v1"] == "合意"
+    # 見込みが 3 発行元・2 地域で支持すれば合意になり、ずれは消える
+    for i, (pub, region) in enumerate([("D（D）", "米国"), ("E（E）", "中国"), ("F（F）", "欧州")]):
+        write(repo, make_claim(id=f"f{i}-2050-fusion", trend_keys=["fusion"], source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("fusion", "2050-2059")]
+    assert e["label"] == "合意" and e["goal_gap"] is False
+
+
+def test_cdm_range_scenarios(repo):
+    """幅のシナリオは 1 つでは票にしない. 同じ発行元の 2 つ以上のシナリオが同じ向きなら 1 票、割れればシナリオしだい."""
+    v = mtlib.load_vocab(repo)
+    un = {"publisher": "国連（UN）", "region": "国際"}
+    write(repo, make_claim(id="un-high-2150-ageing", target_year=2150, scenario_type="変種", scenario_id="high", source=un))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2101-2200")]
+    assert e["label"] == "見込みなし" and e["range"]["publishers"] == ["UN"]
+    write(repo, make_claim(id="un-low-2150-ageing", target_year=2150, scenario_type="変種", scenario_id="low", source=un))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2101-2200")]
+    assert e["label"] == "孤立" and e["votes"]["UN"]["via"] == "シナリオの幅で一致"
+    write(repo, make_claim(id="un-low-2150-ageing", target_year=2150, scenario_type="変種", scenario_id="low",
+                           stance="反対", source=un))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2101-2200")]
+    assert e["label"] == "見込みなし" and e["range"]["split"] is True
+    # 中心の推計があれば、幅の見通しは票にならない（分岐にもしない）
+    write(repo, make_claim(id="un-mid-2150-ageing", target_year=2150, source=un))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2101-2200")]
+    assert e["label"] == "孤立" and e["votes"]["UN"] == {"side": "支持", "via": "見込み", "claims": ["un-mid-2150-ageing"]}
+    assert e["label_v1"] == "分岐"
+
+
+def test_cdm_evidence_and_agreement(repo):
+    """1 人の反対で分岐でも、根拠が十分で一致が高ければ箱は確立."""
+    v = mtlib.load_vocab(repo)
+    pubs = [("A（A）", "米国"), ("B（B）", "中国"), ("C（C）", "欧州"), ("D（D）", "日本"), ("E（E）", "国際")]
+    for i, (pub, region) in enumerate(pubs):
+        write(repo, make_claim(id=f"e{i}-2050-ageing", stance="反対" if i == 4 else "支持",
+                               source={"publisher": pub, "region": region}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2050-2059")]
+    assert e["label"] == "分岐" and e["n_votes"] == 5
+    assert (e["evidence"], e["agreement"], e["share"], e["majority"], e["box"]) == ("十分", "高い", 0.8, "支持", "確立")
+    write(repo, make_claim(id="e3-2050-ageing", stance="反対", source={"publisher": "D（D）", "region": "日本"}))
+    claims, _ = mtlib.load_claims(repo)
+    e = mtlib.cdm_table(claims, v)[("ageing", "2050-2059")]
+    assert (e["agreement"], e["share"], e["box"]) == ("中程度", 0.6, "未決")
+    one = mtlib.cdm_table([c for c in claims if c.id == "e0-2050-ageing"], v)[("ageing", "2050-2059")]
+    assert one["agreement"] is None and one["box"] == "決め手なし"
 
 
 def test_cdm_single_region(repo):
@@ -282,6 +394,12 @@ def test_fix_yaml():
     meta = yaml.safe_load(fixed.split("---\n")[1])
     assert meta["title"] == "世界: 人口のピーク"
     assert meta["needs"] == ["介護: 人手", "見守り"]
+    src = "id: x\ntitle: 報告書: 2050 年\nscenarios:\n- id: a\n  type: 変種\n  name: 高位: 出生率 2.1\n"
+    fixed = fix_yaml.fix_yaml_text(src)
+    assert fixed is not None and fixed.endswith("\n")
+    d = yaml.safe_load(fixed)
+    assert d["title"] == "報告書: 2050 年" and d["scenarios"][0]["name"] == "高位: 出生率 2.1"
+    assert fix_yaml.fix_yaml_text("id: x\n") is None
 
 
 def test_retag_text():
@@ -438,4 +556,68 @@ def test_main_rollup_reason_split(repo):
                            source={"publisher": "D（D）", "region": "米国"}))
     claims, _ = mtlib.load_claims(repo)
     ru = mtlib.main_rollup(claims, v)[m]
-    assert ru["bottleneck"] == [{"key": parts[2], "reason": "同じ発行元のシナリオで向きが分かれ、合意に達しない"}]
+    assert ru["bottleneck"] == [{"key": parts[2], "reason": "同じ発行元の中で向きが分かれ、合意に達しない"}]
+
+
+def _json_ready(x):
+    """YAML の日付を文字列にして、JSON の形にそろえる."""
+    return json.loads(json.dumps(x, ensure_ascii=False, default=str))
+
+
+def test_json_schemas_accept_the_data():
+    """出典と見通しの全件が、vocab から作った JSON Schema に合う. 古い形（source の埋め込み）は弾く."""
+    jsonschema = pytest.importorskip("jsonschema")
+    v = mtlib.load_vocab(ROOT)
+    claims, perr = mtlib.load_claims(ROOT)
+    sources, serr = mtlib.load_sources(ROOT)
+    assert perr == [] and serr == []
+    cv = jsonschema.Draft202012Validator(mtlib.claim_json_schema(v))
+    sv = jsonschema.Draft202012Validator(mtlib.source_json_schema(v))
+    bad = [f"{c.id}: {e.message}" for c in claims for e in cv.iter_errors(_json_ready(c.meta))]
+    bad += [f"{sid}: {e.message}" for sid, s in sources.items()
+            for e in sv.iter_errors(_json_ready({k: x for k, x in s.items() if not k.startswith("_")}))]
+    assert bad == []
+    old = _json_ready(dict(next(iter(claims)).meta, source={"title": "x"}))
+    assert not cv.is_valid(old)
+    # 生成して置いてある schema/ が、いまの vocab から作ったものと同じ
+    for name, sch in (("claim", mtlib.claim_json_schema(v)), ("source", mtlib.source_json_schema(v))):
+        assert json.loads((ROOT / "schema" / f"{name}.schema.json").read_text(encoding="utf-8")) == sch
+
+
+def test_datapackage_matches_dist():
+    """datapackage.json の表の列が dist/ の CSV の見出しと同じで、主キーは重ならず、外部キーは指し先がある."""
+    import csv
+    v = mtlib.load_vocab(ROOT)
+    pkg = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
+    assert pkg == mtlib.datapackage(v)
+    assert pkg["name"] == "megatrend-db" and pkg["licenses"][0]["name"] == "CC-BY-4.0"
+    tables = {}
+    for r in pkg["resources"]:
+        path = ROOT / r["path"]
+        assert path.exists(), r["path"]
+        if r["format"] != "csv":
+            continue
+        with path.open(encoding="utf-8-sig", newline="") as f:
+            rows = list(csv.DictReader(f))
+        names = [x["name"] for x in r["schema"]["fields"]]
+        with path.open(encoding="utf-8-sig", newline="") as f:
+            assert next(csv.reader(f)) == names, r["path"]
+        tables[r["name"]] = (r, rows)
+    for name, (r, rows) in tables.items():
+        pk = r["schema"].get("primaryKey")
+        if pk:
+            keys = [tuple(row[k] for k in pk) for row in rows]
+            assert len(keys) == len(set(keys)), name
+        for fk in r["schema"].get("foreignKeys", []):
+            ref_r, ref_rows = tables[fk["reference"]["resource"]]
+            have = {tuple(row[k] for k in fk["reference"]["fields"]) for row in ref_rows}
+            missing = [row for row in rows if tuple(row[k] for k in fk["fields"]) not in have]
+            assert missing == [], (name, fk)
+        for fdef in r["schema"]["fields"]:
+            if fdef["type"] in ("integer", "number"):
+                cast = int if fdef["type"] == "integer" else float
+                for row in rows:
+                    if row[fdef["name"]] != "":
+                        cast(row[fdef["name"]])
+            if fdef["type"] == "boolean":
+                assert {row[fdef["name"]] for row in rows} <= {"", "True", "False"}, (name, fdef["name"])

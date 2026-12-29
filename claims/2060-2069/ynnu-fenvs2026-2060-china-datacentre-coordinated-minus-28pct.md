@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ年の慣性的な拡大（S0）で184.3百万トン
 conditions: 協調実施（S3）は、政策の指定・立地の適性・受け入れる地域の吸収の力を組み合わせて計算の能力を配置する経路。需要（ラック数が2060年に約3,800万）と省ごとの脱炭素の前提は慣性的な拡大と共通。西部の省の電力が東部より速く脱炭素すると置く。全国一律の速さで脱炭素すると差は消える
-scenario: 協調実施（S3。4つの統治の経路の一つ）
 trend_keys: [compute-demand-growth, ict-emissions-growth, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [西部のデータセンターの受け入れの力の強化, 遠くの計算の能力を使うための低遅延の通信網, 計算の負荷を場所と時間で動かす仕組み]
 functions: [compute, communicate, energy-transmit]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク, 送配電・パワーエレクトロニクス]
-source:
-  title: Spatial governance of China's data-center expansion as a climate-action lever under resource and digital lock-in
-  publisher: 雲南師範大学（YNNU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2026
-  series: Frontiers in Environmental Science
-  url: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1990264/full
-  accessed: 2026-12-14
-  language: en
+source_id: ynnu-fenvs2026
+scenario_id: s3
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

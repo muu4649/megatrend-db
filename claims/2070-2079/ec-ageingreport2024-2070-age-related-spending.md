@@ -17,24 +17,14 @@ quantity:
   high: 28.3
   baseline: 2022年に24.4%
 conditions: 制度を変えない前提（2023 年 12 月 1 日までに法制化された改革を織り込む）。上限の 28.3% は医療・長期介護の非人口要因の危険のシナリオ、生産性の伸びが低い場合は 26%
-scenario: null
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療・長期介護の費用の抑制, 年金の給付水準と財政の両立, 健康な高齢化の予防と健康増進]
 functions: [assist-body, extend-healthspan, diagnose]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "2024 Ageing Report: Economic and Budgetary Projections for the EU Member States (2022-2070)"
-  publisher: 欧州委員会 経済・財務総局（DG ECFIN）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: 'Ageing Report（経済政策委員会（EPC）と共同で作成）'
-  url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ec-ar2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

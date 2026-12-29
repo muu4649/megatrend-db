@@ -12,24 +12,14 @@ domain: [社会, 価値観]
 direction: 転換
 quantity: null
 conditions: フォーラムでの個人の見立てで、算定の根拠は示されていない。発言は報道で確かめた
-scenario: null
 trend_keys: [work-transformation, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [職に頼らない所得と社会保障の仕組み, AIの代理人を使いこなす技能, 仕事に代わる学びと生きがいの場]
 functions: [decide-autonomy, automate-labor, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: 赛迪刘权：全球在用模型65%来自中国，中美差距已缩至1.7%（新京報の記事、2026新京智庫春季フォーラムでの発言）
-  publisher: 中国電子信息産業発展研究院（CCID）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2026
-  series: null
-  url: https://www.bjnews.com.cn/detail/1777086780129701.html
-  accessed: 2026-12-14
-  language: zh
+source_id: ccid-liuquan2026
+scenario_id: view
 verification: 一部未検証
 collected_by: hier-ai
 updated: 2026-12-14

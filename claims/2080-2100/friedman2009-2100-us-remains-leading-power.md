@@ -12,14 +12,14 @@ domain: [政治, 経済]
 direction: 維持
 quantity: null
 conditions: 米国が経済・地理・軍事の強みを保ち、移民に手厚い誘因を与えて高齢化を補うことが前提。メキシコとの争いの決着は22世紀に持ち越されるとする
-scenario: null
 trend_keys: [china-overtakes-us, economic-power-shift]
 stance: 反対
 trend_keys_proposed: []
 needs: [移民を受け入れて労働力を補う制度, 国境地域の統治と統合]
 functions: [govern-trust, defend-security]
 tech_domains: [防衛・安全保障]
-source: {title: 'Book of the week: The Next 100 Years: A Forecast for the 21st Century by George Friedman（書評）', publisher: George Friedman, publisher_type: 未来学者・個人, region: 米国, country: null, year: 2009, series: null, url: 'https://theweek.com/articles/508562/book-week-next-100-years-forecast-21st-century-by-george-friedman', accessed: 2026-12-10, language: en}
+source_id: friedman2009
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: muller-bostrom2016
+title: 'Future Progress in Artificial Intelligence: A Survey of Expert Opinion'
+publisher: Vincent C. Müller・Nick Bostrom（オックスフォード大学 人類の未来研究所（FHI））
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2016
+series: null
+edition: null
+url: https://nickbostrom.com/papers/survey.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

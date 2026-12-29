@@ -1,0 +1,23 @@
+id: lbnl-globus2024
+title: 'Estimation of global building stocks by 2070: Unlocking renovation potential'
+publisher: ローレンス・バークレー国立研究所（LBNL）
+publisher_type: 公的研究機関
+region: 米国
+country: null
+year: 2024
+series: null
+edition: null
+url: https://arxiv.org/abs/2406.04074
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: no-retrofit
+  type: 現行政策
+  name: 全球建物ストックモデル（GLOBUS）の「改修を考えない」シナリオ（他に「技術的・経済的な潜在量」シナリオ）
+- id: tech-econ-potential
+  type: 目標への道筋
+  name: 全球建物ストックモデル（GLOBUS）の「技術的・経済的な潜在量」シナリオ

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2021年度の Scope 1+2 の排出は1,270万トン。2025年度は1,000万トン（21.2%減）。2030年度に45%減（計画）、2035年度に60%減・2040年度に70%減（目安）
 conditions: 日本郵船グループの脱炭素の計画（Progress Report 2026、2026年10月）。1.5℃に沿う道筋に合わせた自社の排出の総量の目標で、2050年度に残る排出は二酸化炭素除去のクレジットの購入で相殺する。2035・2040年度は目安（Indicative Checkpoint）
-scenario: null
 trend_keys: [shipping-fuel-transition, carbon-neutrality, carbon-dioxide-removal]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [複数の燃料を使える船（デュアルフューエル船）への入れ替え, バイオ燃料・合成燃料の調達, 二酸化炭素除去のクレジット]
 functions: [move-transport, energy-efficiency, carbon-capture]
 tech_domains: [輸送機器・モビリティ, 水処理・環境]
-source:
-  title: Progress Report 2026 - NYK Group Decarbonization Story
-  publisher: 日本郵船（NYK Line）
-  publisher_type: 企業
-  region: 日本
-  country: null
-  year: 2026
-  series: NYK Group Decarbonization Story
-  url: https://www.nyk.com/english/sustainability/pdf/environment021en.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: nyk-progress2026
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

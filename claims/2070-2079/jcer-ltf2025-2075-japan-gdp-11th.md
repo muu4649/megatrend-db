@@ -3,7 +3,7 @@ id: jcer-ltf2025-2075-japan-gdp-11th
 title: 標準シナリオでは、日本は2060年代に人口が1億人を割り、2075年の実質GDPは世界11位、1人当たりGDPは45位に下がる
 title_en: In the baseline scenario Japan's population falls below 100 million in the 2060s and its real GDP ranks 11th worldwide in 2075, with per-capita GDP 45th
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2075
 year_range: [2060, 2075]
 bucket: 2070-2079
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1人当たりGDPの順位は45位
 conditions: 政策が変わらず足元のトレンドを延長した場合。生成AI・人口減少・移民競争を織り込んだ長期マクロモデルで、出生率と国際人口移動もモデルの中で決まる
-scenario: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の標準シナリオ（第1章の「停滞の未来」に当たる。対になるのは改革シナリオ）
 trend_keys: [population-decline-developed, growth-slowdown]
 stance: 支持
 trend_keys_proposed: []
 needs: [縮む国内市場への対応, 少ない働き手での生産性の向上]
 functions: [automate-labor, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 2075年 次世代AIでよみがえる日本経済（長期経済予測）各章の概要
-  publisher: 日本経済研究センター（JCER）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2025
-  series: JCER 長期経済予測
-  url: "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjoxMjg4MTYsImZpbGVfcG9zdF9pZCI6MTI4ODczfQ==&post_id=128816&file_post_id=128873"
-  accessed: 2026-12-10
-  language: ja
+source_id: jcer-ltf2025
+scenario_id: standard
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

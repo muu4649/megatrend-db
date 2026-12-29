@@ -1,0 +1,23 @@
+id: abs-popproj2023
+title: Population Projections, Australia, 2022 (base) - 2071
+publisher: オーストラリア統計局（ABS）
+publisher_type: 政府
+region: その他
+country: オーストラリア
+year: 2023
+series: ABS Population Projections, Australia
+edition: null
+url: https://www.abs.gov.au/statistics/people/population/population-projections-australia/latest-release
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: zero-nom
+  type: 変種
+  name: ABS 人口推計 2022〜2071 年の純海外移動ゼロの場合（zero net overseas migration）

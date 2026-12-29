@@ -12,14 +12,14 @@ domain: [社会]
 direction: 到達
 quantity: {value: 50, unit: '%超（2000年以降に生まれた子のうち100歳を迎える割合）', low: null, high: null, baseline: null}
 conditions: 先進国の平均寿命が過去2世紀と同じ速さで21世紀を通じて伸び続けると仮定した場合。対象はフランス・ドイツ・イタリア・英国・米国・カナダ・日本など平均寿命の長い国
-scenario: null
 trend_keys: [radical-life-extension, health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [100歳を超えて暮らす人の生活と医療・介護, 長い人生を前提にした年金と働き方]
 functions: [extend-healthspan, assist-body, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source: {title: 'Ageing populations: the challenges ahead', publisher: Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet, publisher_type: 学術, region: 欧州, country: デンマーク, year: 2009, series: null, url: 'https://pubmed.ncbi.nlm.nih.gov/19801098/', accessed: 2026-12-10, language: en}
+source_id: christensen2009
+scenario_id: main
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

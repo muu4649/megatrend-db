@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点（現在）の需要
 conditions: 公表政策シナリオ（STEPS）。電気自動車・蓄電池・風力発電などの普及が現行政策の範囲で進む前提
-scenario: IEA Global Critical Minerals Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）
 trend_keys: [critical-mineral-demand, material-use-growth, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [電池の負極材・正極材の原料の確保, 永久磁石用のレアアースの調達先の分散, 磁石と電池からの金属の回収]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Global Critical Minerals Outlook 2025 - Overview of outlook for key minerals
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IEA Global Critical Minerals Outlook
-  url: https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals
-  accessed: 2026-12-10
-  language: en
+source_id: iea-gcmo2025
+scenario_id: steps
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

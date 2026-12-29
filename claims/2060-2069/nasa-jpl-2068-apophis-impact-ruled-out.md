@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2021年3月のレーダー観測で2029年の位置の不確かさが数百kmから数kmに縮んだ
 conditions: 2021年3月のレーダー観測と光学観測で軌道を精密にした解析による
-scenario: null
 trend_keys: [space-hazards]
 stance: 反対
 trend_keys_proposed: []
 needs: [地球に近づく小惑星を詳しく調べる観測, レーダーによる小惑星の軌道の精密化]
 functions: [sense-measure, space-protect]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "NASA Analysis: Earth Is Safe From Asteroid Apophis for 100-Plus Years"
-  publisher: 航空宇宙局 ジェット推進研究所（NASA JPL）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://www.jpl.nasa.gov/news/nasa-analysis-earth-is-safe-from-asteroid-apophis-for-100-plus-years
-  accessed: 2026-12-10
-  language: en
+source_id: nasa-jpl
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: wei2020
+title: 'Projections of Arctic sea ice conditions and shipping routes in the twenty-first century using CMIP6 forcing scenarios（Environmental Research Letters 15: 104079）'
+publisher: Ting Wei・Qing Yan・Wei Qi・Minghu Ding・Chuya Wang（中国気象科学研究院、中国科学院 大気物理研究所、武漢大学）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2020
+series: null
+edition: null
+url: https://iopscience.iop.org/article/10.1088/1748-9326/abb2c8
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

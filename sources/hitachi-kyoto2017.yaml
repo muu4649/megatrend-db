@@ -1,0 +1,23 @@
+id: hitachi-kyoto2017
+title: AIの活用により、持続可能な日本の未来に向けた政策を提言
+publisher: 京都大学・日立製作所（日立京大ラボ）
+publisher_type: 企業
+region: 日本
+country: null
+year: 2017
+series: null
+edition: null
+url: https://www.hitachi.com/ja-jp/press/articles/2017/09/0905/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: centralized
+  type: 別の未来像
+  name: 日立京大ラボ「2050年に向けた未来シナリオ」の都市集中シナリオ（もう一方は地方分散シナリオ）
+- id: decentralized
+  type: 別の未来像
+  name: 日立京大ラボ「2050年に向けた未来シナリオ」の地方分散シナリオ（もう一方は都市集中シナリオ）

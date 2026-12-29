@@ -17,24 +17,14 @@ quantity:
   high: 3.0
   baseline: 2021〜2025年の平均で2.39%
 conditions: AI の進歩の見通しを含めた無条件の予想。経済学者の回答は回答の偏りを補正する重みを付けた中央値。高い値（3.0%）は AI の専門家の中央値。2030年までに急速な AI の進歩が起きた場合の条件付きの予想は3.5〜5.3%
-scenario: null
 trend_keys: [growth-slowdown, ai-diffusion]
 stance: 反対
 trend_keys_proposed: []
 needs: [AI の導入による生産性の向上, 労働参加の低下を補う働き方と学び直し]
 functions: [decide-autonomy, compute, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: Forecasting the Economic Effects of AI（Federal Reserve Bank of Chicago Working Paper 2026-07）
-  publisher: シカゴ連邦準備銀行（Chicago Fed）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2026
-  series: Federal Reserve Bank of Chicago Working Papers
-  url: https://doi.org/10.21033/wp-2026-07
-  accessed: 2026-12-14
-  language: en
+source_id: chicagofed-wp202607
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

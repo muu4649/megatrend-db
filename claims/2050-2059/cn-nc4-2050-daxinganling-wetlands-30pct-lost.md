@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1961〜1990年の気候を基準にした湿地。同じ想定で2100年には約60%が消える
 conditions: 温室効果ガスの濃度が高い将来の想定。経路の名前は示されていない。湿地の保護や水の管理などの対策の効果は入っていない
-scenario: 温室効果ガスの濃度が高い想定（報告の表記は「未来高温室气体浓度情景」）
 trend_keys: [biodiversity-loss, climate-warming, water-stress]
 stance: 支持
 trend_keys_proposed: []
 needs: [湿地の水の確保と回復, 湿地の生き物と炭素の蓄えの監視, 寒冷地の生態系の保全]
 functions: [ecosystem-restore, sense-measure, water-supply]
 tech_domains: [センサ・計測, 水処理・環境]
-source:
-  title: 中华人民共和国气候变化第四次国家信息通报
-  publisher: 生態環境部（MEE）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2023
-  series: 中国の気候変動国家報告（国連気候変動枠組条約への国家信息通報）
-  url: https://unfccc.int/sites/default/files/resource/China_NC4_Chinese.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: cn-nc4
+scenario_id: high-ghg
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

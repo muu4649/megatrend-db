@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 到達
 quantity: null
 conditions: 2022年12月の第4次宇宙開発振興基本計画が長期の目標として置いたもの。打ち上げ機・周回機・着陸機は独自に、軌道上の拠点や表面の基地は国際協力で進める前提。実現を約束するものではない
-scenario: null
 trend_keys: [space-exploration-spread, space-economy, space-settlement]
 stance: 支持
 trend_keys_proposed: []
 needs: [深宇宙へ探査機を送る打ち上げ機, 火星の着陸機と表面の探査の機器, 地球と月・火星を結ぶ通信の網]
 functions: [space-operate, communicate, extreme-environment]
 tech_domains: [宇宙, 通信・ネットワーク, ロボット・自動化]
-source:
-  title: 미래 우주경제 로드맵 이행을 위한 제4차 우주개발진흥기본계획(안)（未来の宇宙経済ロードマップを実行するための第4次宇宙開発振興基本計画（案）。掲載は Space Security Portal）
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2022
-  series: 韓国 宇宙開発振興基本計画
-  url: https://cms.spacesecurityportal.org/uploads/3fd68066_1e9e_47cc_9f91_953713cc0900_be29641b5a.pdf
-  accessed: 2026-12-10
-  language: ko
+source_id: kr-spaceplan4
+scenario_id: plan
 verification: 一部未検証
 collected_by: cnkr-b
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: xfsprogs
+title: mkfs.xfs(8) - Linux manual page
+publisher: xfsprogs の開発コミュニティ
+publisher_type: 財団・市民団体
+region: 国際
+country: null
+year: 2021
+series: Linux man-pages project
+edition: null
+url: https://man7.org/linux/man-pages/man8/mkfs.xfs.8.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

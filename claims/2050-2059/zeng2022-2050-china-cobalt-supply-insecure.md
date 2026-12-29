@@ -12,24 +12,14 @@ domain: [経済]
 direction: 増加
 quantity: null
 conditions: 将来の地域の貿易の形が2019年と同じまま続く。コバルトを使わない電池が広がるシナリオ S3（LFP 系が市場を支配）と S4（次世代のコバルトなしの電池が2030年ごろから普及）。期間は2020〜2050年
-scenario: S3（LFP 系が市場を支配）・S4（次世代のコバルトなしの電池）、貿易は2019年の形のまま
 trend_keys: [resource-scarcity, critical-mineral-demand]
 stance: 支持
 trend_keys_proposed: []
 needs: [海外の鉱山の権益の確保, 使用済み電池からのコバルトの回収, コバルトを使わない正極への切り替え]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Battery technology and recycling alone will not save the electric mobility transition from future cobalt shortages
-  publisher: 中南大学（CSU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2022
-  series: Nature Communications
-  url: https://www.nature.com/articles/s41467-022-29022-z
-  accessed: 2026-12-14
-  language: en
+source_id: zeng2022
+scenario_id: s3-s4
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

@@ -12,24 +12,14 @@ domain: [社会, 経済]
 direction: 到達
 quantity: null
 conditions: 2035年までに農業・農村の現代化をおおむね実現する前提
-scenario: null
 trend_keys: [food-system, inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [農作業の機械化と省力化, 農村の公共サービスと生活基盤]
 functions: [food-produce, automate-labor, water-supply]
 tech_domains: [農業・食品, ロボット・自動化, センサ・計測]
-source:
-  title: 中共中央 国务院关于实施乡村振兴战略的意见
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2018
-  series: 中央一号文件
-  url: http://www.gov.cn/zhengce/2018-02/04/content_5263807.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-rural-revitalization
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

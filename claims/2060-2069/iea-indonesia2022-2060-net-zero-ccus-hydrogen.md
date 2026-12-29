@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 回収量は今の排出の約3分の1に当たる
 conditions: 政府の「2060年かそれより早い実質ゼロ」の約束が守られる前提。最終エネルギー需要は成り行きより2060年に33%少ない
-scenario: IEA「An Energy Sector Roadmap to Net Zero Emissions in Indonesia」の Announced Pledges Scenario（APS、表明済みの約束のシナリオ）
 trend_keys: [carbon-neutrality, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [石炭火力に代わる電源, 二酸化炭素の回収と地下への貯留, 水電解による水素の製造]
 functions: [carbon-capture, energy-generate, energy-store]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 蓄電・電池・水素]
-source:
-  title: An Energy Sector Roadmap to Net Zero Emissions in Indonesia（Executive summary）
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: null
-  url: https://www.iea.org/reports/an-energy-sector-roadmap-to-net-zero-emissions-in-indonesia/executive-summary
-  accessed: 2026-12-11
-  language: en
+source_id: iea-indonesia2022
+scenario_id: aps
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

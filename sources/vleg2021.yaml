@@ -1,0 +1,20 @@
+id: vleg2021
+title: 'Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study'
+publisher: ワシントン大学 保健指標評価研究所（IHME）
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2021
+series: Global Burden of Disease Study（GBD 2019 Blindness and Vision Impairment Collaborators, Vision Loss Expert Group、The Lancet Global Health）
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7820390/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

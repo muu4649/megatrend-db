@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の航空の分野の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに材料と構造を一体で設計・製造・検査・検証する技術と複合材料の部材の強度の設計・評価の技術を突破し、2030 年までに知能的な修復の理論と装置・ソフトウェアを整えることが前提
-scenario: null
 trend_keys: [materials-revolution]
 stance: 支持
 trend_keys_proposed: []
 needs: [航空エンジンの軽量化と燃費の改善, 機体の点検・修理の省力化, 複合材料の損傷の検知と修復]
 functions: [lightweight, repair-disassemble, structure-durable, sense-measure]
 tech_domains: [材料・化学, 輸送機器・モビリティ, 製造・加工]
-source:
-  title: 航空工程科技未来20年发展战略研究（Development Strategy of Aeronautical Engineering Science and Technology in the Next 20 Years）
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.007
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-aero2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

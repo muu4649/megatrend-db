@@ -1,0 +1,20 @@
+id: sjtu-jmse2025
+title: Forecasting Lithium Demand for Electric Ship Batteries in China's Inland Shipping Under Decarbonization Scenarios
+publisher: 上海交通大学（SJTU）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2025
+series: Journal of Marine Science and Engineering
+edition: null
+url: https://www.mdpi.com/2077-1312/13/9/1676
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: adoption-3
+  type: 目標への道筋
+  name: 中国の内陸の水運の電動船の普及シナリオ（広がり方3通り×電池の需要と回収の想定）

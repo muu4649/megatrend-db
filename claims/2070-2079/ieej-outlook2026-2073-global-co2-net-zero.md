@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 到達
 quantity: null
 conditions: 省エネルギーと脱炭素の技術が最大限に進む先進技術シナリオ（ATS）のエネルギー起源の排出から、二酸化炭素の総排出の経路を推計した場合。1.5℃（50％の確率）に見合う残りの排出枠は2025年以降130ギガトンで、現在の排出の4年分に満たないとされる
-scenario: 日本エネルギー経済研究所「IEEJ Outlook 2026」の先進技術シナリオ（他にレファレンスシナリオ）
 trend_keys: [carbon-neutrality, climate-warming]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [2050年以降も続く排出の削減と炭素の除去, 2℃程度の温暖化を前提にした適応]
 functions: [carbon-capture, climate-adapt, energy-generate]
 tech_domains: [水処理・環境, 防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: "Challenges for global energy transition: Based on the major findings from IEEJ Outlook 2026（第16回 IEA-IEF-OPEC エネルギー見通しシンポジウムでの発表）"
-  publisher: 日本エネルギー経済研究所（IEEJ）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2026
-  series: IEEJ Outlook
-  url: https://www.ief.org/_resources/files/events/16th-iea-ief-opec-symposium-on-energy-outlooks/speaker-presentations/session-iii/ken-koyama.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ieej-outlook2026
+scenario_id: advanced-tech
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

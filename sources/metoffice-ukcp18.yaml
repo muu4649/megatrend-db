@@ -1,0 +1,20 @@
+id: metoffice-ukcp18
+title: 'UK Climate Projections: Headline Findings（Version 4.0, August 2022）'
+publisher: 英国気象庁（Met Office）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2022
+series: UK Climate Projections（UKCP18）
+edition: null
+url: https://www.metoffice.gov.uk/api/assets/file/ukcp18_headline_findings_v4_aug22pdf?prefix=assets
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

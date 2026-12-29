@@ -12,14 +12,14 @@ domain: [社会]
 direction: 減少
 quantity: {value: 1, unit: 十億人（2340年に下回る水準）, low: null, high: null, baseline: '2022年の出生数は約1億3,500万人。合計特殊出生率が1.5（今の欧州並み）なら10億人を下回るのは60年遅く、5億人は90年遅い'}
 conditions: 2100年までは国連の世界人口推計2022の中位推計（移住なし）。2100年以降、世界の合計特殊出生率が1.2に収束し、人口置換水準への回復が起きない場合。平均寿命は100歳に収束すると置く
-scenario: テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、長期の合計特殊出生率が1.2に収束するシナリオ
 trend_keys: [long-run-depopulation, population-peak, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [急速に縮む人口の下での社会の維持, 出生を支える仕組み, 少ない人数で社会基盤を保つ技術]
 functions: [automate-labor, structure-durable, assist-body]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source: {title: 'Long-term population projections: Scenarios of low or rebounding fertility', publisher: テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）, publisher_type: 学術, region: 米国, country: null, year: 2023, series: PWI Working Paper, url: 'https://sites.utexas.edu/pwi/files/2023/09/spike_site.pdf', accessed: 2026-12-10, language: en}
+source_id: spears-pwi2023
+scenario_id: tfr12
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

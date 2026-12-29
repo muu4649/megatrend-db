@@ -12,24 +12,14 @@ domain: [社会]
 direction: 頂点
 quantity: null
 conditions: 女性の健康と教育の向上、貧困の削減などの5つの大転換を2020年代から進める場合（Giant Leap）。今の延長（Too Little Too Late）でも人口は今世紀半ばまでに10〜20%増えてから頂点を迎える
-scenario: "Earth4All の 2 つのシナリオの一つ「Giant Leap（GL）」"
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る社会での労働力の確保, 高齢者の生活支援]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: "The Earth4All scenarios: human wellbeing on a finite planet towards 2100 (Global Sustainability, 8, e22)"
-  publisher: Earth4All（ローマクラブ）
-  publisher_type: 学術
-  region: 欧州
-  country: ノルウェー
-  year: 2025
-  series: Earth for All（ローマクラブ）
-  url: https://www.cambridge.org/core/journals/global-sustainability/article/earth4all-scenarios-human-wellbeing-on-a-finite-planet-towards-2100/72AA234348FD84005D03365524560288
-  accessed: 2026-12-10
-  language: en
+source_id: earth4all2025
+scenario_id: giant-leap
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

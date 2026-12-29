@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2040年は2013年比61％減。排出量を固定した他の4シナリオは2040年73％減・2050年100％減
 conditions: 再生可能エネルギー、二酸化炭素の回収・貯留と除去、水素系エネルギー、原子力などの技術進展と普及が「成長実現シナリオ」ほど進まず、主要先進国の炭素価格も高まらない社会像。炭素価格は1.5℃未満の国際的なモデル分析の平均的な水準（2050年に1トン当たり500ドル、2000年価格）に固定して排出量を求めた
-scenario: 地球環境産業技術研究機構「2040年、2050年エネルギーミックス分析」の排出上振れリスクシナリオ（他に成長実現・再エネ・水素系燃料・CCSの各シナリオ）
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [発電と道路交通に残る排出の削減, 安価な炭素除去, 技術の不確実性に備えた複数の脱炭素の手段]
 functions: [carbon-capture, energy-generate, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 送配電・パワーエレクトロニクス]
-source:
-  title: 2050年カーボンニュートラルに向けた我が国のエネルギー需給分析（総合資源エネルギー調査会に提供の2040年、2050年エネルギーミックス分析、詳細データ追加版）
-  publisher: 地球環境産業技術研究機構（RITE）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2024
-  series: RITE エネルギー・温暖化対策のシナリオ分析
-  url: https://www.rite.or.jp/system/global-warming-ouyou/download-data/RITE2040cnenergyanalysis_rev.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: rite-cn2024
+scenario_id: upside-emission-risk
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

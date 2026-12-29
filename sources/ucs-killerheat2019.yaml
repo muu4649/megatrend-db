@@ -1,0 +1,23 @@
+id: ucs-killerheat2019
+title: 'Killer Heat in the United States: Climate Choices and the Future of Dangerously Hot Days'
+publisher: 憂慮する科学者同盟（UCS）
+publisher_type: 財団・市民団体
+region: 米国
+country: null
+year: 2019
+series: null
+edition: null
+url: https://www.ucs.org/sites/default/files/attach/2019/07/killer-heat-analysis-full-report.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: no-action
+  type: 別の未来像
+  name: No action（RCP8.5）。同じ報告に Slow action（RCP4.5）と Rapid action（気温上昇を2℃以下に抑える場合）がある
+- id: rapid-action
+  type: 目標への道筋
+  name: Rapid action（気温上昇を2℃以下に抑える場合）。同じ報告に No action（RCP8.5）と Slow action（RCP4.5）がある

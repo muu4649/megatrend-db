@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 衝突時のエネルギーはTNT換算で約75,200メガトン
 conditions: 1950年2月〜2026年12月の観測による軌道解（2026年12月8日計算）。観測が加われば確率は変わる
-scenario: null
 trend_keys: [space-hazards, astronomical-events]
 stance: 支持
 trend_keys_proposed: []
 needs: [千年規模の小惑星の軌道予測, 大型の小惑星の軌道を変える惑星防衛の手段]
 functions: [space-protect, sense-measure]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "Sentry: Earth Impact Monitoring - 29075 (1950 DA)（Sentry Data API）"
-  publisher: 航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2026
-  series: JPL Sentry 衝突リスク表
+source_id: jpl-sentry
+scenario_id: main
+locator:
+  title: 'Sentry: Earth Impact Monitoring - 29075 (1950 DA)（Sentry Data API）'
   url: https://ssd-api.jpl.nasa.gov/sentry.api?des=29075
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

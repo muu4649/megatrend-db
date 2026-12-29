@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 増加
 quantity: null
 conditions: 2055年までの変化を動かす6つの要因の一つ「技術の進歩とつながり」としての判断。分野ごとの普及の度合いの数値は示さず、規制が技術の速さに追いつけないおそれを併記する
-scenario: null
 trend_keys: [ai-diffusion, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [運輸・製造・医療への AI と自動化の組み込み, 技術の速さに追いつく規制と安全の確かめ, 政府と企業の意思決定を支えるデータの活用]
 functions: [decide-autonomy, automate-labor, govern-trust, compute]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化, 通信・ネットワーク]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

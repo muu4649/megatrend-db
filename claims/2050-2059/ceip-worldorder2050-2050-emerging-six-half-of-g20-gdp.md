@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2009年に19.6%
 conditions: 市場が開かれ、各国のマクロ経済の政策が健全なままで、経済・自然・地政学の破局が起きない前提。2005年の実質米ドル、市場の為替レート
-scenario: null
 trend_keys: [economic-power-shift, consumption]
 stance: 支持
 trend_keys_proposed: []
 needs: [新興国の市場に合わせた製品と販売の仕組み, 新興国での生産と投資の拠点]
 functions: [supply-localize, exchange-value]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: The World Order in 2050（Carnegie Policy Outlook）
-  publisher: カーネギー国際平和財団（CEIP）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2010
-  series: null
-  url: https://carnegieendowment.org/2010/04/21/world-order-in-2050-pub-40648
-  accessed: 2026-12-14
-  language: en
+source_id: ceip-worldorder2050
+scenario_id: main
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

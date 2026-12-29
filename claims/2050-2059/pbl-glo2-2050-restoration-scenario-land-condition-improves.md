@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ期間の基準の道筋（Baseline）では土壌の有機炭素が32GtC失われる
 conditions: アグロフォレストリー・保全農業・放牧の管理・草地の改良・植林・自然の再生の手助け・斜面の土留めなどの回復の対策を、耕地・放牧地・自然の土地の約50億haで実施する場合
-scenario: Restoration（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Baseline と Restoration & Protection）
 trend_keys: [soil-degradation, food-system, carbon-dioxide-removal]
 stance: 反対
 trend_keys_proposed: []
 needs: [保全農業とアグロフォレストリーの普及, 回復の対策の資金と費用の分担, 回復の効果の測定]
 functions: [ecosystem-restore, food-produce, carbon-capture, sense-measure]
 tech_domains: [農業・食品, センサ・計測]
-source:
-  title: "The global potential for land restoration: Scenarios for the Global Land Outlook 2"
-  publisher: オランダ環境評価庁（PBL）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オランダ
-  year: 2022
-  series: 国連砂漠化対処条約（UNCCD）Global Land Outlook 第2版
-  url: https://www.pbl.nl/downloads/pbl-2022-the-global-potential-for-land-restoration-glo2-4816-0pdf
-  accessed: 2026-12-14
-  language: en
+source_id: pbl-glo2
+scenario_id: restoration
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

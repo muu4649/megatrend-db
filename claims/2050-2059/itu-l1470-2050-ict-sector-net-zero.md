@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年は約740 Mt CO2e（電力の供給網と送電の損失を含む）。1.5℃の道筋では2030年に約388 Mt CO2e
 conditions: 気候変動に関する政府間パネル（IPCC）の1.5℃特別報告書のP2シナリオと、科学に基づく目標イニシアチブ（SBTi）の要件に沿って置いた長期の目標。電力の排出係数が1.5℃の道筋に沿って下がることが前提
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターと通信網の再生可能エネルギーへの切り替え, 端末とネットワーク機器の省エネルギー, 排出を共通の方法で算定して開示する仕組み]
 functions: [energy-efficiency, govern-trust, communicate]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: "Recommendation ITU-T L.1470: Greenhouse gas emissions trajectories for the information and communication technology sector compatible with the UNFCCC Paris Agreement"
-  publisher: 国際電気通信連合 電気通信標準化部門（ITU-T）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: null
-  url: https://www.itu.int/rec/T-REC-L.1470-202001-I/en
-  accessed: 2026-12-10
-  language: en
+source_id: itu-l1470
+scenario_id: plan
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

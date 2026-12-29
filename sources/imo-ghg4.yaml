@@ -1,0 +1,20 @@
+id: imo-ghg4
+title: Fourth IMO Greenhouse Gas Study 2020
+publisher: 国際海事機関（IMO）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: IMO GHG Study
+edition: null
+url: https://www.imo.org/en/ourwork/Environment/Pages/Fourth-IMO-Greenhouse-Gas-Study-2020.aspx
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

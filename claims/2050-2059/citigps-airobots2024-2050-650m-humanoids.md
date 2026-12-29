@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024年の人型ロボットの市場はほぼゼロ
 conditions: 価格が下がる前提の、シティの独自のモデルによる推計。モデルの式と前提の値は公開の頁に示されていない。AI を備えたロボット全体では2035年に13億台、2050年に40億台とする
-scenario: null
 trend_keys: [automation-robotics, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [工場・倉庫・介護・小売の人手の代替, 人型ロボットの部品と本体の量産, ロボットと人の費用の回収の比較]
 functions: [automate-labor, decide-autonomy, manufacture-precise]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: "The Rise of AI Robots: Humanoids Are Coming for You"
-  publisher: シティグループ（Citi）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2024
-  series: Citi GPS（Global Perspectives & Solutions）
-  url: https://www.citigroup.com/global/insights/the-rise-of-ai-robots-humanoids-are-coming-for-you
-  accessed: 2026-12-14
-  language: en
+source_id: citigps-airobots2024
+scenario_id: view
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

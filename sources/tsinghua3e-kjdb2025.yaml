@@ -1,0 +1,26 @@
+id: tsinghua3e-kjdb2025
+title: “双碳”目标下中国船用绿色甲醇燃料的发展趋势分析
+publisher: 清華大学 エネルギー環境経済研究所（3E）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2025
+series: 科技导报
+edition: null
+url: https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/10.3981/j.issn.1000-7857.2025.10.00088
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: 低排出分析プラットフォーム（LEAP）による中国の水運の基準シナリオ（BAU）
+- id: cng2055
+  type: 目標への道筋
+  name: 低排出分析プラットフォーム（LEAP）による中国の水運の3シナリオのうち政策シナリオ（2055CNG）
+- id: cng2055-2050
+  type: 目標への道筋
+  name: 低排出分析プラットフォーム（LEAP）による中国の水運の政策シナリオ（2055CNG）と強化政策シナリオ（2050CNG）

@@ -17,24 +17,14 @@ quantity:
   high: 3.84
   baseline: ナイジェリアは2100年に7.91億人（95%不確実性区間 5.94億〜10.56億人）
 conditions: 参照シナリオ。サハラ以南アフリカの出生率は2063年まで人口置換水準を上回る前提
-scenario: null
 trend_keys: [africa-population-growth, population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [アフリカの若い人口への教育と雇用, 急増する都市の住まいと社会基盤, 食料の増産]
 functions: [learn-transfer-skill, structure-durable, food-produce]
 tech_domains: [建設・土木・都市, 農業・食品]
-source:
-  title: "Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: Global Burden of Disease Study
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2020
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

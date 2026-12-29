@@ -1,0 +1,20 @@
+id: jst-lcs2023
+title: 情報化社会の進展がエネルギー消費に与える影響（Vol.5）―ネットワーク関連消費エネルギー低減の技術課題とその解決手段―（LCS-FY2022-PP-05）
+publisher: 科学技術振興機構 低炭素社会戦略センター（JST LCS）
+publisher_type: 公的研究機関
+region: 日本
+country: null
+year: 2023
+series: 情報化社会の進展がエネルギー消費に与える影響
+edition: null
+url: https://www.jst.go.jp/lcs/pdf/fy2022-pp-05.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

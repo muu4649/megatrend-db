@@ -17,24 +17,14 @@ quantity:
   high: 32.0
   baseline: 2022年に14.3百万トン
 conditions: 中国のエネルギー転換に伴う2022〜2060年の銅の物質フロー（社会の中の代謝）の予測。運輸と電力の部門に注目し、需要は幅で示す
-scenario: 中国のエネルギー転換の道筋（需要は幅で示す）
 trend_keys: [critical-mineral-demand, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [銅の調達先の多様化, 電力と運輸の銅の使用量を減らす設計, 銅の回収]
 functions: [resource-secure, material-substitute, material-recover]
 tech_domains: [金属・鉱業, 送配電・パワーエレクトロニクス, 輸送機器・モビリティ]
-source:
-  title: "Navigating copper demand-supply dynamics for China's energy transition: Pathways to sustainable supply"
-  publisher: 南京林業大学（NJFU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: Energy 330巻
-  url: https://ideas.repec.org/a/eee/energy/v330y2025ics0360544225025551.html
-  accessed: 2026-12-14
-  language: en
+source_id: li2025
+scenario_id: transition-range
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

@@ -1,0 +1,20 @@
+id: cn-transport-power
+title: 交通强国建设纲要
+publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
+publisher_type: 政府
+region: 中国
+country: null
+year: 2019
+series: null
+edition: null
+url: http://www.gov.cn/zhengce/2019-09/19/content_5431432.htm
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

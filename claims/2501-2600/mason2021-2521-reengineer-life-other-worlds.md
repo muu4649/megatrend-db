@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 10の段階に分けた計画
 conditions: 研究室が掲げる長期の構想で、資金や実施の裏づけはない。起点を著書の刊行年（2021年）とした担当の換算
-scenario: null
 trend_keys: [space-settlement, biotech-genomics]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙の放射線や低重力に耐える生物の設計, ほかの天体で食料と物質をつくる生物の技術]
 functions: [space-operate, extreme-environment, food-produce]
 tech_domains: [医薬・バイオ, 宇宙]
-source:
-  title: "Mason Lab（研究室の公式サイト。The Next 500 Years Plan の紹介）"
-  publisher: Christopher E. Mason（ワイル・コーネル医科大学）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://www.masonlab.net/
-  accessed: 2026-12-10
-  language: en
+source_id: mason2021
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今の欧州の利用量（2050年は約3,500%増）
 conditions: EU の2050年の気候中立に向けたクリーンエネルギーの計画（電気自動車・電池・再生可能エネルギーなど）を実現する。2030年以降の技術の進歩と消費の変化は評価に含めない
-scenario: EU の気候中立（2050年）に向けたクリーンエネルギーの計画
 trend_keys: [critical-mineral-demand, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [リチウム・コバルト・レアアースの調達先の多様化, 域内の精錬と加工, 使用量を減らす電池と磁石]
 functions: [resource-secure, material-substitute, supply-localize]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Study quantifies metal supplies needed to reach EU's climate neutrality goal（KU Leuven の報道発表、EurekAlert! 掲載）
-  publisher: ルーヴェン・カトリック大学（KU Leuven）
-  publisher_type: 学術
-  region: 欧州
-  country: ベルギー
-  year: 2022
-  series: "Metals for Clean Energy: Pathways to solving Europe's raw materials challenge（Eurometaux の委託）"
-  url: https://www.eurekalert.org/news-releases/949848
-  accessed: 2026-12-14
-  language: en
+source_id: kuleuven-metals2022
+scenario_id: eu-cn2050
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

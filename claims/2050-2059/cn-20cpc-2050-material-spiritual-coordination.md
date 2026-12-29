@@ -12,24 +12,14 @@ domain: [価値観, 社会]
 direction: 到達
 quantity: null
 conditions: 2035年までに社会主義現代化を基本的に実現し、その後今世紀中葉までに強国を築く2段階の計画が前提。精神の豊かさは、党の掲げる先進文化と理想・信念の教育を通じて進める
-scenario: null
 trend_keys: [values-shift, china-trajectory]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [文化・芸術・学びの機会の拡充, 心の健康と生活の質を高めるサービス, 健康づくりとスポーツの場]
 functions: [learn-transfer-skill, connect-people, extend-healthspan]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: 高举中国特色社会主义伟大旗帜 为全面建设社会主义现代化国家而团结奋斗——在中国共产党第二十次全国代表大会上的报告
-  publisher: 中国共産党中央委員会（中共中央）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2022
-  series: 中国共産党全国代表大会報告
-  url: https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm
-  accessed: 2026-12-14
-  language: zh
+source_id: cn-20cpc
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

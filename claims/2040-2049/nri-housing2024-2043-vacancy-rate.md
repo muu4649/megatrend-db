@@ -12,14 +12,14 @@ domain: [社会, 経済]
 direction: 増加
 quantity: {value: 25, unit: ％（空き家率）, low: null, high: null, baseline: 2023年に13.8％（住宅・土地統計調査）。腐朽・破損のある一戸建の空き家は2023年の82万戸から2043年に165万戸}
 conditions: 世帯数の増加を支えてきた単独世帯の増加が2030年代前半で止まり、単独世帯に選ばれにくい一戸建の空き家が急増する前提。NRIの前回予測は2023年の空き家率を17.4％としたが実績は13.8％で、予測を下方修正している
-scenario: null
 trend_keys: [housing-surplus, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [危険な空き家の解体と跡地の活用, 空き家の状態の把握, 既存住宅の流通と再生]
 functions: [repair-disassemble, sense-measure, material-recover]
 tech_domains: [建設・土木・都市, センサ・計測]
-source: {title: 2040年度の新設住宅着工戸数は58万戸に減少、2043年の空き家率は約25%まで上昇する見通し, publisher: 野村総合研究所（NRI）, publisher_type: シンクタンク, region: 日本, country: null, year: 2024, series: NRI 住宅市場の中長期予測, url: 'https://www.nri.com/jp/news/newsrelease/20240613_1.html', accessed: 2026-12-10, language: ja}
+source_id: nri-housing2024
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

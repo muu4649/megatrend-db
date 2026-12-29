@@ -17,24 +17,14 @@ quantity:
   high: 24.0
   baseline: 2018 年度に GDP の 21.5%（121.3 兆円）
 conditions: 経済の前提はベースラインケース（2028 年度以降の名目成長率 1.3%）、医療と介護は地域医療構想などの計画を織り込んだ「計画ベース」。人口は国立社会保障・人口問題研究所の 2017 年推計（出生中位・死亡中位）。成長実現ケースでは GDP 比 22.6〜23.2%（210.8〜215.8 兆円）
-scenario: null
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療と介護の費用の効率化, 医療・福祉の担い手の確保, 予防による健康寿命の延伸]
 functions: [extend-healthspan, automate-labor, assist-body]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: 2040 年を見据えた社会保障の将来見通し（議論の素材）（経済財政諮問会議 2018 年 5 月 21 日 資料 4-1）
-  publisher: 厚生労働省（MHLW）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2018
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2018/0521/shiryo_04-1.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: mhlw-ss2040
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2023年3月の文書が「20年で」と書く目標で、年は発表から数えた。各省の約束ではなく、研究開発の優先順位を示すための国の目標。文書は前の政権の記録のサイトに移されている
-scenario: null
 trend_keys: [renewable-carbon-feedstock, biotech-genomics]
 stance: 支持
 trend_keys_proposed: []
 needs: [バイオマスを化学品に変える微生物と発酵の工程, 再生できるよう設計したバイオ由来の高分子, 国内のバイオものづくりの設備と工程の監視]
 functions: [material-substitute, material-recover, supply-localize]
 tech_domains: [医薬・バイオ, 材料・化学]
-source:
-  title: "Bold Goals for U.S. Biotechnology and Biomanufacturing: Harnessing Research and Development to Further Societal Goals"
-  publisher: 米国 ホワイトハウス 科学技術政策局（OSTP）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: null
-  url: https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/03/Bold-Goals-for-U.S.-Biotechnology-and-Biomanufacturing-Harnessing-Research-and-Development-To-Further-Societal-Goals-FINAL.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: ostp-biogoals2023
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

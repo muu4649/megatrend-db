@@ -1,0 +1,20 @@
+id: oecd-ecowp1844
+title: Ageing populations, their fiscal implications and policy responses（OECD Economics Department Working Papers No. 1844）
+publisher: 経済協力開発機構（OECD）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: OECD Economics Department Working Papers
+edition: null
+url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/ageing-populations-their-fiscal-implications-and-policy-responses_be4bd619/6aec03b3-en.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: with-ageing-costs
+  type: 中位・基準
+  name: 高齢化の費用を含む道筋（With ageing costs）

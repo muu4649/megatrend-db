@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2043年
 conditions: 第12回デルファイ調査の都市・建築・土木・交通分野（社会基盤の細目）の2回目の回答の集計。社会的実現は日本が使える、または日本が主体となって実現する時期
-scenario: null
 trend_keys: [space-economy, space-settlement]
 stance: 支持
 trend_keys_proposed: []
 needs: [月面や軌道上の施設の建設, 宇宙の施設の点検と補修]
 functions: [space-operate, repair-disassemble, structure-durable, space-protect]
 tech_domains: [宇宙, 建設・土木・都市, ロボット・自動化]
-source:
+source_id: nistep12
+scenario_id: expert
+locator:
   title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料・概要
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

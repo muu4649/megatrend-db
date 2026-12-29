@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 韓国原子力研究所（KAERI）の 2018 年の資料を引いた見込み。推計の方法と、年間か累計かは書かれていない
-scenario: null
 trend_keys: [nuclear-waste, nuclear-fission]
 stance: 支持
 trend_keys_proposed: []
 needs: [寿命を迎えた原子炉の解体, 放射能の汚染の除去と環境の回復, 放射性廃棄物の量と放射能の低減]
 functions: [repair-disassemble, pollutant-remove, automate-labor]
 tech_domains: [原子力・核融合, ロボット・自動化, 水処理・環境]
-source:
-  title: イノベート・コリア 2045：未来のための挑戦と変革（仮訳）／Innovate Korea 2045 Challenges and Changes for the Future
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2020
-  series: 韓国の科学技術長期ビジョン（Vision 2025・Vision 2040・Innovate Korea 2045）
-  url: https://spap.jst.go.jp/resource/pdf/aprc-fy2022-pd-kor03.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: innovatekorea2045
+scenario_id: view
 verification: 一部未検証
 collected_by: tech-asia
 updated: 2026-12-10

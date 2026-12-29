@@ -17,24 +17,14 @@ quantity:
   high: 19.6
   baseline: 2019年に1,110万便
 conditions: 基準のシナリオ（最も起こりやすいとされる）で年平均1.2%の伸び。低位は年0.6%（13.2百万便）、高位は年1.8%（19.6百万便）。対象は欧州民間航空会議（ECAC）の加盟国の空域
-scenario: null
 trend_keys: [transport-demand-growth, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [航空管制の容量の拡大, 空港の発着の枠の確保, 航空の脱炭素の手段]
 functions: [move-transport, decide-autonomy]
 tech_domains: [輸送機器・モビリティ, 通信・ネットワーク]
-source:
-  title: EUROCONTROL Aviation Outlook 2050
-  publisher: 欧州航空航法安全機構（EUROCONTROL）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2022
-  series: EUROCONTROL Aviation Outlook
-  url: https://www.eurocontrol.int/publication/eurocontrol-aviation-outlook-2050
-  accessed: 2026-12-10
-  language: en
+source_id: eurocontrol-ao2050
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

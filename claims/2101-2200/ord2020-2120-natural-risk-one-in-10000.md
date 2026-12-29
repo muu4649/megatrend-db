@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 人為的な危険を含めた全体では今後100年で約6分の1
 conditions: 人類が数十万年存続してきた記録などから見積もった著者の大まかな値。人為的な危険は含まない
-scenario: null
 trend_keys: [existential-risk, space-hazards]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [人為的な危険への対策の優先, 小惑星や巨大噴火の監視の継続]
 functions: [space-protect, disaster-protect, sense-measure]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "The Precipice: Existential Risk and the Future of Humanity（公式サイトの FAQ）"
-  publisher: Toby Ord（オックスフォード大学）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://theprecipice.com/faq
-  accessed: 2026-12-10
-  language: en
+source_id: ord2020
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

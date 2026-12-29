@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2040年の成長率は日本0.2％、EU1.0％、米国1.7％、中国2.9％、インド3.9％、ASEAN2.6％、グローバルサウス2.8％（実績はIMF、予測は三菱総合研究所）
 conditions: 三菱総合研究所の推計。国際情勢の不安定化、脱炭素・循環型社会への移行、デジタル社会の進展とAIの浸透という3つの潮流を前提にしている。推計の手法の詳細は概要版に示されていない
-scenario: null
 trend_keys: [growth-slowdown, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [成長の鈍い市場での生産性の向上, 成長の続く新興国市場への展開]
 functions: [automate-labor, decide-autonomy]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: 新・未来社会構想 AIとの共創で切り拓く未来社会 概要版
-  publisher: 三菱総合研究所（MRI）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2025
-  series: MRI 未来社会構想
-  url: https://www.mri.co.jp/knowledge/insight/ecovision/i5inlu000001xt0a-att/20250526-vision_summary.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: mri-vision2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

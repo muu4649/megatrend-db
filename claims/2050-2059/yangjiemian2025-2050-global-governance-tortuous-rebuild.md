@@ -12,24 +12,14 @@ domain: [政治]
 direction: 転換
 quantity: null
 conditions: 2008年の金融危機以来の「北が下がり南が上がる」流れが続き、グローバルサウスが新しい体系づくりを速める一方、米欧は今の優位で主導権を保とうとする前提。数値のモデルではない
-scenario: null
 trend_keys: [global-governance, multipolarity, economic-power-shift]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [分野と地域ごとに分かれる規則への同時の対応, 気候・公衆衛生の国際協力での観測とデータの共有]
 functions: [govern-trust, sense-measure, exchange-value]
 tech_domains: [金融・サービス・ビジネス方法, センサ・計測]
-source:
-  title: 中国维护战后国际秩序和改革当前国际体系的双重使命
-  publisher: 楊潔勉（Yang Jiemian）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 亚太安全与海洋研究
-  url: https://www.aisixiang.com/data/168611.html
-  accessed: 2026-12-14
-  language: zh
+source_id: yangjiemian2025
+scenario_id: view
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

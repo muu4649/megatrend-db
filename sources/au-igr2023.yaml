@@ -1,0 +1,20 @@
+id: au-igr2023
+title: Intergenerational Report 2023 at a glance
+publisher: オーストラリア連邦財務省（Australian Treasury）
+publisher_type: 政府
+region: その他
+country: オーストラリア
+year: 2023
+series: Intergenerational Report
+edition: null
+url: https://treasury.gov.au/sites/default/files/2023-08/p2023-435150-fs.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

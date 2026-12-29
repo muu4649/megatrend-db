@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 生産性の伸びを過去20年の平均に近い年1.2%、人口の伸びを年1.1%と置く。労働参加率は66.6%から2062〜63年度に63.8%へ下がる
-scenario: null
 trend_keys: [growth-slowdown, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の伸びの鈍りを補う自動化とデジタルの技術, 高齢化で増えるケアと支援のサービス]
 functions: [automate-labor, compute, assist-body]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: Intergenerational Report 2023 at a glance
-  publisher: オーストラリア連邦財務省（Australian Treasury）
-  publisher_type: 政府
-  region: その他
-  country: オーストラリア
-  year: 2023
-  series: Intergenerational Report
-  url: https://treasury.gov.au/sites/default/files/2023-08/p2023-435150-fs.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: au-igr2023
+scenario_id: main
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

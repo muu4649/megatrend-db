@@ -17,24 +17,14 @@ quantity:
   high: 30.1
   baseline: 2021年比で+112%（+71〜+152%）
 conditions: 世界疾病負荷研究（GBD）2021 のデータに基づく 195 の国と地域の予測。人数の増加への寄与は高齢化89%、人口の増加20%、有病率の変化3%
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [運動症状の治療（薬・脳深部刺激療法）, 早期診断, 転倒の予防と在宅での介護]
 functions: [treat-prevent, diagnose, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: "Projections for prevalence of Parkinson's disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021"
-  publisher: Su ほか（首都医科大学 北京天壇医院）、BMJ
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: null
-  url: https://doi.org/10.1136/bmj-2024-080952
-  accessed: 2026-12-10
-  language: en
+source_id: su-bmj2025
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

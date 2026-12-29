@@ -12,24 +12,14 @@ domain: [技術, 経済]
 direction: 転換
 quantity: null
 conditions: DNV のエネルギー転換の見通しの予測。EU の炭素価格の上がり方と補助の大きさが前提で、政策が強まれば費用の差は早く縮む
-scenario: null
 trend_keys: [hydrogen]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [再生可能な水素の製造の費用の低減, 水素を使う産業への補助と需要の確保, 化石由来の水素の二酸化炭素の回収]
 functions: [energy-store, energy-efficiency, carbon-capture]
 tech_domains: [蓄電・電池・水素]
-source:
-  title: "Europe's hydrogen pathway: slower growth, sharper focus"
-  publisher: デット・ノルスケ・ベリタス（DNV）
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/article/europes-hydrogen-pathway-slower-growth-sharper-focus/
-  accessed: 2026-12-11
-  language: en
+source_id: dnv-h2europe2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

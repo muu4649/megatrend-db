@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2070年の基準の推計で7.3%（2022年は6.9%）
 conditions: 今後の平均寿命の延びがすべて健康な年数になると置くシナリオ。報告は、高齢化による費用の増加が基準の年（2022年）に含まれる新型コロナの関連の支出の分とちょうど釣り合うと読むのが正確だとする
-scenario: 2024年高齢化報告書の「健康な高齢化」のシナリオ（healthy ageing scenario）
 trend_keys: [health-spending-growth, health-longevity]
 stance: 反対
 trend_keys_proposed: []
 needs: [病気と障害を減らす予防, 高齢になっても健康を保つ仕組み]
 functions: [extend-healthspan, treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "2024 Ageing Report: Economic and Budgetary Projections for the EU Member States (2022-2070)"
-  publisher: 欧州委員会 経済・財務総局（DG ECFIN）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: EU Ageing Report
-  url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ec-ar2024
+scenario_id: healthy-ageing
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

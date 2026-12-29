@@ -17,24 +17,14 @@ quantity:
   high: 35.6
   baseline: 年齢の中央値は2022年の38.9歳から2100年に47.9歳へ
 conditions: 中位推計。low・high は高移民シナリオとゼロ移民シナリオの値
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療・介護, 高齢の働き手の就労の支援, 健康寿命の延伸]
 functions: [assist-body, extend-healthspan, diagnose]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

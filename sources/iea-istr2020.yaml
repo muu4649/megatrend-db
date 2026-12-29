@@ -1,0 +1,23 @@
+id: iea-istr2020
+title: Iron and Steel Technology Roadmap - Towards more sustainable steelmaking
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: IEA Energy Technology Perspectives
+edition: null
+url: https://www.iea.org/reports/iron-and-steel-technology-roadmap
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 現行政策
+  name: IEA Iron and Steel Technology Roadmap（2020）の基準の見通し（baseline projections）
+- id: sds
+  type: 目標への道筋
+  name: IEA Iron and Steel Technology Roadmap（2020）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）

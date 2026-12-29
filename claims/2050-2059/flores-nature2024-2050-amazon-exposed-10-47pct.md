@@ -17,24 +17,14 @@ quantity:
   high: 47
   baseline: 2020年までに伐採された森林とサバンナを除いた森林の面積
 conditions: 1981〜2020年の降雨の傾向を延ばした2050年の生態系の安定性の区分に、乾季の気温の傾向・極端な干ばつの繰り返し・道路への近さ・保護区の有無を重ねた評価
-scenario: null
 trend_keys: [climate-tipping, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [森林の伐採と劣化を止める監視, 劣化した森林の回復, 熱帯の森林の干ばつと火災の早期の把握]
 functions: [ecosystem-restore, sense-measure, disaster-protect]
 tech_domains: [センサ・計測]
-source:
-  title: Critical transitions in the Amazon forest system（Nature 626, 555–564）
-  publisher: Bernardo M. Flores ほか（Flores et al.）
-  publisher_type: 学術
-  region: その他
-  country: ブラジル
-  year: 2024
-  series: null
-  url: https://doi.org/10.1038/s41586-023-06970-0
-  accessed: 2026-12-11
-  language: en
+source_id: flores-nature2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 到達
 quantity: null
 conditions: AI と高速の通信・新しい材料などの技術の融合が進む前提の、分析の判断。普及の度合いの数値は示さない
-scenario: null
 trend_keys: [ai-diffusion, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療・交通・教育・農業への AI の組み込み, AI による働き手の入れ替わりへの備え, AI を組み込んだ仕組みの安全と信頼]
 functions: [decide-autonomy, diagnose, move-transport, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア, 医療機器・診断, 輸送機器・モビリティ]
-source:
-  title: 'Global Trends 2040: A More Contested World - Structural Forces: Technology'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
-  url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
-  accessed: 2026-12-14
-  language: en
+source_id: nic-gt2040
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

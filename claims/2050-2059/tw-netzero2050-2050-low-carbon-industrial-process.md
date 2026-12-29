@@ -17,24 +17,14 @@ quantity:
   high: 90
   baseline: null
 conditions: 2050 年ネットゼロの道筋の節目。2040 年に産業での実証へ導入し、2050 年に全面導入する。負の排出の技術は 2030 年に実証、2050 年に規模を広げる
-scenario: null
 trend_keys: [heavy-industry-decarbonization, hydrogen, carbon-dioxide-removal]
 stance: 支持
 trend_keys_proposed: []
 needs: [水素による製鉄の設備, 二酸化炭素の回収と燃料への転換, 火力発電所の二酸化炭素回収]
 functions: [carbon-capture, material-substitute, energy-efficiency]
 tech_domains: [金属・鉱業, 水処理・環境, 材料・化学]
-source:
-  title: Taiwan's Pathway to Net-Zero Emissions in 2050
-  publisher: 台湾 行政院 国家発展委員会（NDC）
-  publisher_type: 政府
-  region: その他
-  country: 台湾
-  year: 2022
-  series: null
-  url: https://service.cca.gov.tw/File/Get/climatetalks/zh-tw/IyH2o5o7djpwmTe
-  accessed: 2026-12-10
-  language: en
+source_id: tw-netzero2050
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

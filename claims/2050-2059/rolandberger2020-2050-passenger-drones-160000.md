@@ -17,24 +17,14 @@ quantity:
   high: 160000
   baseline: 旅客の都市航空の収入は2050年に年約900億ドル。その約9割を空港への送迎と都市間の運航が占める
 conditions: コンサルティング会社の市場の見積もり。2018年の同社の調査の見通しを上方に見直したもの
-scenario: null
 trend_keys: [urban-air-mobility, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [垂直離着陸の発着場の整備, 低い空域の運航管理, 電動の航空機の電池と充電]
 functions: [move-transport, energy-store, decide-autonomy]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: The high-flying industry - Urban Air Mobility takes off
-  publisher: ローランド・ベルガー（Roland Berger）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2020
-  series: null
-  url: https://www.rolandberger.com/en/Insights/Publications/The-high-flying-industry-Urban-Air-Mobility-takes-off.html
-  accessed: 2026-12-11
-  language: en
+source_id: rolandberger2020
+scenario_id: view
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

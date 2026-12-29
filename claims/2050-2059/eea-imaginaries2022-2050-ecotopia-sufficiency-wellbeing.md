@@ -12,24 +12,14 @@ domain: [価値観, 環境]
 direction: 転換
 quantity: null
 conditions: 持続可能な欧州の対照的な姿を描くための4つの想像図の一つで、予測ではない。経済の産出は減り、公共部門と政府の財源は縮む
-scenario: 2050年の持続可能な欧州の想像図の「エコトピア」（Ecotopia）
 trend_keys: [values-shift, circular-economy, growth-slowdown]
 stance: 支持
 trend_keys_proposed: []
 needs: [修理・共有・交換を支える仕組み, 家庭と地域でつくる再生可能エネルギー, 地元の有機の食料]
 functions: [repair-disassemble, connect-people, energy-generate, food-produce]
 tech_domains: [製造・加工, 発電・再生可能エネルギー, 農業・食品]
-source:
-  title: 'Imagining sustainable futures for Europe in 2050: a co-creation project of the EEA and its country network Eionet - Imaginary 4: Ecotopia'
-  publisher: 欧州環境機関（EEA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2022
-  series: null
-  url: https://www.eea.europa.eu/en/analysis/publications/imagining-sustainable-futures-for-europe/imaginary-4-ecotopia
-  accessed: 2026-12-14
-  language: en
+source_id: eea-imaginaries2022
+scenario_id: ecotopia
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

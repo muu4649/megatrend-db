@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024年は約100GW
 conditions: 大統領令による政策の目標で、実現を約束するものではない。原子力規制委員会（NRC）の審査の期限の短縮などの規制の見直しを前提にする
-scenario: null
 trend_keys: [nuclear-fission, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [原子炉の建設と許認可の迅速化, 核燃料の供給網, 原子力の技術者・技能者の育成]
 functions: [energy-generate, learn-transfer-skill, resource-secure]
 tech_domains: [原子力・核融合]
-source:
-  title: 'Executive Order 14300: Ordering the Reform of the Nuclear Regulatory Commission'
-  publisher: 米国大統領府（White House）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2025
-  series: null
-  url: https://www.whitehouse.gov/presidential-actions/2025/05/ordering-the-reform-of-the-nuclear-regulatory-commission/
-  accessed: 2026-12-10
-  language: en
+source_id: whitehouse-eo14300
+scenario_id: plan
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

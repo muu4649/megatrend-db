@@ -1,0 +1,20 @@
+id: mhlw-newvision2013
+title: 新水道ビジョン
+publisher: 厚生労働省（MHLW）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2013
+series: 水道ビジョン
+edition: null
+url: https://www.mlit.go.jp/common/830004445.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

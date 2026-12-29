@@ -1,0 +1,210 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/muu4649/megatrend-db/main/schema/source.schema.json",
+ "title": "megatrend-db の出典（sources/<id>.yaml）",
+ "description": "scripts/check.py --index が vocab/ から作る。手で直さない。ファイル名と id の一致、版のつながりの指し先は scripts/check.py が検査する。",
+ "type": "object",
+ "required": [
+  "id",
+  "title",
+  "publisher",
+  "publisher_type",
+  "region",
+  "year",
+  "url",
+  "accessed",
+  "language",
+  "scenarios"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "publisher": {
+   "type": "string",
+   "minLength": 1,
+   "description": "日本語名（略称）。合意は略称で同じ発行元をそろえて数える"
+  },
+  "publisher_type": {
+   "enum": [
+    "政府",
+    "国際機関",
+    "公的研究機関",
+    "シンクタンク",
+    "企業",
+    "学術",
+    "財団・市民団体",
+    "未来学者・個人"
+   ]
+  },
+  "region": {
+   "enum": [
+    "米国",
+    "中国",
+    "欧州",
+    "日本",
+    "国際",
+    "その他"
+   ]
+  },
+  "country": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "year": {
+   "type": "integer"
+  },
+  "series": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "edition": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "other_urls": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^https?://"
+   }
+  },
+  "archive_url": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^https?://"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "accessed": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "language": {
+   "type": "string",
+   "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+  },
+  "license": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "supersedes": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "superseded_by": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "note": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "scenarios": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "name"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+     },
+     "type": {
+      "enum": [
+       "中位・基準",
+       "現行政策",
+       "見立て",
+       "法則・慣性",
+       "シナリオの幅",
+       "変種",
+       "別の未来像",
+       "ストレス",
+       "約束の実現",
+       "目標への道筋",
+       "計画・目標"
+      ]
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "note": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

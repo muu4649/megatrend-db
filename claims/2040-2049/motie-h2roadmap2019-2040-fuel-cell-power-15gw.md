@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 家庭・建物用は2040年に2.1GW（約94万世帯分）
 conditions: 2019年1月の「水素経済活性化ロードマップ」の目標。再生可能エネルギーを使う水素の製造と結び付け、輸出産業にする前提
-scenario: null
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [分散型の燃料電池の発電所, 家庭・建物の燃料電池による熱と電気の併給, 燃料電池の輸出の産業]
 functions: [energy-generate, energy-efficiency]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: 세계 최고수준의 수소경제 선도국가로 도약（世界最高水準の水素経済の先導国家へ飛躍。政府が「水素経済活性化ロードマップ」を発表）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2019
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/161262/view
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2roadmap2019
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

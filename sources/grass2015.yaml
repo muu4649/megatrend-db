@@ -1,0 +1,20 @@
+id: grass2015
+title: Robust Chemical Preservation of Digital Information on DNA in Silica with Error-Correcting Codes
+publisher: Robert N. Grass・Reinhard Heckel・Michela Puddu・Daniela Paunescu・Wendelin J. Stark（スイス連邦工科大学チューリッヒ校（ETH Zurich））、Angewandte Chemie International Edition
+publisher_type: 学術
+region: 欧州
+country: スイス
+year: 2015
+series: null
+edition: null
+url: https://doi.org/10.1002/anie.201411378
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

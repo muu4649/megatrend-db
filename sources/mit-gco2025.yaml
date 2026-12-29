@@ -1,0 +1,23 @@
+id: mit-gco2025
+title: 2025 Global Change Outlook
+publisher: マサチューセッツ工科大学（MIT）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2025
+series: MIT Global Change Outlook
+edition: null
+url: https://cs3.mit.edu/Outlook2025
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: accelerated-actions
+  type: 目標への道筋
+  name: Accelerated Actions（2025 Global Change Outlook。ほかに Current Trends）
+- id: current-trends
+  type: 現行政策
+  name: Current Trends（2025 Global Change Outlook。ほかに Accelerated Actions）

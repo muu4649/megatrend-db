@@ -12,14 +12,14 @@ domain: [経済, 技術]
 direction: 増加
 quantity: {value: 124, unit: 百万バレル/日（世界の石油需要）, low: null, high: null, baseline: 2025年は105百万バレル/日強}
 conditions: 石油輸出国機構（OPEC）事務局の長期見通し。世界の一次エネルギー需要が2050年までに23%増え、その増加はほぼすべて途上国から生じる前提。石炭以外のすべてのエネルギー源が伸びる
-scenario: null
 trend_keys: [oil-demand-peak, energy-transition, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [途上国で増えるエネルギー需要への供給, 石油の上流への長期の投資]
 functions: [resource-secure, carbon-capture, energy-efficiency]
 tech_domains: [金属・鉱業, 材料・化学, 水処理・環境]
-source: {title: World Oil Outlook 2026 launch - remarks by the OPEC Secretary General (18 June 2026), publisher: 石油輸出国機構（OPEC）, publisher_type: 国際機関, region: 国際, country: null, year: 2026, series: OPEC World Oil Outlook, url: 'https://www.opec.org/speech-detail/394-18-june-2026.html', accessed: 2026-12-10, language: en}
+source_id: opec-woo2026
+scenario_id: main
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

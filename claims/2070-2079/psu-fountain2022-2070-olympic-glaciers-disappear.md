@@ -12,24 +12,14 @@ domain: [環境]
 direction: 消滅
 quantity: null
 conditions: 月ごとの気温と降水から氷河の質量の収支を計算するモデルによる。要旨には将来の排出のシナリオの記載が無い
-scenario: null
 trend_keys: [glacier-loss, climate-warming, water-stress]
 stance: 支持
 trend_keys_proposed: []
 needs: [氷河の融け水に頼る夏の川の流量の減少への備え, 冷たい水を必要とする川の生態系の保全, 山岳の氷河の継続的な観測]
 functions: [water-supply, sense-measure, ecosystem-restore]
 tech_domains: [水処理・環境, センサ・計測]
-source:
-  title: "Glaciers of the Olympic Mountains, Washington—The Past and Future 100 Years"
-  publisher: ポートランド州立大学（PSU）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2022
-  series: null
-  url: https://doi.org/10.1029/2022jf006670
-  accessed: 2026-12-11
-  language: en
+source_id: psu-fountain2022
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

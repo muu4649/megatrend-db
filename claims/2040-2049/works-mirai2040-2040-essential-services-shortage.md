@@ -12,14 +12,14 @@ domain: [社会, 経済]
 direction: 増加
 quantity: {value: 25.3, unit: ％（介護サービス職の2040年の労働需要に対する不足率）, low: null, high: null, baseline: 2040年の職種別の不足率は介護サービス25.3％、商品販売24.8％、輸送・機械運転・運搬24.2％、建設22.0％。事務・技術者・専門職は6.8％}
 conditions: ほとんど経済成長しない日本を前提とした職種別の労働需給シミュレーション。需要側は2020年国勢調査の職種構成比を2040年まで延長
-scenario: null
 trend_keys: [labor-shortage, ageing, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [介護の担い手の不足を補う支援, 人手に頼らない配送, 道路など社会資本の保守の省人化]
 functions: [assist-body, move-transport, automate-labor, structure-durable]
 tech_domains: [医療機器・診断, 輸送機器・モビリティ, ロボット・自動化, 建設・土木・都市]
-source: {title: 未来予測2040 労働供給制約社会がやってくる, publisher: リクルートワークス研究所, publisher_type: シンクタンク, region: 日本, country: null, year: 2023, series: リクルートワークス研究所 未来予測, url: 'https://www.works-i.com/research/report/item/forecast2040.pdf', accessed: 2026-12-10, language: ja}
+source_id: works-mirai2040
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

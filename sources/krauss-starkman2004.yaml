@@ -1,0 +1,20 @@
+id: krauss-starkman2004
+title: Universal Limits on Computation
+publisher: Lawrence M. Krauss・Glenn D. Starkman（ケース・ウェスタン・リザーブ大学、欧州原子核研究機構（CERN））、arXiv
+publisher_type: 学術
+region: 米国
+country: null
+year: 2004
+series: null
+edition: null
+url: https://arxiv.org/abs/astro-ph/0404510
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

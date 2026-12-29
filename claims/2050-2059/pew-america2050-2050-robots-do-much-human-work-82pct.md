@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 働く成人の37%は自分の職業が自動化に直接脅かされるとみる
 conditions: 2018年12月11〜23日に全国を代表する米国の成人2,524人に聞いたオンライン調査。専門家の予測やモデルの推計ではなく、一般の人の予想
-scenario: null
 trend_keys: [work-transformation, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [自動化で仕事を失う人の学び直しと転職の支援, 自動化の利益を広く分ける仕組み]
 functions: [learn-transfer-skill, automate-labor]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
+source_id: pew-america2050
+scenario_id: view
+locator:
   title: Looking to the Future, Public Sees an America in Decline on Many Fronts
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2019
-  series: null
   url: https://www.pewresearch.org/social-trends/2019/03/21/public-sees-an-america-in-decline-on-many-fronts/
-  accessed: 2026-12-11
-  language: en
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

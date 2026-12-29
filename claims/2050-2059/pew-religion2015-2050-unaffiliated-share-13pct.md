@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010年に16%（約11億人）
 conditions: 宗教ごとの出生率・年齢構成、70か国の宗教の移動（入信・離脱）、移民を織り込んだ人口推計。経済の発展が世俗化を進めるとは仮定しない。中国の宗教の移動は織り込まない
-scenario: null
 trend_keys: [secularization]
 stance: 反対
 trend_keys_proposed: []
 needs: [宗教・文化に合わせた食品・金融・サービス, 多様な信仰を持つ人が共に働き暮らすための合意づくり]
 functions: [govern-trust, connect-people]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: 'The Future of World Religions: Population Growth Projections, 2010-2050'
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: Pew The Future of World Religions
-  url: https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/
-  accessed: 2026-12-11
-  language: en
+source_id: pew-religion2015
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

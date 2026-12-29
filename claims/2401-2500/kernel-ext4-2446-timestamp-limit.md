@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 拡張の欄を持たない128バイトのinodeでは2038年1月が上限
 conditions: inodeが128バイトより大きく、時刻の拡張の欄を持つ場合
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [ファイルシステムの時刻の形式の長期の互換性, 長期保存のデータの時刻情報の移行]
 functions: [time-position, data-store]
 tech_domains: [計算・AI・ソフトウェア, 記録・保存]
-source:
-  title: "The Linux Kernel documentation: ext4 Data Structures and Algorithms - Index Nodes (Inode Timestamps)"
-  publisher: Linux カーネルの開発コミュニティ（kernel.org）
-  publisher_type: 財団・市民団体
-  region: 国際
-  country: null
-  year: 2026
-  series: The Linux Kernel documentation
-  url: https://www.kernel.org/doc/html/latest/filesystems/ext4/inodes.html
-  accessed: 2026-12-10
-  language: en
+source_id: kernel-ext4
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

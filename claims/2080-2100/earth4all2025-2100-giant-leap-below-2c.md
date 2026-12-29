@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 産業革命前
 conditions: 2020年代から5つの大転換（低・中所得国の貧困削減、累進課税と所得移転による格差の縮小、女性の健康と教育の向上、持続可能な食料の体系、効率化・再生可能エネルギー・炭素回収によるエネルギー転換）を進める場合
-scenario: "Earth4All の 2 つのシナリオの一つ「Giant Leap（GL）」"
 trend_keys: [climate-warming, carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [再生可能エネルギーと省エネの急速な拡大, 炭素の回収と除去, 持続可能な食料の生産]
 functions: [energy-generate, energy-efficiency, carbon-capture, food-produce]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 農業・食品]
-source:
-  title: "The Earth4All scenarios: human wellbeing on a finite planet towards 2100 (Global Sustainability, 8, e22)"
-  publisher: Earth4All（ローマクラブ）
-  publisher_type: 学術
-  region: 欧州
-  country: ノルウェー
-  year: 2025
-  series: Earth for All（ローマクラブ）
-  url: https://www.cambridge.org/core/journals/global-sustainability/article/earth4all-scenarios-human-wellbeing-on-a-finite-planet-towards-2100/72AA234348FD84005D03365524560288
-  accessed: 2026-12-10
-  language: en
+source_id: earth4all2025
+scenario_id: giant-leap
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

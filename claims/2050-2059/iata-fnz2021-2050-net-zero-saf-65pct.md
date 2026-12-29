@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 電動・水素の新技術13%、排出の相殺と炭素の回収19%、基盤と運航の効率化3%
 conditions: 2021年10月4日の国際航空運送協会（IATA）第77回総会の決議による業界の約束。2050年の旅客は100億人を超えうるという需要の前提
-scenario: null
 trend_keys: [carbon-neutrality, hydrogen, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [持続可能な航空燃料の大量の製造, 水素・電動の機体の開発, 炭素の回収と排出の相殺]
 functions: [material-substitute, move-transport, carbon-capture]
 tech_domains: [材料・化学, 輸送機器・モビリティ, 水処理・環境]
-source:
-  title: Fly Net Zero（Our Commitment to Fly Net Zero by 2050）
-  publisher: 国際航空運送協会（IATA、航空会社の業界団体）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://www.iata.org/en/programs/sustainability/flynetzero/
-  accessed: 2026-12-10
-  language: en
+source_id: iata-fnz2021
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

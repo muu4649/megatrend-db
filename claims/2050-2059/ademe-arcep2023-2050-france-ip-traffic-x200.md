@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 2020年に87.86エクサバイト（移動6.94、固定80.92）
 conditions: 国際エネルギー機関（IEA）の技術協力の作業部会（4E EDNA）が2030年まで見込む年20%の伸びを、2050年まで延ばした外挿。フランスへの当てはめは調査の推計で、2020年の量は欧州委員会の情報通信の影響の調査の値
-scenario: null
 trend_keys: [data-traffic-growth, compute-demand-growth, network-energy-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [通信網の容量の増強, 通信量あたりの電力の削減, 伸びの見極めと組み合わせた設備の投資]
 functions: [communicate, energy-efficiency, data-store]
 tech_domains: [通信・ネットワーク, 光・フォトニクス]
-source:
+source_id: ademe-arcep2023
+scenario_id: main
+locator:
   title: Etude Numérique et Environnement - Analyse prospective 2030 et 2050
-  publisher: フランス環境移行庁・電子通信郵便新聞流通規制機関（ADEME・Arcep）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2023
-  series: null
   url: https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf
-  accessed: 2026-12-14
-  language: fr
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

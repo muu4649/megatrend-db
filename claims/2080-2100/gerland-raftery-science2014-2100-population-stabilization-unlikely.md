@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2014年に72億人
 conditions: 2012年までのデータによる国連の確率的な人口推計（ベイズ法）。アフリカで出生率の低下が近年鈍った傾向が続く前提
-scenario: null
 trend_keys: [population-peak, africa-population-growth, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [増え続ける人口への食料と水の供給, 若い国でも進む高齢化への備え]
 functions: [food-produce, water-supply, assist-body]
 tech_domains: [農業・食品, 水処理・環境]
-source:
-  title: World population stabilization unlikely this century
-  publisher: Patrick Gerland（国連人口部）・Adrian E. Raftery（ワシントン大学）ほか
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2014
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4230924/
-  accessed: 2026-12-10
-  language: en
+source_id: gerland-raftery-science2014
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

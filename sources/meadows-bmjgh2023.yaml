@@ -1,0 +1,20 @@
+id: meadows-bmjgh2023
+title: Historical trends demonstrate a pattern of increasingly frequent and severe spillover events of high-consequence zoonotic viruses
+publisher: ギンコ・バイオワークス（Ginkgo Bioworks）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2023
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10626885/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

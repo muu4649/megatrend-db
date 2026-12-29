@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 参照シナリオ（QuBe の基本の推計。上乗せ0ポイント）
 conditions: AI 用のデータセンターの容量が15年で2024年の375MWから1万5,000MW強へ増えるなど計算の基盤が整い、企業が先行投資を行い、AI が業種ごとに4つの速さで浸透し、海外でも同様の効果が出る前提。暦年の2040年は発行元の文献目録の期間（2023〜2040年）による
-scenario: KI-Szenario（AI シナリオ、BIBB-IAB 資格・職業の推計（QuBe）の第8波）
 trend_keys: [ai-diffusion, compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [業種ごとの AI の導入の先行投資, AI 用のデータセンターの建設と運用, データを集めて整える仕組み]
 functions: [decide-autonomy, compute, data-store]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: "Künstliche Intelligenz: Potenzielle Effekte für den deutschen Arbeitsmarkt（IAB-Forschungsbericht 23/2025）"
-  publisher: 労働市場・職業研究所（IAB）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: ドイツ
-  year: 2025
-  series: IAB-Forschungsbericht
-  url: https://doku.iab.de/forschungsbericht/2025/fb2325.pdf
-  accessed: 2026-12-14
-  language: de
+source_id: iab-ki2025
+scenario_id: ki
 verification: 一部未検証
 collected_by: hier-ai
 updated: 2026-12-14

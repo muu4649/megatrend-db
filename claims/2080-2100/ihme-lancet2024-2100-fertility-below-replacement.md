@@ -17,24 +17,14 @@ quantity:
   high: 1.96
   baseline: 2050年に1.83（1.59〜2.08）。人口置換水準を上回る国は2050年に49（24.0%）、2100年に6（2.9%）
 conditions: 参照シナリオ。教育・避妊の目標の達成と出産を促す政策を組み合わせた代替シナリオでも2100年は1.62にとどまる
-scenario: null
 trend_keys: [population-peak, ageing, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [少子化の国での働き手の確保, 高齢化する社会の介護と医療]
 functions: [automate-labor, assist-body, extend-healthspan]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: "Global fertility in 204 countries and territories, 1950–2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: Global Burden of Disease Study
-  url: https://pubmed.ncbi.nlm.nih.gov/38521087/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2024
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

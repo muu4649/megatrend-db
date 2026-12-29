@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 到達
 quantity: null
 conditions: 民間の取り組みが掲げる目標で、期限の約束ではない。米国防高等研究計画局（DARPA）の構想を受け、2012年に選ばれた財団が引き継いだ
-scenario: null
 trend_keys: [interstellar, space-settlement]
 stance: 支持
 trend_keys_proposed: []
 needs: [恒星間の推進と長期の生命維持, 世代を越えて続く研究と人材の育成]
 functions: [space-operate, energy-generate, extreme-environment]
 tech_domains: [宇宙, 原子力・核融合]
-source:
-  title: 100 Year Starship（公式サイト）
-  publisher: 100 Year Starship（ドロシー・ジェミソン財団）
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2012
-  series: null
-  url: https://100yss.org/
-  accessed: 2026-12-10
-  language: en
+source_id: 100yss
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

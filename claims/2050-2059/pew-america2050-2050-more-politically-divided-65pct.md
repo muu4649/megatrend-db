@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 分断が和らぐと答えたのは26%。共和党支持者の68%、民主党支持者の62%が分断が深まるとみる
 conditions: 2018年12月11〜23日に全国を代表する米国の成人2,524人に聞いたオンライン調査。専門家の予測やモデルの推計ではなく、一般の人の予想
-scenario: null
 trend_keys: [democracy-governance]
 stance: 支持
 trend_keys_proposed: []
 needs: [立場の違いを越えて合意をつくる仕組み, 信頼できる情報が届く場]
 functions: [govern-trust, connect-people]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: 'Looking to the Future, Public Sees an America in Decline on Many Fronts - Worries, priorities and potential problem-solvers'
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2019
-  series: null
-  url: https://www.pewresearch.org/social-trends/2019/03/21/worries-priorities-and-potential-problem-solvers/
-  accessed: 2026-12-11
-  language: en
+source_id: pew-america2050
+scenario_id: view
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

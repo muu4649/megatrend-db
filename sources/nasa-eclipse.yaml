@@ -1,0 +1,20 @@
+id: nasa-eclipse
+title: 'Six Millennium Catalog of Venus Transits: 2000 BCE to 4000 CE'
+publisher: 航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak
+publisher_type: 政府
+region: 米国
+country: null
+year: 2003
+series: NASA Eclipse Web Site
+edition: null
+url: https://eclipse.gsfc.nasa.gov/transit/catalog/VenusCatalog.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

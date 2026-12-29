@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020〜2030年の累計 約6万トン
 conditions: 英国の将来エネルギーシナリオ 2025（FES 2025）の正味ゼロを達成する道筋から技術ごとに選んだ高い移行（HT）の道筋。乗用車の電気自動車の電池だけ。電池の化学組成は、ニッケル系が2040年に約47%、リン酸鉄リチウムが37%になる見通しを前提
-scenario: FES 2025 の高い移行（HT）の道筋
 trend_keys: [critical-mineral-demand, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [リチウム・コバルト・ニッケルの輸入先の分散, 国内での精錬, レアアースの磁石を使わない駆動用モーター]
 functions: [resource-secure, supply-localize, material-substitute]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: Future material demand and secondary supply potential for UK net zero technologies（Open Report OR/26/027）
-  publisher: 英国地質調査所（BGS）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: 英国重要鉱物情報センター（CMIC）の報告
-  url: https://nora.nerc.ac.uk/id/eprint/541637/1/OR26027_CE_Foresight_report_14.05.26_FINAL.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: bgs-cmic2026
+scenario_id: fes-ht
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

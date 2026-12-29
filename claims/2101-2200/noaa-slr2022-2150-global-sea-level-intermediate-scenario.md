@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中位シナリオの値は2050年1.0フィート、2100年3.3フィート
 conditions: 5つのシナリオの中央。2100年に約1メートル上がる道筋で、その後も上昇が加速する
-scenario: Intermediate（中位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ
 trend_keys: [sea-level-rise, climate-tipping]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の都市・施設の移転の計画, 大規模な防潮の設備, 沿岸の土地と資産の評価の見直し]
 functions: [climate-adapt, disaster-protect, structure-durable]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: Application Guide for the 2022 Sea Level Rise Technical Report（Figure 1）
-  publisher: 米国海洋大気庁（NOAA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: U.S. Interagency Sea Level Rise Technical Report
-  url: https://earth.gov/sealevel/us/internal_resources/784/noaa-nos-techrpt02-global-regional-SLR-scenarios-US-application-guide.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: noaa-slr2022
+scenario_id: intermediate
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

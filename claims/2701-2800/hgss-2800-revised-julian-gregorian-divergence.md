@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2800年より前は両暦の閏年の規則が同じ結果になる
 conditions: 無条件（暦の規則による）。2800年はグレゴリオ暦では閏年、修正ユリウス暦では平年
-scenario: null
 trend_keys: [calendar-time]
 stance: 支持
 trend_keys_proposed: []
 needs: [複数の暦を扱う日付の計算の正確さ, 宗教行事の日付の長期の調整]
 functions: [time-position]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: The curious case of the Milankovitch calendar（History of Geo- and Space Sciences, 10, 235-243）
-  publisher: Nenad Gajić（History of Geo- and Space Sciences, Copernicus Publications）
-  publisher_type: 学術
-  region: 欧州
-  country: null
-  year: 2019
-  series: null
-  url: https://hgss.copernicus.org/articles/10/235/2019/
-  accessed: 2026-12-10
-  language: en
+source_id: hgss
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

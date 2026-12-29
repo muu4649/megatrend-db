@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: エネルギー起源のCO2の排出は今の390億トンから2050年に220億トン（44%減）
 conditions: DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋。エネルギーを輸入する地域では化石燃料の割合は40%まで下がる
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [化石燃料が残る前提での排出の削減, 炭素の回収と貯留]
 functions: [carbon-capture, energy-efficiency, energy-generate]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: Energy Transition Outlook 2026
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-10
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

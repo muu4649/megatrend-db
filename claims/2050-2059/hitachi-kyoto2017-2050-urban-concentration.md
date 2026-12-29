@@ -12,24 +12,14 @@ domain: [社会, 経済]
 direction: 増加
 quantity: null
 conditions: 地方分散を促す政策を選ばない場合。149個の社会要因の因果関係モデルによる2018〜2052年の確率的シミュレーション（約2万通り）の代表的な系統の一つ
-scenario: 日立京大ラボ「2050年に向けた未来シナリオ」の都市集中シナリオ（もう一方は地方分散シナリオ）
 trend_keys: [urbanization, inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [衰える地方での生活サービスの維持, 利用者の減るインフラの保守, 都市住民の健康寿命の維持]
 functions: [automate-labor, structure-durable, extend-healthspan]
 tech_domains: [ロボット・自動化, 建設・土木・都市, 医薬・バイオ]
-source:
-  title: AIの活用により、持続可能な日本の未来に向けた政策を提言
-  publisher: 京都大学・日立製作所（日立京大ラボ）
-  publisher_type: 企業
-  region: 日本
-  country: null
-  year: 2017
-  series: null
-  url: https://www.hitachi.com/ja-jp/press/articles/2017/09/0905/
-  accessed: 2026-12-10
-  language: ja
+source_id: hitachi-kyoto2017
+scenario_id: centralized
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

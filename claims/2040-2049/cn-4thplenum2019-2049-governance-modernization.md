@@ -12,24 +12,14 @@ domain: [政治]
 direction: 到達
 quantity: null
 conditions: 2035年までに各分野の制度を整え、統治の現代化を基本的に実現する前提
-scenario: null
 trend_keys: [democracy-governance, china-trajectory]
 stance: 反対
 trend_keys_proposed: []
 needs: [行政と公共サービスの仕組みの作り替え, 統治の制度を支える情報の基盤]
 functions: [govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: 中共中央关于坚持和完善中国特色社会主义制度 推进国家治理体系和治理能力现代化若干重大问题的决定
-  publisher: 中国共産党中央委員会（中共中央）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: http://www.gov.cn/zhengce/2019-11/05/content_5449023.htm
-  accessed: 2026-12-14
-  language: zh
+source_id: cn-4thplenum2019
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

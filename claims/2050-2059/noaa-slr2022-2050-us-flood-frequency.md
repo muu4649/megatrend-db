@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 現在（2020年ごろ）の浸水の頻度
 conditions: 2050年までの海面上昇（約1フィート）を前提にした極端な水位の解析。波による水位の上昇は含まない
-scenario: null
 trend_keys: [extreme-weather, sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の浸水の監視と早期警報, 浸水に強い道路・下水・電力の設備, 浸水の頻度を反映した保険]
 functions: [climate-adapt, disaster-protect, sense-measure]
 tech_domains: [防災・気候適応, センサ・計測, 建設・土木・都市]
-source:
+source_id: noaa-slr2022
+scenario_id: main
+locator:
   title: 2022 Sea Level Rise Technical Report（U.S. Sea Level Change 内の報告書ページ・Key Takeaways）
-  publisher: 米国海洋大気庁（NOAA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: U.S. Interagency Sea Level Rise Technical Report
   url: https://earth.gov/sealevel/us/resources/2022-sea-level-rise-technical-report/
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

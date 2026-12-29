@@ -1,0 +1,23 @@
+id: stateofcdr2026
+title: The State of Carbon Dioxide Removal, 3rd Edition - Executive Summary
+publisher: 「二酸化炭素除去の現状」研究班（State of CDR）
+publisher_type: 学術
+region: 国際
+country: null
+year: 2026
+series: The State of Carbon Dioxide Removal
+edition: null
+url: https://www.stateofcdr.org/asset/The-State-of-CDR-Executive-summary_Engish-June-2026.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標
+- id: highest-ambition
+  type: 目標への道筋
+  name: 1.5℃の最も野心的なシナリオ群（Highest Ambition）の中央値（The State of Carbon Dioxide Removal 第3版）

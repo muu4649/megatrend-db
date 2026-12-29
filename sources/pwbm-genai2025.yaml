@@ -1,0 +1,20 @@
+id: pwbm-genai2025
+title: The Projected Impact of Generative AI on Future Productivity Growth
+publisher: ペンシルベニア大学 ペン・ウォートン予算モデル（PWBM）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://budgetmodel.wharton.upenn.edu/issues/2025/9/8/projected-impact-of-generative-ai-on-future-productivity-growth
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 中位・基準
+  name: 基準の想定（PWBM）

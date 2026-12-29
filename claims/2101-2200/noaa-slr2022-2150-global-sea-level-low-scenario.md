@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 低位シナリオの値は2050年0.5フィート、2100年1.0フィート
 conditions: 5つのシナリオのうち最も低いもの。温暖化が抑えられ、氷床の融解が加速しない場合に相当する
-scenario: Low（低位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ
 trend_keys: [sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [世紀をまたいで使う沿岸施設の設計の基準, 沿岸の防護の長期の維持]
 functions: [climate-adapt, structure-durable]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: Application Guide for the 2022 Sea Level Rise Technical Report（Figure 1）
-  publisher: 米国海洋大気庁（NOAA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: U.S. Interagency Sea Level Rise Technical Report
-  url: https://earth.gov/sealevel/us/internal_resources/784/noaa-nos-techrpt02-global-regional-SLR-scenarios-US-application-guide.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: noaa-slr2022
+scenario_id: low
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

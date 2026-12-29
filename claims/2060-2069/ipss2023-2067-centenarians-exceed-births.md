@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ推計で2024年に10万人を超える
 conditions: 出生中位・死亡中位推計。死亡率の改善が緩やかに続き、平均寿命が2070年に男性85.89年・女性91.94年に延びる前提
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [100歳を超える人の生活と介護の支援, 長い老後を支える資産と住まい]
 functions: [assist-body, extend-healthspan, exchange-value]
 tech_domains: [医療機器・診断, 医薬・バイオ, 金融・サービス・ビジネス方法]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: ipss2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

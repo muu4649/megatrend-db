@@ -1,0 +1,20 @@
+id: iea-ccus2020
+title: CCUS in Clean Energy Transitions
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: Energy Technology Perspectives
+edition: null
+url: https://www.iea.org/reports/ccus-in-clean-energy-transitions
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: sds
+  type: 目標への道筋
+  name: 国際エネルギー機関（IEA）「CCUS in Clean Energy Transitions」（2020）の持続可能な開発シナリオ（SDS）

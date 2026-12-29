@@ -12,14 +12,14 @@ domain: [経済, 技術]
 direction: 増加
 quantity: {value: 113, unit: 百万バレル/日, low: null, high: null, baseline: 公表政策シナリオ（STEPS）では2030年ごろに102百万バレル/日で頭打ち}
 conditions: 現行政策シナリオ（CPS）。すでに施行された法律と規制だけが続き、提案段階の政策や各国の目標は織り込まない前提
-scenario: IEA World Energy Outlook 2025 の現行政策シナリオ（Current Policies Scenario, CPS）
 trend_keys: [oil-demand-peak, energy-transition, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [石油化学原料・航空・トラック向け燃料の安定供給, 電化しにくい輸送分野の排出削減]
 functions: [resource-secure, carbon-capture, energy-efficiency]
 tech_domains: [材料・化学, 輸送機器・モビリティ, 水処理・環境]
-source: {title: World Energy Outlook 2025 - Executive Summary, publisher: 国際エネルギー機関（IEA）, publisher_type: 国際機関, region: 国際, country: null, year: 2025, series: IEA World Energy Outlook, url: 'https://www.iea.org/reports/world-energy-outlook-2025/executive-summary', accessed: 2026-12-10, language: en}
+source_id: iea-weo2025
+scenario_id: cps
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

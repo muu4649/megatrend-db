@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 人口の増加とエネルギー需要の急増が地球の上で続くという前提での警告。地球の外へ出れば避けられるとする
-scenario: null
 trend_keys: [long-term-civilization, space-settlement, existential-risk]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [地球の外へ人の活動の場を広げる手段, 地球の熱の収支を壊さないエネルギーの使い方]
 functions: [space-operate, energy-efficiency, heat-manage]
 tech_domains: [宇宙, 発電・再生可能エネルギー]
-source:
-  title: Stephen Hawking predicts humans will turn the world into a 'ball of fire' within 600 years
-  publisher: Stephen Hawking
-  publisher_type: 未来学者・個人
-  region: 欧州
-  country: 英国
-  year: 2017
-  series: null
-  url: https://theweek.com/speedreads/736102/stephen-hawking-predicts-humans-turn-world-into-ball-fire-within-600-years
-  accessed: 2026-12-10
-  language: en
+source_id: hawking2017
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

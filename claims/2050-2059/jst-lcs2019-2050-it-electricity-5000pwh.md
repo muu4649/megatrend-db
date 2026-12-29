@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 2016年の世界の情報関連の消費電力は年約1,170 TWh。今の世界の消費電力は約24 PWh
 conditions: 今の技術のまま、省エネルギーの対策がまったくないと仮定し、テレビ・モニタと複合機を除くIT機器の消費電力がIPトラフィックに比例して増えると置いた場合。世界のIPトラフィックは2050年に今の4,000倍（年約20,200 ZB）
-scenario: null
 trend_keys: [compute-demand-growth, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [IT機器と通信網の消費電力を桁で下げる技術, 三次元の集積回路の除熱]
 functions: [energy-efficiency, compute, communicate, heat-manage]
 tech_domains: [半導体・電子部品, 通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
+source_id: jst-lcs2019
+scenario_id: main
+locator:
   title: 情報化社会の進展がエネルギー消費に与える影響（Vol.1）―IT機器の消費電力の現状と将来予測―
-  publisher: 科学技術振興機構 低炭素社会戦略センター（JST LCS）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2019
-  series: 情報化社会の進展がエネルギー消費に与える影響
   url: https://www.jst.go.jp/lcs/proposals/fy2018-pp-15.html
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

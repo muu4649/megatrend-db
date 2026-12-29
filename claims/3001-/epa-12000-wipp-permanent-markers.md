@@ -12,14 +12,14 @@ domain: [環境, 価値観]
 direction: 維持
 quantity: {value: 10000, unit: 年（処分の規制の期間）, low: null, high: null, baseline: 標識の設置は閉鎖の約100年後}
 conditions: 年は2000年前後から数えた1万年の規制の期間の終わりの目安。規則は標識が1万年働くことの証明までは求めていない
-scenario: null
 trend_keys: [long-term-archiving, nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [数千年先の人に危険を伝える標識と記録, 言語や文化が変わっても伝わる表現の設計]
 functions: [preserve-record, structure-durable]
 tech_domains: [原子力・核融合, 建設・土木・都市]
-source: {title: 'CARD No. 43: Passive Institutional Controls（WIPP の適合の審査文書）', publisher: 環境保護庁（EPA）, publisher_type: 政府, region: 米国, country: null, year: 1998, series: WIPP Compliance Application Review Documents, url: 'https://www.epa.gov/sites/default/files/2015-05/documents/card43.pdf', accessed: 2026-12-10, language: en}
+source_id: epa
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

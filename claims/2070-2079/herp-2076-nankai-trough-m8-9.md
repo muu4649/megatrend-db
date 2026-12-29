@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今後30年以内は60%〜90%程度以上（すべり量依存BPTモデル）、20%〜50%（BPTモデル）。算定基準日は2026年1月1日
 conditions: 同じ場所で同じような地震がほぼ一定の間隔で繰り返すという仮定による更新過程の計算。value は「90%程度もしくはそれ以上」（すべり量依存BPTモデル）、low はBPTモデルの下限
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [強い揺れと津波への備え, 被災後も生産と生活を続ける仕組み]
 functions: [disaster-protect, structure-durable, sense-measure]
 tech_domains: [建設・土木・都市, センサ・計測, 防災・気候適応]
-source:
-  title: 今までに公表した活断層及び海溝型地震の長期評価結果一覧（令和8年1月14日現在、算定基準日 令和8年1月1日）
-  publisher: 地震調査研究推進本部 地震調査委員会（地震本部）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 長期評価による地震発生確率値の更新
-  url: https://www.jishin.go.jp/main/choukihyoka/ichiran.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: herp
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

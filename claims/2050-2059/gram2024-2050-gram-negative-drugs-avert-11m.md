@@ -17,24 +17,14 @@ quantity:
   high: 13.2
   baseline: 2050年の参照シナリオ（薬剤耐性に起因する死亡が年191万人）
 conditions: グラム陰性の病原菌を標的とする新薬の開発が進むという仮定の代替シナリオ
-scenario: GRAM の 2050 年予測の代替シナリオ「Gram-negative drug development」（グラム陰性菌に対する新薬の開発）
 trend_keys: [antimicrobial-resistance]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [グラム陰性菌に効く新しい抗菌薬, 新薬の開発を支える仕組み（市場の外からの資金）]
 functions: [treat-prevent]
 tech_domains: [医薬・バイオ]
-source:
-  title: "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: 'Global Research on Antimicrobial Resistance (GRAM)（GBD 2021 Antimicrobial Resistance Collaborators、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/
-  accessed: 2026-12-10
-  language: en
+source_id: gram2024
+scenario_id: gram-negative-drugs
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

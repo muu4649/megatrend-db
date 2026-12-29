@@ -17,24 +17,14 @@ quantity:
   high: 2.373
   baseline: 2016年に9.33億人（都市人口の32.5%）
 conditions: 共有社会経済経路（SSP）と代表的濃度経路（RCP）の4つの組み合わせ（SSP1とRCP2.6、SSP2とRCP4.5、SSP3とRCP7.0、SSP5とRCP8.5）による推計の幅。値は推計の平均
-scenario: SSP1-RCP2.6・SSP2-RCP4.5・SSP3-RCP7.0・SSP5-RCP8.5 の4つの組み合わせ
 trend_keys: [water-stress, urbanization, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の水の確保（再利用・海水の淡水化・遠くからの導水）, 漏水と使い過ぎを減らす水の管理, 流域の生態系を損なわない取水]
 functions: [water-supply, sense-measure, ecosystem-restore]
 tech_domains: [水処理・環境, センサ・計測, 建設・土木・都市]
-source:
-  title: Future global urban water scarcity and potential solutions
-  publisher: 北京師範大学（BNU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: Nature Communications 12, 4667
-  url: https://www.nature.com/articles/s41467-021-25026-3
-  accessed: 2026-12-14
-  language: en
+source_id: bnu-he2021
+scenario_id: ssp-set
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

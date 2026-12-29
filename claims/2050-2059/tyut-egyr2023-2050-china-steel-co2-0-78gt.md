@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年は20.8億トン
 conditions: 鉄鋼業が水素冶金へ転換していく前提。水素の製造の構成を基準・成り行き（BAU。石炭のガス化とメタンの改質が中心）・クリーン電力（再生可能エネルギーの電気分解）の3通りに置いた
-scenario: 長期エネルギー代替計画システム（LEAP）による水素の製造の構成の基準シナリオ（baseline）
 trend_keys: [heavy-industry-decarbonization, hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [水素による直接還元の製鉄の設備, 再生可能エネルギーの電気分解による水素の供給, 鉄くずの回収と電炉の拡大]
 functions: [material-substitute, energy-generate, material-recover]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: Influence of hydrogen production on the CO2 emissions reduction of hydrogen metallurgy transformation in iron and steel industry
-  publisher: 太原理工大学（TYUT）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2023
-  series: Energy Reports
-  url: https://doi.org/10.1016/j.egyr.2023.01.083
-  accessed: 2026-12-14
-  language: en
+source_id: tyut-egyr2023
+scenario_id: baseline
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

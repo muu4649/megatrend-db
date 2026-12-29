@@ -17,24 +17,17 @@ quantity:
   high: 12
   baseline: 2020年の海面
 conditions: 5つのシナリオのどれでも2050年までの上昇はほぼ同じ（約1フィート）で、シナリオが分かれるのは2050年以降とされる。排出の道筋にほとんど左右されない近い将来の見通し
-scenario: null
 trend_keys: [sea-level-rise, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸のインフラの嵩上げと防護, 浸水の危険を織り込んだ土地利用と保険]
 functions: [climate-adapt, disaster-protect, structure-durable]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
+source_id: noaa-slr2022
+scenario_id: fixed
+locator:
   title: 2022 Sea Level Rise Technical Report（U.S. Sea Level Change 内の報告書ページ・Key Takeaways）
-  publisher: 米国海洋大気庁（NOAA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: U.S. Interagency Sea Level Rise Technical Report
   url: https://earth.gov/sealevel/us/resources/2022-sea-level-rise-technical-report/
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

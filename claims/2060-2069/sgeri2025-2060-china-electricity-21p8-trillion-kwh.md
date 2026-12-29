@@ -12,14 +12,14 @@ domain: [技術, 経済]
 direction: 増加
 quantity: {value: 21.8, unit: 兆kWh（中国の電力需要の総量）, low: null, high: null, baseline: 2030年に13.3兆kWh（同じ見通し）}
 conditions: 一次エネルギー消費が2035年以降に標準炭70億トン超でピークを迎える前提の研究院の見通し（シナリオ名の記載なし）
-scenario: null
 trend_keys: [electricity-demand-growth, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [西部・北部から東部への長距離送電, 再生可能エネルギーの出力変動の吸収, 需要地での電源の確保]
 functions: [energy-transmit, energy-generate, energy-store]
 tech_domains: [送配電・パワーエレクトロニクス, 発電・再生可能エネルギー, 蓄電・電池・水素]
-source: {title: 'Renewable energy supply to grow on robust economy, report says（中国日報の記事。国網能源研究院の中国のエネルギー・電力の発展の展望を報道）', publisher: 国網能源研究院（SGERI）, publisher_type: 企業, region: 中国, country: null, year: 2025, series: 中国のエネルギー・電力の発展の展望（国網能源研究院）, url: 'https://www.chinadaily.com.cn/a/202505/28/WS683678dda310a04af22c1f87.html', accessed: 2026-12-10, language: en}
+source_id: sgeri2025
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

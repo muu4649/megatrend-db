@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2009年5月の宇宙ごみの数を起点
 conditions: 打ち上げは2001〜2009年の繰り返し、運用を終えた機体の処分（25年の規則）の遵守90%、今後の爆発なし、衝突回避の操作なし
-scenario: null
 trend_keys: [space-hazards, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙ごみの能動的な除去, 低軌道の衝突の監視と回避]
 functions: [space-protect, space-operate, sense-measure]
 tech_domains: [宇宙]
-source:
-  title: "Stability of the Future LEO Environment - An IADC Comparison Study（Proc. 6th European Conference on Space Debris, ESA SP-723）"
-  publisher: 国際機関間スペースデブリ調整委員会（IADC）、J.-C. Liou ほか
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2013
-  series: European Conference on Space Debris
-  url: https://conference.sdo.esoc.esa.int/proceedings/sdc6/paper/199/sdc6-paper199.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iadc
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

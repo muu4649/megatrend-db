@@ -12,14 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 到達
 quantity: {value: 1000000, unit: 人（自立した都市・文明に要るとする火星の人口）, low: null, high: null, baseline: 1隻100人、2年に1度の打ち上げの機会}
 conditions: 2017年の論文の時点の構想。最初の出発を早ければ2023年とし、年はそこから40〜100年後とした担当の換算（代表の年は中間）。完全な再使用で1人あたりの費用を米国の住宅の中央値程度（約20万ドル）まで下げることが前提
-scenario: null
 trend_keys: [space-mass-settlement, space-settlement, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [大量の人と物を火星へ運ぶ再使用の輸送, 火星の現地の資源で燃料と生活の物資をつくる技術]
 functions: [space-operate, move-transport, resource-secure, extreme-environment]
 tech_domains: [宇宙, 輸送機器・モビリティ]
-source: {title: Elon Musk's SpaceX Mars Plan Published in Scientific Journal（Musk の論文 Making Humans a Multi-Planetary Species の報道）, publisher: Elon Musk（SpaceX）, publisher_type: 企業, region: 米国, country: null, year: 2017, series: null, url: 'https://fortune.com/2017/06/15/elon-musk-spacex-mars-colony-paper/', accessed: 2026-12-10, language: en}
+source_id: musk2017
+scenario_id: plan
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

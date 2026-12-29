@@ -1,0 +1,20 @@
+id: gsma-vision2040
+title: '6G mobile networks will need up to three times today''s spectrum to meet surging data demands, new GSMA report shows（報告書は Vision 2040: Spectrum for the Future of Mobile Connectivity）'
+publisher: 移動通信の事業者の業界団体（GSMA）
+publisher_type: 企業
+region: 国際
+country: null
+year: 2025
+series: GSMA Vision 2040
+edition: null
+url: https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年のバイオ由来の比率は 8%
 conditions: 化学産業が 2050 年に実質ゼロになる前提の探索シナリオ。炭素の需要は年 2.5% で伸びる。バイオマスは耕作地・植林地の面積と生物多様性の保護で上限が決まる。リサイクル 55% は洗剤・溶剤を含む全体の比率で、著者自身が野心的としている
-scenario: nova-Institut「Explorative scenario for a global net-zero chemical industry in 2050」（2023 年 10 月の更新版）
 trend_keys: [renewable-carbon-feedstock, circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [化学的リサイクルの設備, 二酸化炭素を原料にする化学品の製造, 食料と競合しないバイオマス原料]
 functions: [material-substitute, material-recover, carbon-capture]
 tech_domains: [材料・化学, 医薬・バイオ]
-source:
-  title: Explorative scenario for a global net-zero chemical industry in 2050, Update October 2023
-  publisher: ノヴァ研究所（nova-Institut）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: ドイツ
-  year: 2023
-  series: null
-  url: https://renewable-carbon.eu/news/?p=133900
-  accessed: 2026-12-10
-  language: en
+source_id: nova2023
+scenario_id: net-zero-2050
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

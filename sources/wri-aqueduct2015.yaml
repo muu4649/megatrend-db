@@ -1,0 +1,20 @@
+id: wri-aqueduct2015
+title: Ranking the World's Most Water-Stressed Countries in 2040
+publisher: 世界資源研究所（WRI）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2015
+series: WRI Aqueduct
+edition: null
+url: https://www.wri.org/insights/ranking-worlds-most-water-stressed-countries-2040
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

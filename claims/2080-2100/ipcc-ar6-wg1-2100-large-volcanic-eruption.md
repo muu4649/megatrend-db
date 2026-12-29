@@ -17,24 +17,14 @@ quantity:
   high: 100
   baseline: 過去2500年の復元では、-1 W/m²より強い負の放射強制力をもたらす噴火は平均して百年に2回
 conditions: 古気候と過去の記録にもとづく発生の頻度からの評価
-scenario: null
 trend_keys: [geologic-hazards, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [火山の監視と噴火の早期警報, 一時的な寒冷化と不作に備える食料の備蓄, 火山灰からの航空・電力の防護]
 functions: [disaster-protect, sense-measure, food-produce]
 tech_domains: [防災・気候適応, センサ・計測]
-source:
-  title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar6-wg1
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 7062
   baseline: 2020年に1億2,615万人、2070年に8,700万人（基本推計）
 conditions: 長期参考推計（出生中位・死亡中位）。2071年以降は出生率・出生性比・生残率・国際人口移動率を一定とした機械的な延長。low・high は出生低位・出生高位の値
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人が住まなくなる土地や施設の管理, 縮小する社会での公共サービスの維持]
 functions: [automate-labor, structure-durable]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipss2023
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

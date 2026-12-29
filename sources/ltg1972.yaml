@@ -1,0 +1,20 @@
+id: ltg1972
+title: The Limits to Growth
+publisher: Donella H. Meadows・Dennis L. Meadows・Jørgen Randers・William W. Behrens III（マサチューセッツ工科大学（MIT）の研究チーム、ローマクラブへの報告）
+publisher_type: 学術
+region: 米国
+country: null
+year: 1972
+series: Limits to Growth
+edition: null
+url: https://www.clubofrome.org/publication/the-limits-to-growth/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

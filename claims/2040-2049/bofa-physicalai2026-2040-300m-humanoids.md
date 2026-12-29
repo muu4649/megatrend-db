@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年の年の出荷は2万台
 conditions: 量産で部品の費用が下がり（中国の人型ロボットの部品の費用は2025年の3万5,000米ドルから2030年に1万7,000米ドル未満へ）、AI の進歩・電気自動車などの産業の供給網の流用・人手の不足が普及を押す前提の、投資銀行の分析者の見立て。算定の式は示されていない
-scenario: null
 trend_keys: [automation-robotics, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [製造・物流・サービスの人手の代替, 減速機・アクチュエータ・器用な手などの部品の量産, ロボットの手先の動きを学ばせるデータ]
 functions: [automate-labor, manufacture-precise, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: "Physical AI, part 2: Humanoid robots"
-  publisher: バンク・オブ・アメリカ（BofA）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: Bank of America Institute「Physical AI」シリーズ
-  url: https://institute.bankofamerica.com/transformation/physical-ai-part-2.html
-  accessed: 2026-12-14
-  language: en
+source_id: bofa-physicalai2026
+scenario_id: view
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に新規患者約2,000万人、死亡970万人
 conditions: 2022年の年齢別の罹患率が変わらず、人口の高齢化と増加だけが進む前提の推計（国際がん研究機関の GLOBOCAN 2022 による）
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [がんの検診と早期診断の拡大, 低・中所得国のがん医療の整備, 放射線治療と薬物療法の供給]
 functions: [diagnose, treat-prevent]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: Global cancer burden growing, amidst mounting need for services
-  publisher: 国際がん研究機関（IARC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: GLOBOCAN
-  url: https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services
-  accessed: 2026-12-10
-  language: en
+source_id: iarc-globocan2022
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

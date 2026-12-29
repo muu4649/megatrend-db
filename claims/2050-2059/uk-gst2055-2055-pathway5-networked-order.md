@@ -12,24 +12,14 @@ domain: [政治]
 direction: 転換
 quantity: null
 conditions: 長引く競争のなかで国家と国際機関が課題に対処できず、短期の優先にとらわれて協力が進まず、同盟・条約・貿易協定が機能しなくなる場合
-scenario: "Global Strategic Trends: Out to 2055 の経路シナリオ 5「Incremental instability leads to a new networked order」"
 trend_keys: [global-governance, democracy-governance]
 stance: 反対
 trend_keys_proposed: []
 needs: [国家に代わる公共サービスの提供, 民間による安全の確保, 企業の連合による技術の規制]
 functions: [govern-trust, defend-security, secure-info]
 tech_domains: [金融・サービス・ビジネス方法, 計算・AI・ソフトウェア]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: s5
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

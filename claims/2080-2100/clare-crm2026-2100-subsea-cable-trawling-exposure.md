@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 底引き網漁の頻度が上がる区間は約15万7,000km。ケーブルの長さで重みを付けた底引き網漁の頻度は世界全体で11.2%下がる
 conditions: 排出の多い共有社会経済経路（SSP4-6.0）の場合。産業的な漁業の世界の将来予測と今あるケーブルの網を重ねた推計。新しいケーブルの経路や漁業の規制の変化は織り込まない
-scenario: null
 trend_keys: [subsea-cable-risk, ocean-change, connectivity]
 stance: 支持
 trend_keys_proposed: []
 needs: [海底ケーブルの経路と埋設の見直し, 漁船の動きの監視, ケーブルの修理と迂回の経路の確保]
 functions: [communicate, structure-durable, climate-adapt, sense-measure]
 tech_domains: [通信・ネットワーク, センサ・計測]
-source:
-  title: Climate-driven changes in fishing activity reshape threats to subsea cables（Climate Risk Management 54, 100917, 2026。DOI 10.1016/j.crm.2026.100917）
-  publisher: Michael A. Clare ほか、英国国立海洋学センター（NOC）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: null
-  url: https://nora.nerc.ac.uk/id/eprint/542875/
-  accessed: 2026-12-10
-  language: en
+source_id: clare-crm2026
+scenario_id: main
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

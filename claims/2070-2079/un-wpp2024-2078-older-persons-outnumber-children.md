@@ -15,24 +15,14 @@ quantity:
   unit: 十億人（65歳以上）
   baseline: 同じ時期の18歳未満の人数
 conditions: 中位推計。人口のピークが早い国ほど逆転も早く起きる
-scenario: null
 trend_keys: [ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療と長期の介護, 長く働くための学び直し, 少ない働き手での生産性の維持]
 functions: [assist-body, extend-healthspan, automate-labor, learn-transfer-skill]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: World Population Prospects 2024 - Summary of Results (advance unedited version)
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
-  url: https://desapublications.un.org/file/20622/download
-  accessed: 2026-12-10
-  language: en
+source_id: un-wpp2024
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

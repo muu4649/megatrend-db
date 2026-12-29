@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: フラッシュメモリなら約10^9kgのシリコンウェハーが要るが、ウェハーの供給の見通しは約10^7〜10^8kg
 conditions: 解析者による世界の記憶の需要の推計の延長。微細化を極めたフラッシュメモリで全量を蓄え、1ビットあたりのシリコンの量をウェハーの厚さとセルの面積から出す仮定。ウェハーの供給はこれまでの伸びの延長。同じ論文は、DNA の試算の箇所では2040年の保存の需要を約2×10^24ビットとし、2つの値の違いを説明していない
-scenario: null
 trend_keys: [compute-demand-growth, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [シリコンを大量に使わずにビットを蓄える記憶媒体, 蓄えるデータの選別と削減の仕組み, 記憶の密度を桁で上げる技術]
 functions: [data-store, resource-secure]
 tech_domains: [記録・保存, 半導体・電子部品]
-source:
-  title: Nucleic acid memory
-  publisher: Victor Zhirnov・Reza M. Zadegan・Gurtej S. Sandhu・George M. Church・William L. Hughes、Nature Materials
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2016
-  series: null
-  url: https://doi.org/10.1038/nmat4594
-  accessed: 2026-12-10
-  language: en
+source_id: zhirnov2016
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-13

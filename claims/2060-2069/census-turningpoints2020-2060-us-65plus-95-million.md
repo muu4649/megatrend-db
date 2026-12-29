@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016年に4,920万人（人口の15%）
 conditions: 国勢調査局の2017年の全国人口推計（2017〜2060年、コーホート要因法）。出生・死亡・国際移動を生まれた年ごとに過去の傾向から置いた場合
-scenario: null
 trend_keys: [ageing, health-longevity]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の在宅での暮らしと介護の支え, 85歳以上の人の医療と見守り, 働き手1人当たりの社会保障の負担への備え]
 functions: [assist-body, automate-labor, diagnose]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: Demographic Turning Points for the United States - Population Projections for 2020 to 2060（Current Population Reports P25-1144）
-  publisher: 国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2020
-  series: Current Population Reports
-  url: https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1144.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: census-turningpoints2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

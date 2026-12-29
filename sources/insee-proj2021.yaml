@@ -1,0 +1,23 @@
+id: insee-proj2021
+title: '68,1 millions d''habitants en 2070 : une population un peu plus nombreuse qu''en 2021, mais plus âgée（Insee Première No 1881）'
+publisher: フランス国立統計経済研究所（INSEE）
+publisher_type: 政府
+region: 欧州
+country: フランス
+year: 2021
+series: INSEE 人口推計（Projections de population）
+edition: null
+url: https://www.insee.fr/fr/statistiques/5893969
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: fr
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high
+  type: 変種
+  name: INSEE 人口推計 2021〜2070 年の高位人口シナリオ（population haute）

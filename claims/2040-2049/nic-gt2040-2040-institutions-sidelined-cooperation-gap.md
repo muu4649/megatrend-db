@@ -12,24 +12,17 @@ domain: [政治]
 direction: 減少
 quantity: null
 conditions: 無条件（シナリオではなく報告の中心の判断。時期は報告の対象の2040年までで、文ごとの年の指定は無い）
-scenario: null
 trend_keys: [global-governance, multipolarity]
 stance: 反対
 trend_keys_proposed: []
 needs: [国際機関に頼らない地域・少数国の協力の枠組み, 国境を越える課題への各国の自前の備え]
 functions: [govern-trust, climate-adapt, sense-measure]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
+source_id: nic-gt2040
+scenario_id: expert
+locator:
   title: 'Global Trends 2040: A More Contested World - International: More Contested, Uncertain, and Conflict Prone'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/international-dynamics
-  accessed: 2026-12-14
-  language: en
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

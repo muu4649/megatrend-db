@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年1〜3月期の合計特殊出生率は0.81で、経済協力開発機構（OECD）の加盟国で最も低い
 conditions: 政策による対応が無く、今の出生率の傾向が続く場合。人口と成長を同じ分析のモデルで推計する。数値は報道で確かめた
-scenario: null
 trend_keys: [growth-slowdown, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の減少を補う自動化と省力化, 出生と子育てを支える住まいと雇用の環境]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: Causes, Impacts, and Measures of Extreme Population Structure in Ultra-Low Fertility and Ultra-Aged Society
-  publisher: 韓国銀行（BOK）
-  publisher_type: 公的研究機関
-  region: その他
-  country: 韓国
-  year: 2023
-  series: null
-  url: https://www.koreatimes.co.kr/amp/economy/20231203/korean-economy-to-start-shrinking-by-2050-if-low-birthrate-unaddressed-bok-report
-  accessed: 2026-12-11
-  language: en
+source_id: bok2023
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2050-a
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じシナリオで LNG 約35%、カーボンリサイクルメタン・バイオメタン約7%
 conditions: 国際海事機関（IMO）の2018年の戦略の目標（2050年に2008年比で総量50%以上の削減）を満たす道筋として作ったもの。水素・アンモニアを燃やす内燃機関の技術開発が2030年までに進み、平均燃費は2030年に40%、2050年に45%改善する前提。国際海運の約5%が船上で二酸化炭素を回収する
-scenario: 国際海運のゼロエミッションに向けたロードマップ（2020）の「水素・アンモニア燃料拡大シナリオ」
 trend_keys: [shipping-fuel-transition, hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [船に積む水素・アンモニアの大量の供給と港での補給, アンモニアの毒性と一酸化二窒素の排出への対策, 液体水素の極低温のタンク]
 functions: [move-transport, energy-store, energy-generate]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 国際海運のゼロエミッションに向けたロードマップ 概要説明資料
-  publisher: 国土交通省・国際海運GHGゼロエミッションプロジェクト
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: null
-  url: https://www.mlit.go.jp/common/001377661.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: mlit-zeroemission2020
+scenario_id: h2-nh3
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

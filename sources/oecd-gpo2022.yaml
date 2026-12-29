@@ -1,0 +1,23 @@
+id: oecd-gpo2022
+title: 'Global Plastics Outlook: Policy scenarios to 2060（OECD 環境局による説明資料、WTO の会合、2022年9月19日）'
+publisher: 経済協力開発機構（OECD）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2022
+series: OECD Global Plastics Outlook
+edition: null
+url: https://www.wto.org/english/tratop_e/ppesp_e/oecd.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 現行政策
+  name: 'OECD Global Plastics Outlook: Policy Scenarios to 2060 の基準シナリオ（Baseline）'
+- id: global-ambition
+  type: 目標への道筋
+  name: 'OECD Global Plastics Outlook: Policy Scenarios to 2060 の Global Ambition（世界的な野心）シナリオ'

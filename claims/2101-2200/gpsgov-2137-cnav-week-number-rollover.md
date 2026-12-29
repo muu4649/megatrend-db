@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 従来の信号（C/Aコード・LNAV）は10ビットで約19.7年ごとに一巡し、次は2038年11月20日
 conditions: 新しい民間用の信号のCNAVを使う受信機の場合
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [測位の受信機の新しい信号への移行, 時刻の同期に衛星測位を使う設備の長期の保守]
 functions: [time-position, communicate]
 tech_domains: [通信・ネットワーク, 宇宙, センサ・計測]
-source:
-  title: GPS Week Number Rollover（GPS.gov、アーカイブ版）
-  publisher: 宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2025
-  series: GPS.gov
-  url: https://archive.gps.gov/support/user/rollover/
-  accessed: 2026-12-10
-  language: en
+source_id: gpsgov
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

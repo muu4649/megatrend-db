@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2008年7月17〜20日にオックスフォードで開かれた地球規模の破局的リスクの会議で、参加者に配った非公式の調査。無回答は除いて集計
-scenario: null
 trend_keys: [existential-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [人工のパンデミックや新しい兵器による破局の予防, 地球近傍天体や大量破壊兵器の早期検知, 破局に耐える社会の回復力]
 functions: [sense-measure, defend-security, govern-trust, disaster-protect]
 tech_domains: [医薬・バイオ, 計算・AI・ソフトウェア, 防衛・安全保障]
-source:
-  title: Global Catastrophic Risks Survey（Technical Report 2008/1）
-  publisher: オックスフォード大学 人類の未来研究所（FHI）
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2008
-  series: FHI Technical Report
-  url: https://www.global-catastrophic-risks.com/docs/2008-1.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: fhi-gcrsurvey2008
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

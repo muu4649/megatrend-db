@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に3.16%
 conditions: 年金・医療の制度と定年が今のまま変わらない前提。人口は国連の2015年の推計、GDP 成長率は2021年から10年ごとに0.5ポイント下がると置く。医療の値は Ma Jun ら（2012年）の推計による
-scenario: null
 trend_keys: [debt, pension-strain, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [年金を補う新しい財源と国有資産の活用, 医療・介護の費用の伸びを抑える支払いの仕組み, 高齢者が長く働ける柔軟な退職の制度]
 functions: [govern-trust, extend-healthspan, automate-labor]
 tech_domains: [金融・サービス・ビジネス方法, 医療機器・診断]
-source:
-  title: 高齢化、マクロ税負担および公的財政の持続可能性（日本語訳）
-  publisher: 中国社会科学院（CASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: https://www.mof.go.jp/pri/international_exchange/kouryu/fy2019/chnchn1.pdf
-  accessed: 2026-12-14
-  language: ja
+source_id: cass-naes2019
+scenario_id: main
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

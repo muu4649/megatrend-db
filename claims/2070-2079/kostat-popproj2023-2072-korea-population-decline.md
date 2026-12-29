@@ -17,24 +17,14 @@ quantity:
   high: 42.82
   baseline: 2022年に5,167万人
 conditions: 中位推計。合計特殊出生率は2022年の0.78から2072年に1.08へ戻り、国際純移動は年6万1,000人とする
-scenario: null
 trend_keys: [population-decline-developed, population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る地域の社会基盤の縮小と再編, 少ない働き手で生産を保つ仕組み]
 functions: [automate-labor, structure-durable]
 tech_domains: [ロボット・自動化, 建設・土木・都市]
-source:
-  title: 장래인구추계 2022~2072년（将来人口推計 2022〜2072年、政策ブリーフィングに掲載された報道発表）
-  publisher: 韓国 統計庁（KOSTAT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2023
-  series: KOSTAT 将来人口推計
-  url: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156605259
-  accessed: 2026-12-11
-  language: ko
+source_id: kostat-popproj2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

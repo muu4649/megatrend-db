@@ -1,0 +1,23 @@
+id: imf-weo2025apr
+title: 'World Economic Outlook, April 2025: A Critical Juncture Amid Policy Shifts - Chapter 2（人口の高齢化）'
+publisher: 国際通貨基金（IMF）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: IMF World Economic Outlook
+edition: null
+url: https://www.imf.org/-/media/files/publications/weo/2025/april/english/ch2.pdf.md
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: policy-package
+  type: 変種
+  name: IMF World Economic Outlook 2025年4月版 第2章の労働供給の政策パッケージのシナリオ

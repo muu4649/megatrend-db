@@ -1,0 +1,20 @@
+id: borlaff-nature2025
+title: Satellite megaconstellations will threaten space-based astronomy（Nature 648, 51–57, 2025）
+publisher: Alejandro S. Borlaff・Pamela M. Marcum・Steve B. Howell、Nature
+publisher_type: 学術
+region: 米国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675296
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: all-filed
+  type: 約束の実現
+  name: 届け出られた衛星群の計画がすべて完成する場合（約56万基）

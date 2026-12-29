@@ -15,24 +15,14 @@ quantity:
   unit: 歳（平均寿命、世界）
   baseline: 日本は2300年に106歳超
 conditions: 死亡率の低下が3世紀にわたって続くという、2004年の超長期推計の仮定に基づく
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [超高齢期の健康を保つ医療, 長い人生を支える介護と見守り, 何度も学び直せる仕組み]
 functions: [extend-healthspan, assist-body, learn-transfer-skill]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: World Population to 2300（UN News の記事「World population in 2300 could stabilize at 9 billion, UN estimates」）
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2004
-  series: UN Long-Range World Population Projections
-  url: https://news.un.org/en/node/120052
-  accessed: 2026-12-10
-  language: en
+source_id: un-pop2300
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

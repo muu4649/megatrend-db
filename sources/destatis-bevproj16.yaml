@@ -1,0 +1,23 @@
+id: destatis-bevproj16
+title: By 2035, one quarter of Germany's population will be aged 67 or over（Press release No. 446、16th coordinated population projection）
+publisher: ドイツ連邦統計局（Destatis）
+publisher_type: 政府
+region: 欧州
+country: ドイツ
+year: 2025
+series: Destatis 調整人口推計（Koordinierte Bevölkerungsvorausberechnung）
+edition: null
+url: https://www.destatis.de/EN/Press/2025/12/PE25_446_12.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high-variant
+  type: 変種
+  name: Destatis 第16回 調整人口推計の高い純移民と出生率の上昇を組み合わせた変種

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 世代間報告書（IGR）2023年版の2062〜63年度までの推計。税収の GDP 比は長い目で一定と置く
-scenario: null
 trend_keys: [debt, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [医療・介護・障害者支援の費用の伸びを抑える仕組み, 燃料の税に代わる新しい税の基盤]
 functions: [govern-trust, extend-healthspan, assist-body]
 tech_domains: [金融・サービス・ビジネス方法, 医療機器・診断]
-source:
-  title: Intergenerational Report 2023 at a glance
-  publisher: オーストラリア連邦財務省（Australian Treasury）
-  publisher_type: 政府
-  region: その他
-  country: オーストラリア
-  year: 2023
-  series: Intergenerational Report
-  url: https://treasury.gov.au/sites/default/files/2023-08/p2023-435150-fs.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: au-igr2023
+scenario_id: main
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

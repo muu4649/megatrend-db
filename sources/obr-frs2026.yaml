@@ -1,0 +1,20 @@
+id: obr-frs2026
+title: 'Fiscal risks and sustainability – July 2026（Box 4.1: The potential impact of AI on the labour share and tax receipts）'
+publisher: 英国予算責任局（OBR）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2026
+series: Fiscal risks and sustainability
+edition: null
+url: https://assets.publishing.service.gov.uk/media/6a4cb4c74889d85e75ab40e0/E03599617_OBR_FRS_2026_Accessible.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: reduced-labour-share
+  type: 変種
+  name: 労働の取り分が下がるシナリオ（reduced labour share scenario、Fiscal risks and sustainability 2026 の Box 4.1）

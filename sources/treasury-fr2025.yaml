@@ -1,0 +1,20 @@
+id: treasury-fr2025
+title: Executive Summary to the FY 2025 Financial Report of the United States Government
+publisher: 米国財務省（Treasury）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2026
+series: Financial Report of the United States Government
+edition: null
+url: https://fiscal.treasury.gov/system/files/2026-03/executive-summary-2025.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

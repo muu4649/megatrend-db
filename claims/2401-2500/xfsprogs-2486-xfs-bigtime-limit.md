@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: bigtimeを使わない場合は2038年が上限
 conditions: ファイルシステムを作るときにbigtimeの機能を有効にした場合（チェックサムの機能を切ると使えない）
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [ファイルシステムの形式の移行, 長期保存のデータの時刻情報の互換性]
 functions: [time-position, data-store]
 tech_domains: [計算・AI・ソフトウェア, 記録・保存]
-source:
-  title: "mkfs.xfs(8) - Linux manual page"
-  publisher: xfsprogs の開発コミュニティ
-  publisher_type: 財団・市民団体
-  region: 国際
-  country: null
-  year: 2021
-  series: Linux man-pages project
-  url: https://man7.org/linux/man-pages/man8/mkfs.xfs.8.html
-  accessed: 2026-12-10
-  language: en
+source_id: xfsprogs
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

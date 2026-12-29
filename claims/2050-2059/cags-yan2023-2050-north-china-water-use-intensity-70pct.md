@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今（論文の基準の年）に64%。生態の警戒線は40%
 conditions: 15か国の経験を制約にした数理の推計を実績で補正した1本の推計で、複数のシナリオは示していない。全国の水の需要は減る前提の中で、華北だけが上がる
-scenario: null
 trend_keys: [water-stress, food-system]
 stance: 支持
 trend_keys_proposed: []
 needs: [華北の地下水の取り過ぎを止める管理, 南から北への導水と水の再利用, 農業の節水]
 functions: [water-supply, sense-measure, food-produce]
 tech_domains: [水処理・環境, 農業・食品, 建設・土木・都市]
-source:
-  title: Analysis of Demand and Structural Changes in China's Water Resources over the Next 30 Years
-  publisher: 中国地質科学院（CAGS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2023
-  series: Water 15(4), 745
-  url: https://www.mdpi.com/2073-4441/15/4/745
-  accessed: 2026-12-14
-  language: en
+source_id: cags-yan2023
+scenario_id: main
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

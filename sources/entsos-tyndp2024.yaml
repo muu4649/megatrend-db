@@ -1,0 +1,20 @@
+id: entsos-tyndp2024
+title: TYNDP 2024 Scenarios Final Report - Scenario Results
+publisher: 欧州送電系統運用者ネットワーク・欧州ガス輸送系統運用者ネットワーク（ENTSO-E・ENTSOG）
+publisher_type: 企業
+region: 欧州
+country: null
+year: 2025
+series: TYNDP Scenarios
+edition: null
+url: https://2024.entsos-tyndp-scenarios.eu/scenario-results/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: nt-plus
+  type: 約束の実現
+  name: TYNDP 2024 Scenarios の National Trends+（NT+）

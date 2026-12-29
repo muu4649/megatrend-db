@@ -12,14 +12,14 @@ domain: [経済, 社会]
 direction: 減少
 quantity: {value: 61, unit: 万戸（年度の新設住宅着工戸数）, low: null, high: null, baseline: 2024年度に82万戸、2030年度に80万戸}
 conditions: 野村総合研究所の推計。推計の手法と前提（世帯数の見通しなど）はリリースに詳しく示されていない。前年の推計（2040年度58万戸）から上方修正された
-scenario: null
 trend_keys: [housing-surplus, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [既存住宅の改修, 少ない職人での住宅の施工, 賃貸住宅の質の向上]
 functions: [repair-disassemble, structure-durable, automate-labor]
 tech_domains: [建設・土木・都市, 製造・加工]
-source: {title: 2040年度の新設住宅着工戸数は61万戸に減少, publisher: 野村総合研究所（NRI）, publisher_type: シンクタンク, region: 日本, country: null, year: 2025, series: NRI 住宅市場の中長期予測, url: 'https://www.nri.com/jp/news/newsrelease/20250612_1.html', accessed: 2026-12-10, language: ja}
+source_id: nri-housing2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

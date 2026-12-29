@@ -17,24 +17,14 @@ quantity:
   high: 130
   baseline: 2018年は2008年の約90%（海運全体の二酸化炭素の排出は2018年に10億5,600万トン）
 conditions: 長期の経済・エネルギーの複数のシナリオ（社会経済の経路 SSP2・SSP4 と経済協力開発機構（OECD）の見通しに、陸上の部門が2℃を十分に下回る道筋 RCP2.6 を組み合わせた6本）による推計。経済成長が想定より高ければ排出も多くなる
-scenario: null
 trend_keys: [carbon-neutrality, transport-demand-growth, shipping-fuel-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [海運の排出を減らす国際的な規制と価格づけ, 船の燃費の大幅な改善, 排出の少ない燃料への切り替え]
 functions: [energy-efficiency, move-transport, carbon-capture]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: Fourth IMO Greenhouse Gas Study 2020
-  publisher: 国際海事機関（IMO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: IMO GHG Study
-  url: https://www.imo.org/en/ourwork/Environment/Pages/Fourth-IMO-Greenhouse-Gas-Study-2020.aspx
-  accessed: 2026-12-10
-  language: en
+source_id: imo-ghg4
+scenario_id: main
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

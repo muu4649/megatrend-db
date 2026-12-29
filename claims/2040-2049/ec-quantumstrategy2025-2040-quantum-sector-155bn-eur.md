@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 欧州委員会が量子の戦略の発表で示した見込み。推計の手法と出典は頁に示されていない。戦略そのものの目標は2030年に欧州を量子技術の世界の主導者にすること
-scenario: null
 trend_keys: [quantum]
 stance: 支持
 trend_keys_proposed: []
 needs: [量子計算・量子通信・量子計測の装置と部品の量産, 量子技術を扱える技術者, 量子計算機を使う計算の基盤]
 functions: [compute, sense-measure, secure-info]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品, センサ・計測, 通信・ネットワーク]
-source:
-  title: EU's plan to become global leader in quantum by 2030
-  publisher: 欧州委員会（EC）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2025
-  series: Quantum Europe Strategy（COM(2025) 363）
-  url: https://commission.europa.eu/news-and-media/news/eus-plan-become-global-leader-quantum-2030-2025-07-02_en
-  accessed: 2026-12-14
-  language: en
+source_id: ec-quantumstrategy2025
+scenario_id: view
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

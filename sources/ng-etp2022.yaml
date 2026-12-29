@@ -1,0 +1,20 @@
+id: ng-etp2022
+title: Nigeria Energy Transition Plan（ETP 2022）公式サイト
+publisher: ナイジェリア連邦政府（FGN）
+publisher_type: 政府
+region: その他
+country: ナイジェリア
+year: 2022
+series: null
+edition: null
+url: https://energytransition.gov.ng/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

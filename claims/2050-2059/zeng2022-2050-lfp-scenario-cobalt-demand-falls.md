@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ年の基準のシナリオ（S1）では年125.8万トン
 conditions: シナリオ S3（コバルトを使わないリン酸鉄リチウム（LFP）系の正極が市場を支配する）。電動車の普及は論文のモデルの前提による
-scenario: S3（LFP 系が市場を支配）
 trend_keys: [critical-mineral-demand]
 stance: 反対
 trend_keys_proposed: []
 needs: [コバルトを使わない電池の量産, コバルトの長期の需要を見込んだ投資の見直し]
 functions: [material-substitute, energy-store]
 tech_domains: [蓄電・電池・水素, 材料・化学]
-source:
-  title: Battery technology and recycling alone will not save the electric mobility transition from future cobalt shortages
-  publisher: 中南大学（CSU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2022
-  series: Nature Communications
-  url: https://www.nature.com/articles/s41467-022-29022-z
-  accessed: 2026-12-14
-  language: en
+source_id: zeng2022
+scenario_id: s3
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

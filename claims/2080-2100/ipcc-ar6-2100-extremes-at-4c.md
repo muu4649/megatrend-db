@@ -17,24 +17,14 @@ quantity:
   high: 41.4
   baseline: 現在（約1°Cの昇温）で4.8倍
 conditions: 世界の気温上昇が4°Cの水準に達する場合。排出が非常に多いシナリオ（SSP5-8.5）の2081〜2100年（4.4°C、幅3.3〜5.7°C）に当たる
-scenario: 地球温暖化の水準 4°C（SSP5-8.5 の今世紀末に相当）
 trend_keys: [extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [極端な暑さの中での労働と生活の保護, 豪雨・洪水への大規模な備え, 干ばつの中での水と食料の確保]
 functions: [climate-adapt, heat-manage, disaster-protect, water-supply]
 tech_domains: [防災・気候適応, 水処理・環境, 農業・食品]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: gwl4
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2013年に47%
 conditions: 数値のモデルではなく、2010年に中国が日本を抜いてから「30年で大きく変わる」という経験則にもとづく見立て。成長率や為替レートの前提は示されない
-scenario: null
 trend_keys: [economic-power-shift, china-overtakes-us]
 stance: 支持
 trend_keys_proposed: []
 needs: [新興国・途上国の間の貿易と物流の拡大, 一帯一路の国々での生産と販売の拠点]
 functions: [move-transport, supply-localize, exchange-value]
 tech_domains: [輸送機器・モビリティ, 金融・サービス・ビジネス方法]
-source:
-  title: 美国还能打压中国多少年？——中美经济技术竞争态势展望
-  publisher: 夏慶傑（Xia Qingjie）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: null
-  url: https://www.aisixiang.com/data/160427.html
-  accessed: 2026-12-14
-  language: zh
+source_id: xia-aisixiang2025
+scenario_id: view
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

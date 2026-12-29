@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 増加
 quantity: null
 conditions: 深く脱炭素を進めるシナリオ。割合は核融合の発電所の建設費で大きく変わる（費用が高いと10%未満、低いと50%超）。再生可能エネルギーの資源が豊かな地域や、排出の規制が緩い場合は核融合の出番が小さくなる
-scenario: 深い脱炭素のシナリオ（核融合の発電所の費用の高低で比べた試算）
 trend_keys: [fusion, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [安く建てられる核融合の発電所, 再生可能エネルギーの乏しい地域の脱炭素の電源, 核融合に合った規制の枠組み]
 functions: [energy-generate, extreme-environment, heat-manage]
 tech_domains: [原子力・核融合, 発電・再生可能エネルギー, 材料・化学]
-source:
-  title: "Study: Fusion energy could play a major role in the global response to climate change"
-  publisher: マサチューセッツ工科大学 エネルギー・イニシアティブ（MITEI）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: MIT News
-  url: https://news.mit.edu/2024/fusion-energy-could-play-major-role-global-response-climate-change-1024
-  accessed: 2026-12-14
-  language: en
+source_id: mitei-fusion2024
+scenario_id: deep-decarb
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

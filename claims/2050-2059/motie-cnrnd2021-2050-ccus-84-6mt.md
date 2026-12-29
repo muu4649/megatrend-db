@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2018年はゼロ、2030年の目標は1,030万トン
 conditions: 2050 炭素中立シナリオ（2021）にもとづく研究開発の目標。同じ表は発電（転換部門）を2,070万トン、輸送を920万トンとする B 案の値を使っている。回収した二酸化炭素の貯留先と利用の技術が確保される前提
-scenario: null
 trend_keys: [ccus-scale-up, carbon-neutrality, heavy-industry-decarbonization]
 stance: 支持
 trend_keys_proposed: []
 needs: [発電所と工場の排ガスからの二酸化炭素の回収, 海底の地層などの貯留地と輸送の網, 回収した二酸化炭素から燃料・化学品をつくる技術]
 functions: [carbon-capture, material-recover]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: 탄소중립 산업·에너지 R&D 전략（炭素中立の産業・エネルギーの研究開発戦略。第2回 炭素中立産業転換推進委員会）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: null
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/2eefa6d1e399969ee90810c1fc0aca26/13055e35ba7465cb478c5b4be490c5a8
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-cnrnd2021
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

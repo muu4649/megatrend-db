@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 2029年までに10%。2016年の同じ調査では50%の年は2061年
 conditions: 人の科学活動が大きな妨げなく続く前提を置いた問いに、2022年に研究者738人が答えた確率の見積もりを集計した分布の中央。2022年の発表時は2059年とされ、集計の手順の小さな修正で2060年になった
-scenario: null
 trend_keys: [agi, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [判断や設計を伴う仕事を AI に任せる前提での仕事と教育の組み直し, AI の判断を検証し統治する仕組み]
 functions: [decide-autonomy, compute, automate-labor]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: Thousands of AI Authors on the Future of AI
-  publisher: AI インパクツ（AI Impacts）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2024
-  series: Expert Survey on Progress in AI
+source_id: aiimpacts2024
+scenario_id: expert
+locator:
   url: https://arxiv.org/abs/2401.02843
-  accessed: 2026-12-11
-  language: en
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

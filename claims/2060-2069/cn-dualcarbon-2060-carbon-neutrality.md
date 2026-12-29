@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: 2030年までに二酸化炭素の排出がピークに達し、その後安定して減る前提（2030年に非化石エネルギーの比率約25%、GDP当たり排出を2005年比65%以上削減）
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [産業部門の脱炭素化, 残る排出を相殺する炭素の回収と吸収源]
 functions: [carbon-capture, energy-generate, energy-efficiency]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 材料・化学]
-source:
-  title: 中共中央 国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2021
-  series: null
-  url: http://www.gov.cn/zhengce/2021-10/24/content_5644613.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-dualcarbon
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

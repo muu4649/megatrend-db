@@ -1,0 +1,20 @@
+id: pik
+title: Human-made climate change suppresses the next ice age（Ganopolski, Winkelmann, Schellnhuber, Nature 2016 の発表）
+publisher: ポツダム気候影響研究所（PIK）
+publisher_type: 公的研究機関
+region: 欧州
+country: ドイツ
+year: 2016
+series: null
+edition: null
+url: https://www.pik-potsdam.de/en/news/latest-news/human-made-climate-change-suppresses-the-next-ice-age
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

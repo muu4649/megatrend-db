@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2060年の世界の総排出 750億トン（CO2換算）のうちの量
 conditions: 2017年時点で実施済みの政策のまま新しい政策を足さない基準の道筋。OECD の ENV-Linkages モデルによる。出典は予測ではなく、ありうる将来の1つとする
-scenario: null
 trend_keys: [climate-warming, pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: [鉄鋼・セメント・コンクリートの製造の排出の削減, 再生材への切り替えによる採掘・精錬の環境負荷の削減, 金属と建設材料の環境負荷の計測と開示]
 functions: [material-recover, material-substitute, carbon-capture, pollutant-remove]
 tech_domains: [金属・鉱業, 材料・化学, 建設・土木・都市]
-source:
-  title: "Global Material Resources Outlook to 2060: Economic Drivers and Environmental Consequences (Highlights)"
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.oecd.org/environment/waste/highlights-global-material-resources-outlook-to-2060.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-gmro2019
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

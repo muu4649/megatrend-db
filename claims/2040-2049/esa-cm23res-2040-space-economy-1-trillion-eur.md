@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 決議が前提として引く予測で、推計した機関・手法・基準の年は書かれていない。欧州宇宙機関（ESA）自身の推計ではない
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙の商業サービス（観測・通信・輸送）の拡大, 自前の打ち上げ手段と宇宙インフラ, 宇宙のデータを地上の課題に使う仕組み]
 functions: [space-operate, communicate, sense-measure]
 tech_domains: [宇宙, 通信・ネットワーク]
-source:
-  title: "Resolution on Lifting Europe's Ambitions for a Green and Sustainable Future, Access to Space and Space Exploration (ESA/C-M/CCCXX/Res.1 (Final), adopted on 6 November 2023)"
-  publisher: 欧州宇宙機関（ESA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://dlr.de/en/media/publications/miscellaneous/2023/resolution-for-a-green-and-sustainable-future/@@download/file
-  accessed: 2026-12-14
-  language: en
+source_id: esa-cm23res
+scenario_id: view
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

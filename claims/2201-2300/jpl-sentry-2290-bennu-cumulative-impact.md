@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 衝突の可能性がある日付は157通り
 conditions: 1999年9月〜2020年10月の観測による軌道解（2021年7月14日計算）。軌道の不確かさをモンテカルロ法で広げた計算で、観測が加われば確率は変わる
-scenario: null
 trend_keys: [space-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [数百年先までの小惑星の衝突リスクの監視, 衝突を回避する惑星防衛の手段]
 functions: [space-protect, sense-measure]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "Sentry: Earth Impact Monitoring - 101955 Bennu (1999 RQ36)（Sentry Data API）"
-  publisher: 航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
+source_id: jpl-sentry
+scenario_id: main
+locator:
   year: 2021
-  series: JPL Sentry 衝突リスク表
-  url: https://ssd-api.jpl.nasa.gov/sentry.api?des=101955
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

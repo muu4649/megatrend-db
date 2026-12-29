@@ -1,0 +1,20 @@
+id: istat-prev2024
+title: Previsioni della popolazione residente e delle famiglie – Base 1/1/2023（Statistiche Report）
+publisher: イタリア国家統計局（ISTAT）
+publisher_type: 政府
+region: 欧州
+country: イタリア
+year: 2024
+series: ISTAT 人口と世帯の推計
+edition: null
+url: https://www.istat.it/wp-content/uploads/2024/07/Previsioni-popolazione-famiglie_2023.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: it
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

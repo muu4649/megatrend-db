@@ -1,0 +1,29 @@
+id: census2023
+title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
+publisher: 米国勢調査局（Census Bureau）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2023
+series: Census Bureau National Population Projections
+edition: null
+url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: high-immigration
+  type: 変種
+  name: 高移民シナリオ（High-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）
+- id: low-immigration
+  type: 変種
+  name: 低移民シナリオ（Low-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）
+- id: zero-immigration
+  type: 変種
+  name: ゼロ移民シナリオ（Zero-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）

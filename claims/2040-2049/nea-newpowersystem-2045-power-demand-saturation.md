@@ -12,14 +12,14 @@ domain: [技術, 経済]
 direction: 頂点
 quantity: null
 conditions: 今世紀中葉の社会主義現代化強国の実現、グリーンな生産と生活の普及、炭素排出のピーク後の減少、エネルギー需要の伸びの鈍化を前提にした計画の見立て
-scenario: null
 trend_keys: [electricity-demand-growth, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [電力の需要の伸びが止まった後の設備の更新と転用, 需要側で調整できる資源の活用]
 functions: [energy-efficiency, energy-transmit, decide-autonomy]
 tech_domains: [送配電・パワーエレクトロニクス, 計算・AI・ソフトウェア]
-source: {title: 新型电力系统发展蓝皮书, publisher: 国家能源局（NEA）, publisher_type: 政府, region: 中国, country: null, year: 2023, series: null, url: 'https://www.gov.cn/lianbo/bumen/202306/P020230823671991045922.pdf', accessed: 2026-12-10, language: zh}
+source_id: nea-newpowersystem
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

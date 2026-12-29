@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 室温で蓄えた1ビットの静止質量を約3.19×10^-38 kgと置く。2020年ごろに1年で作られる情報の質量は約2.3×10^-16 kg
 conditions: 著者が2019年に唱えた質量・エネルギー・情報の等価原理（実験で確かめられていない）が正しく、デジタル情報の生産が年20%で伸び続ける場合。年50%で伸びる極端な場合は2245年
-scenario: null
 trend_keys: [compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [情報の物理的な性質を確かめる精密な計測, 残す情報を選ぶ仕組み]
 functions: [data-store]
 tech_domains: [記録・保存]
-source:
-  title: The information catastrophe
-  publisher: Melvin M. Vopson（ポーツマス大学）、AIP Advances
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://doi.org/10.1063/5.0019941
-  accessed: 2026-12-10
-  language: en
+source_id: vopson2020
+scenario_id: view
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

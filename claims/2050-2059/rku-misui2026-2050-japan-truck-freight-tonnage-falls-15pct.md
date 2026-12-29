@@ -17,24 +17,14 @@ quantity:
   high: 13.3
   baseline: 2024年度は25.09億トン。中位で2030年度24.30億トン（-3.1%）、2040年度22.92億トン（-8.7%）、2050年度21.45億トン（-14.5%）
 conditions: 中位のケース。産業系の4品目は日本経済研究センターの生産額の長期の見通しに、生活系の4品目は国立社会保障・人口問題研究所の将来の人口（出生中位・死亡中位）に比例させた。低位は過去10年の傾向をのばしたもの。高位は2024年度または2019年度（28.42億トン、+13.3%）の水準のまま横ばいと置いたもの。自家用のトラックは含めない
-scenario: null
 trend_keys: [transport-demand-growth, population-decline-developed]
 stance: 反対
 trend_keys_proposed: []
 needs: [積み合わせと共同の配送, 物流の拠点と路線の集約, 貨物の量に合わせた車両と倉庫の規模の見直し]
 functions: [move-transport, automate-labor]
 tech_domains: [輸送機器・モビリティ, ロボット・自動化, 金融・サービス・ビジネス方法]
-source:
-  title: トラック輸送における労働需給ギャップの将来推計（国土交通省の会議の資料1-2）
-  publisher: 流通経済大学（味水佑毅）
-  publisher_type: 学術
-  region: 日本
-  country: null
-  year: 2026
-  series: null
-  url: https://www.mlit.go.jp/seisakutokatsu/freight/content/001984795.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: rku-misui2026
+scenario_id: main
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030-31年度は40%。基準のシナリオでは2075-76年度も40%
 conditions: AI が差し引きで職を大きく減らすか、賃金の交渉力が働き手から雇い主へ大きく移る、文献の幅の上端に近い例示のシナリオ。GDP の総額は基準のシナリオと同じとし、賃金と利益への実効の税率は変わらないと置く
-scenario: 労働の取り分が下がるシナリオ（reduced labour share scenario、Fiscal risks and sustainability 2026 の Box 4.1）
 trend_keys: [work-transformation, inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [AI が生む利益への課税と再分配の仕組み, 職を失う人の学び直しと新しい職への移り替わり, 働き手の交渉力を支える制度]
 functions: [govern-trust, learn-transfer-skill, exchange-value]
 tech_domains: [計算・AI・ソフトウェア, 金融・サービス・ビジネス方法]
-source:
-  title: "Fiscal risks and sustainability – July 2026（Box 4.1: The potential impact of AI on the labour share and tax receipts）"
-  publisher: 英国予算責任局（OBR）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: Fiscal risks and sustainability
-  url: https://assets.publishing.service.gov.uk/media/6a4cb4c74889d85e75ab40e0/E03599617_OBR_FRS_2026_Accessible.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: obr-frs2026
+scenario_id: reduced-labour-share
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

@@ -12,24 +12,14 @@ domain: [環境, 政治]
 direction: 到達
 quantity: null
 conditions: 2050年ネットゼロ排出シナリオ（NZE）。世界全体で2050年に実質ゼロにする規範的な道筋の中で、先に豊かになった国ほど早く実質ゼロに達する配分
-scenario: IEA Net Zero Roadmap 2023 Update の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）
 trend_keys: [carbon-neutrality, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [先進国での2045年ごろまでの脱炭素の完了, 新興・途上国の脱炭素への資金と技術の移転]
 functions: [energy-generate, carbon-capture, exchange-value]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 金融・サービス・ビジネス方法]
-source:
-  title: 'Net Zero Roadmap: A Global Pathway to Keep the 1.5 °C Goal in Reach (2023 Update) - Executive Summary'
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2023
-  series: IEA Net Zero Roadmap
-  url: https://www.iea.org/reports/net-zero-roadmap-a-global-pathway-to-keep-the-15-0c-goal-in-reach/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-nzroadmap2023
+scenario_id: nze
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

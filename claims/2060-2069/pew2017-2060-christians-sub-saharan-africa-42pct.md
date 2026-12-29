@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年に26%
 conditions: 地域・宗教ごとの出生率と年齢構成、近年の宗教の乗り換えの傾向が続く前提
-scenario: null
 trend_keys: [africa-population-growth, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [若い人口が増えるアフリカでの教育・雇用・生活の基盤, アフリカの消費者に合わせた製品とサービス]
 functions: [learn-transfer-skill, connect-people]
 tech_domains: [通信・ネットワーク, 金融・サービス・ビジネス方法]
-source:
-  title: The Changing Global Religious Landscape
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2017
-  series: Pew-Templeton Global Religious Futures
-  url: https://www.pewresearch.org/religion/2017/04/05/the-changing-global-religious-landscape/
-  accessed: 2026-12-11
-  language: en
+source_id: pew2017
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2014年の直接排出は年 22 億トン。2050 年は年 17 億トン
 conditions: 2℃ シナリオ（2DS）。2100 年までの気温上昇を 50% 以上の確率で 2℃ に抑える道筋で、生産は増え続ける前提。累積の削減は基準技術シナリオ（RTS）比で 2050 年までに 77 億トン、その 48% を二酸化炭素の回収、37% をクリンカー比率の引き下げが担う
-scenario: "IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の 2℃ シナリオ（2 Degrees Scenario, 2DS）"
 trend_keys: [heavy-industry-decarbonization, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [セメント工場での二酸化炭素の回収・貯留, クリンカーの代替材料の確保, 代替の結合材の規格と耐久性の評価]
 functions: [carbon-capture, material-substitute, energy-efficiency]
 tech_domains: [材料・化学, 水処理・環境, 建設・土木・都市]
-source:
-  title: "Technology Roadmap: Low-Carbon Transition in the Cement Industry"
-  publisher: 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2018
-  series: IEA Technology Roadmap
-  url: https://www.iea.org/files/cbaa3da1-fd61-4c2a-8719-31538f59b54f/TechnologyRoadmapLowCarbonTransitionintheCementIndustry.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-cement2018
+scenario_id: 2ds
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

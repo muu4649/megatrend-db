@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2000年に71.1歳、2023年に76.4歳
 conditions: 2024年改訂の人口推計の死亡の仮定。2070年は男性81.7歳、女性86.1歳
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [慢性の病気を抱える高齢者の医療, 健康寿命を延ばす予防, 長寿に合わせた年金と働き方]
 functions: [extend-healthspan, treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: População do país vai parar de crescer em 2041（Projeções da População 2024、政府通信 Agência Gov による IBGE の発表の転載）
-  publisher: ブラジル地理統計院（IBGE）
-  publisher_type: 政府
-  region: その他
-  country: ブラジル
-  year: 2024
-  series: IBGE Projeções da População
-  url: https://agenciagov.ebc.com.br/noticias/202408/populacao-do-pais-vai-parar-de-crescer-em-2041
-  accessed: 2026-12-11
-  language: pt
+source_id: ibge-projpop2024
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2070-a
 updated: 2026-12-11

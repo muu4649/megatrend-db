@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年のクリーンエネルギー技術向けの鉱物需要
 conditions: 公表政策シナリオ（STEPS）。2021 年時点で各国が打ち出していた政策だけが実行される前提。パリ協定の目標に沿う持続可能な開発シナリオ（SDS）では約 4 倍になる
-scenario: IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の公表政策シナリオ（Stated Policies Scenario, STEPS）
 trend_keys: [critical-mineral-demand, material-use-growth, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [電池・送電網・発電設備向けの鉱物の調達, 鉱山開発への投資の判断材料]
 functions: [resource-secure, material-recover]
 tech_domains: [金属・鉱業]
-source:
-  title: The Role of Critical Minerals in Clean Energy Transitions - Executive summary
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IEA World Energy Outlook Special Report
-  url: https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rcm2021
+scenario_id: steps
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

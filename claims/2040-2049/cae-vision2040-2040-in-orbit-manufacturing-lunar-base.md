@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 到達
 quantity: null
 conditions: 中国工程院と国家自然科学基金委員会の「中国工程科技 2040 発展戦略研究」が、2040 年までに実現が見込まれるとした 9 つの総合的な将来像（愿景）の一つ。研究組の描く像で、政府が決めた計画ではない。個々の事柄の達成の年は分けて書かれていない
-scenario: null
 trend_keys: [space-settlement, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙での大型の構造物の組み立て, 月面での長期の滞在の基盤, 深宇宙からの試料の回収]
 functions: [space-operate, manufacture-precise, extreme-environment]
 tech_domains: [宇宙, 製造・加工, ロボット・自動化]
-source:
-  title: 愿景驱动的中国工程科技2040发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/1160105489537229114
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-vision2040
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

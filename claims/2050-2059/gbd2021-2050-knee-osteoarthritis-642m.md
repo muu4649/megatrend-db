@@ -17,24 +17,17 @@ quantity:
   high: 722
   baseline: 2020年に変形性関節症全体で5億9,500万人（世界人口の7.6%）
 conditions: 有病率を社会人口学的指標（SDI）で回帰して延ばし、人口推計を掛けた推計。根本的に治す治療が無い前提
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人工関節置換術の供給と費用の低減, 末期に進ませない予防と保存療法, 歩行と移動の支援]
 functions: [assist-body, treat-prevent, extend-healthspan]
 tech_domains: [医療機器・診断, 医薬・バイオ, ロボット・自動化]
-source:
-  title: "Global, regional, and national burden of osteoarthritis, 1990-2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2023
-  series: 'Global Burden of Disease Study（GBD 2021 Osteoarthritis Collaborators、The Lancet Rheumatology）'
+source_id: gbd2021-diabetes2023
+scenario_id: main
+locator:
+  title: 'Global, regional, and national burden of osteoarthritis, 1990-2020 and projections to 2050: a systematic analysis for the Global Burden of Disease Study 2021'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10477960/
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

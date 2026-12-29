@@ -12,24 +12,14 @@ domain: [宇宙・地球, 政治]
 direction: 出現
 quantity: null
 conditions: 2022年12月の第4次宇宙開発振興基本計画の「宇宙安保の確立」の任務の目標。2030年までに国内の基盤を広げ、2040年に先進国の水準の能力を持つという段階を置く。実現を約束するものではない
-scenario: null
 trend_keys: [space-hazards, cyber-security]
 stance: 支持
 trend_keys_proposed: []
 needs: [光学・レーダー・レーザー・電磁波による宇宙の監視, 太陽嵐など宇宙天気の観測と予測, 災害を監視する観測衛星]
 functions: [space-protect, sense-measure, disaster-protect, secure-info]
 tech_domains: [宇宙, センサ・計測, 防衛・安全保障]
-source:
-  title: 미래 우주경제 로드맵 이행을 위한 제4차 우주개발진흥기본계획(안)（未来の宇宙経済ロードマップを実行するための第4次宇宙開発振興基本計画（案）。掲載は Space Security Portal）
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2022
-  series: 韓国 宇宙開発振興基本計画
-  url: https://cms.spacesecurityportal.org/uploads/3fd68066_1e9e_47cc_9f91_953713cc0900_be29641b5a.pdf
-  accessed: 2026-12-10
-  language: ko
+source_id: kr-spaceplan4
+scenario_id: plan
 verification: 一部未検証
 collected_by: cnkr-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1971〜2000年の平均で90万人弱
 conditions: 排出を減らす行動を取らない経路（RCP8.5）。18の気候モデルを米国本土向けに細かくした推計の30年平均。人口は2010年の国勢調査のまま増えず住む場所も変わらないとし、体の慣れや冷房などの適応は考えない
-scenario: No action（RCP8.5）。同じ報告に Slow action（RCP4.5）と Rapid action（気温上昇を2℃以下に抑える場合）がある
 trend_keys: [heat-exposure, climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [屋外で働く人の暑さの管理, 冷房と避暑の場所の確保, 暑さに弱い人への早期の警報と見守り]
 functions: [climate-adapt, heat-manage, sense-measure]
 tech_domains: [防災・気候適応, 建設・土木・都市, センサ・計測]
-source:
-  title: "Killer Heat in the United States: Climate Choices and the Future of Dangerously Hot Days"
-  publisher: 憂慮する科学者同盟（UCS）
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2019
-  series: null
-  url: https://www.ucs.org/sites/default/files/attach/2019/07/killer-heat-analysis-full-report.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ucs-killerheat2019
+scenario_id: no-action
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

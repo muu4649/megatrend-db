@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 今の冷房の電力需要は約2,800TWh（過去15年の伸びは55%）
 conditions: DNV のエネルギー転換の見通し（ETO 2026）の、最も起こりそうな将来としての単一の予測。所得の上昇・床面積の拡大・温暖化が需要を押し上げ、機器と制御の効率の改善はその一部しか打ち消さない前提
-scenario: null
 trend_keys: [cooling-demand, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [高効率の冷房機器と冷媒の転換, 猛暑の日の電力の需要の山への備え, 建物の断熱と遮熱]
 functions: [heat-manage, energy-efficiency, climate-adapt]
 tech_domains: [防災・気候適応, 送配電・パワーエレクトロニクス]
-source:
+source_id: dnv-eto2026
+scenario_id: main
+locator:
   title: ETO 2026 Chart of the month - November
-  publisher: デット・ノルスケ・ベリタス（DNV）
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
   url: https://www.dnv.com/energy-transition-outlook/eto-2026-chart-of-the-mth-november/
-  accessed: 2026-12-11
-  language: en
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 新設の原子力は約38GW（EPR2 22基と小型モジュール炉の一部）と既存の約50GW。2060年にEPR2 32基
 conditions: 追加の再生可能エネルギーを最大限に抑えて2050年のカーボンニュートラルを達成するという政治の選択。2040年代から新型炉の建設を加速する場合（今の産業計画の約2倍の速さで、業界による実現性の詳しい検討はまだない）
-scenario: "RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「N4」"
 trend_keys: [nuclear-fission, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [原子炉の建設の人材と供給網, 大型の機器の製造能力]
 functions: [energy-generate, manufacture-precise, learn-transfer-skill]
 tech_domains: [原子力・核融合, 製造・加工]
-source:
-  title: "Actualisation des Futurs énergétiques - Point d'étape (décembre 2026)"
-  publisher: フランス送電会社（RTE）
-  publisher_type: 企業
-  region: 欧州
-  country: フランス
-  year: 2026
-  series: RTE Futurs énergétiques 2050
-  url: https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf
-  accessed: 2026-12-10
-  language: fr
+source_id: rte-fe2026
+scenario_id: n4
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

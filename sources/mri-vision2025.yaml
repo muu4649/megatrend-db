@@ -1,0 +1,20 @@
+id: mri-vision2025
+title: 新・未来社会構想 AIとの共創で切り拓く未来社会 概要版
+publisher: 三菱総合研究所（MRI）
+publisher_type: シンクタンク
+region: 日本
+country: null
+year: 2025
+series: MRI 未来社会構想
+edition: null
+url: https://www.mri.co.jp/knowledge/insight/ecovision/i5inlu000001xt0a-att/20250526-vision_summary.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

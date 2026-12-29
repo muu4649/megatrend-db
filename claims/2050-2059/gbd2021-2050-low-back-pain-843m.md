@@ -17,24 +17,17 @@ quantity:
   high: 933
   baseline: 2020年に6億1,900万人（5億5,400万〜6億9,400万人）
 conditions: 有病率を社会人口学的指標（SDI）で回帰して延ばし、人口推計を掛けた推計。年齢調整の有病率は1990〜2020年に10.4%下がっており、人数の増加は主に人口の増加と高齢化による
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [腰痛の保存療法とリハビリ, 作業時の身体への負担の軽減, 長く働くための身体機能の維持]
 functions: [assist-body, treat-prevent, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: "Global, regional, and national burden of low back pain, 1990-2020, its attributable risk factors, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2023
-  series: 'Global Burden of Disease Study（GBD 2021 Low Back Pain Collaborators、The Lancet Rheumatology）'
+source_id: gbd2021-diabetes2023
+scenario_id: main
+locator:
+  title: 'Global, regional, and national burden of low back pain, 1990-2020, its attributable risk factors, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10234592/
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

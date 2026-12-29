@@ -17,24 +17,14 @@ quantity:
   high: 43
   baseline: グリーン水素由来の燃料の合計は60%、先進バイオ燃料は最大10%、再生可能な燃料は少なくとも70%。e-アンモニアは約1億8,300万トンが必要で、今の世界のアンモニアの生産量に近い
 conditions: 国際再生可能エネルギー機関（IRENA）の1.5℃シナリオ。燃費の改善を含む4つの手段と化石燃料から再生可能な燃料への置き換えで、今世紀半ばまでに海運の二酸化炭素を最大80%減らす。実質ゼロには再生可能な燃料が100%要るとする
-scenario: IRENA「A Pathway to Decarbonise the Shipping Sector by 2050」の1.5℃シナリオ
 trend_keys: [shipping-fuel-transition, hydrogen, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [再生可能電力からつくるアンモニアの大量の生産, アンモニアを燃料とする船と港の補給の設備, 水電解の設備と安価な再生可能電力]
 functions: [energy-generate, energy-store, move-transport]
 tech_domains: [蓄電・電池・水素, 輸送機器・モビリティ, 発電・再生可能エネルギー]
-source:
-  title: A Pathway to Decarbonise the Shipping Sector by 2050（発表 "Green Hydrogen Fuels to Enable Up to 80 per cent of Global Shipping Emission Cuts by 2050" の転載）
-  publisher: 国際再生可能エネルギー機関（IRENA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: null
-  url: https://www.hellenicshippingnews.com/green-hydrogen-fuels-to-enable-up-to-80-per-cent-of-global-shipping-emission-cuts-by-2050-2/
-  accessed: 2026-12-10
-  language: en
+source_id: irena-shipping2021
+scenario_id: 15c
 verification: 一部未検証
 collected_by: logi-a
 updated: 2026-12-10

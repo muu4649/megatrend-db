@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 2000年の海面。超える確率は2℃で50%、3℃超で82%、5℃超で99%超
 conditions: 世界の平均気温の上昇が2100年に2℃にとどまるか、3℃・5℃を超えるかで確率が変わる。2100年の上昇の見込みは排出しだいで2.3〜4フィート（0.7〜1.2メートル）とされる
-scenario: null
 trend_keys: [sea-level-rise, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [温暖化の程度に応じて段階的に強化できる沿岸の防護, 長期の土地利用の見直し]
 functions: [climate-adapt, disaster-protect, structure-durable]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
+source_id: noaa-slr2022
+scenario_id: main
+locator:
   title: Application Guide for the 2022 Sea Level Rise Technical Report
-  publisher: 米国海洋大気庁（NOAA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2022
-  series: U.S. Interagency Sea Level Rise Technical Report
-  url: https://earth.gov/sealevel/us/internal_resources/784/noaa-nos-techrpt02-global-regional-SLR-scenarios-US-application-guide.pdf
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

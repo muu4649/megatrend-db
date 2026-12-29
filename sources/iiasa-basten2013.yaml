@@ -1,0 +1,29 @@
+id: iiasa-basten2013
+title: Very long range global population scenarios to 2300 and the implications of sustained low fertility
+publisher: 国際応用システム分析研究所（IIASA）
+publisher_type: 公的研究機関
+region: 欧州
+country: オーストリア
+year: 2013
+series: Demographic Research
+edition: null
+url: https://www.demographic-research.org/volumes/vol28/39/
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: tfr075
+  type: 変種
+  name: 超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率0.75のシナリオ
+- id: tfr15
+  type: 変種
+  name: 超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率1.5のシナリオ
+- id: tfr20
+  type: 変種
+  name: 超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率2.0のシナリオ
+- id: tfr25
+  type: 変種
+  name: 超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率2.5のシナリオ

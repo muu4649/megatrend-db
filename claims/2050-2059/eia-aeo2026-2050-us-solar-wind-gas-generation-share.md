@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年は約60%
 conditions: 多くのケースでの値。発電所の温室効果ガス規制が残るケースでは石炭の割合が2050年に1%未満、規制を除くケースでは約5%。天然ガスの発電量は増えるが割合はほぼ横ばい
-scenario: null
 trend_keys: [energy-transition, storage-batteries]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [変動する再生可能エネルギーを補う調整力, 送電網の増強, 発電設備の大量の増設]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: 2.26
   baseline: 2021年に起因する死亡114万人、関連する死亡471万人。2050年の関連する死亡は822万人（685万〜965万人）
 conditions: 参照シナリオ（最もありそうな未来）。2050年の起因する死亡の65.9%を70歳以上が占め、5歳未満の死亡は1990〜2021年に半分以下に減っている
-scenario: null
 trend_keys: [antimicrobial-resistance, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい抗菌薬, 原因菌と耐性を素早く調べる検査, 高齢者の重い感染症の治療と院内感染の予防]
 functions: [treat-prevent, diagnose]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "Global burden of bacterial antimicrobial resistance 1990-2021: a systematic analysis with forecasts to 2050"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: 'Global Research on Antimicrobial Resistance (GRAM)（GBD 2021 Antimicrobial Resistance Collaborators、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11718157/
-  accessed: 2026-12-10
-  language: en
+source_id: gram2024
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

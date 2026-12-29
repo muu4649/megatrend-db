@@ -17,24 +17,14 @@ quantity:
   high: 46
   baseline: 排出基準が残るケースで40〜46%、除くケースで約18%
 conditions: 環境保護庁（EPA）の2027〜2032年型車の排出基準が残るケースと、それを除くケースの比較。電気自動車と充電設備の税額控除の早期終了は全ケースで反映
-scenario: null
 trend_keys: [mobility-transformation, energy-transition, storage-batteries]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [車載電池の量産, 充電設備の整備, 運輸部門の電化に伴う電力網の増強]
 functions: [energy-store, move-transport, energy-transmit]
 tech_domains: [蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

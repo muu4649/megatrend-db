@@ -12,24 +12,14 @@ domain: [環境]
 direction: 転換
 quantity: null
 conditions: 今の排出の道筋が続く前提。北大西洋の海面水温から作った指標が、1924年から直線的に強まる外からの力で転換点（サドル・ノード型の分岐）へ向かうという簡単な模型が当てはまる前提
-scenario: null
 trend_keys: [climate-tipping, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [北大西洋の海洋の循環の常時観測と早期の警戒, 欧州北部の寒冷化と降水の変化に備えた農業・エネルギーの計画の見直し]
 functions: [sense-measure, climate-adapt]
 tech_domains: [センサ・計測, 防災・気候適応]
-source:
-  title: Warning of a forthcoming collapse of the Atlantic meridional overturning circulation
-  publisher: コペンハーゲン大学（UCPH）
-  publisher_type: 学術
-  region: 欧州
-  country: デンマーク
-  year: 2023
-  series: null
-  url: https://www.nature.com/articles/s41467-023-39810-w
-  accessed: 2026-12-11
-  language: en
+source_id: ditlevsen2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

@@ -1,0 +1,23 @@
+id: bgs-cmic2026
+title: Future material demand and secondary supply potential for UK net zero technologies（Open Report OR/26/027）
+publisher: 英国地質調査所（BGS）
+publisher_type: 公的研究機関
+region: 欧州
+country: 英国
+year: 2026
+series: 英国重要鉱物情報センター（CMIC）の報告
+edition: null
+url: https://nora.nerc.ac.uk/id/eprint/541637/1/OR26027_CE_Foresight_report_14.05.26_FINAL.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fes-ht
+  type: 目標への道筋
+  name: FES 2025 の高い移行（HT）の道筋
+- id: fes-ht-lt
+  type: シナリオの幅
+  name: FES 2025 の高い移行（HT）と低い移行（LT）の道筋

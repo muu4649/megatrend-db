@@ -1,0 +1,20 @@
+id: enecho-plan7
+title: 最近のエネルギー政策を巡る動向について（令和8年1月）「【参考】2040年度におけるエネルギー需給の見通し」（環境省近畿地方環境事務所のサイトに掲載された資源エネルギー庁の資料）
+publisher: 資源エネルギー庁（経済産業省）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2026
+series: エネルギー基本計画
+edition: null
+url: https://kinki.env.go.jp/content/000376064.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

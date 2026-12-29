@@ -1,0 +1,23 @@
+id: unep-gro2024
+title: Global Resources Outlook 2024 - Bend the Trend, Summary for Policymakers
+publisher: 国連環境計画（UNEP）国際資源パネル（IRP）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: Global Resources Outlook
+edition: null
+url: https://www.resourcepanel.org/file/3293/download?token=hqo_WMB6
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: historical-trends
+  type: 現行政策
+  name: Global Resources Outlook 2024 の Historical Trends（これまでの傾向）シナリオ
+- id: sustainability-transition
+  type: 目標への道筋
+  name: Global Resources Outlook 2024 の Sustainability Transition（持続可能性への移行）シナリオ

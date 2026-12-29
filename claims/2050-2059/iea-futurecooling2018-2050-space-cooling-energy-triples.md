@@ -12,14 +12,14 @@ domain: [経済, 環境]
 direction: 増加
 quantity: {value: 3, unit: 倍（冷房のエネルギー需要、超）, low: null, high: null, baseline: 2050年の冷房の電力需要は、いまの中国とインドの電力消費の合計に相当}
 conditions: 冷房の効率を高める追加の政策が無い基準シナリオ（Reference Scenario）。効率を高める政策をとる効率的冷房シナリオでは、冷房のエネルギー需要を基準シナリオより45%減らせる
-scenario: IEA The Future of Cooling（2018）の基準シナリオ（Reference Scenario）
 trend_keys: [cooling-demand, consumption, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [効率の高い冷房機器, 暑い国での電力のピーク需要への対応]
 functions: [heat-manage, energy-efficiency, climate-adapt]
 tech_domains: [防災・気候適応, 送配電・パワーエレクトロニクス, 半導体・電子部品]
-source: {title: The Future of Cooling, publisher: 国際エネルギー機関（IEA）, publisher_type: 国際機関, region: 国際, country: null, year: 2018, series: null, url: 'https://www.iea.org/reports/the-future-of-cooling', accessed: 2026-12-10, language: en}
+source_id: iea-futurecooling2018
+scenario_id: reference
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

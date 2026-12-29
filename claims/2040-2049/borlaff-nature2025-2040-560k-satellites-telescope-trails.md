@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年3月に約1万5,000基
 conditions: 米連邦通信委員会（FCC）と国際電気通信連合（ITU）に届け出られた衛星群の計画がすべて完成する場合。高度400〜800kmを回る4つの宇宙望遠鏡の視野を衛星が横切る頻度を計算。届け出の多くは打ち上げられない可能性がある
-scenario: 届け出られた衛星群の計画がすべて完成する場合（約56万基）
 trend_keys: [leo-constellation-growth, space-economy, connectivity]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [衛星の反射を抑える設計, 画像から衛星の軌跡を見分けて除く処理, 衛星と望遠鏡の軌道の高さのすみ分けの国際的な調整]
 functions: [space-operate, communicate, sense-measure]
 tech_domains: [宇宙, 通信・ネットワーク, センサ・計測]
-source:
-  title: Satellite megaconstellations will threaten space-based astronomy（Nature 648, 51–57, 2025）
-  publisher: Alejandro S. Borlaff・Pamela M. Marcum・Steve B. Howell、Nature
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12675296
-  accessed: 2026-12-10
-  language: en
+source_id: borlaff-nature2025
+scenario_id: all-filed
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

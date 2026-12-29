@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークも3.0℃
 conditions: 現行政策（Current Policies）シナリオ。いま実施されている政策だけが保たれ、追加の対策が無い前提。二酸化炭素の除去の利用は少ない
-scenario: NGFS 長期気候シナリオ 第5版（Phase V）の現行政策（Current Policies）シナリオ。区分は「温室世界（Hot house world）」
 trend_keys: [carbon-neutrality, climate-warming, extreme-weather]
 stance: 反対
 trend_keys_proposed: []
 needs: [物理的な気候リスクを織り込んだ融資・投資・保険, 暑熱・水害への適応]
 functions: [climate-adapt, exchange-value, disaster-protect]
 tech_domains: [防災・気候適応, 金融・サービス・ビジネス方法, 建設・土木・都市]
-source:
-  title: NGFS long-term scenarios for central banks and supervisors (Phase V, November 2024)
-  publisher: 気候変動リスク等に係る金融当局ネットワーク（NGFS）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: NGFS Climate Scenarios
-  url: https://www.ngfs.net/system/files/2025-02/NGFS%20Climate%20Scenarios%20for%20central%20banks%20and%20supervisors%20-%20Phase%20V%20%287%29.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ngfs2024
+scenario_id: current-policies
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

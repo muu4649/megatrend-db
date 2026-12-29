@@ -17,24 +17,14 @@ quantity:
   high: 3.4
   baseline: 2008年は約9.4億トン。国際海事機関（IMO）の第3次温室効果ガス調査（2014）の推計では約3.4倍（グラフの読み取り）
 conditions: 2008年以降に削減の対策をとらず、船速・船型・設計・燃料と平均の燃費が変わらないと仮定した推計（BAU）。タンカーと液化ガス運搬船の荷動きは中程度の気候シナリオ RCP4.5 での陸上の石油・ガスの使用量の予測から、その他の船は経済協力開発機構（OECD）の成長率の予測から見積もる
-scenario: null
 trend_keys: [carbon-neutrality, transport-demand-growth, shipping-fuel-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [増える荷動きを少ない排出で運ぶ船, 燃費を大きく改善する技術, 海運の排出を減らす国際的な規制]
 functions: [energy-efficiency, move-transport, carbon-capture]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: 国際海運のゼロエミッションに向けたロードマップ 概要説明資料
-  publisher: 国土交通省・国際海運GHGゼロエミッションプロジェクト
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: null
-  url: https://www.mlit.go.jp/common/001377661.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: mlit-zeroemission2020
+scenario_id: main
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

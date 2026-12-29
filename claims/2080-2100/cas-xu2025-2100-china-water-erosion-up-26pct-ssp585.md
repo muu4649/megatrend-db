@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ年の排出が少ない経路（SSP1-2.6）では9.9%の増加。今の侵食は総量で年約140億t（14.0Pg）
 conditions: 改訂土壌流亡予測式（RUSLE）による推計。気候と土地利用を、社会経済と排出の経路の組み合わせで置く。侵食を打ち消す対策（荒れ地の森林・草地への転換、保全耕起）の効果は別に試算されている
-scenario: SSP5-8.5（同じ論文に SSP1-2.6）
 trend_keys: [soil-degradation, food-system, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [強まる雨に耐える土の保全, 耕地の保全耕起と植生の回復, 流れ出た土による川と貯水池の埋まりへの対策]
 functions: [ecosystem-restore, food-produce, disaster-protect]
 tech_domains: [農業・食品, 建設・土木・都市, センサ・計測]
-source:
-  title: Current status and medium- and long-term variation of soil erosion by water in China
-  publisher: 中国科学院（CAS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2025
-  series: Geography and Sustainability 6(6), 100372
-  url: https://journal.hep.com.cn/gs/EN/10.1016/j.geosus.2025.100372
-  accessed: 2026-12-14
-  language: en
+source_id: cas-xu2025
+scenario_id: ssp585
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

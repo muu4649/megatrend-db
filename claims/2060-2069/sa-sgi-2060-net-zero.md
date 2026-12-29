@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 到達
 quantity: null
 conditions: 循環炭素経済（CCE）の国家プログラムを広く実施する前提の国の目標。2030年までに年2億7800万トン（二酸化炭素換算）を削減し、発電の50%を再生可能エネルギーにする
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [二酸化炭素の回収と地下への貯留, 太陽光と風力の大規模な導入, 乾燥地の緑化]
 functions: [carbon-capture, energy-generate, ecosystem-restore]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: Saudi Green Initiative - Reduce carbon emissions
-  publisher: サウジ・グリーン・イニシアティブ（SGI）
-  publisher_type: 政府
-  region: その他
-  country: サウジアラビア
-  year: 2026
-  series: null
-  url: https://www.sgi.gov.sa/en/about-sgi/sgi-targets/reduce-carbon-emissions/
-  accessed: 2026-12-11
-  language: en
+source_id: sa-sgi
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

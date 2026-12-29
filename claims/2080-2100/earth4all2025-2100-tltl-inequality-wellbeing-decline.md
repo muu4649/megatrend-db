@@ -3,7 +3,7 @@ id: earth4all2025-2100-tltl-inequality-wellbeing-decline
 title: 今の延長の「Too Little Too Late」では、2100年に向けて格差と社会の緊張が高まり、幸福度の指標は2020年代から下がり続ける
 title_en: In the Too Little Too Late scenario, inequality and social tensions rise and the wellbeing index declines from the 2020s through 2100
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2100
 year_range: [2020, 2100]
 bucket: 2080-2100
@@ -12,24 +12,14 @@ domain: [社会, 価値観]
 direction: 減少
 quantity: null
 conditions: 各国が段階的な目標を掲げながら強い共同の行動を取らず、国内の格差の拡大と温暖化が続く、今の延長の経路
-scenario: "Earth4All の 2 つのシナリオの一つ「Too Little Too Late（TLTL）」"
 trend_keys: [inequality, democracy-governance, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [社会の分断と不安への対処, 格差を和らげる所得の再分配の仕組み]
 functions: [govern-trust, exchange-value]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: "The Earth4All scenarios: human wellbeing on a finite planet towards 2100 (Global Sustainability, 8, e22)"
-  publisher: Earth4All（ローマクラブ）
-  publisher_type: 学術
-  region: 欧州
-  country: ノルウェー
-  year: 2025
-  series: Earth for All（ローマクラブ）
-  url: https://www.cambridge.org/core/journals/global-sustainability/article/earth4all-scenarios-human-wellbeing-on-a-finite-planet-towards-2100/72AA234348FD84005D03365524560288
-  accessed: 2026-12-10
-  language: en
+source_id: earth4all2025
+scenario_id: tltl
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

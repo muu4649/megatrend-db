@@ -1,0 +1,20 @@
+id: iep-etr2020
+title: 'Ecological Threat Register 2020: Understanding Ecological Threats, Resilience and Peace'
+publisher: 経済平和研究所（IEP）
+publisher_type: シンクタンク
+region: その他
+country: オーストラリア
+year: 2020
+series: Ecological Threat Register
+edition: null
+url: https://www.economicsandpeace.org/wp-content/uploads/2020/09/ETR_2020_web-1.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

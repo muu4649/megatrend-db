@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 農地の不足は5億9,300万ヘクタール、温室効果ガスの削減の不足は110億トン（気温の上昇を2℃未満に抑える水準との差）
 conditions: 成り行きの場合。2050年の世界人口は約100億人（2010年より約30億人多い）。所得の上昇で動物性の食品の需要が約70%増える前提
-scenario: null
 trend_keys: [food-system, climate-warming, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [農地を広げずに収量を上げる技術, 牛肉などの反芻動物の肉に代わるたんぱく源, 農業の温室効果ガスの削減]
 functions: [food-produce, material-substitute, ecosystem-restore]
 tech_domains: [農業・食品, 医薬・バイオ]
-source:
-  title: How to Sustainably Feed 10 Billion People by 2050, in 21 Charts（Creating a Sustainable Food Future の要約）
-  publisher: 世界資源研究所（WRI）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2018
-  series: World Resources Report
-  url: https://www.wri.org/insights/how-sustainably-feed-10-billion-people-2050-21-charts
-  accessed: 2026-12-10
-  language: en
+source_id: wri-sff2019
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

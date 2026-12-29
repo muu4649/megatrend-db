@@ -1,0 +1,20 @@
+id: ccc-cb7-2025
+title: The Seventh Carbon Budget
+publisher: 英国気候変動委員会（CCC）
+publisher_type: 公的研究機関
+region: 欧州
+country: 英国
+year: 2025
+series: UK Carbon Budget advice
+edition: null
+url: https://www.theccc.org.uk/publication/the-seventh-carbon-budget/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: balanced-pathway
+  type: 目標への道筋
+  name: 英国気候変動委員会 第7次炭素予算の Balanced Pathway

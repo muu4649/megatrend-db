@@ -17,24 +17,14 @@ quantity:
   high: 1.7
   baseline: 産業革命前（頭打ちの水準は約1.7℃）
 conditions: 2050年にCO2の実質ゼロに達し、その後に大規模な炭素の除去が行われる場合。パリ協定の1.5℃の目標から逆算した規範的なシナリオ
-scenario: "Shell 2026 Energy Security Scenarios の「Horizon」"
 trend_keys: [climate-warming, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [大規模な二酸化炭素の除去, 2050年までの急速な電化と脱炭素]
 functions: [carbon-capture, energy-generate, energy-transmit]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: Temperature implications for a troubled world（Shell Climate Change blog、2026 Energy Security Scenarios の解説）
-  publisher: シェル（Shell plc）
-  publisher_type: 企業
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: Shell Energy Security Scenarios
-  url: https://blogs.shell.com/2026/01/19/temperature-implications-for-a-troubled-world/
-  accessed: 2026-12-10
-  language: en
+source_id: shell-ess2026
+scenario_id: horizon
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

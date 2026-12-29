@@ -12,24 +12,14 @@ domain: [宇宙・地球]
 direction: 出現
 quantity: null
 conditions: 欧州宇宙機関（ESA）の科学計画の長期計画で、個々のミッションの選定・予算・打ち上げの年はまだ決まっていない。加盟国の科学計画への拠出が続くことが前提
-scenario: null
 trend_keys: [space-exploration-spread]
 stance: 支持
 trend_keys_proposed: []
 needs: [外惑星の衛星へ行く探査機と着陸・試料の分析の装置, 系外惑星を直接見る大型の宇宙望遠鏡, 初期宇宙を調べる新しい観測の手段]
 functions: [space-operate, sense-measure, extreme-environment]
 tech_domains: [宇宙, センサ・計測, 光・フォトニクス]
-source:
-  title: Voyage 2050（ESA の科学計画の長期計画）
-  publisher: 欧州宇宙機関（ESA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2021
-  series: ESA Science Programme long-term planning
-  url: https://www.cosmos.esa.int/web/voyage-2050
-  accessed: 2026-12-14
-  language: en
+source_id: esa-voyage2050
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

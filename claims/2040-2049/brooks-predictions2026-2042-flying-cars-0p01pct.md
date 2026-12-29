@@ -17,24 +17,14 @@ quantity:
   high: 0.1
   baseline: 今の車の総数なら0.01%は約2万6,000台に当たる。0.1%は2050年より前には届かない
 conditions: 2018年に立てた予測を毎年見直す一覧の2026年版。空飛ぶクルマは、いまの意味では決まった離着陸場の間をタクシーのように飛ぶ電動の多回転翼機を指す
-scenario: null
 trend_keys: [urban-air-mobility, mobility-transformation]
 stance: 反対
 trend_keys_proposed: []
 needs: [電動の垂直離着陸機の用途の絞り込み, 地上の交通の改善への投資]
 functions: [move-transport]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: Predictions Scorecard, 2026 January 01
-  publisher: ロドニー・ブルックス（Rodney Brooks）
-  publisher_type: 未来学者・個人
-  region: 米国
-  country: null
-  year: 2026
-  series: Rodney Brooks Predictions Scorecard
-  url: https://rodneybrooks.com/predictions-scorecard-2026-january-01/
-  accessed: 2026-12-10
-  language: en
+source_id: brooks-predictions2026
+scenario_id: view
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

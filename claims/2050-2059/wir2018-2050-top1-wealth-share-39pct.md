@@ -3,7 +3,7 @@ id: wir2018-2050-top1-wealth-share-39pct
 title: これまでの傾向が続けば、世界の資産に占める上位1%の割合は2016年の33%から2050年に39%へ上がり、上位0.1%の資産が中間層に並ぶ
 title_en: Under business as usual, the top 1% share of global wealth rises from 33% in 2016 to 39% in 2050, and the top 0.1% will own nearly as much as the global middle class
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2016, 2050]
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016年に33%。2050年に上位0.1%が26%、中間の40%が27%
 conditions: 中国・欧州・米国で世界を代表させ、1980年以降の資産の格差の傾向がそのまま続く「これまでどおり」の場合。物価の変動を除いた値
-scenario: これまでどおり（世界不平等レポート2018）
 trend_keys: [inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [資産の把握と累進的な課税の仕組み, 中間層の資産形成を支える金融サービス]
 functions: [exchange-value, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: World Inequality Report 2018 - Executive Summary
-  publisher: 世界不平等研究所（World Inequality Lab）
-  publisher_type: 学術
-  region: 欧州
-  country: フランス
-  year: 2017
-  series: World Inequality Report
-  url: https://wir2018.wid.world/files/download/wir2018-summary-english.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: wir2018
+scenario_id: bau
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

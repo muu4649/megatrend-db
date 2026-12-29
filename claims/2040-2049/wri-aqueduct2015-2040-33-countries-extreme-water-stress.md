@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 複数の気候モデルと社会経済のシナリオから、専門家と相談して選んだ 1 つのありうる将来による推計（ページはシナリオ名を示さない）。国の平均の値で、国の中の地域の差は表れない
-scenario: null
 trend_keys: [water-stress]
 stance: 支持
 trend_keys_proposed: []
 needs: [海水の淡水化と排水の再利用, 農業・産業の節水, 渇水に備えた水の配分と貯留]
 functions: [water-supply, climate-adapt]
 tech_domains: [水処理・環境, 農業・食品]
-source:
-  title: Ranking the World's Most Water-Stressed Countries in 2040
-  publisher: 世界資源研究所（WRI）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: WRI Aqueduct
-  url: https://www.wri.org/insights/ranking-worlds-most-water-stressed-countries-2040
-  accessed: 2026-12-11
-  language: en
+source_id: wri-aqueduct2015
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

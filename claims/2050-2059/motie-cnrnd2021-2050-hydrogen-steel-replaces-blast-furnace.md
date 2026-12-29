@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年までは水素還元鉄の溶解の基礎技術と試験設備の段階
 conditions: 政府の研究開発の段階別の計画。2040年までに年100万トン規模の実証と年300万トン級の商用設備の技術を確保し、2050年までに水素還元鉄による高級鋼の生産技術を得て既存の高炉・転炉を段階的に置き換える
-scenario: null
 trend_keys: [heavy-industry-decarbonization, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [コークスを使わない流動還元の炉と水素還元鉄用の電気炉, 製鉄用の大量で安い水素, 水素還元鉄から高級鋼をつくる技術]
 functions: [material-substitute, energy-store]
 tech_domains: [金属・鉱業, 蓄電・電池・水素]
-source:
-  title: 탄소중립 산업·에너지 R&D 전략（炭素中立の産業・エネルギーの研究開発戦略。第2回 炭素中立産業転換推進委員会）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: null
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/2eefa6d1e399969ee90810c1fc0aca26/13055e35ba7465cb478c5b4be490c5a8
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-cnrnd2021
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

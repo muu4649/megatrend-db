@@ -1,0 +1,20 @@
+id: jnu-yang2021
+title: Projecting heat-related excess mortality under climate change scenarios in China
+publisher: 暨南大学（JNU）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2021
+series: Nature Communications 12, 1039
+edition: null
+url: https://www.nature.com/articles/s41467-021-21305-1
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: rcp85
+  type: 別の未来像
+  name: RCP8.5（同じ論文に RCP4.5 と、高齢化を共有社会経済経路（SSP）で入れた推計がある）

@@ -1,0 +1,20 @@
+id: cass-naes2019
+title: 高齢化、マクロ税負担および公的財政の持続可能性（日本語訳）
+publisher: 中国社会科学院（CASS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2019
+series: null
+edition: null
+url: https://www.mof.go.jp/pri/international_exchange/kouryu/fy2019/chnchn1.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

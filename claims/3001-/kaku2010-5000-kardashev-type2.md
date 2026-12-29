@@ -12,24 +12,14 @@ domain: [技術, 価値観]
 direction: 到達
 quantity: null
 conditions: 経済とエネルギー利用が年約3%で伸び続けると仮定した大まかな見立て。年は記事の掲載年を2010年前後とみて「数千年」を当てた担当の換算
-scenario: null
 trend_keys: [long-term-civilization, interstellar]
 stance: 支持
 trend_keys_proposed: []
 needs: [恒星のエネルギーを宇宙で集めて使う技術, 数百光年の範囲への探査と移住]
 functions: [energy-generate, space-operate, energy-transmit]
 tech_domains: [宇宙, 発電・再生可能エネルギー]
-source:
-  title: The Physics of Interstellar Travel（著者の公式サイトの記事）
-  publisher: 加来道雄（ニューヨーク市立大学）
-  publisher_type: 未来学者・個人
-  region: 米国
-  country: null
-  year: 2010
-  series: null
-  url: https://mkaku.org/home/articles/the-physics-of-interstellar-travel/
-  accessed: 2026-12-10
-  language: en
+source_id: kaku2010
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

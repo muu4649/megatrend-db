@@ -1,0 +1,20 @@
+id: eu-tent2024
+title: Trans-European Transport Network (TEN-T)
+publisher: 欧州委員会 モビリティ・運輸総局（DG MOVE）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2024
+series: null
+edition: null
+url: https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

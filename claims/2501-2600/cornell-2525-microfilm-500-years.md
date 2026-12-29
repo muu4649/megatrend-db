@@ -12,14 +12,14 @@ domain: [技術, 価値観]
 direction: 維持
 quantity: {value: 500, unit: 年（寿命の推定、少なくとも）, low: null, high: null, baseline: 保存用の原版は18℃・相対湿度35%の一定の環境で保管}
 conditions: 質の良いポリエステルのベース、適切な露光と湿式の現像、安定した容器、適切な保管の場合。年は2025年に撮影したフィルムを例にした目安
-scenario: null
 trend_keys: [long-term-archiving]
 stance: 支持
 trend_keys_proposed: []
 needs: [電子の記録媒体より長くもつ保存媒体, 永久保存の公文書の媒体の基準]
 functions: [preserve-record, data-store]
 tech_domains: [記録・保存, 材料・化学]
-source: {title: Microforms - Library Preservation and Conservation Tutorial, publisher: コーネル大学図書館（Cornell University Library）, publisher_type: 学術, region: 米国, country: null, year: 2026, series: Library Preservation and Conservation Tutorial, url: 'https://chinapreservationtutorial.library.cornell.edu/content/microforms', accessed: 2026-12-10, language: en}
+source_id: cornell
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016年に約14%（4,400万人）
 conditions: 国勢調査局の2017年の全国人口推計。国際移動の純流入がほぼ横ばいで続き、外国生まれの人の出生率と死亡率を米国生まれの人と分けて置いた場合
-scenario: null
 trend_keys: [migration, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [移民の就労と定着の支援, 多言語での行政・医療・教育のサービス]
 functions: [learn-transfer-skill, connect-people]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: Demographic Turning Points for the United States - Population Projections for 2020 to 2060（Current Population Reports P25-1144）
-  publisher: 国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2020
-  series: Current Population Reports
-  url: https://www.census.gov/content/dam/Census/library/publications/2020/demo/p25-1144.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: census-turningpoints2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

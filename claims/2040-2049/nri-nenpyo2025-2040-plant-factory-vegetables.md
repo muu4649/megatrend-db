@@ -17,24 +17,14 @@ quantity:
   high: 24
   baseline: null
 conditions: 年表には推計の前提・対象の品目・割合の基準（出荷量か金額か）が示されていない。年表の注では「NRI予測」は特に断りのない限り日本国内の予測とされる
-scenario: null
 trend_keys: [food-system, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [天候に左右されない野菜の安定供給, 植物工場の電力費の引き下げ, 少ない人手での栽培]
 functions: [food-produce, energy-efficiency, automate-labor]
 tech_domains: [農業・食品, ロボット・自動化]
-source:
-  title: NRI未来年表 2025-2100
-  publisher: 野村総合研究所（NRI）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2024
-  series: NRI未来年表
-  url: https://www.nri.com/jp/knowledge/publication/nenpyo_2025/files/000033181.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: nri-nenpyo2025
+scenario_id: main
 verification: 一部未検証
 collected_by: jp-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 太陽光と風力の変動する電源で約70%。電気は最終エネルギー消費の52%
 conditions: 2050年に二酸化炭素排出を実質ゼロにして1.5℃の目標を満たす道筋。最終用途の電化、再生可能エネルギーの発電、省エネ、再生可能エネルギーの直接利用、クリーン水素、バイオエネルギーと組み合わせた回収・貯留（BECCS）を含む二酸化炭素の回収・貯留を組み合わせる
-scenario: IRENA World Energy Transitions Outlook 2024 の1.5℃シナリオ（1.5°C Scenario）
 trend_keys: [energy-transition, carbon-neutrality, storage-batteries]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動する電源を大量に受け入れる送電網と調整力, 最終用途の電化]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: 'World Energy Transitions Outlook 2024: 1.5°C Pathway - Executive Summary'
-  publisher: 国際再生可能エネルギー機関（IRENA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: IRENA World Energy Transitions Outlook
-  url: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Nov/IRENA_World_energy_transitions_outlook_2024_Summary.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: irena-weto2024
+scenario_id: 15c
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

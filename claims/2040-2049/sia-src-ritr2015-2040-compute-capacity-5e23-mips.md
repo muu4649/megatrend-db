@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 汎用の計算機の分は2040年に約5×10^19 MIPS。1986〜2007年の実績の推計（Hilbert・López）の延長
 conditions: Hilbert・López（2011）による世界の情報処理の能力の推計の伸びを2040年まで延ばした場合
-scenario: null
 trend_keys: [compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [専用の計算機（画像処理・AI・制御）の大量の供給, 計算の能力に見合う電力と冷却, 計算を分散して受け持つ機器の設計]
 functions: [compute, energy-efficiency]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア]
-source:
-  title: "Rebooting the IT Revolution: A Call to Action"
-  publisher: 米国半導体工業会（SIA）・半導体研究協会（SRC）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: null
-  url: https://www.semiconductors.org/wp-content/uploads/2018/06/RITR-WEB-version-FINAL.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sia-src-ritr2015
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

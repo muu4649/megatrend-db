@@ -1,0 +1,20 @@
+id: doe-h2strategy2023
+title: U.S. National Clean Hydrogen Strategy and Roadmap
+publisher: 米国エネルギー省（DOE）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2023
+series: null
+edition: null
+url: https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/us-national-clean-hydrogen-strategy-roadmap.pdf?sfvrsn=c425b44f_5
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

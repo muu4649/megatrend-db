@@ -17,24 +17,17 @@ quantity:
   high: 17.2
   baseline: 2021年の肥満は5〜14歳で9,310万人、15〜24歳で8,060万人。2050年は15〜24歳で14.2%（1億7,500万人）
 conditions: 参照の予測（過去の傾向が続く前提）。過体重の割合は横ばいになるが、それは肥満へ移る人が増えるためとされる。増加は2022〜2030年に最も大きい
-scenario: null
 trend_keys: [chronic-disease-burden]
 stance: 支持
 trend_keys_proposed: []
 needs: [子どもと若者の肥満の予防と治療, 若年で発症する2型糖尿病などの早期発見, 学校と食環境での介入]
 functions: [treat-prevent, diagnose, food-produce]
 tech_domains: [医薬・バイオ, 農業・食品, 医療機器・診断]
-source:
-  title: "Global, regional, and national prevalence of child and adolescent overweight and obesity, 1990-2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: 'Global Burden of Disease Study（GBD 2021 Adolescent BMI Collaborators、The Lancet）'
+source_id: gbd2021-obesity2025
+scenario_id: main
+locator:
+  title: 'Global, regional, and national prevalence of child and adolescent overweight and obesity, 1990-2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11920006/
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 建設の開始は2033年の見込み
 conditions: 実施主体の見込みの工程。連邦の影響評価と、敷地の準備の許可（どちらも決定は2030年の見込み）を経る前提で、審査と地元の合意の進み方でずれうる
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [使用済み燃料の長距離の安全な輸送, 地下深くの処分場の掘削と定置を担う遠隔の装置, 数十年の操業と閉鎖後の監視・記録]
 functions: [structure-durable, preserve-record, move-transport]
 tech_domains: [原子力・核融合, 建設・土木・都市]
-source:
-  title: Canada's Plan
-  publisher: カナダ核燃料廃棄物管理機関（NWMO）
-  publisher_type: 企業
-  region: その他
-  country: カナダ
-  year: 2026
-  series: null
-  url: https://www.nwmo.ca/en/Canadas-plan
-  accessed: 2026-12-11
-  language: en
+source_id: nwmo2026
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

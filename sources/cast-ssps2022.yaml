@@ -1,0 +1,20 @@
+id: cast-ssps2022
+title: China aims to construct first Space Solar Power Station in 2028（CGTN。中国空間技術研究院のロードマップを報道）
+publisher: 中国空間技術研究院（CAST）
+publisher_type: 企業
+region: 中国
+country: null
+year: 2022
+series: null
+edition: null
+url: https://news.cgtn.com/news/2022-06-22/China-aims-to-construct-first-Space-Solar-Power-Station-in-2028-1b49ktMx5W8/index.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

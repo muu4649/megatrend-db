@@ -17,24 +17,14 @@ quantity:
   high: 80
   baseline: 2008年の国際海運の年間排出量。2030年の目安は少なくとも20%（できれば30%）削減
 conditions: 2023年の国際海事機関（IMO）の温室効果ガス削減戦略の中間の目安（indicative checkpoint）。義務づけの手段となるネットゼロ枠組みは2025年10月の特別会合で採択が1年延期された
-scenario: null
 trend_keys: [carbon-neutrality, shipping-fuel-transition, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [温室効果ガスをほぼ出さない船舶燃料の大量の供給, 新しい燃料に対応した船と港の設備]
 functions: [move-transport, energy-store, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 材料・化学]
-source:
-  title: IMO's work to cut GHG emissions from ships（2023 IMO Strategy on Reduction of GHG Emissions from Ships）
-  publisher: 国際海事機関（IMO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2023
-  series: IMO GHG Strategy
-  url: https://www.imo.org/en/MediaCentre/HotTopics/Pages/Cutting-GHG-emissions.aspx
-  accessed: 2026-12-10
-  language: en
+source_id: imo-ghgstrategy2023
+scenario_id: plan
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

@@ -1,0 +1,93 @@
+# シナリオの型
+#
+# 出典（sources/<id>.yaml）の scenarios の 1 つずつに、この型を 1 つ付ける。
+# 見通しは scenario_id で出典のシナリオを指し、シナリオの型から「見方」が決まる。
+#
+# 見方（view）は 3 つ:
+#   見込み: 出典が起こると見込む姿。合意・分岐の判定に 1 発行元 1 票で数える。
+#   幅:     ありうる姿の 1 つ（高位・低位の変種、別の未来像、ストレス）。1 つだけでは票にしない。
+#           同じ発行元の 2 つ以上のシナリオが、その年代で同じ向きを示すときだけ、
+#           「シナリオの幅で一致」として 1 票に数える。向きが割れていれば「シナリオしだい」と出す。
+#   目標:   目標・公約、または目標に届く道筋。見込みとは別に数え、目標と見込みのずれを出す。
+#
+# borjeson は Börjeson ほか（2006）の 6 種、ipbes は IPBES（2016）の 4 種への対応。
+# 対応は本データベースの判断で、出典がそう名乗っているとは限らない。
+
+scenario_types:
+  - key: 中位・基準
+    view: 見込み
+    label_en: central projection
+    description: 出典が中心に置く推計・基準のケース（中位推計、Reference、Baseline の中心のケースなど）。出典がシナリオ名を付けていない見通しの既定。
+    examples: [国連の世界人口推計の中位推計, 社人研の出生中位・死亡中位, 確度がモデル予測で名前の無い見通し]
+    borjeson: forecast
+    ipbes: exploratory
+  - key: 現行政策
+    view: 見込み
+    label_en: current or stated policies
+    description: 今の政策・法令・表明済みの政策が続くと置いた推計（BAU、Current Policies、Stated Policies、AEO の Reference など）。
+    examples: [IEA の STEPS と CPS, NGFS の Current Policies, EIA の Reference case]
+    borjeson: what-if
+    ipbes: exploratory
+  - key: 見立て
+    view: 見込み
+    label_en: expert judgement
+    description: 専門家への調査・デルファイ・予測の集まり・論者の見立て。
+    examples: [NISTEP の科学技術予測調査, AI の専門家調査, 未来学者の予測]
+    borjeson: forecast
+    ipbes: exploratory
+  - key: 法則・慣性
+    view: 見込み
+    label_en: physical law or inertia
+    description: 物理の法則・軌道計算・制度の仕様・人口の慣性など、ほぼ決まっている見通し。
+    examples: [天体の軌道, 金星の太陽面通過の暦, 原子力の廃棄物の減衰]
+    borjeson: forecast
+    ipbes: exploratory
+  - key: シナリオの幅
+    view: 見込み
+    label_en: statement across a scenario set
+    description: 出典が複数のシナリオにわたって述べる記述（どの経路でも上がる、シナリオの平均・幅など）。シナリオの組をまとめた見込みとして数える。
+    examples: [SSP のどの経路でも東アジアの格差が広がる, 4 つの経路の幅で水不足の都市人口が増える]
+    borjeson: what-if
+    ipbes: exploratory
+  - key: 変種
+    view: 幅
+    label_en: variant or sensitivity case
+    description: 中心の推計に対する高位・低位・感度の変種（高位推計、低移民、出生率の仮定違いなど）。
+    examples: [国連の高位・低位推計, 米国国勢調査局の移民の変種, 出生率の仮定違い]
+    borjeson: what-if
+    ipbes: exploratory
+  - key: 別の未来像
+    view: 幅
+    label_en: alternative future
+    description: 出典が並べる別々の未来像の 1 つ（語りのシナリオ、SSP の 1 つの経路、高い排出の経路など）。
+    examples: [NIC の Global Trends 2040 の 5 つのシナリオ, IPCC の SSP5-8.5, Shell の Surge]
+    borjeson: external
+    ipbes: exploratory
+  - key: ストレス
+    view: 幅
+    label_en: stress or adverse case
+    description: 移行の遅れ・分断・失敗を置いた厳しいケース。
+    examples: [NGFS の Delayed Transition と Fragmented World, RTE の遅い脱炭素]
+    borjeson: external
+    ipbes: exploratory
+  - key: 約束の実現
+    view: 目標
+    label_en: pledges achieved
+    description: 各国・企業が表明した目標・公約が満たされると置いたシナリオ（APS、NDCs など）。
+    examples: [IEA の APS, NGFS の NDCs]
+    borjeson: what-if
+    ipbes: policy-screening
+  - key: 目標への道筋
+    view: 目標
+    label_en: target-seeking pathway
+    description: 目標（実質ゼロ、1.5℃・2℃、資源の目標など）に届く道筋を逆算したシナリオ。
+    examples: [IEA の NZE, NGFS の Net Zero 2050, 1.5℃ に届く経路, 英国気候変動委員会の Balanced Pathway]
+    borjeson: transforming
+    ipbes: target-seeking
+  - key: 計画・目標
+    view: 目標
+    label_en: plan or target
+    description: 政府・機関・企業が掲げる計画・目標そのもの。シナリオではなく目標の表明。
+    examples: [中国の 2060 年の炭素中立, EU の気候法, 日本のムーンショット目標]
+    borjeson: none
+    ipbes: none

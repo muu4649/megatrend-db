@@ -15,24 +15,17 @@ quantity:
   unit: 百万人
   baseline: 2024年に7億4,500万人、2054年に6億9,300万人
 conditions: 中位推計。国連の地域区分の「欧州」（ロシア・ウクライナなど東欧を含む）。移民の流入が減少を和らげる前提を含む
-scenario: null
 trend_keys: [population-decline-developed, migration, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の不足を補う自動化, 移民の受け入れと技能の育成, 高齢者の医療と介護]
 functions: [automate-labor, learn-transfer-skill, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
+source_id: un-wpp2024
+scenario_id: main
+locator:
   title: World Population Prospects 2024（Our World in Data による再掲データ「Population, including UN projections」）
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
   url: https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&country=JPN~Europe+%28UN%29~Europe
-  accessed: 2026-12-10
-  language: en
 verification: 一部未検証
 collected_by: intl-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: kernel-ext4
+title: 'The Linux Kernel documentation: ext4 Data Structures and Algorithms - Index Nodes (Inode Timestamps)'
+publisher: Linux カーネルの開発コミュニティ（kernel.org）
+publisher_type: 財団・市民団体
+region: 国際
+country: null
+year: 2026
+series: The Linux Kernel documentation
+edition: null
+url: https://www.kernel.org/doc/html/latest/filesystems/ext4/inodes.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

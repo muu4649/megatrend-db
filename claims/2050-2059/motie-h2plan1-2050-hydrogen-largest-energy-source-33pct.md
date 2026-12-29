@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年の最大のエネルギー源は石油（49.3%）。水素の発電量は2020年の3.5TWhから2050年に287.9TWh（約82倍）
 conditions: 2021年11月の「第1次水素経済履行基本計画」が期待効果として示した値。2050年の水素の需要2,790万トンをすべてクリーン水素で供給し、発電・輸送・産業で水素を使う前提。実現を約束するものではない
-scenario: null
 trend_keys: [hydrogen, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [水素・アンモニアを燃やす発電, 産業の燃料と原料の水素への転換, 水素の大量の輸入と貯蔵]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: 김부겸 국무총리, ｢제1차 수소경제 이행 기본계획｣ 등 청정수소경제로의 대전환 위한 청사진 제시（首相が「第1次水素経済履行基本計画」などクリーン水素経済への大転換の青写真を提示。第4回水素経済委員会の報道資料）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ae89837800060ec6a6b8a7ff68620508/778bdbf5db9ced7c8fd52756c00bf0cd
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2plan1
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

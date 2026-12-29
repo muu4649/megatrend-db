@@ -17,24 +17,14 @@ quantity:
   high: 143900
   baseline: 2025年1月1日時点で原子炉418基・378ギガワット、年約6万4500トンU
 conditions: 各国の政策と原子力計画に基づく低需要・高需要の2つのケース。確認された回収可能資源（1キログラムあたり260ドル未満）は810万トンU超で、2050年まで最も高い需要も満たせる。ただし鉱山の開発に15〜20年かかり、時宜を得た継続的な投資が前提
-scenario: null
 trend_keys: [nuclear-fission, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [ウラン鉱山の新規開発と探鉱への長期の投資, 核燃料の供給網の多様化]
 functions: [resource-secure, energy-generate, supply-localize]
 tech_domains: [原子力・核融合, 金属・鉱業]
-source:
-  title: 'Adequate uranium resources available, but sustained investment essential to support global nuclear capacity growth（Uranium 2026: Resources, Production and Demand の発表）'
-  publisher: 経済協力開発機構 原子力機関（OECD/NEA）・国際原子力機関（IAEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: Uranium Red Book（Uranium Resources, Production and Demand）
-  url: https://oecd-nea.org/jcms/pl_121582/adequate-uranium-resources-available-but-sustained-investment-essential-to-support-global-nuclear-capacity-growth
-  accessed: 2026-12-10
-  language: en
+source_id: nea-iaea-redbook2026
+scenario_id: main
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

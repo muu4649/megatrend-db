@@ -1,0 +1,20 @@
+id: usgs-ucerf3
+title: Earthquake outlook for the San Francisco Bay region 2014–2043（USGS Fact Sheet 2016-3020）
+publisher: 米国地質調査所（USGS）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2016
+series: null
+edition: null
+url: https://www.usgs.gov/publications/earthquake-outlook-san-francisco-bay-region-2014-2043
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

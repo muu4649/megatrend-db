@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010〜2019年の鉄道の貨物の伸びは8%。鉄道と内陸水運の分担率は2010年の約25%から2020年に23%未満へ下がった
 conditions: 監査にもとづく評価。長さ740mの列車・車両限界・投資の不足などの制約が解けず、貨物列車の運行の枠の配分や優先の規則など新しい法律が無いままの場合
-scenario: null
 trend_keys: [rail-modal-shift, mobility-transformation]
 stance: 反対
 trend_keys_proposed: []
 needs: [道路の貨物そのものの低排出化, 長編成の貨物列車に対応する路線と拠点, 国境をまたぐ鉄道の運行の調整]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: "Special report 08/2023: Intermodal freight transport – EU still far from getting freight off the road"
-  publisher: 欧州会計検査院（ECA）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://op.europa.eu/webpub/eca/special-reports/intermodal-freight-transport-08-2023/en/index.html
-  accessed: 2026-12-10
-  language: en
+source_id: eca-sr2023-08
+scenario_id: expert
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

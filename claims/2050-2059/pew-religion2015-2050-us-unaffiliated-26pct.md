@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010年に16%
 conditions: 宗教ごとの出生率・年齢構成、宗教の移動（入信・離脱）、移民を織り込んだ人口推計。最近の宗教の移動の傾向が続く前提
-scenario: null
 trend_keys: [secularization]
 stance: 支持
 trend_keys_proposed: []
 needs: [宗教の共同体に代わる地域のつながりと支え合いの場, 信仰の有無が多様な社会での合意づくり]
 functions: [connect-people, govern-trust]
 tech_domains: [通信・ネットワーク]
-source:
-  title: 'The Future of World Religions: Population Growth Projections, 2010-2050'
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2015
-  series: Pew The Future of World Religions
-  url: https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/
-  accessed: 2026-12-11
-  language: en
+source_id: pew-religion2015
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

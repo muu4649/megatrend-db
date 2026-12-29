@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2012年時点で約0.8℃
 conditions: 各国の排出削減の約束が守られない場合。約束が完全に守られても、2100年までに4℃を超える確率は約20%
-scenario: Turn Down the Heat（2012）の、各国の排出削減の約束が守られない場合
 trend_keys: [climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [前例のない熱波への適応, 沿岸の浸水への備え, 干ばつに強い農業と水の確保]
 functions: [climate-adapt, heat-manage, disaster-protect]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: "Turn Down the Heat: Why a 4°C Warmer World Must Be Avoided"
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2012
-  series: Turn Down the Heat
-  url: https://ca1-clm.edcdn.com/assets/turn_down_the_heat_11-16-12.pdf?v=1679477788
-  accessed: 2026-12-11
-  language: en
+source_id: worldbank-tdth2012
+scenario_id: pledges-not-met
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

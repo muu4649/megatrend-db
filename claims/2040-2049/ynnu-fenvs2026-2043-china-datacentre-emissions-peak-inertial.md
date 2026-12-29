@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年に139.3百万トン（2016年は31.9百万トン）
 conditions: 慣性的な拡大（S0）は歴史的な立地の構造のまま広がる経路。ラック数は2023年の810万から2060年に約3,800万へ増えると置く（論文は予測ではなくモデル上の仮定と断る）。ラックあたり2.5kW・負荷率1・電力使用効率（PUE）は一定。省ごとの電力の脱炭素は2030年の頂点・2060年の中立の目標に沿って下がると置く
-scenario: 慣性的な拡大（S0。4つの統治の経路の基準）
 trend_keys: [compute-demand-growth, ict-emissions-growth, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンターの電力の脱炭素, データセンターの冷却と電源の省エネルギー, 西部の電源と東部の需要を結ぶ送電]
 functions: [compute, energy-efficiency, heat-manage, energy-transmit]
 tech_domains: [計算・AI・ソフトウェア, 送配電・パワーエレクトロニクス]
-source:
-  title: Spatial governance of China's data-center expansion as a climate-action lever under resource and digital lock-in
-  publisher: 雲南師範大学（YNNU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2026
-  series: Frontiers in Environmental Science
-  url: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1990264/full
-  accessed: 2026-12-14
-  language: en
+source_id: ynnu-fenvs2026
+scenario_id: s0
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

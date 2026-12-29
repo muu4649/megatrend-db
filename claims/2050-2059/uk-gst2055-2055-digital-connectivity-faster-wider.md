@@ -12,24 +12,14 @@ domain: [技術]
 direction: 増加
 quantity: null
 conditions: 2055年までを見通す予見の報告の定性的な判断で、速度・普及の割合・利用者の数は示されていない。英国政府・国防省の公式の方針ではない（発行元の断り）
-scenario: null
 trend_keys: [connectivity, cyber-security]
 stance: 支持
 trend_keys_proposed: []
 needs: [通信網の速度と信頼性の向上, 未接続の地域へのインターネットの普及, 価値が高まるデータの保護]
 functions: [communicate, connect-people, secure-info]
 tech_domains: [通信・ネットワーク]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

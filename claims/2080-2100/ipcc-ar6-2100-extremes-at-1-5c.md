@@ -17,24 +17,14 @@ quantity:
   high: 10.7
   baseline: 現在（約1°Cの昇温）で4.8倍
 conditions: 世界の気温上昇が1.5°Cの水準にとどまる場合。排出が非常に少ないシナリオ（SSP1-1.9）の今世紀後半（1.4〜1.6°C）に当たる
-scenario: 地球温暖化の水準 1.5°C（SSP1-1.9 の今世紀後半に相当）
 trend_keys: [extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [熱中症と暑さによる被害への備え, 大雨による洪水への備え, 干ばつに強い水と農業の管理]
 functions: [climate-adapt, heat-manage, disaster-protect]
 tech_domains: [防災・気候適応, センサ・計測]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: gwl15
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

@@ -1,0 +1,44 @@
+id: nic-gt2040
+title: 'Global Trends 2040: A More Contested World - Structural Forces: Technology'
+publisher: 米国家情報会議（NIC）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2021
+series: NIC Global Trends
+edition: null
+url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
+other_urls:
+- https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/international-dynamics
+- https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/societal-dynamics
+- https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/state-dynamics
+- https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/economics
+- https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/a-world-adrift
+- https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/competitive-coexistence
+- https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/renaissance-of-democracies
+- https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/separate-silos
+- https://archive.dni.gov/index.php/gt2040-home/tragedy-and-transformation
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり
+- id: competitive-coexistence
+  type: 別の未来像
+  name: Competitive Coexistence（競争的共存）。Global Trends 2040 の5つのシナリオの一つ
+- id: renaissance-of-democracies
+  type: 別の未来像
+  name: Renaissance of Democracies（民主主義の再興）。Global Trends 2040 の5つのシナリオの一つ
+- id: separate-silos
+  type: 別の未来像
+  name: Separate Silos（分断された陣営）。Global Trends 2040 の5つのシナリオの一つ
+- id: tragedy-and-mobilization
+  type: 別の未来像
+  name: Tragedy and Mobilization（悲劇と結集）。Global Trends 2040 の5つのシナリオの一つ
+- id: world-adrift
+  type: 別の未来像
+  name: A World Adrift（漂流する世界）。Global Trends 2040 の5つのシナリオの一つ

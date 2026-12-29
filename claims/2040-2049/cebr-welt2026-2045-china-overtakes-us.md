@@ -12,24 +12,14 @@ domain: [経済]
 direction: 転換
 quantity: null
 conditions: ドル建ての名目 GDP による各国の順位の予測。前年版より逆転が早まったのは、中国の構造的な改善ではなく、米国の長期の成長見通しを引き下げたため
-scenario: null
 trend_keys: [china-overtakes-us, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [米中の両方を相手にする供給網と市場の分散, 中国市場の動向の継続的な把握]
 functions: [supply-localize, exchange-value]
 tech_domains: []
-source:
-  title: "World Economic League Table 2026（17th edition）"
-  publisher: 英国経済ビジネス研究センター（Cebr）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: 英国
-  year: 2025
-  series: Cebr World Economic League Table
-  url: https://cebr.com/world-economic-league-table/
-  accessed: 2026-12-11
-  language: en
+source_id: cebr-welt2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

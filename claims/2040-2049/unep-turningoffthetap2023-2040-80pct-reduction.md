@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 対策の転換を行わない場合の 2040 年のプラスチック汚染
 conditions: 問題のあるプラスチックの削減に加え、再使用（30% 減）、リサイクル（20% 減。経済的にリサイクルできるプラスチックの比率を 21% から 50% へ）、素材の転換と多様化（17% 減）を同時に進める前提。それでも 2040 年に年 1 億トンの短命な製品のプラスチックの処理が残る
-scenario: UNEP Turning off the Tap（2023）のシステム変革（再使用・リサイクル・転換と多様化の 3 つの市場の転換を同時に行う場合）
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [詰め替え・返却・回収の仕組み, 経済的にリサイクルできる設計への変更, 紙や堆肥化できる素材への置き換え]
 functions: [material-recover, material-substitute, repair-disassemble]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: "Turning off the Tap: How the world can end plastic pollution and create a circular economy（共著機関ポーツマス大学の発表記事）"
-  publisher: 国連環境計画（UNEP）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2023
-  series: null
-  url: https://www.port.ac.uk/news-events-and-blogs/news/un-roadmap-outlines-solutions-to-cut-global-plastic-pollution
-  accessed: 2026-12-10
-  language: en
+source_id: unep-turningoffthetap2023
+scenario_id: system-change
 verification: 一部未検証
 collected_by: tech-materials
 updated: 2026-12-10

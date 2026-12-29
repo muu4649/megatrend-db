@@ -12,24 +12,17 @@ domain: [政治, 経済]
 direction: 分岐
 quantity: null
 conditions: 2030年代初めに雇用の喪失・貿易紛争・国境を越える感染症とテロの脅威が重なり、各国が障壁を上げて経済の切り離しを進める。費用は大きいが安全保障と統治をめぐる対立が優先される
-scenario: Separate Silos（分断された陣営）。Global Trends 2040 の5つのシナリオの一つ
 trend_keys: [supply-chain-regionalization, multipolarity, global-governance]
 stance: 支持
 trend_keys_proposed: []
 needs: [陣営の中で完結する供給網の組み直し, 閉じた通信網の安全, 各国が単独で行う気候への適応]
 functions: [supply-localize, manufacture-precise, secure-info, defend-security]
 tech_domains: [製造・加工, 通信・ネットワーク, 防衛・安全保障]
-source:
+source_id: nic-gt2040
+scenario_id: separate-silos
+locator:
   title: 'Global Trends 2040: A More Contested World - Scenario 4: Separate Silos'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/separate-silos
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

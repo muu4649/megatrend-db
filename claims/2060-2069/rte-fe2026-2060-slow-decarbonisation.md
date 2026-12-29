@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 中央の道筋では2050年に0。総排出は約1億5,000万トン
 conditions: 脱炭素と化石燃料からの脱却の戦略が大きく失敗し、経済成長も年0.5%と低い場合。排出の減り方は年約900万トンで、2019年以降の年約1,300万トンより遅い
-scenario: "RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の失敗のシナリオ「Décarbonation lente（遅い脱炭素）」"
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [化石燃料の輸入への依存と価格の変動への備え, 排出の多い分野の脱炭素の加速]
 functions: [energy-efficiency, carbon-capture, energy-generate]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境]
-source:
-  title: "Actualisation des Futurs énergétiques - Point d'étape (décembre 2026)"
-  publisher: フランス送電会社（RTE）
-  publisher_type: 企業
-  region: 欧州
-  country: フランス
-  year: 2026
-  series: RTE Futurs énergétiques 2050
-  url: https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf
-  accessed: 2026-12-10
-  language: fr
+source_id: rte-fe2026
+scenario_id: slow-decarbonisation
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

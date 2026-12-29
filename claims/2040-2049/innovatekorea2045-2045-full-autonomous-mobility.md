@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 「イノベート・コリア 2045」の技術開発の提案（短期・中期・長期）の長期。2045 年は戦略全体の期限で、「2045 年までに完全自動運転車を開発する」は掲げるべき目標の例として示された
-scenario: null
 trend_keys: [mobility-transformation, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [交通事故の削減, 運転の負担の軽減, 共有の自動運転による車両と駐車場の削減]
 functions: [move-transport, decide-autonomy, sense-measure, energy-store]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア, センサ・計測, 蓄電・電池・水素]
-source:
-  title: イノベート・コリア 2045：未来のための挑戦と変革（仮訳）／Innovate Korea 2045 Challenges and Changes for the Future
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2020
-  series: 韓国の科学技術長期ビジョン（Vision 2025・Vision 2040・Innovate Korea 2045）
-  url: https://spap.jst.go.jp/resource/pdf/aprc-fy2022-pd-kor03.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: innovatekorea2045
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

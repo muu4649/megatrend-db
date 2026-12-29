@@ -17,24 +17,14 @@ quantity:
   high: 47.9
   baseline: 2020年に4,742万人
 conditions: 参照シナリオ（年10万人の純移入、女性と高齢者の就業率が上がる）の値。low は移入も就業率の上昇も無い場合、high は年40万人の純移入が続く場合
-scenario: null
 trend_keys: [labor-shortage, migration, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の減少を補う省力化, 移民の働き手の受け入れと職場への定着]
 functions: [automate-labor, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: Projektion des Erwerbspersonenpotenzials bis 2060 – Demografische Entwicklung lässt das Arbeitskräfteangebot stark schrumpfen（IAB-Kurzbericht 25/2021）
-  publisher: 労働市場・職業研究所（IAB）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: ドイツ
-  year: 2021
-  series: IAB-Kurzbericht
-  url: https://doku.iab.de/kurzber/2021/kb2021-25.pdf
-  accessed: 2026-12-11
-  language: de
+source_id: iab-kb2021
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

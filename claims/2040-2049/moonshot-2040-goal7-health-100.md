@@ -12,24 +12,14 @@ domain: [社会, 技術]
 direction: 到達
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。数値の目標は示されていない
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [日常生活の中での病気の予防, 地域や災害時を問わず受けられる医療, 介護に頼らない在宅での自立]
 functions: [extend-healthspan, diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: ムーンショット目標7「2040年までに、主要な疾患を予防・克服し100歳まで健康不安なく人生を楽しむためのサステイナブルな医療・介護システムを実現」
-  publisher: 内閣府（健康・医療戦略推進本部決定）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub7.html
-  accessed: 2026-12-10
-  language: ja
+source_id: moonshot-goal7
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

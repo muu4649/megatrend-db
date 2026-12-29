@@ -17,24 +17,16 @@ quantity:
   high: -0.4
   baseline: 2022 年の GDP 比はフランス 29.9%・ギリシャ 23.4%・ラトビア 17.2%。low はラトビア（−1.4）、high はギリシャ（−0.4）
 conditions: 今の制度のまま（政策を変えない）基準の推計。年金の改革と物価・賃金への年金の連動の規則により、平均賃金に対する平均年金の水準が下がることが支出の減少をもたらす
-scenario: null
 trend_keys: [debt, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [年金の水準の低下を補う私的な年金と資産の形成, 高齢者の所得の確保]
 functions: [exchange-value, extend-healthspan]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: "2024 Ageing Report. Economic and Budgetary Projections for the EU Member States (2022-2070)"
-  publisher: 欧州委員会 経済・財務総局（DG ECFIN）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: EU Ageing Report
-  url: https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: ec-ar2024
+scenario_id: main
+locator:
+  title: 2024 Ageing Report. Economic and Budgetary Projections for the EU Member States (2022-2070)
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

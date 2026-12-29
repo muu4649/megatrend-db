@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ道筋の2030年に25%
 conditions: エネルギー消費が2035年頃に頭打ち、2050年のGDPは2020年の3.5倍、森林の吸収7億トンとCCS 5.1億トンを見込む
-scenario: 2℃目標の道筋（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の道筋の一つ）
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [風力・太陽光・水力の大量導入, 変動する電源を受け止める送電網と蓄電, 工業プロセスと石炭利用の排出削減]
 functions: [energy-generate, energy-transmit, energy-store, carbon-capture]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素, 水処理・環境]
-source:
-  title: "China's Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 9 Long-Term Low-Carbon Transition Pathways"
-  publisher: 清華大学 気候変動・持続可能発展研究院（ICCSD）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: null
-  url: https://link.springer.com/chapter/10.1007/978-981-16-2524-4_9
-  accessed: 2026-12-10
-  language: en
+source_id: tsinghua-iccsd2021
+scenario_id: 2c
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

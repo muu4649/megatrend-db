@@ -1,0 +1,26 @@
+id: zeng2022
+title: Battery technology and recycling alone will not save the electric mobility transition from future cobalt shortages
+publisher: 中南大学（CSU）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2022
+series: Nature Communications
+edition: null
+url: https://www.nature.com/articles/s41467-022-29022-z
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: s1
+  type: 現行政策
+  name: S1（基準）
+- id: s3
+  type: 別の未来像
+  name: S3（LFP 系が市場を支配）
+- id: s3-s4
+  type: 別の未来像
+  name: S3（LFP 系が市場を支配）・S4（次世代のコバルトなしの電池）、貿易は2019年の形のまま

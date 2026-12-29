@@ -17,24 +17,14 @@ quantity:
   high: 80.0
   baseline: 2023年に71.2%
 conditions: AI の進歩の見通しを含めた無条件の予想。経済学者の回答は回答の偏りを補正する重みを付けた中央値。高い値（80.0%）は、2030年までに AI が多くの仕事で人を上回る急速な進歩が起きた場合の条件付きの予想
-scenario: null
 trend_keys: [inequality, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [資産を持たない世帯の資産形成の機会, AI の利益を広く分ける再分配と社会保障の設計]
 functions: [exchange-value, govern-trust, learn-transfer-skill]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: Forecasting the Economic Effects of AI（Federal Reserve Bank of Chicago Working Paper 2026-07）
-  publisher: シカゴ連邦準備銀行（Chicago Fed）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2026
-  series: Federal Reserve Bank of Chicago Working Papers
-  url: https://doi.org/10.21033/wp-2026-07
-  accessed: 2026-12-14
-  language: en
+source_id: chicagofed-wp202607
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-econ
 updated: 2026-12-14

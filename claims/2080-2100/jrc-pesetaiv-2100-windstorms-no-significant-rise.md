@@ -12,24 +12,14 @@ domain: [環境, 経済]
 direction: 維持
 quantity: null
 conditions: 暴風に限った見通しで、熱波・河川と沿岸の洪水・干ばつは同じ評価で増えるとされる。暴風の項には年や気温上昇の水準が書かれておらず、2100 年は PESETA IV の他の項目に合わせた代表の年
-scenario: null
 trend_keys: [windstorm-change, extreme-weather]
 stance: 反対
 trend_keys_proposed: []
 needs: [資産の増加に見合う暴風の保険, 建物とインフラの耐風]
 functions: [exchange-value, structure-durable]
 tech_domains: [金融・サービス・ビジネス方法, 建設・土木・都市]
-source:
-  title: "JRC PESETA IV: Climate change impacts and adaptation in Europe"
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2020
-  series: JRC PESETA
-  url: https://joint-research-centre.ec.europa.eu/peseta-projects/jrc-peseta-iv_en
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-pesetaiv
+scenario_id: main
 verification: 一部未検証
 collected_by: eu-a
 updated: 2026-12-10

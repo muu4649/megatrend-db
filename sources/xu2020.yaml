@@ -1,0 +1,23 @@
+id: xu2020
+title: Future of the human climate niche
+publisher: ワーゲニンゲン大学（WUR）
+publisher_type: 学術
+region: 欧州
+country: オランダ
+year: 2020
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7260949/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: rcp26-ssp3
+  type: 別の未来像
+  name: Xu ほか（2020）の RCP2.6・SSP3 の組み合わせ（他に RCP8.5）
+- id: rcp85-ssp3
+  type: 別の未来像
+  name: Xu ほか（2020）の RCP8.5・SSP3 の組み合わせ（他に RCP2.6）

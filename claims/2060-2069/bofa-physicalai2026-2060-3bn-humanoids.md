@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年の年の出荷は2万台
 conditions: 量産で部品の費用が下がり、AI の進歩と人手の不足・高齢化が普及を押す前提の、投資銀行の分析者の見立て。算定の式は示されていない
-scenario: null
 trend_keys: [automation-robotics, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [家事・見守り・介護を担う家庭用ロボット, 家庭の中で人と安全に動く仕組み, ロボットの保守と修理のサービス]
 functions: [automate-labor, assist-body, decide-autonomy, manufacture-precise]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: "Physical AI, part 2: Humanoid robots"
-  publisher: バンク・オブ・アメリカ（BofA）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: Bank of America Institute「Physical AI」シリーズ
-  url: https://institute.bankofamerica.com/transformation/physical-ai-part-2.html
-  accessed: 2026-12-14
-  language: en
+source_id: bofa-physicalai2026
+scenario_id: view
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

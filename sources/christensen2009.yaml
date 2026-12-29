@@ -1,0 +1,20 @@
+id: christensen2009
+title: 'Ageing populations: the challenges ahead'
+publisher: Kaare Christensen・James W. Vaupel ほか（南デンマーク大学・マックス・プランク人口研究所ほか）、The Lancet
+publisher_type: 学術
+region: 欧州
+country: デンマーク
+year: 2009
+series: null
+edition: null
+url: https://pubmed.ncbi.nlm.nih.gov/19801098/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

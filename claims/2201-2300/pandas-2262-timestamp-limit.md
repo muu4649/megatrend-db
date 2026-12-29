@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 表せる範囲は1677年9月21日〜2262年4月11日23時47分16.854775807秒
 conditions: 1970年を起点に64ビット整数でナノ秒を数える表現の場合。秒・ミリ秒・マイクロ秒の単位を選べば範囲は広がる
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [長期の日時を扱うデータ形式への移行, 超長期のシミュレーション・計画データの日時の扱い]
 functions: [time-position, data-store]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "pandas documentation: Time series / date functionality - Timestamp limitations"
-  publisher: pandas 開発チーム（pandas development team）
-  publisher_type: 財団・市民団体
-  region: 国際
-  country: null
-  year: 2026
-  series: pandas documentation（3.1.2）
-  url: https://pandas.pydata.org/docs/user_guide/timeseries.html
-  accessed: 2026-12-10
-  language: en
+source_id: pandas
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

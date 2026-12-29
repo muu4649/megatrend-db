@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 水素ステーションは2022年に310か所、2030年に660か所、2040年に1,200か所、2050年に2,000か所以上が目標
 conditions: 2021年11月の「第1次水素経済履行基本計画」の目標。2030年までに水素車の耐久性・航続距離を内燃機関車の水準に高め、既存のガソリン・LPG のスタンドに充填の設備を併設して数を増やす前提
-scenario: null
 trend_keys: [hydrogen, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [燃料電池車の量産の工場, 全国の水素ステーションの網, 船・ドローン・トラムなどへの水素の動力の展開]
 functions: [move-transport, energy-store]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 김부겸 국무총리, ｢제1차 수소경제 이행 기본계획｣ 등 청정수소경제로의 대전환 위한 청사진 제시（首相が「第1次水素経済履行基本計画」などクリーン水素経済への大転換の青写真を提示。第4回水素経済委員会の報道資料）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ae89837800060ec6a6b8a7ff68620508/778bdbf5db9ced7c8fd52756c00bf0cd
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2plan1
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

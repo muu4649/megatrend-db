@@ -12,24 +12,14 @@ domain: [技術, 環境]
 direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、発電の実用化の時期を約束するものではない。途中の2035年までに電気に限らない多様なエネルギー源としての活用と、粒子の利用など多角的な応用を実証することが前段
-scenario: null
 trend_keys: [fusion, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [脱炭素で燃料の制約が小さいエネルギー源, 宇宙・海洋探査に使える小型の動力源, 大気中の二酸化炭素からの合成燃料]
 functions: [energy-generate, carbon-capture, space-operate]
 tech_domains: [原子力・核融合]
-source:
-  title: ムーンショット目標10「2050年までに、フュージョンエネルギーの多面的な活用により、地球環境と調和し、資源制約から解き放たれた活力ある社会を実現」
-  publisher: 内閣府 総合科学技術・イノベーション会議（CSTI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2023
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub10.html
-  accessed: 2026-12-10
-  language: ja
+source_id: moonshot-goal10
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在8.78GW（RAPS-1を除く）、2031〜32年に約22GW
 conditions: 建設中の計画が終わる前提の NPCIL の拡張計画。国全体の目標は 2047 年に 100GWe
-scenario: null
 trend_keys: [nuclear-fission, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [退役する石炭火力の跡地での小型炉への置き換え, 電力を多く使う工場の自家発電, 水素の製造と輸送・工業の脱炭素化]
 functions: [energy-generate, manufacture-precise, resource-secure]
 tech_domains: [原子力・核融合, 金属・鉱業]
-source:
-  title: Rajya Sabha Unstarred Question No. 486 "Nuclear Energy Mission" (answered on 04/12/2025)
-  publisher: インド原子力庁（DAE）（上院（Rajya Sabha）での政府の答弁）
-  publisher_type: 政府
-  region: その他
-  country: インド
-  year: 2025
-  series: null
-  url: https://cdnbbsr.s3waas.gov.in/s35b8e4fd39d9786228649a8a8bec4e008/uploads/2026/03/2026030524309360.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: india-dae-rs2025
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: シンガポール海事港湾庁（MPA）の脱炭素の青写真（2022）の目標。船主を表彰し優遇して促す方式で、義務ではない。「グリーン船」の定義は公表資料に書かれていない
-scenario: null
 trend_keys: [shipping-fuel-transition, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [低排出・ゼロ排出の燃料で走る外航船の建造と改造, 船の環境性能の評価と認証, 環境性能の高い船への資金の優遇]
 functions: [move-transport, energy-efficiency, exchange-value]
 tech_domains: [輸送機器・モビリティ, 金融・サービス・ビジネス方法]
-source:
-  title: "COS 2022 - Media Factsheet - Maritime Singapore Decarbonisation Blueprint: Working Towards 2050"
-  publisher: シンガポール海事港湾庁（MPA）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://mpa.gov.sg/media-centre/details/cos-2022---media-factsheet---maritime-singapore-decarbonisation-blueprint-working-towards-2050
-  accessed: 2026-12-10
-  language: en
+source_id: mpa-blueprint2022
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

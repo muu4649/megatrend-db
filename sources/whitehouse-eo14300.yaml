@@ -1,0 +1,20 @@
+id: whitehouse-eo14300
+title: 'Executive Order 14300: Ordering the Reform of the Nuclear Regulatory Commission'
+publisher: 米国大統領府（White House）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://www.whitehouse.gov/presidential-actions/2025/05/ordering-the-reform-of-the-nuclear-regulatory-commission/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 基準シナリオの2050年。交通のエネルギー需要は基準シナリオの約38.7億石油換算トンから33億石油換算トンへ5.65億石油換算トン少ない
 conditions: 鉄道の費用の引き下げ、土地の価値の取り込みによる財源、道路の料金などで、乗用車・二輪・トラック・航空から鉄道へ移す High Rail シナリオ。車両の動力の構成は基準シナリオと同じと置き、差は輸送手段の移し替えと移動の短縮だけから生じる
-scenario: IEA「The Future of Rail」の High Rail シナリオ
 trend_keys: [rail-modal-shift, oil-demand-peak, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [鉄道の電化と電力の供給, 都市と幹線の鉄道への投資の財源, 道路の料金・混雑課金の仕組み]
 functions: [energy-efficiency, move-transport, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 送配電・パワーエレクトロニクス]
-source:
-  title: "The Future of Rail: Opportunities for energy and the environment"
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rail2019
+scenario_id: high-rail
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

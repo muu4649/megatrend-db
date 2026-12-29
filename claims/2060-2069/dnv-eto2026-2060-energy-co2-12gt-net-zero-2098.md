@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在は39Gt
 conditions: DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋。目標ではなく予測
-scenario: null
 trend_keys: [carbon-neutrality, carbon-dioxide-removal]
 stance: 反対
 trend_keys_proposed: []
 needs: [排出の残る運輸と工業の工程の脱炭素, 大気から二酸化炭素を除く方法の費用の引き下げ]
 functions: [carbon-capture, material-substitute, move-transport]
 tech_domains: [水処理・環境, 輸送機器・モビリティ, 材料・化学]
-source:
-  title: Energy Transition Outlook 2026
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-11
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

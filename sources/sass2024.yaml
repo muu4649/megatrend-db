@@ -1,0 +1,23 @@
+id: sass2024
+title: China's population could more than halve by 2100（The Conversation の記事を Phys.org が転載。上海社会科学院とビクトリア大学 政策研究センターの研究チームの推計）
+publisher: 上海社会科学院（SASS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2024
+series: null
+edition: null
+url: https://phys.org/news/2024-01-china-population-halve.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: low
+  type: 変種
+  name: 上海社会科学院の研究チームの人口推計の低位シナリオ（中位シナリオは出生率が1.3へ戻る想定）

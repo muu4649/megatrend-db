@@ -12,14 +12,14 @@ domain: [社会]
 direction: 分岐
 quantity: {value: 8, unit: 十億人（回復が2125年に始まる場合の長期の定常人口）, low: 2, high: 4, baseline: low・high は回復の開始が2175年に遅れた場合の定常人口（十億人）}
 conditions: 2100年以降いったん人口置換水準を下回る長期の出生率に収束し、その後に指定の年から置換水準へ戻る場合。平均寿命は100歳に収束すると置く
-scenario: テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、出生率が回復するシナリオ群
 trend_keys: [long-run-depopulation, population-peak, ageing]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [出生と子育てを支える仕組み, 高齢者の割合が高い社会の支え]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source: {title: 'Long-term population projections: Scenarios of low or rebounding fertility', publisher: テキサス大学オースティン校 人口ウェルビーイング・イニシアチブ（PWI、Dean Spears・Michael Geruso ほか）, publisher_type: 学術, region: 米国, country: null, year: 2023, series: PWI Working Paper, url: 'https://sites.utexas.edu/pwi/files/2023/09/spike_site.pdf', accessed: 2026-12-10, language: en}
+source_id: spears-pwi2023
+scenario_id: rebound
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

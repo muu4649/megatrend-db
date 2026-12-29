@@ -17,24 +17,17 @@ quantity:
   high: 21
   baseline: これまでの傾向のままの上限は2,100万トン。埋蔵量は2,600万トン、資源量は8,600万トン
 conditions: ETC の「効率化とリサイクルの最大化」シナリオ。小さい電池、2030年以降のナトリウムイオン電池への移行、使用済み電池の回収率と処理の効率の向上を見込む
-scenario: Maximum Efficiency and Recycling（ETC Material and Resource Requirements for the Energy Transition）
 trend_keys: [critical-mineral-demand, circular-economy]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [使用済み電池からのリチウムの回収, リチウムを使わない電池の開発, 電池の小型化と長寿命化]
 functions: [material-recover, material-substitute, energy-store]
 tech_domains: [蓄電・電池・水素, 金属・鉱業, 水処理・環境]
-source:
+source_id: etc-materials2023
+scenario_id: mer
+locator:
   title: Material and Resource Requirements for the Energy Transition - Lithium factsheet
-  publisher: エネルギー移行委員会（ETC）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: 英国
-  year: 2023
-  series: null
   url: https://www.energy-transitions.org/app/uploads/2023/07/ETC_Materials_Factsheet_Lithium.pdf
-  accessed: 2026-12-11
-  language: en
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 電動の乗用車は2035年に新車の販売の50%を超える
 conditions: ブルームバーグNEF（BNEF）の電気自動車の見通しのモデルによる予測。地域ごとの電池の価格と電気自動車の車両の価格を織り込む。道路の輸送の石油の需要は2029年に頭打ちになるとする
-scenario: null
 trend_keys: [mobility-transformation, oil-demand-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [車載の電池の大量の供給, 充電の基盤と系統の増強, 商用車の電動化]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Electric Vehicle Outlook 2026
-  publisher: ブルームバーグNEF（BloombergNEF、BNEF）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: BNEF Electric Vehicle Outlook
-  url: https://about.bnef.com/insights/clean-transport/electric-vehicle-outlook/
-  accessed: 2026-12-10
-  language: en
+source_id: bnef-evo2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

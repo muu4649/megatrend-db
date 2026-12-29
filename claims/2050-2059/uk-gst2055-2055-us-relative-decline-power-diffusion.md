@@ -12,24 +12,14 @@ domain: [政治]
 direction: 増加
 quantity: null
 conditions: シナリオではなく「将来の世界秩序」の章の中心の見立て。各大国が経済・社会・政治・環境の圧力にどう対応するかで軌道が変わるとする
-scenario: null
 trend_keys: [multipolarity, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [中堅国どうしの協力の枠組みの多様化, 各国が自前で整える防衛と情報の基盤]
 functions: [defend-security, govern-trust]
 tech_domains: [防衛・安全保障]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

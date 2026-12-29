@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 商業化までの6段階のうち3段階目の燃焼プラズマの実験（2027年頃に開始予定）を経て、実験炉・実証炉の段階を順に終える前提
-scenario: null
 trend_keys: [fusion, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [1億度を超えるプラズマを長く保つ加熱と閉じ込め, 中性子に耐える炉の材料, 三重水素の製造と取り扱い]
 functions: [energy-generate, extreme-environment, heat-manage]
 tech_domains: [原子力・核融合, 材料・化学]
-source:
-  title: "China's new-generation 'artificial sun' under upgrade for burning plasma tests: expert（環球時報の記事）"
-  publisher: 中国核工業集団 核工業西南物理研究院（SWIP）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2025
-  series: null
-  url: https://www.globaltimes.cn/page/202510/1345631.shtml
-  accessed: 2026-12-10
-  language: en
+source_id: cnnc-swip2025
+scenario_id: plan
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

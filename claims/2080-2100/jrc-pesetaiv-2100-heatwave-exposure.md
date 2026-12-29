@@ -17,24 +17,14 @@ quantity:
   high: 300
   baseline: 現在の気候で年約1,000万人
 conditions: 1 億人超は 2100 年に世界の気温上昇が 1.5℃ で安定した場合、約 3 億人は緩和をしない場合（2100 年に 3℃）
-scenario: null
 trend_keys: [heat-exposure, extreme-weather, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑さから人を守る冷房と建物の断熱, 熱波の早期の警報, 高齢者などの熱中症の予防]
 functions: [climate-adapt, heat-manage, disaster-protect, treat-prevent]
 tech_domains: [防災・気候適応, 建設・土木・都市, 医療機器・診断]
-source:
-  title: "JRC PESETA IV: Climate change impacts and adaptation in Europe"
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2020
-  series: JRC PESETA
-  url: https://joint-research-centre.ec.europa.eu/peseta-projects/jrc-peseta-iv_en
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-pesetaiv
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

@@ -1,0 +1,26 @@
+id: shell-ess2026
+title: Temperature implications for a troubled world（Shell Climate Change blog、2026 Energy Security Scenarios の解説）
+publisher: シェル（Shell plc）
+publisher_type: 企業
+region: 欧州
+country: 英国
+year: 2026
+series: Shell Energy Security Scenarios
+edition: null
+url: https://blogs.shell.com/2026/01/19/temperature-implications-for-a-troubled-world/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: archipelagos
+  type: 別の未来像
+  name: Shell 2026 Energy Security Scenarios の「Archipelagos」
+- id: horizon
+  type: 目標への道筋
+  name: Shell 2026 Energy Security Scenarios の「Horizon」
+- id: surge
+  type: 別の未来像
+  name: Shell 2026 Energy Security Scenarios の「Surge」

@@ -12,24 +12,14 @@ domain: [宇宙・地球, 技術]
 direction: 増加
 quantity: null
 conditions: 米国の情報機関の分析者の判断で「見込みが高い（probably）」とする。企業の軌道上のサービスの提供には年が示されていない。市場の規模の数値は無い
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [衛星の燃料の補給と修理, 軌道上での大型の構造物の組立, 宇宙での部品や製品の製造]
 functions: [space-operate, repair-disassemble, manufacture-precise]
 tech_domains: [宇宙, ロボット・自動化, 製造・加工]
-source:
-  title: "Global Trends 2040: A More Contested World - Structural Forces: Technology"
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: Global Trends
-  url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
-  accessed: 2026-12-14
-  language: en
+source_id: nic-gt2040
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

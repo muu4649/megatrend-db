@@ -17,24 +17,14 @@ quantity:
   high: 59.5
   baseline: 2050年に41.3%。南アジアは2021年の24.8%から2100年に7.1%へ
 conditions: 参照シナリオ
-scenario: null
 trend_keys: [africa-population-growth, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [アフリカの母子保健と子どもの教育, 少子化の国と若い国の間の人の移動の仕組み]
 functions: [treat-prevent, learn-transfer-skill, connect-people]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "Global fertility in 204 countries and territories, 1950–2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2024
-  series: Global Burden of Disease Study
-  url: https://pubmed.ncbi.nlm.nih.gov/38521087/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2024
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

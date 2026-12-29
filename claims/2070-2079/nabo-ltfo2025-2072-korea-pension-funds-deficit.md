@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 現行の法律と制度が続く前提。人口は統計庁の2023年12月の将来人口推計、経済は国会予算政策処の長期経済見通し（2024年10月）による
-scenario: null
 trend_keys: [pension-strain, debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [年金の財源の確保と制度の改革, 老後の資産形成の手段, 高齢者が長く働ける仕組み]
 functions: [exchange-value, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: 「2025~2072년 NABO 장기재정전망」 보고서 발간（2025〜2072年 NABO 長期財政見通し 報告書の発刊）
-  publisher: 韓国 国会予算政策処（NABO）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2025
-  series: NABO 長期財政見通し
-  url: https://www.nabo.go.kr/ko/notice/releasesView.do?idx=8642
-  accessed: 2026-12-11
-  language: ko
+source_id: nabo-ltfo2025
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

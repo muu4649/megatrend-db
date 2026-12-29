@@ -12,24 +12,14 @@ domain: [政治, 環境]
 direction: 転換
 quantity: null
 conditions: 4 本の参照シナリオの一つで予測ではない。多国間の合意で気候対策が進み、2100 年に向けた気温上昇の軌道は 1.5℃
-scenario: Struggling Synergies（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）
 trend_keys: [global-governance, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [低炭素・ゼロ炭素の技術, 環境の監視, 農地での炭素の固定, 低費用の高齢者介護]
 functions: [energy-generate, sense-measure, carbon-capture, assist-body]
 tech_domains: [発電・再生可能エネルギー, センサ・計測, 農業・食品]
-source:
-  title: Reference foresight scenarios on the global standing of the EU in 2040
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://op.europa.eu/en/publication-detail/-/publication/773aa7a0-47a6-11ee-bbdc-01aa75ed71a1/
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-refscenarios2023
+scenario_id: struggling-synergies
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

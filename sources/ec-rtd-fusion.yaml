@@ -1,0 +1,20 @@
+id: ec-rtd-fusion
+title: Fusion energy（Research and innovation の頁）
+publisher: 欧州委員会 研究・イノベーション総局（DG RTD）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2026
+series: null
+edition: null
+url: https://research-and-innovation.ec.europa.eu/research-area/energy/fusion-energy_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

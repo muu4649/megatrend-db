@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2014年に約500万人（人口の1.6%）
 conditions: 高齢者向け公的医療保険（メディケア）の出来高払いの加入者で見た年齢・性・人種・民族別の有病率を、国勢調査局の人口推計に当てはめた場合
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [認知症の早期の診断と治療, 増える認知症の人を支える介護と家族の支援]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: U.S. burden of Alzheimer's disease, related dementias to double by 2060（報道発表）
-  publisher: 疾病対策センター（CDC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2018
-  series: null
-  url: https://archive.cdc.gov/www_cdc_gov/media/releases/2018/p0920-alzheimers-burden-double-2060.html
-  accessed: 2026-12-11
-  language: en
+source_id: cdc-adrd2018
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

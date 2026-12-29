@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に0.2GW
 conditions: 世界のエネルギーの体系が2070年に実質ゼロに達する持続可能な開発シナリオ（SDS）。水素が電力と、電化しにくい鉄鋼・海運などをつなぐ役を担う前提
-scenario: 国際エネルギー機関（IEA）「Energy Technology Perspectives 2020」の持続可能な開発シナリオ（SDS）
 trend_keys: [hydrogen, heavy-industry-decarbonization]
 stance: 支持
 trend_keys_proposed: []
 needs: [水電解装置の大量の製造と設置, 水電解に回す大量の低炭素の電気, 水素の貯蔵と輸送]
 functions: [energy-store, energy-generate, energy-transmit]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: Reaching energy and climate goals demands a dramatic scaling up of clean energy technologies – starting now（Energy Technology Perspectives 2020 の報道発表）
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: Energy Technology Perspectives
-  url: https://www.iea.org/news/reaching-energy-and-climate-goals-demands-a-dramatic-scaling-up-of-clean-energy-technologies-starting-now
-  accessed: 2026-12-11
-  language: en
+source_id: iea-etp2020
+scenario_id: sds
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

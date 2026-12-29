@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010年代前半の水準
 conditions: 高齢化・技能に偏った技術進歩・グローバル化などの今の傾向が2060年まで続く場合。OECD はこれを予測ではなく、傾向を延ばしたときの姿だとしている
-scenario: OECD「Shifting Gear」の基準の姿（これまでの傾向が2060年まで続く場合）
 trend_keys: [economic-power-shift, china-trajectory, growth-slowdown]
 stance: 支持
 trend_keys_proposed: []
 needs: [アジア・アフリカの中間層に向けた製品とサービス, 新興国の高付加価値の製造業・サービス業との分業]
 functions: [exchange-value, supply-localize]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: Shifting Gear - Policy Challenges for the next 50 Years（OECD Economics Department Policy Notes No. 24）
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2014
-  series: OECD Economics Department Policy Notes
-  url: https://www.stat.berkeley.edu/~aldous/157/Papers/shifting_gear.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-shiftinggear2014
+scenario_id: baseline
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

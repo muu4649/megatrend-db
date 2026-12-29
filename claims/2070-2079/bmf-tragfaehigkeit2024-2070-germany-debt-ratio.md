@@ -17,24 +17,14 @@ quantity:
   high: 365
   baseline: 有利な変種では2031年に65.3%まで下がったあと上がり続ける
 conditions: 社会保険の保険料率の引き上げと憲法上の債務ブレーキによる歯止めを除いて計算した場合。人口は連邦統計局の第15回 調整人口推計による
-scenario: null
 trend_keys: [debt, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [年金・医療・介護の財源の確保, 高齢者と女性の就業の拡大, 医療と介護の効率化]
 functions: [exchange-value, automate-labor, extend-healthspan]
 tech_domains: [金融・サービス・ビジネス方法, 医療機器・診断]
-source:
-  title: Sechster Bericht zur Tragfähigkeit der öffentlichen Finanzen（連邦議会資料 Drucksache 20/11235）
-  publisher: ドイツ連邦財務省（BMF）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2024
-  series: BMF 財政の持続可能性報告（Tragfähigkeitsbericht）
-  url: https://dserver.bundestag.de/btd/20/112/2011235.pdf
-  accessed: 2026-12-11
-  language: de
+source_id: bmf-tragfaehigkeit2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

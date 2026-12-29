@@ -17,24 +17,14 @@ quantity:
   high: 4.5
   baseline: 2054年に22億人（2024年から79%増）
 conditions: 中位推計。2054年以降も人口が増える国のうち、サハラ以南アフリカの国々の合計。幅は95%予測区間
-scenario: null
 trend_keys: [africa-population-growth, population-peak]
 stance: 支持
 trend_keys_proposed: []
 needs: [住宅・電力・水のインフラ, 食料の増産, 教育と雇用の場]
 functions: [food-produce, water-supply, energy-generate, learn-transfer-skill]
 tech_domains: [農業・食品, 水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: World Population Prospects 2024 - Summary of Results (advance unedited version)
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: UN World Population Prospects
-  url: https://desapublications.un.org/file/20622/download
-  accessed: 2026-12-10
-  language: en
+source_id: un-wpp2024
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

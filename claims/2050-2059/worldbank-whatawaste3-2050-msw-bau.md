@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に年25.6億トン
 conditions: これまでどおり（business as usual）。都市化・所得の上昇・消費の増加が続き、発生を抑える対策を強めない前提。廃棄物部門の排出は 2050 年に年 18.4 億トン（二酸化炭素換算）になる
-scenario: 世界銀行 What a Waste 3.0（2026）のこれまでどおりのシナリオ（business as usual）
 trend_keys: [circular-economy]
 stance: 反対
 trend_keys_proposed: []
 needs: [ごみの収集の網の拡大, 野積みの解消と衛生的な処分, 発生の抑制と再資源化の仕組み]
 functions: [material-recover, pollutant-remove, repair-disassemble]
 tech_domains: [水処理・環境]
-source:
-  title: "What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050"
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2026
-  series: World Bank What a Waste
-  url: https://www.worldbank.org/what-a-waste
-  accessed: 2026-12-10
-  language: en
+source_id: worldbank-whatawaste3
+scenario_id: bau
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

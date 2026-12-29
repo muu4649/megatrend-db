@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 高齢化率は 2037 年に 33.3%、2070 年に 38.7%
 conditions: 国立社会保障・人口問題研究所の「日本の将来推計人口（令和 5 年推計）」の出生中位・死亡中位の推計
-scenario: null
 trend_keys: [ageing, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [75 歳以上の医療と介護の体制, 高齢者向けの施設とサービスの量の見直し, 少ない現役世代で支える仕組み]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
+source_id: cao-kourei2025
+scenario_id: main
+locator:
   title: 令和 7 年版高齢社会白書（全体版）第 1 章第 1 節 高齢化の状況
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 高齢社会白書
   url: https://www8.cao.go.jp/kourei/whitepaper/w-2025/html/zenbun/s1_1_1.html
-  accessed: 2026-12-11
-  language: ja
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

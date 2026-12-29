@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークは1.8℃
 conditions: 遅れた移行（Delayed Transition）シナリオ。2030年まで追加の気候政策が無く、その後に2℃未満に抑えるための強い政策が急に入る。負の排出（二酸化炭素の除去）は限られる
-scenario: NGFS 長期気候シナリオ 第5版（Phase V）の遅れた移行（Delayed Transition）シナリオ。区分は「無秩序な移行（Disorderly）」
 trend_keys: [carbon-neutrality, climate-warming]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [2030年代の急な政策の変化に耐える事業と資産の組み替え, 座礁資産の処理]
 functions: [exchange-value, energy-generate, energy-efficiency]
 tech_domains: [金融・サービス・ビジネス方法, 発電・再生可能エネルギー]
-source:
-  title: NGFS long-term scenarios for central banks and supervisors (Phase V, November 2024)
-  publisher: 気候変動リスク等に係る金融当局ネットワーク（NGFS）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: NGFS Climate Scenarios
-  url: https://www.ngfs.net/system/files/2025-02/NGFS%20Climate%20Scenarios%20for%20central%20banks%20and%20supervisors%20-%20Phase%20V%20%287%29.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ngfs2024
+scenario_id: delayed-transition
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

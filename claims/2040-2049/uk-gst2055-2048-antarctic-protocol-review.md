@@ -12,24 +12,14 @@ domain: [政治, 環境]
 direction: 転換
 quantity: null
 conditions: 2048年以降に議定書の見直しと改正が行われ、氷の融解と技術の進歩で資源へのアクセスが広がり、世界の資源の需要が高まる場合
-scenario: null
 trend_keys: [polar-arctic, resource-scarcity]
 stance: 支持
 trend_keys_proposed: []
 needs: [極地での資源探査と環境の監視, 極地の科学研究の基盤の維持]
 functions: [extreme-environment, resource-secure, sense-measure]
 tech_domains: [金属・鉱業, センサ・計測]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

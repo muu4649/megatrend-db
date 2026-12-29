@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 転換
 quantity: null
 conditions: 巨大都市が国を越える機関と組んで開かれた貿易と世界の統治の仕組みを進め、国民国家は脇役になり、農村は取り残される世界
-scenario: ドイツポスト DHL「Logistik 2050」シナリオ 2「Mega-Efficiency in Megacities（巨大都市の超効率）」
 trend_keys: [mobility-transformation, urbanization, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の物流と供給の一括の運営, 地下の貨物輸送, 共有・貸し出しのサービスの物流]
 functions: [move-transport, automate-labor, energy-efficiency, decide-autonomy]
 tech_domains: [輸送機器・モビリティ, ロボット・自動化, 建設・土木・都市]
-source:
-  title: "Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie"
-  publisher: ドイツポスト DHL（Deutsche Post DHL）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2012
-  series: Delivering Tomorrow
-  url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
-  accessed: 2026-12-10
-  language: de
+source_id: dhl-logistics2050
+scenario_id: s2
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

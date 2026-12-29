@@ -1,0 +1,21 @@
+id: jpl-sentry
+title: 'Sentry: Earth Impact Monitoring - 101955 Bennu (1999 RQ36)（Sentry Data API）'
+publisher: 航空宇宙局 ジェット推進研究所 地球近傍天体研究センター（NASA JPL CNEOS）
+publisher_type: 公的研究機関
+region: 米国
+country: null
+year: 2026
+series: JPL Sentry 衝突リスク表
+edition: 2021〜2026 年の版・頁をまとめた
+url: https://ssd-api.jpl.nasa.gov/sentry.api?des=101955
+other_urls:
+- https://ssd-api.jpl.nasa.gov/sentry.api?des=29075
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

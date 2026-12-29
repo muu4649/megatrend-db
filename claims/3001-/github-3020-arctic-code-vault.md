@@ -12,14 +12,14 @@ domain: [技術, 価値観]
 direction: 維持
 quantity: {value: 1000, unit: 年（保管の設計上の寿命）, low: null, high: null, baseline: 2020年2月2日時点の公開リポジトリの写し、21TB、186巻のフィルム}
 conditions: 地下250mの永久凍土の中の保管庫で、設計どおりに保存される前提
-scenario: null
 trend_keys: [long-term-archiving]
 stance: 支持
 trend_keys_proposed: []
 needs: [デジタルの記録を数百年〜千年残す媒体, 将来の読み手が復元できる説明と形式]
 functions: [preserve-record, data-store]
 tech_domains: [記録・保存]
-source: {title: GitHub Archive Program - The GitHub Arctic Code Vault, publisher: ギットハブ（GitHub）, publisher_type: 企業, region: 米国, country: null, year: 2020, series: GitHub Archive Program, url: 'https://archiveprogram.github.com/arctic-vault/', accessed: 2026-12-10, language: en}
+source_id: github
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

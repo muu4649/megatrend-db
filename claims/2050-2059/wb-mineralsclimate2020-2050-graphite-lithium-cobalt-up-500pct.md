@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 風力・太陽光・地熱・蓄電に必要な鉱物と金属は2050年までに30億トン超
 conditions: 気温上昇を2℃未満に抑える未来（below 2°C）で、風力・太陽光・地熱・蓄電の需要を満たす場合。銅とアルミニウムのリサイクル率を倍にしても、リサイクルと再利用だけでは需要を満たせない
-scenario: World Bank Minerals for Climate Action の2℃未満のシナリオ
 trend_keys: [resource-scarcity, energy-transition, storage-batteries]
 stance: 支持
 trend_keys_proposed: []
 needs: [電池と再生可能エネルギーに使う鉱物の増産, 鉱物のリサイクルと採掘の環境負荷の低減]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 材料・化学]
-source:
-  title: Mineral Production to Soar as Demand for Clean Energy Increases（Minerals for Climate Action の発表）
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: null
-  url: https://www.worldbank.org/en/news/press-release/2020/05/11/mineral-production-to-soar-as-demand-for-clean-energy-increases
-  accessed: 2026-12-10
-  language: en
+source_id: wb-mineralsclimate2020
+scenario_id: below2c
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

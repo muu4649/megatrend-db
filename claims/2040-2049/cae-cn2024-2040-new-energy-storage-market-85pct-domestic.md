@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の炭素中和の分野の研究組の見込みと目標で、政府が決めた計画ではない。85% は大規模な新エネルギーの系統への接続と消費を進める工程の 2040 年の目標として示されている
-scenario: null
 trend_keys: [storage-batteries, supply-chain-regionalization]
 stance: 支持
 trend_keys_proposed: []
 needs: [変動する再生可能エネルギーの電気の調整, 蓄エネルギーの装備の国産化, 分散した蓄エネルギーの広域の運用]
 functions: [energy-store, supply-localize, energy-transmit]
 tech_domains: [蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: 面向2040年我国碳中和重点领域工程科技发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.009
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-cn2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

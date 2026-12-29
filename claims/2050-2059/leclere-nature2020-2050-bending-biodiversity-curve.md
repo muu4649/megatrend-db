@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 保全と回復だけでは、将来の損失のほぼ半分（信頼区間34〜50%）は避けられない
 conditions: 保全の地域の拡大・劣化した土地の回復・景観単位の保全計画に、持続可能な生産性の向上と貿易・食品ロスの削減・植物性の食事への移行を組み合わせた統合の戦略。土地利用のモデル4つと生物多様性のモデルの組み合わせの平均
-scenario: 統合の戦略（Integrated action portfolio）（Bending the curve of terrestrial biodiversity）
 trend_keys: [biodiversity-loss, food-system]
 stance: 反対
 trend_keys_proposed: []
 needs: [保全と回復の地域の拡大, 少ない農地で収量を上げる農業, 植物性のたんぱく質と食品ロスの削減]
 functions: [ecosystem-restore, food-produce, sense-measure]
 tech_domains: [農業・食品, センサ・計測]
-source:
-  title: Bending the curve of terrestrial biodiversity needs an integrated strategy（Nature 585, 551–556）
-  publisher: 国際応用システム分析研究所（IIASA）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オーストリア
-  year: 2020
-  series: null
-  url: https://doi.org/10.1038/s41586-020-2705-y
-  accessed: 2026-12-11
-  language: en
+source_id: leclere-nature2020
+scenario_id: iap
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

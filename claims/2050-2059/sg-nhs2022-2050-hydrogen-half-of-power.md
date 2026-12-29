@@ -17,24 +17,14 @@ quantity:
   high: 50
   baseline: null
 conditions: 技術の進歩が続き、国際的な取り組みが強いままである場合。最終の電源構成は技術の発展しだいで決まっていない
-scenario: null
 trend_keys: [hydrogen, energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [輸入した低炭素の水素による発電, 水素の輸入・貯蔵・配送の基盤, 船舶燃料のアンモニアへの転換]
 functions: [energy-generate, energy-store, energy-transmit]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー]
-source:
-  title: Singapore's National Hydrogen Strategy
-  publisher: シンガポール貿易産業省（MTI）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://isomer-user-content.by.gov.sg/1004/d39b6777-d0c6-4758-93fb-4e4fa3694f22/ebrochure_HPO_Oct_26.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sg-nhs2022
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

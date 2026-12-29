@@ -1,0 +1,20 @@
+id: emf-newplastics2016
+title: 'The New Plastics Economy: Rethinking the future of plastics'
+publisher: エレン・マッカーサー財団（EMF）
+publisher_type: 財団・市民団体
+region: 欧州
+country: 英国
+year: 2016
+series: null
+edition: null
+url: https://content.ellenmacarthurfoundation.org/m/1775fbba280fa21/original/The-New-Plastics-Economy-Rethinking-the-future-of-plastics.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: これまでどおり（business-as-usual）（The New Plastics Economy）

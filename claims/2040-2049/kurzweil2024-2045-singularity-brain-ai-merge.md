@@ -12,24 +12,14 @@ domain: [技術, 価値観]
 direction: 出現
 quantity: null
 conditions: 計算の費用対性能などの指数関数的な改善の長期の傾向が続き、人を超える AI がその設計を助ける前提
-scenario: null
 trend_keys: [human-enhancement, agi]
 stance: 支持
 trend_keys_proposed: []
 needs: [脳とコンピュータを安全につなぐ装置, 能力を拡張した人と拡張しない人の間の公平の確保]
 functions: [assist-body, compute, decide-autonomy, govern-trust]
 tech_domains: [医療機器・診断, 計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: "The Singularity Is Nearer: When We Merge with AI"
-  publisher: Ray Kurzweil（Viking 刊）
-  publisher_type: 未来学者・個人
-  region: 米国
-  country: null
-  year: 2024
-  series: null
-  url: https://publishersweekly.com/9780399562761
-  accessed: 2026-12-10
-  language: en
+source_id: kurzweil2024
+scenario_id: view
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

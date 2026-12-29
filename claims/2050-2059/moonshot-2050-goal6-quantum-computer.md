@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。途中の2030年までに小規模または部分的な誤り耐性を持つ量子コンピュータを実現することが前段
-scenario: null
 trend_keys: [quantum, computing-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [従来の計算機では現実的な時間で解けない計算（材料・創薬・金融・物流・気象）, 量子計算に耐える暗号への移行]
 functions: [compute, secure-info]
 tech_domains: [計算・AI・ソフトウェア, 半導体・電子部品]
-source:
-  title: ムーンショット目標6「2050年までに、経済・産業・安全保障を飛躍的に発展させる誤り耐性型汎用量子コンピュータを実現」
-  publisher: 内閣府 総合科学技術・イノベーション会議（CSTI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub6.html
-  accessed: 2026-12-10
-  language: ja
+source_id: moonshot-goal6
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

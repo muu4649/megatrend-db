@@ -12,14 +12,14 @@ domain: [環境, 技術]
 direction: 減少
 quantity: {value: 13000, unit: 円/トン-CO2（2075年のDAC費用の下限）, low: null, high: null, baseline: null}
 conditions: 技術進歩率が高い改革シナリオ。カーボンニュートラルには炭素税率をこの水準に定め、税収をDACの運営費の補助に充てる必要がある。改革シナリオは成長が高く二酸化炭素の排出量も多いため、DAC施設の整備が追いつかないリスクがある
-scenario: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の改革シナリオ（第6章 脱炭素社会の姿）
 trend_keys: [carbon-neutrality, carbon-dioxide-removal, energy-transition]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [空輸や家庭の熱需要から出る排出の相殺, 直接空気回収の低コスト化, 産業と電源の脱炭素化]
 functions: [carbon-capture, energy-generate]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source: {title: 2075年 次世代AIでよみがえる日本経済（長期経済予測）各章の概要, publisher: 日本経済研究センター（JCER）, publisher_type: シンクタンク, region: 日本, country: null, year: 2025, series: JCER 長期経済予測, url: 'https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjoxMjg4MTYsImZpbGVfcG9zdF9pZCI6MTI4ODczfQ==&post_id=128816&file_post_id=128873', accessed: 2026-12-10, language: ja}
+source_id: jcer-ltf2025
+scenario_id: reform
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

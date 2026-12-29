@@ -17,24 +17,14 @@ quantity:
   high: 38
   baseline: 2025年のエネルギー起源の二酸化炭素の排出量
 conditions: 2025年12月時点で有効な法律と規制を前提にした全ケースの幅（One Big Beautiful Bill Act による税額控除の早期終了を含む）。最も減るのは天然ガス・石油の供給が少なく価格が高いケース
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [排出が残る発電所・工場での二酸化炭素の回収, 化石燃料を使い続ける設備の効率化]
 functions: [carbon-capture, energy-efficiency]
 tech_domains: [水処理・環境, 送配電・パワーエレクトロニクス]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

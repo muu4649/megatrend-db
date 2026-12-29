@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年の数（うち小型のつながる機器は約2億4,500万台）
 conditions: ADEMEが描いた2050年の炭素中立への4つの道筋をデジタル部門に当てはめた推計。暮らし方をデジタルの節度へ変えるより、エネルギーと資源の効率を上げる技術に頼る。データの通信量は多く、AIをあらゆる分野で使う。デジタルの排出は他の部門の排出を減らす間接の効果で相殺する前提。発行元は2050年の推計の不確かさが大きいと断っている
-scenario: グリーン技術（Technologies vertes。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）
 trend_keys: [connectivity, data-traffic-growth, ai-diffusion]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [農村での高速の移動通信の整備, 都市の交通と公共の網をAIで動かす仕組み, 大量の端末の電力の節約]
 functions: [communicate, decide-autonomy, sense-measure]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: "ADEME-Arcep study: assessment of the digital environmental footprint in France in 2020, 2030 and 2050 (Press kit)"
-  publisher: フランス環境移行庁・電子通信郵便新聞流通規制機関（ADEME・Arcep）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2023
-  series: null
-  url: https://en.arcep.fr/uploads/tx_gspublication/press-kit-study-Ademe-Arcep-lot3_march2023.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: ademe-arcep2023
+scenario_id: technologies-vertes
 verification: 確認済み
 collected_by: hier-digital
 updated: 2026-12-14

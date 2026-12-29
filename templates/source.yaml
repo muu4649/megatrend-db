@@ -1,0 +1,29 @@
+# 出典の雛形. sources/<id>.yaml に 1 出典 1 ファイルで置く（書き方は SCHEMA.md の「出典」）.
+# 同じ出典がすでにあれば新しく作らず、その scenarios に足りないシナリオを足す.
+id: <出典の略称。英小文字・数字・ハイフン。見通しの id の頭と同じ>
+title: <報告書・論文・ページの名前>
+publisher: <発行元の日本語名（略称）。括弧の後ろに注記を書かない>
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: null
+edition: null
+url: https://
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+# シナリオに名前があるときは、名前ごとに 1 つずつ書く（型は vocab/scenario_types.yaml）:
+# - id: steps
+#   type: 現行政策
+#   name: <出典でのシナリオの名前と、何を置いたシナリオか>
+# - id: nze
+#   type: 目標への道筋
+#   name: <…>

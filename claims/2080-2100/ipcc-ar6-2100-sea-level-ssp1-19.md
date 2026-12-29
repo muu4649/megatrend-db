@@ -17,24 +17,14 @@ quantity:
   high: 0.55
   baseline: 1995〜2014年の平均の海面
 conditions: 温室効果ガスの排出が非常に少ない経路（SSP1-1.9）。幅は可能性が高い範囲
-scenario: SSP1-1.9（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が非常に少ないもの）
 trend_keys: [sea-level-rise]
 stance: 支持
 trend_keys_proposed: []
 needs: [海岸の防護と排水の強化, 港湾と沿岸の施設の改修, 沿岸の土地利用の見直し]
 functions: [climate-adapt, disaster-protect, structure-durable]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: ssp119
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

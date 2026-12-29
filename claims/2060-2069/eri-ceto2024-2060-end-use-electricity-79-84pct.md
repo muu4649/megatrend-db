@@ -17,24 +17,14 @@ quantity:
   high: 84
   baseline: 2060年の最終エネルギー消費はピークより約30%少ない
 conditions: 2030年より前に排出がピーク、2060年より前に実質ゼロ。一次エネルギーは2035年より前にピークを迎え、その後は減る
-scenario: 中国エネルギー転換展望2024（CETO 2024）の基準カーボンニュートラル・シナリオ（BCNS）と理想カーボンニュートラル・シナリオ（ICNS）の幅
 trend_keys: [energy-transition, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [運輸・建物・産業の電化, グリーン水素の製造と利用, 電化に合わせた配電網の増強]
 functions: [energy-efficiency, energy-store, energy-transmit]
 tech_domains: [送配電・パワーエレクトロニクス, 蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: "Guest post: China will need 10,000GW of wind and solar by 2060（Carbon Brief。中国エネルギー転換展望2024の紹介）"
-  publisher: 国家発展改革委員会 エネルギー研究所（NDRC ERI）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2025
-  series: China Energy Transformation Outlook（中国能源转型展望）
-  url: https://www.carbonbrief.org/guest-post-china-will-need-10000gw-of-wind-and-solar-by-2060/
-  accessed: 2026-12-10
-  language: en
+source_id: eri-ceto2024
+scenario_id: bcns-icns
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

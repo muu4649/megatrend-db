@@ -1,0 +1,20 @@
+id: tyut-egyr2023
+title: Influence of hydrogen production on the CO2 emissions reduction of hydrogen metallurgy transformation in iron and steel industry
+publisher: 太原理工大学（TYUT）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2023
+series: Energy Reports
+edition: null
+url: https://doi.org/10.1016/j.egyr.2023.01.083
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 現行政策
+  name: 長期エネルギー代替計画システム（LEAP）による水素の製造の構成の基準シナリオ（baseline）

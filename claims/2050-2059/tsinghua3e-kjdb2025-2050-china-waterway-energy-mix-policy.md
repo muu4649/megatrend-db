@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '2015年は電気・天然ガス・クリーン燃料ともほぼ0%。政策シナリオの2030年は電気8%、天然ガス約15%'
 conditions: '2055年に炭素中立に届く政策シナリオ（2055CNG）。内陸と沿岸の天然ガスに水素を混ぜて燃やし、外航ではメタノール・水素・アンモニアを使う想定。水運の貨物の輸送量は2040年ごろに年24兆トンキロ前後で頭打ちになる前提'
-scenario: '低排出分析プラットフォーム（LEAP）による中国の水運の3シナリオのうち政策シナリオ（2055CNG）'
 trend_keys: [shipping-fuel-transition, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: ['内陸と沿岸の電動船と港の充電の基盤', '船の液化天然ガスと水素の混焼の技術', 'グリーンメタノール・アンモニアの燃料の供給と補給']
 functions: [move-transport, energy-store, energy-generate]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: '“双碳”目标下中国船用绿色甲醇燃料的发展趋势分析'
-  publisher: '清華大学 エネルギー環境経済研究所（3E）'
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: '科技导报'
-  url: https://castjournals.cast.org.cn/joweb/kjdb/CN/PDF/10.3981/j.issn.1000-7857.2025.10.00088
-  accessed: 2026-12-14
-  language: zh
+source_id: tsinghua3e-kjdb2025
+scenario_id: cng2055
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

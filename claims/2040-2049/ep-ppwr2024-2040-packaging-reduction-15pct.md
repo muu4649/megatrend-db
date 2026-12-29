@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: '包装と包装廃棄物の規則（Regulation (EU) 2025/40）の目標。基準の年は欧州議会の発表文に書かれていない'
-scenario: null
 trend_keys: [circular-economy, pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: ['再使用できる包装と回収の仕組み', '再生プラスチックの供給', '包装の少ない流通']
 functions: [material-recover, material-substitute]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: 'New EU rules to reduce, reuse and recycle packaging（press release, 24-04-2024）'
-  publisher: '欧州議会（EP）'
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://www.europarl.europa.eu/news/en/press-room/20240419IPR20589/new-eu-rules-to-reduce-reuse-and-recycle-packaging
-  accessed: 2026-12-14
-  language: en
+source_id: ep-ppwr2024
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

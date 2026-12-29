@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 最初の恒星間の任務は約2世紀後、最も早くて1世紀後
 conditions: 過去のエネルギーの伸びと社会が宇宙に回すエネルギーの割合が続くと仮定。必要エネルギーは運動エネルギーだけを数え、推進剤を除いた下限
-scenario: null
 trend_keys: [interstellar, space-settlement]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [恒星間の推進に要る桁違いのエネルギーの確保, 長期間航行する宇宙船の生命維持]
 functions: [space-operate, energy-generate]
 tech_domains: [宇宙, 原子力・核融合]
-source:
-  title: Energy, incessant obsolescence, and the first interstellar missions
-  publisher: Marc G. Millis（第61回国際宇宙会議での発表）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2010
-  series: null
-  url: https://arxiv.org/abs/1101.1066
-  accessed: 2026-12-10
-  language: en
+source_id: millis2010
+scenario_id: view
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

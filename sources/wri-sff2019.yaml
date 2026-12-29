@@ -1,0 +1,20 @@
+id: wri-sff2019
+title: How to Sustainably Feed 10 Billion People by 2050, in 21 Charts（Creating a Sustainable Food Future の要約）
+publisher: 世界資源研究所（WRI）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2018
+series: World Resources Report
+edition: null
+url: https://www.wri.org/insights/how-sustainably-feed-10-billion-people-2050-21-charts
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

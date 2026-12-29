@@ -12,24 +12,14 @@ domain: [環境]
 direction: 増加
 quantity: null
 conditions: 実施済みの政策の延長（IPCC 第 6 次評価報告書 統合報告書の排出経路の図による）。新たな政策の上積みや炭素回収・地球工学の予想外の進展があれば変わる
-scenario: null
 trend_keys: [carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [遅れる排出削減を補う気候への適応, 大気中の二酸化炭素の回収・除去]
 functions: [climate-adapt, carbon-capture]
 tech_domains: [防災・気候適応, 水処理・環境]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: espas2024
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

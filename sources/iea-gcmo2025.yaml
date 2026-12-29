@@ -1,0 +1,20 @@
+id: iea-gcmo2025
+title: Global Critical Minerals Outlook 2025 - Overview of outlook for key minerals
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: IEA Global Critical Minerals Outlook
+edition: null
+url: https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: steps
+  type: 現行政策
+  name: IEA Global Critical Minerals Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）

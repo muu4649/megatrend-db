@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2028年に低軌道の試験衛星（10kW）、2035年に10MW
 conditions: 宇宙での大型構造物の組み立てと、マイクロ波による長距離の送電の技術が段階的に実証される前提
-scenario: null
 trend_keys: [space-economy, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [宇宙での大型の太陽電池アレイの組み立て, マイクロ波・レーザーによる無線の送電, 大量・低費用の宇宙輸送]
 functions: [space-operate, energy-generate, energy-transmit]
 tech_domains: [宇宙, 発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: China aims to construct first Space Solar Power Station in 2028（CGTN。中国空間技術研究院のロードマップを報道）
-  publisher: 中国空間技術研究院（CAST）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2022
-  series: null
-  url: https://news.cgtn.com/news/2022-06-22/China-aims-to-construct-first-Space-Solar-Power-Station-in-2028-1b49ktMx5W8/index.html
-  accessed: 2026-12-10
-  language: en
+source_id: cast-ssps2022
+scenario_id: plan
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

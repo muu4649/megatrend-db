@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今の情報通信技術の排出は、世界の温室効果ガスの排出の1.8〜2.8%（査読済みの推計）、サプライチェーンの数え漏れを補うと2.1〜3.9%。将来の比は温室効果ガスではなく CO2 の経路と比べたもの
 conditions: 情報通信の排出が2020年の水準（数え漏れを補った値）のまま2050年まで変わらず、他の部門は1.5℃に沿う道筋（SSP2 の経路。2010年の世界の CO2 に対して2030年42%減・2040年72%減・2050年91%減）で減らす場合
-scenario: 情報通信の排出が横ばいの場合（Freitag ほか 2021 の図 6）
 trend_keys: [ict-emissions-growth, compute-demand-growth, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [情報通信の排出の絶対量の削減, 排出の上限を設ける制度, 効率の改善が需要の増加に食われる反動の抑制]
 functions: [energy-efficiency, govern-trust, compute]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: "The real climate and transformative impact of ICT: A critique of estimates, trends, and regulations"
-  publisher: Charlotte Freitag・Mike Berners-Lee・Kelly Widdicks・Bran Knowles・Gordon S. Blair・Adrian Friday（ランカスター大学、Small World Consulting）、Patterns
-  publisher_type: 学術
-  region: 欧州
-  country: 英国
-  year: 2021
-  series: null
-  url: https://doi.org/10.1016/j.patter.2021.100340
-  accessed: 2026-12-10
-  language: en
+source_id: freitag2021
+scenario_id: flat
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: iarc-globocan2020
+title: 'Latest global cancer data: Cancer burden rises to 19.3 million new cases and 10.0 million cancer deaths in 2020（Press Release N° 292）'
+publisher: 国際がん研究機関（IARC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: GLOBOCAN
+edition: null
+url: https://www.iarc.who.int/wp-content/uploads/2020/12/pr292_E.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

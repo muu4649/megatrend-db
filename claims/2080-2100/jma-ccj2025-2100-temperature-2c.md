@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 20世紀末の日本の年平均気温。同じシナリオの世界の年平均気温の上昇は約1.1℃
 conditions: 2℃上昇シナリオ（代表濃度経路 RCP2.6。パリ協定の2℃目標が達成された世界）。日本全国について21世紀末の予測を20世紀末の予測と比べた値
-scenario: null
 trend_keys: [climate-warming, extreme-weather]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [排出削減が進んでも残る暑さへの適応]
 functions: [climate-adapt, heat-manage]
 tech_domains: [防災・気候適応]
-source:
-  title: 日本の気候変動2025 ―大気と陸・海洋に関する観測・予測評価報告書― 概要版
-  publisher: 文部科学省・気象庁
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 日本の気候変動
-  url: https://www.data.jma.go.jp/cpdinfo/ccj/2025/pdf/cc2025_gaiyo.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jma-ccj2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

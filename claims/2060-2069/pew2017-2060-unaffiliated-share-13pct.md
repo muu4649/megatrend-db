@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2015年に16%（12億人弱）
 conditions: 宗教ごとの出生率・年齢構成と、近年の宗教の乗り換えの傾向が続く前提。無宗教の人の数は2060年も約12億人と横ばい
-scenario: null
 trend_keys: [secularization, values-shift]
 stance: 反対
 trend_keys_proposed: []
 needs: [地域ごとに異なる信仰と生活習慣に合わせた製品とサービス]
 functions: [connect-people]
 tech_domains: [通信・ネットワーク]
-source:
-  title: The Changing Global Religious Landscape
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2017
-  series: Pew-Templeton Global Religious Futures
-  url: https://www.pewresearch.org/religion/2017/04/05/the-changing-global-religious-landscape/
-  accessed: 2026-12-11
-  language: en
+source_id: pew2017
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

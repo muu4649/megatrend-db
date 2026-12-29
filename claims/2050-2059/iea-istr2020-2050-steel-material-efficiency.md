@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050 年の基準の見通し（2019 年比で需要が 3 分の 1 超増える）
 conditions: 持続可能な開発シナリオ（SDS）。設計・施工の改善、建物の長寿命化、車両の軽量化、溶かし直さない再使用、製造の歩留まりの向上が供給網の全体で進む前提
-scenario: IEA Iron and Steel Technology Roadmap（2020）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [長く使える建物とインフラ, 少ない鋼材で同じ強さを出す設計, 解体した鋼材の再使用]
 functions: [lightweight, repair-disassemble, structure-durable, material-recover]
 tech_domains: [金属・鉱業, 建設・土木・都市, 輸送機器・モビリティ]
-source:
-  title: Iron and Steel Technology Roadmap - Towards more sustainable steelmaking
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: IEA Energy Technology Perspectives
-  url: https://www.iea.org/reports/iron-and-steel-technology-roadmap
-  accessed: 2026-12-10
-  language: en
+source_id: iea-istr2020
+scenario_id: sds
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

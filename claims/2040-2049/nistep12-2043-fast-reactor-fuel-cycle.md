@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2039年
 conditions: 第12回デルファイ調査の2回目の回答の集計。社会的実現は日本で施設・設備として使えるようになる時期
-scenario: null
 trend_keys: [nuclear-fission, nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [ウラン資源の有効な利用, 使用済み燃料の再処理と高レベル放射性廃棄物の低減]
 functions: [energy-generate, material-recover, pollutant-remove]
 tech_domains: [原子力・核融合]
-source:
-  title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: nistep12
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

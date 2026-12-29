@@ -17,24 +17,14 @@ quantity:
   high: 16.1
   baseline: 2019年度に8.2%
 conditions: 2034〜2060年度は、人口構成の変化・賃金と物価の伸び・医療の高度化などの「その他要因」（年1%または2%）で給付を延ばす。low は成長実現シナリオ・その他要因1%、high は現状投影シナリオ・その他要因2%の値。給付と負担の改革は織り込まない
-scenario: 内閣府「中長期的に持続可能な経済社会の検討に向けて②」の3シナリオ（現状投影・長期安定・成長実現）
 trend_keys: [health-spending-growth, ageing, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療・介護の効率化と給付の適正化, 重い病気と要介護を減らす予防]
 functions: [treat-prevent, assist-body, extend-healthspan]
 tech_domains: [医療機器・診断, 医薬・バイオ, ロボット・自動化]
-source:
-  title: 中長期的に持続可能な経済社会の検討に向けて②（経済財政諮問会議 2024年4月2日 資料5）
-  publisher: 内閣府（CAO）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2024/0402/shiryo_05.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: cao-lt2024
+scenario_id: three
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

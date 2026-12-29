@@ -17,24 +17,14 @@ quantity:
   high: 25
   baseline: 2023年の中国の回収能力は年約400万トンで、2060年の需要の約0.17%
 conditions: 2060年前に炭素中立を達成する目標の下での各機関の研究の幅。中国21世紀議程管理中心の研究（中国二酸化炭素回収・利用・貯留（CCUS）年度報告 2023）では、CCUS による削減の需要は2030年に年1億トン（0.58〜1.47億トン）、2060年に年約23.5億トン（21.1〜25.3億トン）
-scenario: 2060年前の炭素中立に届く道筋（各機関の研究）
 trend_keys: [ccus-scale-up, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [華東・華中・華南の近海の貯留地の開発, 石炭化学・セメントの低費用の回収, 回収から貯留後までの規制と削減量の算定の方法]
 functions: [carbon-capture, govern-trust, sense-measure]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: 中国碳中和目标下CCUS发展挑战与政策激励研究
-  publisher: 清華大学 気候変動・持続可能発展研究院（ICCSD）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2023
-  series: null
-  url: https://lce.tsinghua.edu.cn/__local/4/04/9C/71FD581493DEEB7465E70F389AD_F9342134_BDC09.pdf
-  accessed: 2026-12-14
-  language: zh
+source_id: tsinghua-iccsd2023
+scenario_id: cn2060-studies
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

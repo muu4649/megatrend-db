@@ -12,24 +12,14 @@ domain: [経済, 技術]
 direction: 到達
 quantity: null
 conditions: 2025年までに製造強国の仲間入りをし、2035年に世界の製造強国の中位に達するという前の2段階を前提にする
-scenario: null
 trend_keys: [china-trajectory, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [製造の知能化と自動化, 基幹部品と素材の国内供給]
 functions: [manufacture-precise, automate-labor, supply-localize]
 tech_domains: [製造・加工, ロボット・自動化, 半導体・電子部品]
-source:
-  title: 国务院关于印发《中国制造2025》的通知（国发〔2015〕28号）
-  publisher: 国務院（国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2015
-  series: null
-  url: http://www.gov.cn/zhengce/content/2015-05/19/content_9784.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-mic2025
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

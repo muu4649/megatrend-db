@@ -17,24 +17,14 @@ quantity:
   high: 3
   baseline: 2℃に抑えた場合は2〜6m
 conditions: 温暖化を1.5℃に抑えた場合。数百年〜数千年の上昇が避けられないことは確信度が高く、2000年の上昇幅は確信度が低い。年は今後2000年の終わりの目安
-scenario: null
 trend_keys: [sea-level-rise, climate-tipping]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の都市・国土の千年規模の配置の計画, 低地の文化遺産と記録の移転・保存]
 functions: [climate-adapt, preserve-record]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar6-wg1
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

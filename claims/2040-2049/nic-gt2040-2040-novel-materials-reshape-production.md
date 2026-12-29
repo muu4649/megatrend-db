@@ -12,24 +12,14 @@ domain: [技術]
 direction: 転換
 quantity: null
 conditions: 高性能計算などの分野をまたぐ進歩が材料の開発を速めることが前提。普及の度合いを示す数値は無い
-scenario: null
 trend_keys: [materials-revolution]
 stance: 支持
 trend_keys_proposed: []
 needs: [狙った性質を持つ材料を計算で設計する仕組み, 二次元材料・メタマテリアルを量産する技術, 現場で即座に組み替えられる製造の仕組み]
 functions: [material-substitute, manufacture-precise, lightweight]
 tech_domains: [材料・化学, 製造・加工, 計算・AI・ソフトウェア]
-source:
-  title: "Global Trends 2040: A More Contested World - Structural Forces: Technology"
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: Global Trends
-  url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
-  accessed: 2026-12-14
-  language: en
+source_id: nic-gt2040
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

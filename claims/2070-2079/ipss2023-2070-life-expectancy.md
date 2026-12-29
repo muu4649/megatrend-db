@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に女性87.72年・男性81.58年
 conditions: 死亡中位の仮定。死亡率の改善が今後も緩やかに続く前提。長期の水準の投影では新型コロナウイルス感染症の流行期のデータを除いている
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [長い高齢期を健康に過ごすための予防, 90歳を超える人の暮らしの支え]
 functions: [extend-healthspan, diagnose, assist-body]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipss2023
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

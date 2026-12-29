@@ -1,0 +1,20 @@
+id: wso-lancetneurol2023
+title: 'Pragmatic solutions to reduce the global burden of stroke: a World Stroke Organization-Lancet Neurology Commission（The Lancet の報道発表）'
+publisher: 世界脳卒中機構・Lancet Neurology 委員会（WSO-Lancet Neurology Commission）、The Lancet Neurology
+publisher_type: 学術
+region: 国際
+country: null
+year: 2023
+series: null
+edition: null
+url: https://www.eurekalert.org/news-releases/1003831
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

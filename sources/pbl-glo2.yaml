@@ -1,0 +1,23 @@
+id: pbl-glo2
+title: 'The global potential for land restoration: Scenarios for the Global Land Outlook 2'
+publisher: オランダ環境評価庁（PBL）
+publisher_type: 公的研究機関
+region: 欧州
+country: オランダ
+year: 2022
+series: 国連砂漠化対処条約（UNCCD）Global Land Outlook 第2版
+edition: null
+url: https://www.pbl.nl/downloads/pbl-2022-the-global-potential-for-land-restoration-glo2-4816-0pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 現行政策
+  name: Baseline（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Restoration と Restoration & Protection）
+- id: restoration
+  type: 目標への道筋
+  name: Restoration（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Baseline と Restoration & Protection）

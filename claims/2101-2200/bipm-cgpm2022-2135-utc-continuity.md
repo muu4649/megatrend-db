@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2035年以前に世界時（UT1）と協定世界時（UTC）の差の上限を広げる
 conditions: 国際度量衡委員会（CIPM）が新しい上限の値と見直しの期間を提案し、実施されることが前提
-scenario: null
 trend_keys: [calendar-time, digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [うるう秒に頼らない時刻の配信と同期, 天文の時刻と原子時の差を扱う長期の仕組み]
 functions: [time-position, communicate]
 tech_domains: [通信・ネットワーク, センサ・計測]
-source:
-  title: "Resolution 4 of the 27th CGPM (2022): On the use and future development of UTC"
-  publisher: 国際度量衡局（BIPM）／国際度量衡総会（CGPM）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: CGPM Resolutions
-  url: https://www.bipm.org/en/cgpm-2022/resolution-4
-  accessed: 2026-12-10
-  language: en
+source_id: bipm-cgpm2022
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

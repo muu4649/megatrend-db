@@ -1,0 +1,20 @@
+id: iiasa-cepam2019
+title: Is there a demographic need for migration in Europe?（報道発表。報告書 Demographic Scenarios for the EU - Migration, Population and Education の公表）
+publisher: 国際応用システム分析研究所（IIASA）
+publisher_type: 公的研究機関
+region: 欧州
+country: オーストリア
+year: 2019
+series: null
+edition: null
+url: https://www.eurekalert.org/news-releases/860119
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

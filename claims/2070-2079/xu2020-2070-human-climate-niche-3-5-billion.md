@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 年平均気温29℃以上の土地は現在の陸地の0.8%（主にサハラ）で、2070年に19%へ広がる
 conditions: 温室効果ガスの排出が多い経路（RCP8.5）と人口の経路（SSP3）を置き、人が大きく移住しない場合
-scenario: Xu ほか（2020）の RCP8.5・SSP3 の組み合わせ（他に RCP2.6）
 trend_keys: [heat-exposure, climate-warming, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑い地域での暑さを避ける住まいと冷房, 暑さで働けない時間を補う作業の仕方, 気候による移住の受け入れ]
 functions: [climate-adapt, heat-manage, food-produce]
 tech_domains: [防災・気候適応, 建設・土木・都市, 農業・食品]
-source:
-  title: Future of the human climate niche
-  publisher: ワーゲニンゲン大学（WUR）
-  publisher_type: 学術
-  region: 欧州
-  country: オランダ
-  year: 2020
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7260949/
-  accessed: 2026-12-11
-  language: en
+source_id: xu2020
+scenario_id: rcp85-ssp3
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

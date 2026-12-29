@@ -12,14 +12,14 @@ domain: [環境, 技術]
 direction: 増加
 quantity: {value: 5, unit: ギガトン二酸化炭素/年（除去量、ほぼ）, low: null, high: null, baseline: null}
 conditions: 遅延対策ケース（Delayed Action Case）。2030年までの排出削減がネットゼロの道筋より遅れる場合。除去がこの規模で働かなければ、気温を1.5℃に戻すことはできない
-scenario: IEA Net Zero Roadmap 2023 Update の遅延対策ケース（Delayed Action Case）
 trend_keys: [carbon-dioxide-removal, carbon-neutrality, climate-warming]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [大気中の二酸化炭素の大規模な除去と貯留, 除去量を測り認証するしくみ]
 functions: [carbon-capture, sense-measure, energy-generate]
 tech_domains: [水処理・環境, センサ・計測]
-source: {title: 'Net Zero Roadmap: A Global Pathway to Keep the 1.5 °C Goal in Reach (2023 Update) - Executive Summary', publisher: 国際エネルギー機関（IEA）, publisher_type: 国際機関, region: 国際, country: null, year: 2023, series: IEA Net Zero Roadmap, url: 'https://www.iea.org/reports/net-zero-roadmap-a-global-pathway-to-keep-the-15-0c-goal-in-reach/executive-summary', accessed: 2026-12-10, language: en}
+source_id: iea-nzroadmap2023
+scenario_id: delayed-action
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

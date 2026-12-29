@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: null
 conditions: 9%と約3分の1の数値は名前を挙げない研究の推計の引用で、NIC 自身の推計ではない。新しい職がなくす職を上回るという判断は過去の技術の波からの類推。高齢化が自動化の採用を速める前提
-scenario: null
 trend_keys: [work-transformation, automation-robotics, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [職を移る人の学び直しと仕事の仲介, 専門職の仕事の人と AI の分担の作り直し, 新しい職を生む産業の育成]
 functions: [learn-transfer-skill, automate-labor, decide-autonomy]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
+source_id: nic-gt2040
+scenario_id: expert
+locator:
   title: 'Global Trends 2040: A More Contested World - Structural Forces: Economics'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/economics
-  accessed: 2026-12-14
-  language: en
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

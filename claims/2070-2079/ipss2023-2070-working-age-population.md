@@ -17,24 +17,14 @@ quantity:
   high: 5067
   baseline: 2020年に7,509万人（総人口の59.5%）
 conditions: 出生中位・死亡中位推計。外国人の入国超過が年16.4万人程度で続く前提。low・high は出生低位（1.13）・出生高位（1.64）の値
-scenario: null
 trend_keys: [population-decline-developed, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [働き手の減少を補う省人化・自動化, 少ない人数での技能の受け渡し]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 日本の将来推計人口（令和5年推計）推計結果の概要（第23回社会保障審議会人口部会 資料3）
-  publisher: 国立社会保障・人口問題研究所（社人研）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2023
-  series: 日本の将来推計人口
-  url: https://www.mhlw.go.jp/content/12601000/001091141.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipss2023
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

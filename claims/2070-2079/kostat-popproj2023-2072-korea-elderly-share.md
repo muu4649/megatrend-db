@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に17.4%
 conditions: 中位推計。合計特殊出生率は2072年に1.08へ戻り、出生時の平均寿命は2072年に91.1歳とする
-scenario: null
 trend_keys: [ageing, labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療と長期の介護, 少ない働き手で社会を支える仕組み, 高齢者が長く働ける環境]
 functions: [assist-body, automate-labor, extend-healthspan]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: 장래인구추계 2022~2072년（将来人口推計 2022〜2072年、政策ブリーフィングに掲載された報道発表）
-  publisher: 韓国 統計庁（KOSTAT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2023
-  series: KOSTAT 将来人口推計
-  url: https://www.korea.kr/briefing/policyBriefingView.do?newsId=156605259
-  accessed: 2026-12-11
-  language: ko
+source_id: kostat-popproj2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

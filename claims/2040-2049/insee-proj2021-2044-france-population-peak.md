@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 2070 年は 6,810 万人で、2021 年よりわずかに多い
 conditions: 中位推計。合計特殊出生率は 2022 年以降 1.80 で一定、純移民は年 7 万人、死亡率は 2010〜2019 年の速さで下がり続ける前提。低位推計では 2027 年から減り始め、高位推計では 2070 年まで増え続ける
-scenario: null
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減りはじめる地域の公共サービスの維持, 高齢者の暮らしと介護の支え]
 functions: [assist-body, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: "68,1 millions d'habitants en 2070 : une population un peu plus nombreuse qu'en 2021, mais plus âgée（Insee Première n° 1881）"
-  publisher: フランス国立統計経済研究所（INSEE）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2021
-  series: INSEE 人口推計
-  url: https://www.insee.fr/fr/statistiques/5893969
-  accessed: 2026-12-11
-  language: fr
+source_id: insee-proj2021
+scenario_id: main
+locator:
+  title: '68,1 millions d''habitants en 2070 : une population un peu plus nombreuse qu''en 2021, mais plus âgée（Insee Première n° 1881）'
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

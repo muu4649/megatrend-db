@@ -1,0 +1,23 @@
+id: hfut-commsustain2026
+title: Net electricity savings from artificial intelligence depend on deployment efficiency in China's power system
+publisher: 合肥工業大学（HFUT）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2026
+series: Communications Sustainability
+edition: null
+url: https://www.nature.com/articles/s44458-026-00080-4
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: efficient-td
+  type: 変種
+  name: 効率的・技術主導（Efficient-TD。9つのシナリオの最良）
+- id: id
+  type: 現行政策
+  name: 慣性的な発展（ID。技術主導（TD）・政策制約（PC）と並ぶ3つの消費のシナリオ）

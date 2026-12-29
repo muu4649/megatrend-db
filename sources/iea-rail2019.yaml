@@ -1,0 +1,23 @@
+id: iea-rail2019
+title: 'The Future of Rail: Opportunities for energy and the environment'
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2019
+series: null
+edition: null
+url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: base
+  type: 現行政策
+  name: IEA「The Future of Rail」の基準シナリオ（Base Scenario）
+- id: high-rail
+  type: 変種
+  name: IEA「The Future of Rail」の High Rail シナリオ

@@ -1,0 +1,20 @@
+id: exxonmobil-go2026
+title: Global Outlook（2026年版）
+publisher: エクソンモービル（ExxonMobil）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2026
+series: ExxonMobil Global Outlook
+edition: null
+url: https://corporate.exxonmobil.com/what-we-do/energy-supply/global-outlook
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

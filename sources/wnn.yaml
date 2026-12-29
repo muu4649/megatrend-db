@@ -1,0 +1,20 @@
+id: wnn
+title: Posiva given go-ahead to operate Finnish used fuel repository
+publisher: World Nuclear News（世界原子力協会）
+publisher_type: 財団・市民団体
+region: 欧州
+country: 英国
+year: 2026
+series: World Nuclear News
+edition: null
+url: https://world-nuclear-news.org/articles/posiva-given-go-ahead-to-operate-finnish-used-fuel-repository
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

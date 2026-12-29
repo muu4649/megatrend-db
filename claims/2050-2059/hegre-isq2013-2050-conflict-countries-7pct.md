@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2009年に約15%
 conditions: 1970〜2009年のデータで推定した動学的な多項ロジットモデルに、国連の世界人口推計と国際応用システム分析研究所（IIASA）の教育の推計を入れたシミュレーション。国内の紛争が対象で、国家間の戦争は扱わない
-scenario: null
 trend_keys: [conflict-war]
 stance: 反対
 trend_keys_proposed: []
 needs: [紛争が残る地域での平和構築と復興, 紛争の兆しを早くつかむ予測と監視]
 functions: [defend-security, sense-measure, govern-trust]
 tech_domains: [計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: Predicting Armed Conflict, 2010-2050（International Studies Quarterly）
-  publisher: オスロ国際平和研究所（PRIO）
-  publisher_type: 学術
-  region: 欧州
-  country: ノルウェー
-  year: 2013
-  series: null
-  url: https://doi.org/10.1111/isqu.12007
-  accessed: 2026-12-11
-  language: en
+source_id: hegre-isq2013
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

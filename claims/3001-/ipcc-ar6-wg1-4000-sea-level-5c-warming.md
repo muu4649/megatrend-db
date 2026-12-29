@@ -17,24 +17,14 @@ quantity:
   high: 22
   baseline: 1.5℃に抑えた場合は約2〜3m
 conditions: 温暖化が5℃に達した場合。確信度は低い。年は今後2000年の終わりの目安
-scenario: null
 trend_keys: [sea-level-rise, climate-tipping]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の大都市と産業の内陸への移転, 国土の喪失に備える国際的な枠組み]
 functions: [climate-adapt, govern-trust]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: IPCC 第6次評価報告書 第1作業部会報告書 政策決定者向け要約（日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
-  url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_SPM_JP.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: ipcc-ar6-wg1
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

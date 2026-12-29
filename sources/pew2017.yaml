@@ -1,0 +1,20 @@
+id: pew2017
+title: The Changing Global Religious Landscape
+publisher: ピュー・リサーチ・センター（Pew Research Center）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2017
+series: Pew-Templeton Global Religious Futures
+edition: null
+url: https://www.pewresearch.org/religion/2017/04/05/the-changing-global-religious-landscape/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

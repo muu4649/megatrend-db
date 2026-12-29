@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点（2011年）で16億人
 conditions: 報告書の議論の多くが前提とする楽観の「アジアの世紀」シナリオの文脈で示された値。要約は推計の方法を示していない
-scenario: Asian Century（アジア開発銀行「Asia 2050」）
 trend_keys: [urbanization]
 stance: 支持
 trend_keys_proposed: []
 needs: [コンパクトで省エネルギーの都市づくり, 都市の住民のための公共交通と安全な住まい]
 functions: [energy-efficiency, move-transport, structure-durable]
 tech_domains: [建設・土木・都市, 輸送機器・モビリティ]
-source:
-  title: 'Asia 2050: Realizing the Asian Century - Executive Summary'
-  publisher: アジア開発銀行（ADB）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2011
-  series: null
-  url: https://www.adb.org/sites/default/files/publication/28608/asia2050-executive-summary.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: adb-asia2050
+scenario_id: asian-century
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

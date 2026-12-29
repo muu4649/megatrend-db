@@ -3,7 +3,7 @@ id: emf-newplastics2016-2050-more-plastic-than-fish
 title: これまでどおりなら、2050年には海のプラスチックが重さで魚を上回り、海に流れ込むプラスチックはごみ収集車で毎分4台分になる
 title_en: In a business-as-usual scenario, by 2050 the ocean will contain more plastics than fish by weight, with leakage equal to four garbage trucks per minute
 kind: 閾値
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今は少なくとも年800万トン（毎分1台分）が海に流れ込み、海には1億5,000万トン超のプラスチックがある。2030年には毎分2台分、2025年には魚3トンに対しプラスチック1トンになる
 conditions: 対策を何もとらず、プラスチックの生産と消費がこれまでどおり伸びる場合（business-as-usual）。プラスチックの生産は2014年の3億1,100万トンから今後20年で倍になる見込み
-scenario: これまでどおり（business-as-usual）（The New Plastics Economy）
 trend_keys: [pollution, circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [プラスチックの回収と再生の仕組み, 使い捨ての包装を減らす設計と再利用, 海に流れたプラスチックの回収]
 functions: [material-recover, material-substitute, pollutant-remove]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: "The New Plastics Economy: Rethinking the future of plastics"
-  publisher: エレン・マッカーサー財団（EMF）
-  publisher_type: 財団・市民団体
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://content.ellenmacarthurfoundation.org/m/1775fbba280fa21/original/The-New-Plastics-Economy-Rethinking-the-future-of-plastics.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: emf-newplastics2016
+scenario_id: bau
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

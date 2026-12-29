@@ -1,0 +1,20 @@
+id: kostat-hh2024
+title: 将来世帯推計（2022〜2052年）
+publisher: 韓国統計庁（KOSTAT）
+publisher_type: 政府
+region: その他
+country: 韓国
+year: 2024
+series: 韓国統計庁 将来世帯推計
+edition: null
+url: https://www.koreatimes.co.kr/business/banking-finance/20240912/more-than-6-out-of-10-korean-households-will-be-childless-in-2052
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

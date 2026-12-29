@@ -1,0 +1,20 @@
+id: costello-nature2020
+title: The future of food from the sea（Nature 588, 95–100）
+publisher: カリフォルニア大学サンタバーバラ校（UCSB）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2020
+series: null
+edition: null
+url: https://doi.org/10.1038/s41586-020-2616-y
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

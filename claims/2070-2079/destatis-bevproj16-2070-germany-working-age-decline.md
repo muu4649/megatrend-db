@@ -17,24 +17,14 @@ quantity:
   high: 45.3
   baseline: 2024年に5,120万人
 conditions: 出生率と平均寿命は中程度。幅は純移民の低位・高位による。高齢者の扶養の比（20〜66歳100人あたりの67歳以上）は最良で43、出生率と純移民が低いままなら61
-scenario: null
 trend_keys: [labor-shortage, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [少ない働き手で生産と公共サービスを保つ仕組み, 高齢の働き手と移民の技能の活用]
 functions: [automate-labor, learn-transfer-skill, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: By 2035, one quarter of Germany's population will be aged 67 or over（Press release No. 446、16th coordinated population projection）
-  publisher: ドイツ連邦統計局（Destatis）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2025
-  series: Destatis 調整人口推計（Koordinierte Bevölkerungsvorausberechnung）
-  url: https://www.destatis.de/EN/Press/2025/12/PE25_446_12.html
-  accessed: 2026-12-11
-  language: en
+source_id: destatis-bevproj16
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

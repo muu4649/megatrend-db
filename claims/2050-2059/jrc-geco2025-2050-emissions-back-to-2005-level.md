@@ -12,24 +12,14 @@ domain: [環境]
 direction: 減少
 quantity: null
 conditions: 現行の法制化された政策のシナリオ。各国の新しい削減目標（NDC）には野心の引き上げが見られないとされる。追加の政策があれば変わる
-scenario: null
 trend_keys: [carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [削減の遅れを補う追加の政策と技術, 気候の変化への適応]
 functions: [carbon-capture, climate-adapt, energy-generate]
 tech_domains: [水処理・環境, 防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: Global Energy and Climate Outlook 2025（GECO 2025）
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2026
-  series: JRC Global Energy and Climate Outlook（GECO）
-  url: https://joint-research-centre.ec.europa.eu/scientific-activities/global-energy-and-climate-outlook/geco-2025_en
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-geco2025
+scenario_id: main
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

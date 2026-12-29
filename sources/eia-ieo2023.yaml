@@ -1,0 +1,20 @@
+id: eia-ieo2023
+title: International Energy Outlook 2023（IEO2023）
+publisher: 米国エネルギー情報局（EIA）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2023
+series: EIA International Energy Outlook
+edition: null
+url: https://www.eia.gov/outlooks/ieo/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: 2052
   baseline: 2020年までの観測の昇温は1.17℃。中位の経路（SSP2-4.5）では中央値2052年
 conditions: 高排出の経路（SSP5-8.5）での、第6期結合モデル相互比較計画（CMIP6）の気候モデルの計算の中央値。25年の幅でならした気温で判定。モデルを気候感度で選り分けたとは書いていない
-scenario: null
 trend_keys: [climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [熱波に耐える都市・建物の冷却と暑さの対策, 高温と干ばつに強い作物と水の確保, 送電・交通の設備の高温への備え]
 functions: [climate-adapt, heat-manage, disaster-protect]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: "Analysis: When might the world exceed 1.5C and 2C of global warming?"
-  publisher: カーボン・ブリーフ（Carbon Brief）
-  publisher_type: シンクタンク
-  region: 欧州
-  country: 英国
-  year: 2020
-  series: null
-  url: https://www.carbonbrief.org/analysis-when-might-the-world-exceed-1-5c-and-2c-of-global-warming/
-  accessed: 2026-12-11
-  language: en
+source_id: carbonbrief2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

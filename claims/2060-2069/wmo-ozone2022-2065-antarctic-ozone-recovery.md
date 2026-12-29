@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: モントリオール議定書の規制が守られ続ける前提。回復の時期は温室効果ガスの道筋によって変わる
-scenario: null
 trend_keys: [ozone-layer-recovery, pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: [オゾン層破壊物質と代替フロンの排出の監視, 温暖化の効果の小さい冷媒・発泡剤への置き換え]
 functions: [sense-measure, material-substitute]
 tech_domains: [センサ・計測, 材料・化学]
-source:
-  title: "Scientific Assessment of Ozone Depletion: 2022, Executive Summary (GAW Report No. 278)"
-  publisher: 世界気象機関（WMO）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: Scientific Assessment of Ozone Depletion
-  url: https://csl.noaa.gov/assessments/ozone/2022/executivesummary/
-  accessed: 2026-12-11
-  language: en
+source_id: wmo-ozone2022
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

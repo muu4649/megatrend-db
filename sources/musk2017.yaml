@@ -1,0 +1,20 @@
+id: musk2017
+title: Elon Musk's SpaceX Mars Plan Published in Scientific Journal（Musk の論文 Making Humans a Multi-Planetary Species の報道）
+publisher: Elon Musk（SpaceX）
+publisher_type: 企業
+region: 米国
+country: null
+year: 2017
+series: null
+edition: null
+url: https://fortune.com/2017/06/15/elon-musk-spacex-mars-colony-paper/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

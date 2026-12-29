@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 既存の建物の改修を技術的・経済的な潜在量まで進めるシナリオ。改修の率が年に1‰上がるごとに、世界の新築は年に1億2,300万m²減る
-scenario: 全球建物ストックモデル（GLOBUS）の「技術的・経済的な潜在量」シナリオ
 trend_keys: [material-use-growth, circular-economy]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [既存の建物の省エネ改修と長寿命化, 新築の規模を需要から計画する仕組み, 再生できる低炭素の建材とプレハブの工法]
 functions: [repair-disassemble, structure-durable, energy-efficiency, material-recover]
 tech_domains: [建設・土木・都市, 材料・化学]
-source:
-  title: "Estimation of global building stocks by 2070: Unlocking renovation potential"
-  publisher: ローレンス・バークレー国立研究所（LBNL）
-  publisher_type: 公的研究機関
-  region: 米国
-  country: null
-  year: 2024
-  series: null
-  url: https://arxiv.org/abs/2406.04074
-  accessed: 2026-12-11
-  language: en
+source_id: lbnl-globus2024
+scenario_id: tech-econ-potential
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

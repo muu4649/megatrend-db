@@ -1,0 +1,20 @@
+id: who-ageing
+title: Ageing and health（ファクトシート、2025年10月1日）
+publisher: 世界保健機関（WHO）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: WHO Fact sheets
+edition: null
+url: https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

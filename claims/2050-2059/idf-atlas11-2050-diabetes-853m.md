@@ -17,24 +17,14 @@ quantity:
   high: 856
   baseline: 2024年に5億8,900万人（有病率11.11%）。2050年の有病率は12.96%
 conditions: 215の国と地域、246の調査（2005〜2024年）から年齢・性・都市と農村別の有病率を推計した国際糖尿病連合の第11版の推計
-scenario: null
 trend_keys: [chronic-disease-burden]
 stance: 支持
 trend_keys_proposed: []
 needs: [中所得国と都市での糖尿病の検診と管理, 高齢の糖尿病の人の合併症の管理, 血糖の測定と治療薬の安定した供給]
 functions: [diagnose, treat-prevent, sense-measure]
 tech_domains: [医療機器・診断, 医薬・バイオ, センサ・計測]
-source:
-  title: "11th edition of the IDF Diabetes Atlas: global, regional, and national diabetes prevalence estimates for 2024 and projections for 2050"
-  publisher: 国際糖尿病連合（IDF）、The Lancet Diabetes & Endocrinology
-  publisher_type: 学術
-  region: 国際
-  country: null
-  year: 2025
-  series: IDF Diabetes Atlas
-  url: https://pubmed.ncbi.nlm.nih.gov/41412135/
-  accessed: 2026-12-10
-  language: en
+source_id: idf-atlas11
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

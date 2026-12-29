@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: 自社の事業と購入した電力による排出が対象。2030年までに毎年の排出より多くの炭素を取り除く「カーボンネガティブ」を達成することが前段
-scenario: null
 trend_keys: [carbon-neutrality, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [大気から二酸化炭素を取り除く手段, 取り除いた炭素の量の検証]
 functions: [carbon-capture, sense-measure, ecosystem-restore]
 tech_domains: [水処理・環境, センサ・計測]
-source:
-  title: Microsoft will be carbon negative by 2030
-  publisher: マイクロソフト（Microsoft）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/
-  accessed: 2026-12-10
-  language: en
+source_id: microsoft2020
+scenario_id: plan
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

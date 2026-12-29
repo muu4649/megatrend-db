@@ -1,0 +1,20 @@
+id: fan-egycc2026
+title: Data centre energy demand projections within shared socioeconomic pathways（Energy and Climate Change, vol. 7, 100253, DOI 10.1016/j.egycc.2026.100253）
+publisher: Yee Van Fan・Charlie Wilson・George Kamiya・Alessio Mastrucci（オックスフォード大学、国際応用システム分析研究所（IIASA））
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2026
+series: null
+edition: null
+url: https://doi.org/10.1016/j.egycc.2026.100253
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: 3.4
   baseline: null
 conditions: 気候政策の野心と新しい技術への投資が大きく加速しない基準の道筋。経済と人口の伸び、化石燃料の価格、脱炭素の技術の費用の不確かさを確率で扱う。幅は可能性が高い（約3分の2の確率の）範囲で、可能性が非常に高い（90%の）範囲は2.1〜3.9℃
-scenario: RCO Baseline（Rhodium Climate Outlook 2026 の基準の道筋）
 trend_keys: [climate-warming, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [3℃近い世界を前提にした暑さと水への適応, 残る排出を大気から除く手段, 気候の危険を織り込んだ設備と保険の設計]
 functions: [climate-adapt, carbon-capture, exchange-value]
 tech_domains: [防災・気候適応, 水処理・環境, 金融・サービス・ビジネス方法]
-source:
-  title: "Rhodium Climate Outlook 2026: Probabilistic Global Emissions and Energy Baseline Projections"
-  publisher: ロジウム・グループ（Rhodium Group）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2026
-  series: Rhodium Climate Outlook
-  url: https://rhg.com/research/rhodium-climate-outlook-2026/
-  accessed: 2026-12-14
-  language: en
+source_id: rhg-rco2026
+scenario_id: baseline
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

@@ -3,7 +3,7 @@ id: iea-rail2019-2050-base-freight-activity-triples
 title: 基準シナリオでは、世界の貨物の輸送量は2050年に2017年の約3倍の400兆トンキロ超になる
 title_en: In the IEA Base Scenario, global freight activity across all modes roughly triples from 2017 to more than 400 trillion tonne-km in 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2017, 2050]
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年の約3倍
 conditions: 建設中・計画中の鉄道の事業だけを織り込み、鉄道に新たな政策の重点を置かない基準シナリオ。貨物の輸送量は世界の国内総生産（GDP）の伸びにほぼ沿って増えると置く
-scenario: IEA「The Future of Rail」の基準シナリオ（Base Scenario）
 trend_keys: [transport-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [貨物の輸送力の増強, 道路の貨物と海運の低排出化, 物流の効率化]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: "The Future of Rail: Opportunities for energy and the environment"
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rail2019
+scenario_id: base
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

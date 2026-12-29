@@ -17,24 +17,14 @@ quantity:
   high: 82
   baseline: 10年以内は19〜34%、15年以内は39〜62%、30年以内は77〜92%
 conditions: 2024年の時点で、RSA-2048 の暗号を24時間以内に破れる量子計算機の実現の見込みを32人の専門家が幅で答えたもの。幅の下限で平均したのが悲観、上限で平均したのが楽観の解釈
-scenario: null
 trend_keys: [quantum, cyber-security]
 stance: 支持
 trend_keys_proposed: []
 needs: [耐量子暗号への移行, 長く守るべき記録の暗号の付け替え, 量子誤り訂正の実証]
 functions: [secure-info, compute]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: Quantum Threat Timeline Report 2024 - Executive Summary
-  publisher: グローバル・リスク・インスティテュート（GRI）
-  publisher_type: シンクタンク
-  region: その他
-  country: カナダ
-  year: 2024
-  series: Quantum Threat Timeline Report
-  url: https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf/
-  accessed: 2026-12-10
-  language: en
+source_id: gri-qttr2024
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

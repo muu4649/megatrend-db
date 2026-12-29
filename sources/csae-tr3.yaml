@@ -1,0 +1,24 @@
+id: csae-tr3
+title: 《节能与新能源汽车技术路线图3.0》の発表を伝える中央テレビ（央視新聞）の記事（環球網の転載）
+publisher: 中国汽車工程学会（China SAE）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2025
+series: 节能与新能源汽车技术路线图
+edition: null
+url: https://china.huanqiu.com/article/4OqH1N7Whb0
+other_urls:
+- https://www.stdaily.com/web/gdxw/2025-10/23/content_419647.html
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標
+- id: view
+  type: 見立て
+  name: 見立て

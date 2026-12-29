@@ -12,24 +12,17 @@ domain: [価値観, 社会]
 direction: 分岐
 quantity: null
 conditions: 無条件（政府やエリートなど既存の制度への信頼が下がり、ソーシャルメディアが集団の結びつきを強める前提の分析。2040年の数値は示さない）
-scenario: null
 trend_keys: [values-shift, democracy-governance, secularization]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [集団ごとに異なる価値観に合わせた製品とサービス, 偽情報を見分けて情報の信頼を保つ仕組み, 分断を越えて合意をつくる対話の場]
 functions: [govern-trust, connect-people, secure-info]
 tech_domains: [通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
+source_id: nic-gt2040
+scenario_id: expert
+locator:
   title: 'Global Trends 2040: A More Contested World - Emerging Dynamics: Societal Dynamics'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/societal-dynamics
-  accessed: 2026-12-14
-  language: en
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

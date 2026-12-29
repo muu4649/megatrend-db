@@ -1,0 +1,20 @@
+id: wb-mineralsclimate2020
+title: Mineral Production to Soar as Demand for Clean Energy Increases（Minerals for Climate Action の発表）
+publisher: 世界銀行（World Bank）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: null
+edition: null
+url: https://www.worldbank.org/en/news/press-release/2020/05/11/mineral-production-to-soar-as-demand-for-clean-energy-increases
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: below2c
+  type: 目標への道筋
+  name: World Bank Minerals for Climate Action の2℃未満のシナリオ

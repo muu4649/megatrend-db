@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 最終エネルギーに占める電気の割合は今の21%から2045年に33%へ上がる
 conditions: DNV のエネルギー体系のモデルによる「最も起こりそうな」道筋。電力の需要はエネルギー全体の需要より速く伸びる
-scenario: null
 trend_keys: [electricity-demand-growth, compute-demand-growth, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [発電と送配電の設備の増強, データセンターと電気自動車の電力の確保, 電化に合わせた蓄電]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: Energy Transition Outlook 2026
-  publisher: DNV
-  publisher_type: 企業
-  region: 欧州
-  country: ノルウェー
-  year: 2026
-  series: DNV Energy Transition Outlook
-  url: https://www.dnv.com/energy-transition-outlook/2026/
-  accessed: 2026-12-11
-  language: en
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

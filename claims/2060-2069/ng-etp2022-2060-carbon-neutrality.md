@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年のエネルギー由来の排出は88.6Mt（二酸化炭素換算）
 conditions: 資金・社会・技術の要件を満たす前提。当初の2050年から、より現実的な年として2060年に改めた国の目標
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [電化と送電網の拡充, 薪や炭に代わる清潔な調理, 再生可能エネルギーへの投資の資金]
 functions: [energy-generate, energy-transmit, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス]
-source:
-  title: Nigeria Energy Transition Plan（ETP 2022）公式サイト
-  publisher: ナイジェリア連邦政府（FGN）
-  publisher_type: 政府
-  region: その他
-  country: ナイジェリア
-  year: 2022
-  series: null
-  url: https://energytransition.gov.ng/
-  accessed: 2026-12-11
-  language: en
+source_id: ng-etp2022
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

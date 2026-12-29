@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 出現
 quantity: null
 conditions: データの増加で生成AIの開発が速まる前提。報告は未来を予測するものではなく、主な傾向と2040年に向けた不確実性を示すと断っている
-scenario: null
 trend_keys: [ai-diffusion, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [人とAIが一緒に働く仕事の設計, AIを使いこなす技能の学び直し, AIの信頼性を確かめる仕組みと規制]
 functions: [decide-autonomy, connect-people, learn-transfer-skill, govern-trust]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: "Global Trends to 2040: Choosing Europe's Future"
-  publisher: 欧州戦略・政策分析システム（ESPAS）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: ESPAS Global Trends Report
-  url: https://www.eeas.europa.eu/sites/default/files/documents/2024/2024%20ESPAS%20Global%20Trends%20to%202040%20Choosing%20Europe%27s%20Future.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: espas2024
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

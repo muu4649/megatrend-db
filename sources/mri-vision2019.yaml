@@ -1,0 +1,20 @@
+id: mri-vision2019
+title: 未来社会構想2050を発表
+publisher: 三菱総合研究所（MRI）
+publisher_type: シンクタンク
+region: 日本
+country: null
+year: 2019
+series: MRI 未来社会構想
+edition: null
+url: https://www.mri.co.jp/knowledge/insight/ecovision/20191011.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

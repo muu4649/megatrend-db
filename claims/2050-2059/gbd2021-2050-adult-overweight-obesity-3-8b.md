@@ -17,24 +17,14 @@ quantity:
   high: 4.04
   baseline: 2021年に男性10.0億人・女性11.1億人（成人の45.1%）
 conditions: 参照シナリオ（過去の傾向が続き、有効な介入が無い前提）。うち肥満は約19.5億人（16.4億〜21.3億人）で、25歳以上の約3人に1人
-scenario: null
 trend_keys: [chronic-disease-burden]
 stance: 支持
 trend_keys_proposed: []
 needs: [肥満症の治療薬と治療の継続, 肥満に伴う糖尿病・心血管疾患・関節の病気への対応]
 functions: [treat-prevent, diagnose, extend-healthspan]
 tech_domains: [医薬・バイオ, 医療機器・診断, 農業・食品]
-source:
-  title: "Global, regional, and national prevalence of adult overweight and obesity, 1990-2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2025
-  series: 'Global Burden of Disease Study（GBD 2021 Adult BMI Collaborators、The Lancet）'
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11920007/
-  accessed: 2026-12-10
-  language: en
+source_id: gbd2021-obesity2025
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

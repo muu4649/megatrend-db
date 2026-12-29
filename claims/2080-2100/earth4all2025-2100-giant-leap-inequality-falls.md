@@ -12,24 +12,14 @@ domain: [社会, 価値観]
 direction: 転換
 quantity: null
 conditions: 累進課税と所得の移転による格差の縮小、低・中所得国の急速な貧困削減、女性の地位の向上などの5つの大転換を2020年代から進める場合
-scenario: "Earth4All の 2 つのシナリオの一つ「Giant Leap（GL）」"
 trend_keys: [inequality, values-shift]
 stance: 反対
 trend_keys_proposed: []
 needs: [所得の再分配と社会保障の仕組み, 低・中所得国の教育と保健]
 functions: [exchange-value, govern-trust, learn-transfer-skill]
 tech_domains: [金融・サービス・ビジネス方法]
-source:
-  title: "The Earth4All scenarios: human wellbeing on a finite planet towards 2100 (Global Sustainability, 8, e22)"
-  publisher: Earth4All（ローマクラブ）
-  publisher_type: 学術
-  region: 欧州
-  country: ノルウェー
-  year: 2025
-  series: Earth for All（ローマクラブ）
-  url: https://www.cambridge.org/core/journals/global-sustainability/article/earth4all-scenarios-human-wellbeing-on-a-finite-planet-towards-2100/72AA234348FD84005D03365524560288
-  accessed: 2026-12-10
-  language: en
+source_id: earth4all2025
+scenario_id: giant-leap
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

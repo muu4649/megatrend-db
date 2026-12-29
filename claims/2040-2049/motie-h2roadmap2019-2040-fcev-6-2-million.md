@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2018年に累計2,000台、水素ステーションは14か所
 conditions: 2019年1月の「水素経済活性化ロードマップ」の目標。水素車の世界市場で首位を取る前提。実現を約束するものではない
-scenario: null
 trend_keys: [hydrogen, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [燃料電池車の量産と輸出, 水素ステーションの全国の網, 水素で走るバス・タクシー・トラック]
 functions: [move-transport, energy-store]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 세계 최고수준의 수소경제 선도국가로 도약（世界最高水準の水素経済の先導国家へ飛躍。政府が「水素経済活性化ロードマップ」を発表）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2019
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/161262/view
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2roadmap2019
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

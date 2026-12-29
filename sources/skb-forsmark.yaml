@@ -1,0 +1,20 @@
+id: skb-forsmark
+title: The Spent Fuel Repository（SKB の公式サイト、2025年6月17日に最終確認）
+publisher: スウェーデン核燃料・廃棄物管理会社（SKB）
+publisher_type: 企業
+region: 欧州
+country: スウェーデン
+year: 2025
+series: null
+edition: null
+url: https://www.skb.com/future-projects/the-spent-fuel-repository/
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

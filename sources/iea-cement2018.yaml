@@ -1,0 +1,24 @@
+id: iea-cement2018
+title: 'Technology Roadmap: Low-Carbon Transition in the Cement Industry'
+publisher: 国際エネルギー機関（IEA）・持続可能な開発のための世界経済人会議（WBCSD）セメント持続可能性イニシアティブ
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2018
+series: IEA Technology Roadmap
+edition: null
+url: https://www.iea.org/files/cbaa3da1-fd61-4c2a-8719-31538f59b54f/TechnologyRoadmapLowCarbonTransitionintheCementIndustry.pdf
+other_urls:
+- https://www.iea.org/reports/technology-roadmap-low-carbon-transition-in-the-cement-industry
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: 2ds
+  type: 目標への道筋
+  name: 'IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の 2℃ シナリオ（2 Degrees Scenario, 2DS）'
+- id: rts
+  type: 現行政策
+  name: 'IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の基準技術シナリオ（Reference Technology Scenario, RTS）'

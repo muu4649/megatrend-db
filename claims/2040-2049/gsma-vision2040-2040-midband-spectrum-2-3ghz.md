@@ -17,24 +17,14 @@ quantity:
   high: 3
   baseline: '多くの国で今の移動通信向けの中帯域は約1GHz'
 conditions: '都市の人口と通信量の需要の予測をもとに、需要の低・中・高の想定と網の作りの複数の前提を組み合わせた推計。通信量が増える時期の前後のずれを見込んで2035〜2040年の幅で示す。ミリ波は密な都市の通信量の5〜10%を担うと置く'
-scenario: null
 trend_keys: [connectivity]
 stance: 支持
 trend_keys_proposed: []
 needs: ['中帯域（1〜10GHz）の周波数の割り当て', '都市部の網の混雑の解消', '周波数の共用の仕組み']
 functions: [communicate, connect-people]
 tech_domains: [通信・ネットワーク]
-source:
-  title: '6G mobile networks will need up to three times today''s spectrum to meet surging data demands, new GSMA report shows（報告書は Vision 2040: Spectrum for the Future of Mobile Connectivity）'
-  publisher: 移動通信の事業者の業界団体（GSMA）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2025
-  series: 'GSMA Vision 2040'
-  url: https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows/
-  accessed: 2026-12-10
-  language: en
+source_id: gsma-vision2040
+scenario_id: main
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

@@ -1,0 +1,26 @@
+id: iea-weo2025
+title: World Energy Outlook 2025 - Executive Summary
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: IEA World Energy Outlook
+edition: null
+url: https://www.iea.org/reports/world-energy-outlook-2025/executive-summary
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: cps
+  type: 現行政策
+  name: IEA World Energy Outlook 2025 の現行政策シナリオ（Current Policies Scenario, CPS）
+- id: nze
+  type: 目標への道筋
+  name: IEA World Energy Outlook 2025 の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）
+- id: steps
+  type: 現行政策
+  name: IEA World Energy Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）

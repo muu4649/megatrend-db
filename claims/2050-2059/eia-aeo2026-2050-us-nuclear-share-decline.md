@@ -17,24 +17,14 @@ quantity:
   high: 15
   baseline: 2025年は17%
 conditions: 2025年12月時点の法律と規制を前提にした全ケース。原子力の発電量が大きく増えるのは、天然ガスの価格が上がり2040年代に新設が経済的になる「石油・ガスの供給が少ない」ケースだけ。政府の400GWの目標はモデルの予測には入っていない
-scenario: null
 trend_keys: [nuclear-fission, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [既存の原子炉の長期運転と保守, 新設の原子炉の建設費の引き下げ]
 functions: [energy-generate, structure-durable]
 tech_domains: [原子力・核融合]
-source:
-  title: Annual Energy Outlook 2026（AEO2026）Narrative
-  publisher: 米国エネルギー情報局（EIA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: EIA Annual Energy Outlook
-  url: https://www.eia.gov/outlooks/aeo/narrative/
-  accessed: 2026-12-10
-  language: en
+source_id: eia-aeo2026
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

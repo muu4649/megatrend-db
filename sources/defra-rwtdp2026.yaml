@@ -1,0 +1,23 @@
+id: defra-rwtdp2026
+title: Residual waste reduction Environment Act target delivery plan
+publisher: 英国環境・食料・農村地域省（Defra）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2026
+series: null
+edition: null
+url: https://www.gov.uk/government/publications/residual-waste-reduction-environment-act-target-delivery-plan/residual-waste-reduction-environment-act-target-delivery-plan
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標
+- id: bau
+  type: 現行政策
+  name: 新しい政策が無い場合（BAU）・収集と包装の改革だけの場合

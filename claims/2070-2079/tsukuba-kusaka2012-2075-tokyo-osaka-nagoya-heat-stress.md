@@ -17,24 +17,14 @@ quantity:
   high: 67
   baseline: 2000年代は30%。8月の平均気温の上昇は約2.3℃
 conditions: 3つの全球気候モデルを、都市の効果を入れた3km格子の領域気候モデルで細かくした計算の平均。計算の間の差は0.8〜1.2℃
-scenario: null
 trend_keys: [heat-exposure, climate-warming, cooling-demand]
 stance: 支持
 trend_keys_proposed: []
 needs: [都市の暑さを和らげるまちづくり, 熱中症を防ぐ屋外の作業と運動の見直し, 夜間の冷房の電力]
 functions: [heat-manage, climate-adapt, energy-efficiency, sense-measure]
 tech_domains: [防災・気候適応, 建設・土木・都市, センサ・計測]
-source:
-  title: "Urban Climate Projection by the WRF Model at 3-km Horizontal Grid Increment: Dynamical Downscaling and Predicting Heat Stress in the 2070's August for Tokyo, Osaka, and Nagoya Metropolises"
-  publisher: 筑波大学（筑波大）
-  publisher_type: 学術
-  region: 日本
-  country: null
-  year: 2012
-  series: null
-  url: https://www.jstage.jst.go.jp/article/jmsj/90B/0/90B_2012-B04/_article
-  accessed: 2026-12-11
-  language: en
+source_id: tsukuba-kusaka2012
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

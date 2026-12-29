@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2500年は612秒（経度で2.6度）
 conditions: 2005年を起点にした誤差の模型（Huber 2000）による推定。2150年より後のΔTは −20＋32u²（u＝(年−1820)/100）の放物線で外挿する
-scenario: null
 trend_keys: [calendar-time, astronomical-events]
 stance: 支持
 trend_keys_proposed: []
 needs: [地球の自転の継続的な観測, 原子時と天文の時刻の差を扱う長期の仕組み]
 functions: [time-position, sense-measure]
 tech_domains: [センサ・計測]
-source:
-  title: Uncertainty in Delta T（Five Millennium Canon of Solar Eclipses より）
-  publisher: 航空宇宙局 ゴダード宇宙飛行センター（NASA GSFC）、Fred Espenak・Jean Meeus
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2007
-  series: NASA Eclipse Web Site
-  url: https://eclipse.gsfc.nasa.gov/SEhelp/uncertainty2004.html
-  accessed: 2026-12-10
-  language: en
+source_id: nasa-eclipse-deltat
+scenario_id: main
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

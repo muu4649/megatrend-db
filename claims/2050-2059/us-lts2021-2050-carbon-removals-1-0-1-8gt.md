@@ -17,24 +17,14 @@ quantity:
   high: 1800
   baseline: 2019年の土地の正味の吸収は8億1,300万トン CO2 換算（経済全体の排出の約12.4%を相殺）
 conditions: 2050年に実質ゼロに届く道筋のうち、除去を低・中・高の3段で置いたもの。土地の吸収は土地利用のモデルで推計し、除去の技術の量は文献からありうる水準を置いた。直接空気回収とBECCSは大規模な実証がまだ無い前提での想定
-scenario: 米国の長期戦略（LTS）の2050年実質ゼロの道筋（除去の低・中・高のケース）
 trend_keys: [carbon-dioxide-removal, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [直接空気回収とBECCSの実証と規模の拡大, 二酸化炭素の地中貯留と漏れの監視, 森林と農地の吸収の計測と検証]
 functions: [carbon-capture, ecosystem-restore, sense-measure]
 tech_domains: [水処理・環境, 農業・食品, センサ・計測]
-source:
-  title: "The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050"
-  publisher: 米国国務省・大統領府（DOS・EOP）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://unfccc.int/sites/default/files/resource/US-LongTermStrategy-2021.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: us-lts2021
+scenario_id: nz2050-removal
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

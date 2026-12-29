@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在の約14億人。生産年齢人口は2014年のピークの約5分の1の2.1億人へ
 conditions: 合計特殊出生率が今後10年で0.88まで下がり、2050年までに1.0へ緩やかに戻ってその後は横ばい
-scenario: 上海社会科学院の研究チームの人口推計の低位シナリオ（中位シナリオは出生率が1.3へ戻る想定）
 trend_keys: [china-trajectory, population-decline-developed, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [働き手の大幅な減少を補う省人化, 高齢者を支える介護と医療, 縮む地域の社会基盤の維持]
 functions: [automate-labor, assist-body, extend-healthspan]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: China's population could more than halve by 2100（The Conversation の記事を Phys.org が転載。上海社会科学院とビクトリア大学 政策研究センターの研究チームの推計）
-  publisher: 上海社会科学院（SASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://phys.org/news/2024-01-china-population-halve.html
-  accessed: 2026-12-10
-  language: en
+source_id: sass2024
+scenario_id: low
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

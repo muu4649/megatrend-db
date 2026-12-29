@@ -3,7 +3,7 @@ id: wb-groundswell2021-2050-216m-internal-climate-migrants
 title: 気候変動により2050年までに6地域で最大2億1600万人が国内での移住を迫られる
 title_en: Climate change could force up to 216 million people in six world regions to migrate within their own countries by 2050
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2030, 2050]
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 移住の多発地域は早ければ2030年に現れ、2050年に向けて広がる
 conditions: 排出削減と、環境に配慮し包摂的で強靱な開発への支援を急がない場合の推計。即時の協調した対策があれば規模を最大8割減らせる
-scenario: World Bank Groundswell Part 2（2021）の対策を急がない場合の推計（6地域）
 trend_keys: [migration, climate-warming, africa-population-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [移住者を受け入れる都市の住まい・水・雇用, 移住の元になる地域での水不足と不作への適応]
 functions: [climate-adapt, water-supply, food-produce]
 tech_domains: [防災・気候適応, 農業・食品, 建設・土木・都市]
-source:
-  title: 'Climate Change Could Force 216 Million People to Migrate Within Their Own Countries by 2050 (Groundswell Part 2 press release)'
-  publisher: 世界銀行（World Bank）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: World Bank Groundswell
-  url: https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050
-  accessed: 2026-12-10
-  language: en
+source_id: wb-groundswell2021
+scenario_id: pessimistic
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 転換
 quantity: null
 conditions: 中国工程院と国家自然科学基金委員会の「中国工程科技 2040 発展戦略研究」が、2040 年までに実現が見込まれるとした 9 つの総合的な将来像（愿景）の一つ。研究組の描く像で、政府が決めた計画ではない。無人工場の数や業種の範囲は示されていない
-scenario: null
 trend_keys: [automation-robotics, labor-shortage, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [超高齢社会での製造の人手の不足への対応, 柔軟に品種を切り替えられる生産, 製造の自律の判断]
 functions: [automate-labor, decide-autonomy, manufacture-precise]
 tech_domains: [ロボット・自動化, 製造・加工, 計算・AI・ソフトウェア]
-source:
-  title: 愿景驱动的中国工程科技2040发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/1160105489537229114
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-vision2040
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

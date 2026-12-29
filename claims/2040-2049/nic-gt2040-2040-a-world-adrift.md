@@ -12,24 +12,17 @@ domain: [政治, 経済]
 direction: 減少
 quantity: null
 conditions: 先進国が債務・高齢化の費用・気候災害で成長を失い、分断と政治のまひに陥る。中国はアジアで影響力を広げるが世界を率いる意思を持たない
-scenario: A World Adrift（漂流する世界）。Global Trends 2040 の5つのシナリオの一つ
 trend_keys: [global-governance, democracy-governance, economic-power-shift]
 stance: 反対
 trend_keys_proposed: []
 needs: [各国ばらばらの気候災害への備え, サイバー攻撃・犯罪からの防御, 地域紛争への備え]
 functions: [climate-adapt, secure-info, defend-security]
 tech_domains: [建設・土木・都市, 防衛・安全保障, 計算・AI・ソフトウェア]
-source:
+source_id: nic-gt2040
+scenario_id: world-adrift
+locator:
   title: 'Global Trends 2040: A More Contested World - Scenario 2: A World Adrift'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/a-world-adrift
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

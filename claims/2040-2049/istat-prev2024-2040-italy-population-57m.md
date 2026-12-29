@@ -17,24 +17,14 @@ quantity:
   high: 58.1
   baseline: 2023 年に 5,900 万人。2050 年 5,480 万人、2080 年 4,610 万人
 conditions: 中位（mediano）の推計。low・high は 90% の信頼区間。地域別では北部は 2023 年の 2,740 万人から 2040 年に 2,770 万人とほぼ横ばい、中部は 1,170 万人から 1,140 万人、南部は 1,990 万人から 1,790 万人
-scenario: null
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が減る地域の医療・交通・学校の維持, 地域間の人の移動と働き手の確保]
 functions: [automate-labor, connect-people, assist-body]
 tech_domains: [ロボット・自動化, 通信・ネットワーク]
-source:
-  title: "Previsioni della popolazione residente e delle famiglie – Base 1/1/2023（Statistiche Report）"
-  publisher: イタリア国家統計局（ISTAT）
-  publisher_type: 政府
-  region: 欧州
-  country: イタリア
-  year: 2024
-  series: ISTAT 人口と世帯の推計
-  url: https://www.istat.it/wp-content/uploads/2024/07/Previsioni-popolazione-famiglie_2023.pdf
-  accessed: 2026-12-11
-  language: it
+source_id: istat-prev2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

@@ -1,0 +1,20 @@
+id: jma-ccj2025
+title: 日本の気候変動2025 ―大気と陸・海洋に関する観測・予測評価報告書― 概要版
+publisher: 文部科学省・気象庁
+publisher_type: 政府
+region: 日本
+country: null
+year: 2025
+series: 日本の気候変動
+edition: null
+url: https://www.data.jma.go.jp/cpdinfo/ccj/2025/pdf/cc2025_gaiyo.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 到達
 quantity: null
 conditions: 処分場の場所の選定の手続きを工程ごとに積み上げて所要の期間を見積もった場合。法律の期限は2031年。手続きの短縮の策は別に示されている
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [処分場が決まるまでの中間貯蔵の延長と安全の確保, 処分の場所の選定の手続きの短縮, 地層の調査と長期の安全の評価]
 functions: [preserve-record, structure-durable, sense-measure, govern-trust]
 tech_domains: [原子力・核融合, センサ・計測]
-source:
-  title: Unterstützung des BASE bei der Prozessanalyse des Standortauswahlverfahrens（PaSta）- Abschlussbericht（エコ研究所ほかによる報告。福音主義通信の報道）
-  publisher: ドイツ 連邦放射性廃棄物処分安全庁（BASE）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2024
-  series: null
-  url: https://www.evangelisch.de/inhalte/232606/07-08-2024/endlagersuche-verzoegert-sich-eventuell-bis-2074
-  accessed: 2026-12-11
-  language: de
+source_id: base-pasta2024
+scenario_id: main
 verification: 一部未検証
 collected_by: dec-2070-b
 updated: 2026-12-11

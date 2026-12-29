@@ -1,0 +1,20 @@
+id: undesa-pb167
+title: 'UN DESA Policy Brief No. 167: Leveraging population trends for a more sustainable and inclusive future: Insights from World Population Prospects 2024'
+publisher: 国連経済社会局 人口部（UN DESA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2024
+series: UN DESA Policy Brief
+edition: null
+url: https://desapublications.un.org/policy-briefs/un-desa-policy-brief-no-167-leveraging-population-trends-more-sustainable-and
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

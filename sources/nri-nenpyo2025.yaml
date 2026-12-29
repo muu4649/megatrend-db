@@ -1,0 +1,20 @@
+id: nri-nenpyo2025
+title: NRI未来年表 2025-2100
+publisher: 野村総合研究所（NRI）
+publisher_type: シンクタンク
+region: 日本
+country: null
+year: 2024
+series: NRI未来年表
+edition: null
+url: https://www.nri.com/jp/knowledge/publication/nenpyo_2025/files/000033181.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

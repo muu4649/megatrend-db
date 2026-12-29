@@ -1,0 +1,20 @@
+id: esabcc-advice2023
+title: Scientific advice for the determination of an EU-wide 2040 climate target and a greenhouse gas budget for 2030-2050
+publisher: 欧州気候変動に関する科学諮問委員会（ESABCC）
+publisher_type: 公的研究機関
+region: 欧州
+country: null
+year: 2023
+series: null
+edition: null
+url: https://climate-advisory-board.europa.eu/reports-and-publications/scientific-advice-for-the-determination-of-an-eu-wide-2040/scientific-advice-for-the-determination-of-an-eu-wide-2040-climate-target-and-a-greenhouse-gas-budget-for-2030-2050.pdf/@@display-file/file
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: filtered-36
+  type: 目標への道筋
+  name: 欧州気候変動に関する科学諮問委員会の実現可能な道筋（filtered scenarios、36本）

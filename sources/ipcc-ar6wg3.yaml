@@ -1,0 +1,20 @@
+id: ipcc-ar6wg3
+title: Climate Change 2022 - Mitigation of Climate Change, Summary for Policymakers
+publisher: 気候変動に関する政府間パネル（IPCC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2022
+series: IPCC Assessment Report
+edition: null
+url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ABC31CEA863CB6AD8FEB6911A872B321/9781009157933pre2_3-48.pdf/summary-for-policymakers.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: c3
+  type: 目標への道筋
+  name: 気候変動に関する政府間パネル（IPCC）第6次評価報告書 第3作業部会の区分 C3（2℃未満に67%超の確率で抑える経路、311本）

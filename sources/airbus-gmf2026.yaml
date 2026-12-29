@@ -1,0 +1,20 @@
+id: airbus-gmf2026
+title: Global Market Forecast 2026-2045
+publisher: エアバス（Airbus）
+publisher_type: 企業
+region: 欧州
+country: フランス
+year: 2026
+series: Airbus Global Market Forecast
+edition: null
+url: https://www.airbus.com/en/products-services/commercial-aircraft/global-market-forecast
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

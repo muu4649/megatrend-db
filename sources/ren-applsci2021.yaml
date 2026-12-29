@@ -1,0 +1,20 @@
+id: ren-applsci2021
+title: 'The Interaction between the LEO Satellite Constellation and the Space Debris Environment（Applied Sciences 11(20): 9490）'
+publisher: 中国科学院（CAS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2021
+series: Applied Sciences
+edition: null
+url: https://www.mdpi.com/2076-3417/11/20/9490
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

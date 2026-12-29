@@ -17,24 +17,14 @@ quantity:
   high: 3
   baseline: 持続可能な航空燃料の寄与は41%、従来型の機体・エンジンの改良は17%、運航の改善は8%
 conditions: 基準のシナリオ（最も起こりやすいとされる）。高位のシナリオでも新しい機体の技術による削減は2〜3%とされる。対象は欧州民間航空会議（ECAC）の加盟国の範囲
-scenario: null
 trend_keys: [mobility-transformation, hydrogen]
 stance: 反対
 trend_keys_proposed: []
 needs: [持続可能な航空燃料の大量の供給, 従来型の機体の燃費の改善]
 functions: [move-transport, energy-efficiency, material-substitute]
 tech_domains: [輸送機器・モビリティ, 材料・化学]
-source:
-  title: EUROCONTROL Aviation Outlook 2050
-  publisher: 欧州航空航法安全機構（EUROCONTROL）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2022
-  series: EUROCONTROL Aviation Outlook
-  url: https://www.eurocontrol.int/publication/eurocontrol-aviation-outlook-2050
-  accessed: 2026-12-10
-  language: en
+source_id: eurocontrol-ao2050
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

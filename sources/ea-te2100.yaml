@@ -1,0 +1,20 @@
+id: ea-te2100
+title: 'Managing future flood risk and Thames Barrier: Thames Estuary 2100'
+publisher: 英国環境庁（EA）
+publisher_type: 政府
+region: 欧州
+country: 英国
+year: 2025
+series: Thames Estuary 2100（TE2100）
+edition: null
+url: https://www.gov.uk/guidance/managing-future-flood-risk-and-thames-barrier-thames-estuary-2100
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

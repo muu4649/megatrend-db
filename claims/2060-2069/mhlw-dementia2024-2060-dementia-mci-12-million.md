@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年に443.2万人（高齢者の有病率12.3%）
 conditions: 2022年の4地域の悉皆調査で得た認知症と軽度認知障害（MCI）の性・年齢階級別の有病率が今後も一定と置き、将来推計人口に当てはめた場合
-scenario: null
 trend_keys: [chronic-disease-burden, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [認知機能の低下の早期発見と進行の抑制, 認知症の人の暮らしと意思決定の支援]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: 認知症および軽度認知障害（MCI）の高齢者数と有病率の将来推計
-  publisher: 厚生労働省（MHLW）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2024
-  series: null
-  url: https://www.mhlw.go.jp/content/001279920.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: mhlw-dementia2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

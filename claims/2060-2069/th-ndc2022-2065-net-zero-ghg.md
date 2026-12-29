@@ -12,24 +12,14 @@ domain: [環境]
 direction: 到達
 quantity: null
 conditions: 国の長期の目標。中間の2030年は成り行きの排出より30%、技術・資金・能力の十分な国際支援があれば40%減らす
-scenario: null
 trend_keys: [carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [送電網の容量の拡充, 再生可能エネルギーと省エネへの資金, 森林の吸収源の維持]
 functions: [energy-transmit, energy-generate, ecosystem-restore]
 tech_domains: [送配電・パワーエレクトロニクス, 発電・再生可能エネルギー]
-source:
-  title: Thailand's 2nd Updated Nationally Determined Contribution
-  publisher: タイ王国政府（RTG）
-  publisher_type: 政府
-  region: その他
-  country: タイ
-  year: 2022
-  series: null
-  url: https://unfccc.int/sites/default/files/NDC/2022-11/Thailand%202nd%20Updated%20NDC.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: th-ndc2022
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

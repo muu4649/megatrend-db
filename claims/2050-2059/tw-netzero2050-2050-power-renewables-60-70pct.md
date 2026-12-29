@@ -17,24 +17,14 @@ quantity:
   high: 70
   baseline: null
 conditions: 2050 年の電力需要を年平均 2±0.5% の伸びで 427.5〜573.1 TWh と想定。電化で電力需要が 50% 超増える前提
-scenario: null
 trend_keys: [energy-transition, electricity-demand-growth, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: [風力と太陽光の大量導入, 水素発電の燃料の調達, 送電網と蓄電の増強]
 functions: [energy-generate, energy-store, energy-transmit, carbon-capture]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Taiwan's Pathway to Net-Zero Emissions in 2050
-  publisher: 台湾 行政院 国家発展委員会（NDC）
-  publisher_type: 政府
-  region: その他
-  country: 台湾
-  year: 2022
-  series: null
-  url: https://service.cca.gov.tw/File/Get/climatetalks/zh-tw/IyH2o5o7djpwmTe
-  accessed: 2026-12-10
-  language: en
+source_id: tw-netzero2050
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

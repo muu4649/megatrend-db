@@ -1,0 +1,20 @@
+id: gpsgov
+title: GPS Week Number Rollover（GPS.gov、アーカイブ版）
+publisher: 宇宙を使う測位・航法・時刻の国家調整室（National Coordination Office for Space-Based PNT）
+publisher_type: 政府
+region: 米国
+country: null
+year: 2025
+series: GPS.gov
+edition: null
+url: https://archive.gps.gov/support/user/rollover/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

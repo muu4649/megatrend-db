@@ -12,24 +12,14 @@ domain: [経済, 技術]
 direction: 到達
 quantity: null
 conditions: 交通運輸部・国家発展改革委員会など9部門が2019年に出した「世界一流の港の建設に関する指導意見」の目標。途中の段階として2025年に重要な進展、2035年に主要な港が全体として世界一流の水準に達し、いくつかの拠点の港が世界一流になり、港のグリーン化と知能化で世界を先導するとする
-scenario: null
 trend_keys: [china-trajectory, automation-robotics, transport-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [港の荷役の自動化と知能化, 港の排出の削減と陸上からの電力の供給, 複数の港を一体で運営する港湾群の連携]
 functions: [move-transport, automate-labor, decide-autonomy, energy-efficiency]
 tech_domains: [ロボット・自動化, 輸送機器・モビリティ, 計算・AI・ソフトウェア]
-source:
-  title: 关于建设世界一流港口的指导意见（中国日報「每日一词∣世界一流港口 world-class ports」による）
-  publisher: 交通運輸部・国家発展改革委員会など9部門（交通运输部等九部门）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: https://cn.chinadaily.com.cn/a/201911/17/WS5dd1ee04a31099ab995ec625.html
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-worldclassports2019
+scenario_id: plan
 verification: 一部未検証
 collected_by: logi-a
 updated: 2026-12-10

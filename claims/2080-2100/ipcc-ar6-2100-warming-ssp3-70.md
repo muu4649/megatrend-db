@@ -17,24 +17,14 @@ quantity:
   high: 4.6
   baseline: 2041〜2060年に2.1°C
 conditions: 温室効果ガスの排出が多い水準で推移する経路。幅は可能性が非常に高い範囲
-scenario: SSP3-7.0（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が多いもの）
 trend_keys: [climate-warming, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [洪水・干ばつ・熱波への大規模な適応, 気候に合わせた食料生産の転換, 水資源の確保]
 functions: [climate-adapt, disaster-protect, food-produce, water-supply]
 tech_domains: [防災・気候適応, 農業・食品, 水処理・環境]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: ssp370
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

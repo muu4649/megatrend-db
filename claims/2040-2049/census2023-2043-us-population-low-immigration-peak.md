@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2100年は319百万人。中位推計のピークは2080年の約370百万人
 conditions: 国際移動（純移入）を中位より少なく置いた別系列。出生・死亡の仮定は中位推計と同じ。米国の人口についての見通し
-scenario: 低移民シナリオ（Low-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口減少に入る地域での労働力の確保, 高齢化する人口への医療・介護]
 functions: [automate-labor, assist-body]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: low-immigration
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

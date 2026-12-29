@@ -17,24 +17,14 @@ quantity:
   high: 1.8
   baseline: 2041〜2060年に1.6°C
 conditions: 温室効果ガスの排出が非常に少なく、二酸化炭素の排出が2050年ごろに実質ゼロとなり、その後は実質マイナスになる経路。幅は可能性が非常に高い範囲
-scenario: SSP1-1.9（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が非常に少ないもの）
 trend_keys: [climate-warming, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [二酸化炭素の排出の早期の実質ゼロ, 大気中の二酸化炭素の除去, 1.5°C前後の温暖化への適応]
 functions: [carbon-capture, energy-generate, climate-adapt]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 防災・気候適応]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: ssp119
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

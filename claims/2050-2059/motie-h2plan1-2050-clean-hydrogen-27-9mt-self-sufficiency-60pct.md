@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: クリーン水素の比率・自給率は2020年に0%・0%、2030年に75%・34%、2050年に100%・60%
 conditions: 2021年11月の「第1次水素経済履行基本計画」の目標。自給率には国内の生産と、韓国の技術・資本で海外につくる生産を含む。グリーン水素は2050年に300万トン・1kg当たり2,500ウォン、ブルー水素は200万トンを国内で生産し、海外に40の水素の供給網を持つ前提
-scenario: null
 trend_keys: [hydrogen, hydrogen-trade, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [再生可能エネルギーと結んだ大規模な水電解, 二酸化炭素の地中貯留と組み合わせたブルー水素の製造, 海外の水素の生産拠点と輸入の船・受け入れの基地]
 functions: [energy-store, carbon-capture, resource-secure, energy-transmit]
 tech_domains: [蓄電・電池・水素, 水処理・環境]
-source:
-  title: 김부겸 국무총리, ｢제1차 수소경제 이행 기본계획｣ 등 청정수소경제로의 대전환 위한 청사진 제시（首相が「第1次水素経済履行基本計画」などクリーン水素経済への大転換の青写真を提示。第4回水素経済委員会の報道資料）
-  publisher: 産業通商資源部（MOTIE）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2021
-  series: 韓国 水素経済の計画
-  url: https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ae89837800060ec6a6b8a7ff68620508/778bdbf5db9ced7c8fd52756c00bf0cd
-  accessed: 2026-12-10
-  language: ko
+source_id: motie-h2plan1
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-b
 updated: 2026-12-10

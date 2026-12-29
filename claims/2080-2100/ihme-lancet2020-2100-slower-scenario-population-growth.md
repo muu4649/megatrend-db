@@ -17,24 +17,14 @@ quantity:
   high: 17.7
   baseline: 参照シナリオでは2100年に8.79十億人
 conditions: 女性の教育の到達度と避妊の需要の充足の改善が過去の傾向より遅い場合。2100年の世界の合計特殊出生率は2.59
-scenario: IHME 人口シナリオ（2020）の「slower met need and education」シナリオ
 trend_keys: [population-peak, africa-population-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [増え続ける人口への食料と水の供給, 都市の住まいと社会基盤の整備]
 functions: [food-produce, water-supply, structure-durable]
 tech_domains: [農業・食品, 水処理・環境, 建設・土木・都市]
-source:
-  title: "Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study"
-  publisher: ワシントン大学 保健指標評価研究所（IHME）
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2020
-  series: Global Burden of Disease Study
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
-  accessed: 2026-12-10
-  language: en
+source_id: ihme-lancet2020
+scenario_id: slower-sdg
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

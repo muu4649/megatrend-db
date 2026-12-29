@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
 conditions: 第12回デルファイ調査の2回目の回答の集計（都市・建築・土木・交通分野）。超長期に水を止める材料の開発が前提
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [放射性廃棄物の地層処分, 超長期に性能を保つ遮水の材料]
 functions: [pollutant-remove, structure-durable, preserve-record]
 tech_domains: [原子力・核融合, 建設・土木・都市, 材料・化学]
-source:
-  title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: nistep12
+scenario_id: expert
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

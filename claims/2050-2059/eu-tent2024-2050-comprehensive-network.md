@@ -12,24 +12,14 @@ domain: [技術, 政治]
 direction: 到達
 quantity: null
 conditions: 改正された欧州横断交通網（TEN-T）規則（規則（EU）2024/1679）の期限。中核網は2030年、拡張中核網は2040年、総合網は2050年の 3 段階で整える。実現を約束するものではない
-scenario: null
 trend_keys: [mobility-transformation, rail-modal-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [周辺の地域と中核網をつなぐ交通の基盤, 鉄道・道路・水運の乗り継ぎと積み替えの拠点, 交通の基盤の更新と維持管理]
 functions: [move-transport, structure-durable]
 tech_domains: [建設・土木・都市, 輸送機器・モビリティ]
-source:
-  title: Trans-European Transport Network (TEN-T)
-  publisher: 欧州委員会 モビリティ・運輸総局（DG MOVE）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t_en
-  accessed: 2026-12-10
-  language: en
+source_id: eu-tent2024
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

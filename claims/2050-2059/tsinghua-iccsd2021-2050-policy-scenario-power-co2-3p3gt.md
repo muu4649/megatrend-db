@@ -3,7 +3,7 @@ id: tsinghua-iccsd2021-2050-policy-scenario-power-co2-3p3gt
 title: 今の政策の延長では、中国の電力部門の二酸化炭素の排出は2050年にも32.9億トン残り、実質ゼロには遠い
 title_en: Under current policies, China's power-sector CO2 emissions remain at 3.29 billion tonnes in 2050, far from net zero
 kind: 状態
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: null
 bucket: 2050-2059
@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 2025年にピークの42.5億トン。1.5℃シナリオでは2050年にマイナス1.6億トン
 conditions: 既存の政策を延長する政策シナリオ。2050年の電力需要は11.4兆kWh、発電量に占める非化石の割合は65.0%
-scenario: 政策シナリオ（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の4シナリオの一つ）
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 反対
 trend_keys_proposed: []
 needs: [石炭火力の排出削減, 政策の強化による再生可能エネルギーの上積み, 既存の火力の設備の扱い]
 functions: [carbon-capture, energy-generate, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境]
-source:
-  title: "China's Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 4 Power Sector"
-  publisher: 清華大学 気候変動・持続可能発展研究院（ICCSD）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: null
+source_id: tsinghua-iccsd2021
+scenario_id: policy
+locator:
+  title: 'China''s Long-Term Low-Carbon Development Strategies and Pathways: Comprehensive Report, Chapter 4 Power Sector'
   url: https://link.springer.com/chapter/10.1007/978-981-16-2524-4_4
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: cn-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [社会]
 direction: 維持
 quantity: null
 conditions: 国内外で監視・研究・啓発・教育と、規制・投資・働きかけを続けることが前提。対策をとらなければ世界の薬剤耐性による死亡は 2050 年に年 1,000 万人に増えるという予測を出発点に置く
-scenario: null
 trend_keys: [antimicrobial-resistance]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [新しい抗菌薬・診断・ワクチンの開発と供給, 抗菌薬の適正な使用の管理, 病院と地域の感染の予防]
 functions: [treat-prevent, diagnose, sense-measure]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: "Contained and controlled: The UK's 20-year vision for antimicrobial resistance"
-  publisher: 英国保健社会ケア省（DHSC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2019
-  series: 英国の薬剤耐性の国家行動計画
-  url: https://assets.publishing.service.gov.uk/media/5c48896a40f0b616fe901e91/uk-20-year-vision-for-antimicrobial-resistance.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: dhsc-amr-vision2019
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

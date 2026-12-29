@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 表せる範囲は1900年1月1日〜2079年6月6日
 conditions: smalldatetime型（4バイト固定、精度1分）を使う場合。date・datetime2などの型では範囲が広い
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [業務システムのデータベースの日時の型の移行, 長期の契約・保守期限のデータの点検]
 functions: [time-position, data-store]
 tech_domains: [計算・AI・ソフトウェア, 金融・サービス・ビジネス方法]
-source:
-  title: smalldatetime (Transact-SQL)
-  publisher: マイクロソフト（Microsoft）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: Microsoft Learn - SQL Server documentation
-  url: https://learn.microsoft.com/en-us/sql/t-sql/data-types/smalldatetime-transact-sql
-  accessed: 2026-12-10
-  language: en
+source_id: microsoft-sqlserver
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

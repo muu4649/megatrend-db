@@ -1,0 +1,20 @@
+id: wang2024
+title: Regional rare-earth element supply and demand balanced with circular economy strategies
+publisher: 中国科学院（CAS）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2024
+series: Nature Geoscience
+edition: null
+url: https://www.nature.com/articles/s41561-023-01350-9
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: three-climate
+  type: 目標への道筋
+  name: 3つの気候シナリオの全面的な実施（実質ゼロ排出（NZE）など）

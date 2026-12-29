@@ -1,0 +1,20 @@
+id: foreman2018
+title: 'Forecasting life expectancy, years of life lost, and all-cause and cause-specific mortality for 250 causes of death: reference and alternative scenarios for 2016-40 for 195 countries and territories'
+publisher: ワシントン大学 保健指標評価研究所（IHME）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2018
+series: Global Burden of Disease Study（Foreman ほか、The Lancet）
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6227505/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: worse
+  type: 変種
+  name: GBD 2016 の 2040 年予測の「worse health scenario」（悪い方のシナリオ）

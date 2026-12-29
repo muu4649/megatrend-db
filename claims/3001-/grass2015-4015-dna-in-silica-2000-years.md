@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 紙やマイクロフィルムの情報は500年を超えて残るが、デジタルの情報を50年を超えて保つのは難しい
 conditions: DNAをシリカ（二酸化ケイ素）に封じ、誤り訂正の符号を組み合わせた場合。70℃で1週間の加速劣化の試験から、温度と分解の速さの関係で中欧の気温での期間に換算
-scenario: null
 trend_keys: [long-term-archiving, molecular-data-storage]
 stance: 支持
 trend_keys_proposed: []
 needs: [電力を使わずに数千年保つデジタルの保管, DNAの合成と読み取りの低コスト化]
 functions: [preserve-record, data-store]
 tech_domains: [記録・保存, 医薬・バイオ]
-source:
-  title: Robust Chemical Preservation of Digital Information on DNA in Silica with Error-Correcting Codes
-  publisher: Robert N. Grass・Reinhard Heckel・Michela Puddu・Daniela Paunescu・Wendelin J. Stark（スイス連邦工科大学チューリッヒ校（ETH Zurich））、Angewandte Chemie International Edition
-  publisher_type: 学術
-  region: 欧州
-  country: スイス
-  year: 2015
-  series: null
-  url: https://doi.org/10.1002/anie.201411378
-  accessed: 2026-12-10
-  language: en
+source_id: grass2015
+scenario_id: main
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

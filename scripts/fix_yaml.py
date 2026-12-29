@@ -1,6 +1,6 @@
-"""front matter の自由文の値に「: 」や「#」などが入っていて YAML が読めない見通しを直す.
+"""自由文の値に「: 」や「#」などが入っていて YAML が読めない見通し（front matter）と出典（sources/*.yaml）を直す.
 
-自由文の値（title・conditions・publisher など）を引用符で囲み、
+自由文の値（title・conditions・publisher・シナリオの name など）を引用符で囲み、
 流れのリスト（needs・trend_keys_proposed）の要素も必要なら引用符で囲む。
 
 使い方:
@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-FREE_KEYS = ("title", "title_en", "conditions", "scenario", "publisher", "series", "baseline", "unit")
+FREE_KEYS = ("title", "title_en", "conditions", "publisher", "series", "baseline", "unit", "name", "note", "edition")
 SCALAR_RE = re.compile(r"^(\s*(?:-\s+)?(?:" + "|".join(FREE_KEYS) + r"):\s)(.+)$")
 FLOW_RE = re.compile(r"^(\s*(?:needs|trend_keys_proposed):\s)\[(.*)\]\s*$")
 
@@ -95,8 +95,34 @@ def fix_text(text: str) -> str | None:
     return text[:4] + new_head + text[end:]
 
 
+def fix_yaml_text(text: str) -> str | None:
+    """YAML だけのファイル（出典）を直した本文を返す. 直す必要が無い・直せないときは None."""
+    try:
+        yaml.safe_load(text)
+        return None
+    except yaml.YAMLError:
+        pass
+    new = fix_head(text) + ("\n" if text.endswith("\n") else "")
+    try:
+        yaml.safe_load(new)
+    except yaml.YAMLError:
+        return None
+    return new
+
+
 def main() -> int:
     fixed, failed = 0, []
+    for p in sorted((ROOT / "sources").glob("*.yaml")):
+        text = p.read_text(encoding="utf-8")
+        new = fix_yaml_text(text)
+        if new is not None:
+            p.write_text(new, encoding="utf-8")
+            fixed += 1
+        else:
+            try:
+                yaml.safe_load(text)
+            except yaml.YAMLError:
+                failed.append(p.relative_to(ROOT).as_posix())
     for p in sorted((ROOT / "claims").glob("*/*.md")):
         text = p.read_text(encoding="utf-8")
         new = fix_text(text)

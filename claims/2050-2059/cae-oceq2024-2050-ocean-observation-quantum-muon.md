@@ -12,24 +12,14 @@ domain: [技術]
 direction: 到達
 quantity: null
 conditions: 中国工程院の諮問研究「中国工程科技の今後 20 年の発展戦略研究」の海洋装備の研究組が示した発展目標で、政府が決めた計画ではない。2035 年までに全海深の高精度の水中測位と高速の通信の装備を産業化し、ミュー粒子・量子の測位と通信の応用試験を行い、国産のセンサーを主に使う状態にすることが前提
-scenario: null
 trend_keys: [ocean-economy, quantum, supply-chain-regionalization]
 stance: 支持
 trend_keys_proposed: []
 needs: [深海を含む海洋の常時の観測, 衛星の電波が届かない水中での測位と通信, 海洋のセンサーの国産化]
 functions: [sense-measure, communicate, time-position, extreme-environment]
 tech_domains: [センサ・計測, 通信・ネットワーク, 計算・AI・ソフトウェア]
-source:
-  title: 海洋强国目标下我国海洋装备关键基础性技术发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2024.05.010
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-oceq2024
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

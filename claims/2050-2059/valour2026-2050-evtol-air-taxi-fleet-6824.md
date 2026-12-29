@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 地域間の旅客機・貨物・特殊用途を含む先進航空モビリティ（AAM）の機体は2050年に1万9,500機超
 conditions: 市場調査会社の機体と運航の経済性のモデルによる見通し。着陸料・電池の頻繁な交換・保険・操縦士の人件費が運航の費用を押し上げ、運賃は高いままになる前提
-scenario: null
 trend_keys: [urban-air-mobility, mobility-transformation]
 stance: 反対
 trend_keys_proposed: []
 needs: [運航の費用を下げる電池と機体, 発着場の整備と着陸料の引き下げ, 地域間の小型旅客機の更新]
 functions: [move-transport, energy-store]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: The Future of Advanced Air Mobility - 2026
-  publisher: ヴァロア・コンサルタンシー（Valour Consultancy）
-  publisher_type: 企業
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: null
-  url: https://www.urbanairmobilitynews.com/market-analysis/valour-consultancy-report-forecasts-6824-evtol-air-taxis-by-2050/
-  accessed: 2026-12-11
-  language: en
+source_id: valour2026
+scenario_id: view
 verification: 一部未検証
 collected_by: dec-2050-b
 updated: 2026-12-11

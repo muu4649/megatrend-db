@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: スペインかぜ級の流行は1600年以降で年0.27〜1.9%、現在の平均の再来間隔は400年（332〜489年）
 conditions: 1600年以降の流行の記録に統計モデル（一般化パレート分布）を当てはめた推計。動物由来の病気の出現率の上昇を織り込むと、極端な流行の年の確率は今後数十年で最大3倍になりうる
-scenario: null
 trend_keys: [pandemic-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい病原体の早期の検出と監視, ワクチンと治療薬を短期間で作り届ける仕組み, 流行時に医療の受け入れを広げる余力]
 functions: [sense-measure, diagnose, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断, センサ・計測]
-source:
-  title: Intensity and frequency of extreme novel epidemics
-  publisher: Marani ほか（パドヴァ大学・デューク大学）、米国科学アカデミー紀要（PNAS）
-  publisher_type: 学術
-  region: 欧州
-  country: イタリア
-  year: 2021
-  series: null
-  url: https://doi.org/10.1073/pnas.2105482118
-  accessed: 2026-12-10
-  language: en
+source_id: marani2021
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

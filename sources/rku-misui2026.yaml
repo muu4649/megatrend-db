@@ -1,0 +1,26 @@
+id: rku-misui2026
+title: トラック輸送における労働需給ギャップの将来推計（国土交通省の会議の資料1-2）
+publisher: 流通経済大学（味水佑毅）
+publisher_type: 学術
+region: 日本
+country: null
+year: 2026
+series: null
+edition: null
+url: https://www.mlit.go.jp/seisakutokatsu/freight/content/001984795.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: status-quo
+  type: 現行政策
+  name: トラック輸送の労働需給ギャップの将来推計の現状維持シナリオ（運転時間比率は現状維持、生産効率は固定）
+- id: target-achieved
+  type: 約束の実現
+  name: トラック輸送の労働需給ギャップの将来推計の新物効法目標達成シナリオ（生産効率13%向上）

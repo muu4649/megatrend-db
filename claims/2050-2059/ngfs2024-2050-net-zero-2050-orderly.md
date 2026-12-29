@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークは1.7℃。2035年までに二酸化炭素1トンあたり約300ドルの（影の）炭素価格が必要
 conditions: ネットゼロ2050（Net Zero 2050）シナリオ。厳しい気候政策と技術革新がすぐに始まり、しだいに強まる秩序ある移行。米国・EU・英国・カナダ・豪州・日本などは全温室効果ガスで実質ゼロに達する
-scenario: NGFS 長期気候シナリオ 第5版（Phase V）のネットゼロ2050（Net Zero 2050）シナリオ。区分は「秩序ある移行（Orderly）」
 trend_keys: [carbon-neutrality, climate-warming, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [高い炭素価格のもとでの脱炭素の設備投資, 移行の費用を配分する金融]
 functions: [energy-generate, carbon-capture, exchange-value]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 金融・サービス・ビジネス方法]
-source:
-  title: NGFS long-term scenarios for central banks and supervisors (Phase V, November 2024)
-  publisher: 気候変動リスク等に係る金融当局ネットワーク（NGFS）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2024
-  series: NGFS Climate Scenarios
-  url: https://www.ngfs.net/system/files/2025-02/NGFS%20Climate%20Scenarios%20for%20central%20banks%20and%20supervisors%20-%20Phase%20V%20%287%29.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ngfs2024
+scenario_id: nz2050
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年ごろに稼働約500万台・全世帯の約1割（年間販売80万台）。成熟期の年間新規販売は約260万台
 conditions: 普及期の平均単価を約500万円とし、最終的に全世帯の半分弱が導入すると設定。製品寿命は白物家電並みと仮定。販売量と滞留量の釣り合いで普及の推移を求めるモデルで、戦後の乗用車の普及で妥当性を確かめている
-scenario: null
 trend_keys: [automation-robotics, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [家事の負担の軽減, 高齢者の在宅生活の支え, 家庭内で安全に動けるロボット]
 functions: [automate-labor, assist-body, decide-autonomy]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 長期市場予測からヒューマノイドロボットのポテンシャルを探る（ヒューマノイドロボット最前線（5））
-  publisher: 三菱総合研究所（MRI）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2026
-  series: ヒューマノイドロボット最前線
-  url: https://www.mri.co.jp/knowledge/column/20260113.html
-  accessed: 2026-12-10
-  language: ja
+source_id: mri-humanoid2026
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

@@ -17,24 +17,17 @@ quantity:
   high: null
   baseline: 同じ調査で54%が経済は弱くなる、60%が米国の世界での重要さは下がる、58%が医療は今より払いにくくなると予想
 conditions: 2018年12月11〜23日に全国を代表する米国の成人2,524人に聞いたオンライン調査。専門家の予測やモデルの推計ではなく、一般の人の予想
-scenario: null
 trend_keys: [inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [所得の再分配と社会保障の見直し, 手の届く費用の医療]
 functions: [exchange-value, govern-trust, diagnose]
 tech_domains: [金融・サービス・ビジネス方法, 医療機器・診断]
-source:
-  title: 'Looking to the Future, Public Sees an America in Decline on Many Fronts - America in 2050'
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2019
-  series: null
+source_id: pew-america2050
+scenario_id: view
+locator:
+  title: Looking to the Future, Public Sees an America in Decline on Many Fronts - America in 2050
   url: https://www.pewresearch.org/social-trends/2019/03/21/america-in-2050/
-  accessed: 2026-12-11
-  language: en
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

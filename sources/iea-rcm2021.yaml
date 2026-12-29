@@ -1,0 +1,23 @@
+id: iea-rcm2021
+title: The Role of Critical Minerals in Clean Energy Transitions - Executive summary
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2021
+series: IEA World Energy Outlook Special Report
+edition: null
+url: https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: sds
+  type: 目標への道筋
+  name: IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）
+- id: steps
+  type: 現行政策
+  name: IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の公表政策シナリオ（Stated Policies Scenario, STEPS）

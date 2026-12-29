@@ -12,24 +12,14 @@ domain: [宇宙・地球]
 direction: 増加
 quantity: null
 conditions: 政府が探査の主な資金の出し手であり続けることが前提。加わる国の数の数値は無い
-scenario: null
 trend_keys: [space-exploration-spread, space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しく宇宙探査を始める国向けの探査機と打ち上げ, 政府の探査計画を請け負う企業のサービス, 軌道上の整備・組立・製造]
 functions: [space-operate, sense-measure, communicate]
 tech_domains: [宇宙, センサ・計測]
-source:
-  title: "Global Trends 2040: A More Contested World - Structural Forces: Technology"
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: Global Trends
-  url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
-  accessed: 2026-12-14
-  language: en
+source_id: nic-gt2040
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

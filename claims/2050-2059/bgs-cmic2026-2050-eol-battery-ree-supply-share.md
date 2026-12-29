@@ -17,24 +17,14 @@ quantity:
   high: 75
   baseline: '2020〜2030年の累計ではリチウム1.2%、コバルト2.3%（高い移行の道筋）'
 conditions: '英国の将来エネルギーシナリオ 2025（FES 2025）から選んだ高い移行（HT）と低い移行（LT）の道筋。使用済みの材料の量は回収の前の値で、回収率・分解と処理の制約・損失は含めない。回収・分解・精錬の設備と人材への投資が前提'
-scenario: 'FES 2025 の高い移行（HT）と低い移行（LT）の道筋'
 trend_keys: [circular-economy, critical-mineral-demand]
 stance: 条件付き
 trend_keys_proposed: []
 needs: ['使用済み電池のブラックマスの国内での精錬', '磁石から磁石への再生', '分解と前処理の設備']
 functions: [material-recover, repair-disassemble, supply-localize]
 tech_domains: [金属・鉱業, 蓄電・電池・水素, 製造・加工]
-source:
-  title: 'Future material demand and secondary supply potential for UK net zero technologies（Open Report OR/26/027）'
-  publisher: '英国地質調査所（BGS）'
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: '英国重要鉱物情報センター（CMIC）の報告'
-  url: https://nora.nerc.ac.uk/id/eprint/541637/1/OR26027_CE_Foresight_report_14.05.26_FINAL.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: bgs-cmic2026
+scenario_id: fes-ht-lt
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

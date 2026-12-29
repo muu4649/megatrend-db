@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 「no earlier than（それより前には起きない）」という下限の見立て。2050年以降の時期は示さない
-scenario: null
 trend_keys: [agi, automation-robotics]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [人の生活の場で安全に働くロボット, 実際の環境での AI の能力の正しい評価]
 functions: [automate-labor, decide-autonomy, sense-measure]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: Predictions Scorecard, 2026 January 01
-  publisher: ロドニー・ブルックス（Rodney Brooks）
-  publisher_type: 未来学者・個人
-  region: 米国
-  country: null
-  year: 2026
-  series: Rodney Brooks Predictions Scorecard
-  url: https://rodneybrooks.com/predictions-scorecard-2026-january-01/
-  accessed: 2026-12-10
-  language: en
+source_id: brooks-predictions2026
+scenario_id: view
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

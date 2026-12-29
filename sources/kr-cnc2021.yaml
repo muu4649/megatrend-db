@@ -1,0 +1,23 @@
+id: kr-cnc2021
+title: 정부 탄소중립 목표 최종안…2030년 40% 감축·2050년 순배출량 0（政府の炭素中立目標の最終案。2030年に40%削減・2050年に純排出ゼロ）
+publisher: 大韓民国 2050 炭素中立委員会
+publisher_type: 政府
+region: その他
+country: 韓国
+year: 2021
+series: null
+edition: null
+url: https://www.korea.kr/news/policyNewsView.do?newsId=148894458
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ko
+license: null
+supersedes: null
+scenarios:
+- id: a
+  type: 目標への道筋
+  name: 2050 炭素中立シナリオ（2050 炭素中立委員会、2021）A 案
+- id: b
+  type: 目標への道筋
+  name: 2050 炭素中立シナリオ（2050 炭素中立委員会、2021）B 案

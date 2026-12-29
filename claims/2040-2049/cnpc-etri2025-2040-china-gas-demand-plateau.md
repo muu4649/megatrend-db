@@ -17,24 +17,14 @@ quantity:
   high: 650
   baseline: 中国の一次エネルギー需要は2035年頃にピーク、石油需要は2026〜2030年に頭打ち（同じ見通し）
 conditions: 研究院の2025年版の見通し（シナリオ名の記載なし）。value は幅の中央の値
-scenario: null
 trend_keys: [energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [ガスの輸入と国内生産の安定, 再生可能エネルギーを補う調整用のガス火力, ピーク後のガス設備の転用]
 functions: [resource-secure, energy-generate, energy-transmit]
 tech_domains: [発電・再生可能エネルギー, 材料・化学]
-source:
-  title: China to hit oil demand peak by 2030（中国日報の記事。中国石油経済技術研究院の2025年版の見通しを報道）
-  publisher: 中国石油経済技術研究院（CNPC ETRI）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2025
-  series: World and China Energy Outlook 2060
-  url: https://www.chinadailyhk.com/article/625738
-  accessed: 2026-12-10
-  language: en
+source_id: cnpc-etri2025
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

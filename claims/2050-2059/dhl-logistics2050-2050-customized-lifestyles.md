@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 消費者が自分で製品を考え作り、分散型のエネルギーと基盤に支えられた地域の生産の仕組みが広がる世界
-scenario: ドイツポスト DHL「Logistik 2050」シナリオ 3「Customized Lifestyles（個別化した暮らし）」
 trend_keys: [supply-chain-regionalization, transport-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [地域の物流の資源とラストワンマイルの網, 3Dプリンターの設計データの安全なやり取り, 原料の地域への供給]
 functions: [supply-localize, manufacture-precise, move-transport, secure-info]
 tech_domains: [製造・加工, 輸送機器・モビリティ, 通信・ネットワーク]
-source:
-  title: "Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie"
-  publisher: ドイツポスト DHL（Deutsche Post DHL）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2012
-  series: Delivering Tomorrow
-  url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
-  accessed: 2026-12-10
-  language: de
+source_id: dhl-logistics2050
+scenario_id: s3
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

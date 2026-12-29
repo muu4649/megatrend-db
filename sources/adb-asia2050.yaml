@@ -1,0 +1,23 @@
+id: adb-asia2050
+title: 'Asia 2050: Realizing the Asian Century - Executive Summary'
+publisher: アジア開発銀行（ADB）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2011
+series: null
+edition: null
+url: https://www.adb.org/sites/default/files/publication/28608/asia2050-executive-summary.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: asian-century
+  type: 別の未来像
+  name: Asian Century（アジア開発銀行「Asia 2050」）
+- id: middle-income-trap
+  type: 別の未来像
+  name: Middle Income Trap（アジア開発銀行「Asia 2050」）

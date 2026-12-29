@@ -1,0 +1,20 @@
+id: base-pasta2024
+title: Unterstützung des BASE bei der Prozessanalyse des Standortauswahlverfahrens（PaSta）- Abschlussbericht（エコ研究所ほかによる報告。福音主義通信の報道）
+publisher: ドイツ 連邦放射性廃棄物処分安全庁（BASE）
+publisher_type: 政府
+region: 欧州
+country: ドイツ
+year: 2024
+series: null
+edition: null
+url: https://www.evangelisch.de/inhalte/232606/07-08-2024/endlagersuche-verzoegert-sich-eventuell-bis-2074
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: de
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

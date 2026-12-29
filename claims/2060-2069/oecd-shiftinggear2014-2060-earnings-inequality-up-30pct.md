@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2010年の OECD の平均の比
 conditions: 再分配の政策を変えず、技能に偏った技術進歩と高い技能への需要の高まりが、これまでの傾向のまま2060年まで続く場合。OECD はこれを予測ではなく、傾向を延ばしたときの姿だとしている
-scenario: OECD「Shifting Gear」の基準の姿（これまでの傾向が2060年まで続く場合）
 trend_keys: [inequality, education-skills]
 stance: 支持
 trend_keys_proposed: []
 needs: [高い技能を身につける学び直しの機会, 格差を和らげる再分配と教育の財源]
 functions: [learn-transfer-skill, govern-trust]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: Shifting Gear - Policy Challenges for the next 50 Years（OECD Economics Department Policy Notes No. 24）
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2014
-  series: OECD Economics Department Policy Notes
-  url: https://www.stat.berkeley.edu/~aldous/157/Papers/shifting_gear.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-shiftinggear2014
+scenario_id: baseline
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

@@ -1,0 +1,20 @@
+id: su-bmj2025
+title: 'Projections for prevalence of Parkinson''s disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021'
+publisher: Su ほか（首都医科大学 北京天壇医院）、BMJ
+publisher_type: 学術
+region: 中国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://doi.org/10.1136/bmj-2024-080952
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: データセンターの市場は2030年に計23 GWの規模と見込む
 conditions: 打ち上げ機の一生を通じた排出が今の約10分の1に下がり、再使用できる大型の打ち上げ機と、軌道上でロボットが組み立てる技術が実現する場合。欧州連合の研究資金による実現可能性の調査の結論
-scenario: null
 trend_keys: [compute-demand-growth, space-economy, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [排出の少ない再使用型の打ち上げ機, 軌道上でロボットが組み立てる大型の構造物, 水を使わずに冷やすデータセンター]
 functions: [compute, space-operate, heat-manage]
 tech_domains: [宇宙, 計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: Thales Alenia Space reveals results of ASCEND feasibility study on space data centers
-  publisher: タレス・アレーニア・スペース（Thales Alenia Space）
-  publisher_type: 企業
-  region: 欧州
-  country: フランス
-  year: 2024
-  series: null
-  url: https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-reveals-results-ascend-feasibility-study-space-data-centers-0
-  accessed: 2026-12-10
-  language: en
+source_id: thales-ascend2024
+scenario_id: plan
 verification: 確認済み
 collected_by: comm-b
 updated: 2026-12-10

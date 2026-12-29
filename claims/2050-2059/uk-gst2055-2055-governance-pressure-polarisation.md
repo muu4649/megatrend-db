@@ -12,24 +12,14 @@ domain: [政治, 社会]
 direction: 増加
 quantity: null
 conditions: シナリオではなく、報告が2055年までの戦略環境を形づくるとする6つの変化の原動力と22の傾向の一つ。技術の変化と富の集中、経済成長の鈍化で格差が広がる前提
-scenario: null
 trend_keys: [democracy-governance, inequality]
 stance: 支持
 trend_keys_proposed: []
 needs: [行政の対応力を高める仕組み, 分極化の中での情報の信頼の確保]
 functions: [govern-trust, secure-info]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

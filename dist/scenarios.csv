@@ -1,0 +1,599 @@
+﻿source_id,scenario_id,type,view,name,claims
+100yss,plan,計画・目標,目標,計画・目標,1
+abs-popproj2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+abs-popproj2023,zero-nom,変種,幅,ABS 人口推計 2022〜2071 年の純海外移動ゼロの場合（zero net overseas migration）,1
+adb-asia2050,asian-century,別の未来像,幅,Asian Century（アジア開発銀行「Asia 2050」）,2
+adb-asia2050,middle-income-trap,別の未来像,幅,Middle Income Trap（アジア開発銀行「Asia 2050」）,1
+ademe-arcep2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ademe-arcep2023,generation-frugale,目標への道筋,目標,節度ある世代（Génération frugale。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）,1
+ademe-arcep2023,pari-reparateur,目標への道筋,目標,修復への賭け（Pari réparateur。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）,1
+ademe-arcep2023,technologies-vertes,目標への道筋,目標,グリーン技術（Technologies vertes。ADEMEの「Transition(s) 2050」の4つの道筋の一つ）,1
+aiimpacts2024,expert,見立て,見込み,専門家への調査・予測の集まり,4
+airbus-gmf2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+amrreview2016,no-action,現行政策,見込み,対策をとらない場合（薬剤耐性に関するレビュー、KPMG とランド研究所の分析）,1
+apple-tn1150,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+aslsp,plan,計画・目標,目標,計画・目標,1
+au-igr2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+base-de2022,plan,計画・目標,目標,計画・目標,1
+base-pasta2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+bcg-quantum2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+belkhir2018,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+bgs-cmic2026,fes-ht,目標への道筋,目標,FES 2025 の高い移行（HT）の道筋,1
+bgs-cmic2026,fes-ht-lt,シナリオの幅,見込み,FES 2025 の高い移行（HT）と低い移行（LT）の道筋,1
+bipm-cgpm2022,plan,計画・目標,目標,計画・目標,1
+bmf-tragfaehigkeit2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+bmuv-nkws2024,plan,計画・目標,目標,計画・目標,1
+bnef-evo2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+bnu-he2021,ssp-set,シナリオの幅,見込み,SSP1-RCP2.6・SSP2-RCP4.5・SSP3-RCP7.0・SSP5-RCP8.5 の4つの組み合わせ,1
+boeing-cmo2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+boeing-wacf2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+bofa-physicalai2026,view,見立て,見込み,見立て,2
+bok2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+borlaff-nature2025,all-filed,約束の実現,目標,届け出られた衛星群の計画がすべて完成する場合（約56万基）,1
+brooks-predictions2026,view,見立て,見込み,見立て,2
+bsi-qcstatus2024,expert,見立て,見込み,専門家への調査・予測の集まり,1
+ca-eo-n79-20,plan,計画・目標,目標,計画・目標,1
+cae-aero2024,plan,計画・目標,目標,計画・目標,4
+cae-cn2024,plan,計画・目標,目標,計画・目標,3
+cae-foresight2040,expert,見立て,見込み,専門家への調査・予測の集まり,1
+cae-metal2024,plan,計画・目標,目標,計画・目標,1
+cae-oceq2024,plan,計画・目標,目標,計画・目標,2
+cae-vision2040,plan,計画・目標,目標,計画・目標,5
+cags-yan2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+cao-kourei2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+cao-lt2024,baseline,現行政策,見込み,内閣府「中長期的に持続可能な経済社会の検討に向けて②」の現状投影シナリオ（ほかに長期安定シナリオ・成長実現シナリオ）,2
+cao-lt2024,growth,目標への道筋,目標,内閣府「中長期的に持続可能な経済社会の検討に向けて②」の成長実現シナリオ（ほかに現状投影シナリオ・長期安定シナリオ）,2
+cao-lt2024,three,シナリオの幅,見込み,内閣府「中長期的に持続可能な経済社会の検討に向けて②」の3シナリオ（現状投影・長期安定・成長実現）,1
+carbonbrief2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cas-xu2025,ssp126-585,シナリオの幅,見込み,SSP1-2.6・SSP5-8.5,1
+cas-xu2025,ssp585,別の未来像,幅,SSP5-8.5（同じ論文に SSP1-2.6）,1
+casc-stsroadmap2017,plan,計画・目標,目標,計画・目標,2
+casc2019,plan,計画・目標,目標,計画・目標,1
+cass-jjxdt2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+cass-naes2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cass2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cast-ssps2022,plan,計画・目標,目標,計画・目標,1
+ccc-cb7-2025,balanced-pathway,目標への道筋,目標,英国気候変動委員会 第7次炭素予算の Balanced Pathway,3
+ccid-liuquan2026,view,見立て,見込み,見立て,1
+cdc-adrd2018,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cebr-welt2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ceew2022,2040-2070-noccs-highh2,目標への道筋,目標,エネルギー・環境・水評議会（CEEW）の実質ゼロの経路の分析のうち「2040_2070_NoCCS_HighH2」（2040年頭打ち・2070年実質ゼロ・CCSなし・水素多）,4
+ceip-worldorder2050,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+census-livinglonger2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+census-turningpoints2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+census2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+census2023,high-immigration,変種,幅,高移民シナリオ（High-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）,1
+census2023,low-immigration,変種,幅,低移民シナリオ（Low-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）,1
+census2023,zero-immigration,変種,幅,ゼロ移民シナリオ（Zero-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）,1
+cepii-wp2010,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cgd2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cgn2023,view,見立て,見込み,見立て,1
+ch2a-whitepaper2019,view,見立て,見込み,見立て,1
+chicagofed-wp202607,expert,見立て,見込み,専門家への調査・予測の集まり,2
+christensen2009,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+citigps-airobots2024,view,見立て,見込み,見立て,1
+citigps-space2022,view,見立て,見込み,見立て,2
+clare-crm2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cn-19cpc,plan,計画・目標,目標,計画・目標,3
+cn-20cpc,plan,計画・目標,目標,計画・目標,1
+cn-3d-transport-network,plan,計画・目標,目標,計画・目標,1
+cn-4thplenum2019,plan,計画・目標,目標,計画・目標,1
+cn-ageing-plan,plan,計画・目標,目標,計画・目標,1
+cn-beautiful-china,plan,計画・目標,目標,計画・目標,1
+cn-dualcarbon,plan,計画・目標,目標,計画・目標,3
+cn-energy-revolution,plan,計画・目標,目標,計画・目標,1
+cn-hainan-ftp,plan,計画・目標,目標,計画・目標,1
+cn-healthy-china,plan,計画・目標,目標,計画・目標,1
+cn-innovation-strategy,plan,計画・目標,目標,計画・目標,1
+cn-mic2025,plan,計画・目標,目標,計画・目標,1
+cn-nbsap2024,plan,計画・目標,目標,計画・目標,1
+cn-nc4,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+cn-nc4,high-ghg,別の未来像,幅,温室効果ガスの濃度が高い想定（報告の表記は「未来高温室气体浓度情景」）,1
+cn-population-plan,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cn-rural-revitalization,plan,計画・目標,目標,計画・目標,1
+cn-spacesci-plan2024,plan,計画・目標,目標,計画・目標,1
+cn-transport-power,plan,計画・目標,目標,計画・目標,1
+cn-worldclassports2019,plan,計画・目標,目標,計画・目標,1
+cnea2024,expert,見立て,見込み,専門家への調査・予測の集まり,1
+cnea2026,expert,見立て,見込み,専門家への調査・予測の集まり,1
+cnnc-swip2025,plan,計画・目標,目標,計画・目標,1
+cnpc-etri2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+cnsa-ilrs,plan,計画・目標,目標,計画・目標,1
+comac-mf2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cornell,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+costello-nature2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+cr-railplan2020,plan,計画・目標,目標,計画・目標,1
+csae-tr3,plan,計画・目標,目標,計画・目標,2
+csae-tr3,view,見立て,見込み,見立て,1
+de-ksg2021,plan,計画・目標,目標,計画・目標,1
+defra-rwtdp2026,plan,計画・目標,目標,計画・目標,1
+defra-rwtdp2026,bau,現行政策,見込み,新しい政策が無い場合（BAU）・収集と包装の改革だけの場合,1
+desnz-fusion2023,plan,計画・目標,目標,計画・目標,1
+destatis-bevproj16,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+destatis-bevproj16,high-variant,変種,幅,Destatis 第16回 調整人口推計の高い純移民と出生率の上昇を組み合わせた変種,1
+dhl-logistics2050,s1,別の未来像,幅,ドイツポスト DHL「Logistik 2050」シナリオ 1「Untamed Economy – Impending Collapse（抑えのない成長―迫る崩壊）」,1
+dhl-logistics2050,s2,別の未来像,幅,ドイツポスト DHL「Logistik 2050」シナリオ 2「Mega-Efficiency in Megacities（巨大都市の超効率）」,1
+dhl-logistics2050,s3,別の未来像,幅,ドイツポスト DHL「Logistik 2050」シナリオ 3「Customized Lifestyles（個別化した暮らし）」,1
+dhl-logistics2050,s4,別の未来像,幅,ドイツポスト DHL「Logistik 2050」シナリオ 4「Paralyzing Protectionism（麻痺させる保護主義）」,1
+dhl-logistics2050,s5,別の未来像,幅,ドイツポスト DHL「Logistik 2050」シナリオ 5「Global Resilience – Local Adaptation（世界の強靱さ―地域の適応）」,1
+dhsc-amr-vision2019,plan,計画・目標,目標,計画・目標,1
+ditlevsen2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+dnv-eto2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,9
+dnv-h2europe2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+dnv-mf2026,regulation-four,シナリオの幅,見込み,DNV Maritime Forecast to 2050（第10版）の4つの規制シナリオ（ネットゼロ枠組みの採択〜長期の膠着）,1
+dnv-mf2026,regulation-two,シナリオの幅,見込み,DNV Maritime Forecast to 2050（第10版）の規制シナリオ（世界共通の規制 対 地域主導の規制）,1
+doe-h2strategy2023,plan,計画・目標,目標,計画・目標,1
+doe-liftoffcm2023,liftoff,目標への道筋,目標,米国エネルギー省「Pathways to Commercial Liftoff: Carbon Management」（2023年4月）,1
+doe-strategy2013,plan,計画・目標,目標,計画・目標,1
+ea-te2100,plan,計画・目標,目標,計画・目標,1
+earth4all2023,giant-leap,目標への道筋,目標,Giant Leap（Earth4All の 2 つのシナリオの一つ。もう一つは Too Little Too Late）,1
+earth4all2025,giant-leap,目標への道筋,目標,Earth4All の 2 つのシナリオの一つ「Giant Leap（GL）」,3
+earth4all2025,tltl,現行政策,見込み,Earth4All の 2 つのシナリオの一つ「Too Little Too Late（TLTL）」,2
+ease-targets2022,plan,計画・目標,目標,計画・目標,1
+ec-ar2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,7
+ec-ar2024,baseline,中位・基準,見込み,2024年高齢化報告書の基準の推計,2
+ec-ar2024,healthy-ageing,変種,幅,2024年高齢化報告書の「健康な高齢化」のシナリオ（healthy ageing scenario）,1
+ec-climaicm,com2024-63,目標への道筋,目標,EU の2040年の気候目標の Communication（COM(2024) 63）で使われたモデルの道筋,2
+ec-crma,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ec-hdvco2-2024,plan,計画・目標,目標,計画・目標,1
+ec-hydrogen,plan,計画・目標,目標,計画・目標,1
+ec-mobilitystrategy,plan,計画・目標,目標,計画・目標,1
+ec-offshorere,plan,計画・目標,目標,計画・目標,1
+ec-quantumstrategy2025,view,見立て,見込み,見立て,1
+ec-rtd-fusion,plan,計画・目標,目標,計画・目標,1
+eca-sr2023-08,expert,見立て,見込み,専門家への調査・予測の集まり,1
+eea-imaginaries2022,ecotopia,目標への道筋,目標,2050年の持続可能な欧州の想像図の「エコトピア」（Ecotopia）,1
+eia-aeo2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+eia-aeo2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,5
+eia-aeo2026,cb-and-others,シナリオの幅,見込み,EIA Annual Energy Outlook 2026（Counterfactual Baseline ほかのケース）,1
+eia-aeo2026,high-elec-demand,変種,幅,High Electricity Demand case（高電力需要ケース。EIA AEO2026 のケースの一つ）,1
+eia-aeo2026,most-cases,シナリオの幅,見込み,EIA Annual Energy Outlook 2026（ほとんどのケース）,1
+eia-ieo2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+emf-newplastics2016,bau,現行政策,見込み,これまでどおり（business-as-usual）（The New Plastics Economy）,1
+enecho-plan7,plan,計画・目標,目標,計画・目標,2
+entsos-tyndp2024,nt-plus,約束の実現,目標,TYNDP 2024 Scenarios の National Trends+（NT+）,1
+env-gwplan2025,plan,計画・目標,目標,計画・目標,2
+ep-ppwr2024,plan,計画・目標,目標,計画・目標,1
+epa,plan,計画・目標,目標,計画・目標,1
+epa-40cfr192,plan,計画・目標,目標,計画・目標,1
+eri-ceto2024,bcns-icns,目標への道筋,目標,中国エネルギー転換展望2024（CETO 2024）の基準カーボンニュートラル・シナリオ（BCNS）と理想カーボンニュートラル・シナリオ（ICNS）の幅,2
+eri-ceto2026,bcns-icns,目標への道筋,目標,中国エネルギー転換展望2026（CETO 2026）の基準カーボンニュートラル・シナリオ（BCNS）と理想カーボンニュートラル・シナリオ（ICNS）,1
+esa-cm23res,view,見立て,見込み,見立て,1
+esa-ser2025,extrapolation,現行政策,見込み,外挿（Extrapolation、今のやり方が続く場合）,1
+esa-ser2025,no-launches,変種,幅,打ち上げなし（No further launches）,1
+esa-terraenovae,plan,計画・目標,目標,計画・目標,1
+esa-voyage2050,plan,計画・目標,目標,計画・目標,1
+esabcc-advice2023,filtered-36,目標への道筋,目標,欧州気候変動に関する科学諮問委員会の実現可能な道筋（filtered scenarios、36本）,3
+escap-mct2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+espas2024,expert,見立て,見込み,専門家への調査・予測の集まり,1
+espas2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,5
+espas2024,view,見立て,見込み,見立て,4
+etc-materials2023,bd-mer,目標への道筋,目標,Baseline Decarbonisation（上限）と Maximum Efficiency and Recycling（下限）（ETC Material and Resource Requirements for the Energy Transition）,1
+etc-materials2023,mer,目標への道筋,目標,Maximum Efficiency and Recycling（ETC Material and Resource Requirements for the Energy Transition）,1
+etzioni2016,expert,見立て,見込み,専門家への調査・予測の集まり,1
+eu-climatelaw,plan,計画・目標,目標,計画・目標,1
+eu-climatelaw-amend2026,plan,計画・目標,目標,計画・目標,1
+eu-fueleu2023,plan,計画・目標,目標,計画・目標,2
+eu-naturerestoration,plan,計画・目標,目標,計画・目標,1
+eu-tent2024,plan,計画・目標,目標,計画・目標,2
+eurocontrol-ao2050,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+eurostat-europop2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+exxonmobil-go2026,view,見立て,見込み,見立て,1
+fan-egycc2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+fesac-lrp2020,plan,計画・目標,目標,計画・目標,1
+fhi-gcrsurvey2008,expert,見立て,見込み,専門家への調査・予測の集まり,1
+fhwa-faf5,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+flores-nature2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+foreman2018,worse,変種,幅,GBD 2016 の 2040 年予測の「worse health scenario」（悪い方のシナリオ）,1
+frazernash-sbsp2021,programme,約束の実現,目標,段階的な技術開発と実証の計画が進む場合（5基×2GW、CASSIOPeiA 方式）,1
+freitag2021,flat,変種,幅,情報通信の排出が横ばいの場合（Freitag ほか 2021 の図 6）,1
+fri2025,expert,見立て,見込み,専門家への調査・予測の集まり,1
+friedman2009,view,見立て,見込み,見立て,2
+futurelibrary,plan,計画・目標,目標,計画・目標,1
+gao-fiscalhealth2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+gbd2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+gbd2021-diabetes2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+gbd2021-obesity2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+gbd2021-scenarios2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+gbd2021-scenarios2024,combined,変種,幅,GBD 2021 予測の代替シナリオ「Combined」（Safer Environment・Improved Childhood Nutrition and Vaccination・Improved Behavioural and Metabolic Risks の 3 つを合わせたもの）,1
+gbd2021fert,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+gbd2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+gerland-raftery-science2014,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+geyer2017,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+github,plan,計画・目標,目標,計画・目標,1
+globalmou-zemhdv,plan,計画・目標,目標,計画・目標,1
+goscience-fom2013,expert,見立て,見込み,専門家への調査・予測の集まり,1
+gpri,expert,見立て,見込み,専門家への調査・予測の集まり,1
+gpsgov,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+gram2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+gram2024,better-care,変種,幅,GRAM の 2050 年予測の代替シナリオ「Better care」（医療の質と抗菌薬の入手の改善）,1
+gram2024,gram-negative-drugs,変種,幅,GRAM の 2050 年予測の代替シナリオ「Gram-negative drug development」（グラム陰性菌に対する新薬の開発）,1
+grass2015,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+gri-qttr2024,expert,見立て,見込み,専門家への調査・予測の集まり,2
+gs-path2075,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+gsma-vision2040,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+hanson2016,view,見立て,見込み,見立て,1
+hao2019,d2,別の未来像,幅,D2（乗用車と大型車の両方を大規模に電動化）,2
+hao2025,ipac-targets,目標への道筋,目標,IPAC の 1.5℃ 情景・2℃ 情景、中国の双炭情景,1
+hawking2017,view,見立て,見込み,見立て,1
+hegre-isq2013,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+herp,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+herp-2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+hfut-commsustain2026,efficient-td,変種,幅,効率的・技術主導（Efficient-TD。9つのシナリオの最良）,1
+hfut-commsustain2026,id,現行政策,見込み,慣性的な発展（ID。技術主導（TD）・政策制約（PC）と並ぶ3つの消費のシナリオ）,1
+hgss,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+hitachi-kyoto2017,centralized,別の未来像,幅,日立京大ラボ「2050年に向けた未来シナリオ」の都市集中シナリオ（もう一方は地方分散シナリオ）,1
+hitachi-kyoto2017,decentralized,別の未来像,幅,日立京大ラボ「2050年に向けた未来シナリオ」の地方分散シナリオ（もう一方は都市集中シナリオ）,1
+hmu-zhang2025,medium,中位・基準,見込み,中位の方案（中方案）,1
+holden2016,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iab-kb2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iab-kb2021,s4,変種,幅,労働市場・職業研究所（IAB）「Projektion des Erwerbspersonenpotenzials bis 2060」の Szenario 4（純移入 年40万人）,1
+iab-ki2025,ki,変種,幅,KI-Szenario（AI シナリオ、BIBB-IAB 資格・職業の推計（QuBe）の第8波）,2
+iadc,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iai-ghgpathways2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iai-ghgpathways2021,recycling-efficiency,目標への道筋,目標,IAI Aluminium Sector Greenhouse Gas Pathways to 2050（2021）のリサイクルと資源の効率化の道筋,1
+iarc-globocan2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iarc-globocan2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iarc-soerjomataram2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iata-fnz2021,plan,計画・目標,目標,計画・目標,1
+iata-fnz2021,view,見立て,見込み,見立て,1
+ibge-projpop2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+icao-ltag2022,plan,計画・目標,目標,計画・目標,1
+icl-grantham2024,expert,見立て,見込み,専門家への調査・予測の集まり,1
+idf-atlas11,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iea-ccus2020,sds,目標への道筋,目標,国際エネルギー機関（IEA）「CCUS in Clean Energy Transitions」（2020）の持続可能な開発シナリオ（SDS）,1
+iea-cement2018,2ds,目標への道筋,目標,"IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の 2℃ シナリオ（2 Degrees Scenario, 2DS）",1
+iea-cement2018,rts,現行政策,見込み,"IEA・WBCSD Technology Roadmap: Low-Carbon Transition in the Cement Industry（2018）の基準技術シナリオ（Reference Technology Scenario, RTS）",1
+iea-coolingsea2019,sds,目標への道筋,目標,IEA The Future of Cooling in Southeast Asia の持続可能な開発シナリオ（Sustainable Development Scenario）,1
+iea-coolingsea2019,steps,現行政策,見込み,IEA The Future of Cooling in Southeast Asia の公表政策シナリオ（Stated Policies Scenario）,1
+iea-etp2017,2ds,目標への道筋,目標,2℃シナリオ（2DS）、IEA Energy Technology Perspectives 2017,1
+iea-etp2017,b2ds,目標への道筋,目標,IEA Energy Technology Perspectives 2017 の Beyond 2°C Scenario（B2DS、2℃を下回るシナリオ）,2
+iea-etp2017,rts,現行政策,見込み,基準技術シナリオ（RTS）、IEA Energy Technology Perspectives 2017,1
+iea-etp2020,sds,目標への道筋,目標,国際エネルギー機関（IEA）「Energy Technology Perspectives 2020」の持続可能な開発シナリオ（SDS）,2
+iea-futurecooling2018,reference,現行政策,見込み,IEA The Future of Cooling（2018）の基準シナリオ（Reference Scenario）,1
+iea-gcmo2025,steps,現行政策,見込み,"IEA Global Critical Minerals Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）",4
+iea-indonesia2022,aps,約束の実現,目標,IEA「An Energy Sector Roadmap to Net Zero Emissions in Indonesia」の Announced Pledges Scenario（APS、表明済みの約束のシナリオ）,1
+iea-istr2020,baseline,現行政策,見込み,IEA Iron and Steel Technology Roadmap（2020）の基準の見通し（baseline projections）,1
+iea-istr2020,sds,目標への道筋,目標,"IEA Iron and Steel Technology Roadmap（2020）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）",2
+iea-nzroadmap2023,delayed-action,ストレス,幅,IEA Net Zero Roadmap 2023 Update の遅延対策ケース（Delayed Action Case）,1
+iea-nzroadmap2023,nze,目標への道筋,目標,"IEA Net Zero Roadmap 2023 Update の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）",2
+iea-rail2019,base,現行政策,見込み,IEA「The Future of Rail」の基準シナリオ（Base Scenario）,2
+iea-rail2019,high-rail,変種,幅,IEA「The Future of Rail」の High Rail シナリオ,3
+iea-rcm2021,sds,目標への道筋,目標,"IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の持続可能な開発シナリオ（Sustainable Development Scenario, SDS）",1
+iea-rcm2021,steps,現行政策,見込み,"IEA The Role of Critical Minerals in Clean Energy Transitions（2021）の公表政策シナリオ（Stated Policies Scenario, STEPS）",1
+iea-weo2025,cps,現行政策,見込み,"IEA World Energy Outlook 2025 の現行政策シナリオ（Current Policies Scenario, CPS）",2
+iea-weo2025,nze,目標への道筋,目標,"IEA World Energy Outlook 2025 の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）",1
+iea-weo2025,steps,現行政策,見込み,"IEA World Energy Outlook 2025 の公表政策シナリオ（Stated Policies Scenario, STEPS）",1
+ieej-outlook2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ieej-outlook2026,advanced-tech,目標への道筋,目標,日本エネルギー経済研究所「IEEJ Outlook 2026」の先進技術シナリオ（他にレファレンスシナリオ）,1
+ieej-outlook2026,reference,現行政策,見込み,日本エネルギー経済研究所「IEEJ Outlook 2026」のレファレンスシナリオ（他に先進技術シナリオ）,1
+iep-etr2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ifdc,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ihme-lancet2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+ihme-lancet2020,slower-sdg,変種,幅,IHME 人口シナリオ（2020）の「slower met need and education」シナリオ,1
+ihme-lancet2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+iiasa-basten2013,tfr075,変種,幅,超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率0.75のシナリオ,1
+iiasa-basten2013,tfr15,変種,幅,超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率1.5のシナリオ,1
+iiasa-basten2013,tfr20,変種,幅,超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率2.0のシナリオ,1
+iiasa-basten2013,tfr25,変種,幅,超長期の世界人口シナリオ（Basten・Lutz・Scherbov 2013）のうち出生率2.5のシナリオ,1
+iiasa-cepam2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+iiasa-wic2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+imf-weo2025apr,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+imf-weo2025apr,policy-package,変種,幅,IMF World Economic Outlook 2025年4月版 第2章の労働供給の政策パッケージのシナリオ,1
+imo-ghg4,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+imo-ghgstrategy2023,plan,計画・目標,目標,計画・目標,2
+india-dae-rs2025,plan,計画・目標,目標,計画・目標,1
+india-moefcc-ltleds2022,plan,計画・目標,目標,計画・目標,1
+india-nem2025,plan,計画・目標,目標,計画・目標,1
+innovatekorea2045,plan,計画・目標,目標,計画・目標,5
+innovatekorea2045,view,見立て,見込み,見立て,1
+insee-proj2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+insee-proj2021,high,変種,幅,INSEE 人口推計 2021〜2070 年の高位人口シナリオ（population haute）,1
+ipbes-ga2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+ipcc-ar5-wg1,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+ipcc-ar6,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+ipcc-ar6,gwl15,別の未来像,幅,地球温暖化の水準 1.5°C（SSP1-1.9 の今世紀後半に相当）,1
+ipcc-ar6,gwl4,別の未来像,幅,地球温暖化の水準 4°C（SSP5-8.5 の今世紀末に相当）,1
+ipcc-ar6,ssp119,別の未来像,幅,SSP1-1.9（IPCC 第6次評価報告書の5つの例示シナリオの一つ）,3
+ipcc-ar6,ssp126,別の未来像,幅,SSP1-2.6（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が少ないもの）,1
+ipcc-ar6,ssp245,別の未来像,幅,SSP2-4.5（IPCC 第6次評価報告書の5つの例示シナリオの一つ）,2
+ipcc-ar6,ssp370,別の未来像,幅,SSP3-7.0（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が多いもの）,1
+ipcc-ar6,ssp585,別の未来像,幅,SSP5-8.5（IPCC 第6次評価報告書の5つの例示シナリオのうち、排出が非常に多いもの）,2
+ipcc-ar6-wg1,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,2
+ipcc-ar6-wg1,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,6
+ipcc-ar6wg3,c3,目標への道筋,目標,気候変動に関する政府間パネル（IPCC）第6次評価報告書 第3作業部会の区分 C3（2℃未満に67%超の確率で抑える経路、311本）,1
+ipss2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,10
+ipss2023,cond-tfr220,変種,幅,日本の将来推計人口（令和5年推計）条件付推計「出生率2.20（2070年）」,1
+irena-shipping2021,15c,目標への道筋,目標,IRENA「A Pathway to Decarbonise the Shipping Sector by 2050」の1.5℃シナリオ,1
+irena-weto2024,15c,目標への道筋,目標,IRENA World Energy Transitions Outlook 2024 の1.5℃シナリオ（1.5°C Scenario）,1
+isro-vision2047,plan,計画・目標,目標,計画・目標,1
+istat-prev2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+itu-l1470,plan,計画・目標,目標,計画・目標,1
+jcer-ltf2025,reform,変種,幅,日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の改革シナリオ（第1章の「改革の未来」に当たる）,2
+jcer-ltf2025,standard,中位・基準,見込み,日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の標準シナリオ,3
+jiang2022,view,見立て,見込み,見立て,1
+jinkosenryaku-vision2100,plan,計画・目標,目標,計画・目標,1
+jinkosenryaku-vision2100,case-b,目標への道筋,目標,人口戦略会議『人口ビジョン2100』の「人口定常化」をめぐる4つのケースのうちBケース（出生率回復）。他にAケース（出生率急回復）、Cケース（将来推計・中位）、Dケース（将来推計・低位）,1
+jma-ccj2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,5
+jnu-yang2021,rcp85,別の未来像,幅,RCP8.5（同じ論文に RCP4.5 と、高齢化を共有社会経済経路（SSP）で入れた推計がある）,1
+jpl-sentry,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+jrc-geco2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+jrc-pesetaiv,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+jrc-refscenarios2023,end-game,別の未来像,幅,End Game（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）,1
+jrc-refscenarios2023,opposing-views,別の未来像,幅,Opposing Views（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）,1
+jrc-refscenarios2023,storms,別の未来像,幅,Storms（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）,1
+jrc-refscenarios2023,struggling-synergies,別の未来像,幅,Struggling Synergies（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）,1
+jst-lcs2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+jst-lcs2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+kaku2010,view,見立て,見込み,見立て,2
+kasa-vision,plan,計画・目標,目標,計画・目標,1
+kernel-ext4,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+kistep6,expert,見立て,見込み,専門家への調査・予測の集まり,1
+kostat-hh2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+kostat-popproj2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+kr-cnc2021,a,目標への道筋,目標,2050 炭素中立シナリオ（2050 炭素中立委員会、2021）A 案,1
+kr-cnc2021,b,目標への道筋,目標,2050 炭素中立シナリオ（2050 炭素中立委員会、2021）B 案,1
+kr-spaceplan4,plan,計画・目標,目標,計画・目標,4
+krauss-starkman2004,view,見立て,見込み,見立て,1
+kuleuven-metals2022,eu-cn2050,約束の実現,目標,EU の気候中立（2050年）に向けたクリーンエネルギーの計画,2
+kurzweil2024,view,見立て,見込み,見立て,1
+lbnl-globus2024,no-retrofit,現行政策,見込み,全球建物ストックモデル（GLOBUS）の「改修を考えない」シナリオ（他に「技術的・経済的な潜在量」シナリオ）,1
+lbnl-globus2024,tech-econ-potential,目標への道筋,目標,全球建物ストックモデル（GLOBUS）の「技術的・経済的な潜在量」シナリオ,1
+leclere-nature2020,iap,目標への道筋,目標,統合の戦略（Integrated action portfolio）（Bending the curve of terrestrial biodiversity）,1
+li2025,current-rates,現行政策,見込み,今の回収率と貿易量が続く場合,1
+li2025,transition-range,目標への道筋,目標,中国のエネルギー転換の道筋（需要は幅で示す）,1
+lloyd2000,view,見立て,見込み,見立て,1
+longnow,plan,計画・目標,目標,計画・目標,1
+longplayer,plan,計画・目標,目標,計画・目標,1
+lowy2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+lshtm-colongonzalez2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ltg1972,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+maersk-climate2024,plan,計画・目標,目標,計画・目標,1
+marani2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mason2021,view,見立て,見込み,見立て,1
+meadows-bmjgh2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+medicare-tr2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+medicare-tr2025,illustrative-alternative,変種,幅,Illustrative Alternative（例示の代替シナリオ。2025 Medicare Trustees Report が現行の法律どおりの推計と並べて示すもの）,1
+meti-shugyo2026,shinkijiku,目標への道筋,目標,2040 年新機軸ケース（経済産業省・経済産業研究所の 2040 年の産業構造推計）,3
+metoffice-christidis2014,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+metoffice-ukcp18,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+mhlw-dementia2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mhlw-newvision2013,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mhlw-ss2040,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+microsoft-exfat,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+microsoft-sqlserver,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+microsoft2020,plan,計画・目標,目標,計画・目標,1
+millis2010,view,見立て,見込み,見立て,2
+mit-gco2025,accelerated-actions,目標への道筋,目標,Accelerated Actions（2025 Global Change Outlook。ほかに Current Trends）,1
+mit-gco2025,current-trends,現行政策,見込み,Current Trends（2025 Global Change Outlook。ほかに Accelerated Actions）,3
+mitei-fusion2024,deep-decarb,目標への道筋,目標,深い脱炭素のシナリオ（核融合の発電所の費用の高低で比べた試算）,1
+mlit-kokudo2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mlit-zeroemission2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mlit-zeroemission2020,h2-nh3,目標への道筋,目標,国際海運のゼロエミッションに向けたロードマップ（2020）の「水素・アンモニア燃料拡大シナリオ」,1
+mlit-zeroemission2020,lng-to-emethane,目標への道筋,目標,国際海運のゼロエミッションに向けたロードマップ（2020）の「LNG→カーボンリサイクルメタン移行シナリオ」,1
+mnr-sealevel2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mohebi-jacc2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+moonshot-goal1,plan,計画・目標,目標,計画・目標,1
+moonshot-goal10,plan,計画・目標,目標,計画・目標,1
+moonshot-goal3,plan,計画・目標,目標,計画・目標,1
+moonshot-goal6,plan,計画・目標,目標,計画・目標,1
+moonshot-goal7,plan,計画・目標,目標,計画・目標,1
+moonshot-goal8,plan,計画・目標,目標,計画・目標,1
+moonshot-goal9,plan,計画・目標,目標,計画・目標,1
+morris2011,view,見立て,見込み,見立て,1
+motie-chipcluster2024,plan,計画・目標,目標,計画・目標,1
+motie-cnrnd2021,plan,計画・目標,目標,計画・目標,4
+motie-cnrnd2021,a-b,目標への道筋,目標,2050 炭素中立シナリオ（2050 炭素中立委員会、2021）A 案・B 案,1
+motie-h2plan1,plan,計画・目標,目標,計画・目標,3
+motie-h2roadmap2019,plan,計画・目標,目標,計画・目標,3
+mpa-blueprint2022,plan,計画・目標,目標,計画・目標,3
+mpa-cos2023,plan,計画・目標,目標,計画・目標,1
+mri-humanoid2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+mri-vision2019,view,見立て,見込み,見立て,1
+mri-vision2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+muller-bostrom2016,expert,見立て,見込み,専門家への調査・予測の集まり,3
+musk2017,plan,計画・目標,目標,計画・目標,1
+nabo-ltfo2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+nagra-terradura2025,plan,計画・目標,目標,計画・目標,1
+nasa,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+nasa-eclipse,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,5
+nasa-eclipse-deltat,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nasa-jpl,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+nasem-fusiongrid2021,plan,計画・目標,目標,計画・目標,1
+nea-iaea-redbook2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nea-iaea-redbook2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nea-newpowersystem,plan,計画・目標,目標,計画・目標,6
+ng-etp2022,plan,計画・目標,目標,計画・目標,1
+ngfs2024,current-policies,現行政策,見込み,NGFS 長期気候シナリオ 第5版（Phase V）の現行政策（Current Policies）シナリオ。区分は「温室世界（Hot house world）」,1
+ngfs2024,delayed-transition,ストレス,幅,NGFS 長期気候シナリオ 第5版（Phase V）の遅れた移行（Delayed Transition）シナリオ。区分は「無秩序な移行（Disorderly）」,1
+ngfs2024,fragmented-world,ストレス,幅,NGFS 長期気候シナリオ 第5版（Phase V）の分断世界（Fragmented World）シナリオ。区分は「遅すぎて足りない（Too-little-too-late）」,1
+ngfs2024,low-demand,目標への道筋,目標,NGFS 長期気候シナリオ 第5版（Phase V）の低需要（Low Demand）シナリオ。区分は「秩序ある移行（Orderly）」,1
+ngfs2024,ndcs,約束の実現,目標,"NGFS 長期気候シナリオ 第5版（Phase V）の国が決定する貢献（Nationally Determined Contributions, NDCs）シナリオ。区分は「温室世界（Hot house world）」",1
+ngfs2024,nz2050,目標への道筋,目標,NGFS 長期気候シナリオ 第5版（Phase V）のネットゼロ2050（Net Zero 2050）シナリオ。区分は「秩序ある移行（Orderly）」,1
+nic-gt2040,expert,見立て,見込み,専門家への調査・予測の集まり,10
+nic-gt2040,competitive-coexistence,別の未来像,幅,Competitive Coexistence（競争的共存）。Global Trends 2040 の5つのシナリオの一つ,1
+nic-gt2040,renaissance-of-democracies,別の未来像,幅,Renaissance of Democracies（民主主義の再興）。Global Trends 2040 の5つのシナリオの一つ,1
+nic-gt2040,separate-silos,別の未来像,幅,Separate Silos（分断された陣営）。Global Trends 2040 の5つのシナリオの一つ,1
+nic-gt2040,tragedy-and-mobilization,別の未来像,幅,Tragedy and Mobilization（悲劇と結集）。Global Trends 2040 の5つのシナリオの一つ,1
+nic-gt2040,world-adrift,別の未来像,幅,A World Adrift（漂流する世界）。Global Trends 2040 の5つのシナリオの一つ,1
+nistep12,expert,見立て,見込み,専門家への調査・予測の集まり,30
+noaa-slr2022,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+noaa-slr2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+noaa-slr2022,high,別の未来像,幅,High（高位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ,1
+noaa-slr2022,intermediate,別の未来像,幅,Intermediate（中位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ,1
+noaa-slr2022,low,別の未来像,幅,Low（低位）シナリオ。2022 Sea Level Rise Technical Report の5つのシナリオの一つ,1
+noaa-vanhooidonk2016,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+noaa-vanhooidonk2016,rcp45,別の未来像,幅,RCP4.5（代表濃度経路）,1
+noc-jevrejeva2016,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nova-rci2024,meta-analysis,目標への道筋,目標,Renewable Carbon Initiative の依頼による nova-Institut のメタ分析「Evaluation of Recent Reports on the Future of a Net-Zero Chemical Industry in 2050」の、実質ゼロのシナリオ群の平均,1
+nova2023,net-zero-2050,目標への道筋,目標,nova-Institut「Explorative scenario for a global net-zero chemical industry in 2050」（2023 年 10 月の更新版）,1
+nrc-10cfr61,plan,計画・目標,目標,計画・目標,2
+nri-housing2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nri-housing2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nri-nenpyo2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+nwmo2026,plan,計画・目標,目標,計画・目標,1
+nyk-progress2026,plan,計画・目標,目標,計画・目標,1
+obr-frs2026,reduced-labour-share,変種,幅,労働の取り分が下がるシナリオ（reduced labour share scenario、Fiscal risks and sustainability 2026 の Box 4.1）,1
+oecd-ecowp1844,with-ageing-costs,中位・基準,見込み,高齢化の費用を含む道筋（With ageing costs）,1
+oecd-gmro2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+oecd-gpo2022,baseline,現行政策,見込み,OECD Global Plastics Outlook: Policy Scenarios to 2060 の基準シナリオ（Baseline）,1
+oecd-gpo2022,global-ambition,目標への道筋,目標,OECD Global Plastics Outlook: Policy Scenarios to 2060 の Global Ambition（世界的な野心）シナリオ,1
+oecd-longgame2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+oecd-shiftinggear2014,baseline,中位・基準,見込み,OECD「Shifting Gear」の基準の姿（これまでの傾向が2060年まで続く場合）,2
+oecd-shiftinggear2014,less-immigration,変種,幅,OECD「Shifting Gear」の移民が減るシナリオ（Scenario with less immigration）,1
+olshansky-natureaging2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ons-livinglonger2018,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ons-npp2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+opec-woo2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+opec-woo2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+openphil-roodman2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ord2020,view,見立て,見込み,見立て,2
+orr-nature2005,is92a,現行政策,見込み,IS92a（これまでどおりの排出）,1
+ostp-biogoals2023,plan,計画・目標,目標,計画・目標,2
+pandas,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+parker-natsustain2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+pbl-glo2,baseline,現行政策,見込み,Baseline（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Restoration と Restoration & Protection）,1
+pbl-glo2,restoration,目標への道筋,目標,Restoration（国連砂漠化対処条約の Global Land Outlook 第2版のための3つの土地利用のシナリオの一つ。ほかに Baseline と Restoration & Protection）,1
+pew-america2050,view,見立て,見込み,見立て,3
+pew-plasticwave2020,bau,現行政策,見込み,Breaking the Plastic Wave（2020）の現状維持シナリオ（Business-as-Usual）,2
+pew-plasticwave2020,system-change,目標への道筋,目標,Breaking the Plastic Wave（2020）のシステム変革シナリオ（System Change Scenario）,1
+pew-religion2015,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+pew-religion2022,rising-without-limits,別の未来像,幅,Rising disaffiliation without limits（ピュー・リサーチ・センター「Modeling the Future of Religion in America」の 4 つのシナリオの一つ）,1
+pew-religion2022,steady-switching,別の未来像,幅,ピュー・リサーチ・センター「Modeling the Future of Religion in America」の4つのシナリオのうち Steady switching（乗り換えが一定の率で続く）,1
+pew2015,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+pew2017,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+pew2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,4
+pik,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+pku-inse-lin2025,view,見立て,見込み,見立て,1
+pku-lancet2022,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+pku-qiao2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+pku-zeng2011,medium,中位・基準,見込み,中位の方案（中方案）,1
+psu-fountain2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+pwbm-genai2025,baseline,中位・基準,見込み,基準の想定（PWBM）,1
+rand2020,ascendant,別の未来像,幅,RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Ascendant China（台頭する中国）」。RAND は「停滞する中国」と並んで最もありうるとした,1
+rand2020,imploding,別の未来像,幅,RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Imploding China（崩壊する中国）」,1
+rand2020,stagnant,別の未来像,幅,RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Stagnant China（停滞する中国）」。RAND は「台頭する中国」と並んで最もありうるとした,1
+rees2022,view,見立て,見込み,見立て,1
+ren-applsci2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+rhg-rco2026,baseline,現行政策,見込み,RCO Baseline（Rhodium Climate Outlook 2026 の基準の道筋）,1
+rite-cn2024,cn-scenarios,目標への道筋,目標,地球環境産業技術研究機構「2040年、2050年エネルギーミックス分析」の成長実現・再エネ・水素系燃料・CCSの各シナリオ,1
+rite-cn2024,upside-emission-risk,ストレス,幅,地球環境産業技術研究機構「2040年、2050年エネルギーミックス分析」の排出上振れリスクシナリオ（他に成長実現・再エネ・水素系燃料・CCSの各シナリオ）,1
+rku-misui2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+rku-misui2026,status-quo,現行政策,見込み,トラック輸送の労働需給ギャップの将来推計の現状維持シナリオ（運転時間比率は現状維持、生産効率は固定）,1
+rku-misui2026,target-achieved,約束の実現,目標,トラック輸送の労働需給ギャップの将来推計の新物効法目標達成シナリオ（生産効率13%向上）,1
+rolandberger2020,view,見立て,見込み,見立て,1
+rte-fe2026,m0,目標への道筋,目標,RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「M0」,1
+rte-fe2026,median-trajectory,中位・基準,見込み,RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の「中央の道筋（trajectoire médiane）」,1
+rte-fe2026,n4,目標への道筋,目標,RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の電源構成のシナリオ「N4」,1
+rte-fe2026,slow-decarbonisation,ストレス,幅,RTE「Futurs énergétiques 2050」更新版（2026 年 12 月）の失敗のシナリオ「Décarbonation lente（遅い脱炭素）」,1
+sa-sgi,plan,計画・目標,目標,計画・目標,1
+sass2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+sass2024,low,変種,幅,上海社会科学院の研究チームの人口推計の低位シナリオ（中位シナリオは出生率が1.3へ戻る想定）,1
+setkab-rpjpn2023,plan,計画・目標,目標,計画・目標,1
+sg-nhs2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+sg-nhs2022,plan,計画・目標,目標,計画・目標,2
+sgeri2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+sgeri2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+shell-ess2026,archipelagos,別の未来像,幅,Shell 2026 Energy Security Scenarios の「Archipelagos」,1
+shell-ess2026,horizon,目標への道筋,目標,Shell 2026 Energy Security Scenarios の「Horizon」,1
+shell-ess2026,surge,別の未来像,幅,Shell 2026 Energy Security Scenarios の「Surge」,1
+sia-src-ritr2015,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,3
+sjtu-jmse2025,adoption-3,目標への道筋,目標,中国の内陸の水運の電動船の普及シナリオ（広がり方3通り×電池の需要と回収の想定）,1
+skb-forsmark,plan,計画・目標,目標,計画・目標,1
+smith-stephenson2013,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+spears-pwi2023,rebound,変種,幅,テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、出生率が回復するシナリオ群,1
+spears-pwi2023,tfr12,変種,幅,テキサス大学オースティン校 PWI の長期人口シナリオ（2023）のうち、長期の合計特殊出生率が1.2に収束するシナリオ,1
+spglobal-copperai2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+squ-shojaeezadeh2024,ssp-set,シナリオの幅,見込み,SSP-RCP の3つの組み合わせ（2.6・4.5・8.5）,1
+src-mapt2025,plan,計画・目標,目標,計画・目標,1
+starshot2016,plan,計画・目標,目標,計画・目標,1
+stateofcdr2026,plan,計画・目標,目標,計画・目標,1
+stateofcdr2026,highest-ambition,目標への道筋,目標,1.5℃の最も野心的なシナリオ群（Highest Ambition）の中央値（The State of Carbon Dioxide Removal 第3版）,1
+step-futureewaste2019,bau,現行政策,見込み,Future E-waste Scenarios（2019）の基準のシナリオ（business-as-usual の直線的な成長）,1
+su-bmj2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+sysu-ntrp2022,plan,計画・目標,目標,計画・目標,1
+th-ndc2022,plan,計画・目標,目標,計画・目標,1
+thales-ascend2024,plan,計画・目標,目標,計画・目標,1
+treasury-fr2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+tsinghua-iccsd2021,15c,目標への道筋,目標,1.5℃シナリオ（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の4シナリオの一つ）,3
+tsinghua-iccsd2021,2c,目標への道筋,目標,2℃目標の道筋（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の道筋の一つ）,1
+tsinghua-iccsd2021,policy,現行政策,見込み,政策シナリオ（清華大学ICCSDほか『中国の長期低炭素発展戦略と転換の道筋』の政策・強化政策・2℃・1.5℃の4シナリオの一つ）,1
+tsinghua-iccsd2023,cn2060-studies,目標への道筋,目標,2060年前の炭素中立に届く道筋（各機関の研究）,1
+tsinghua3e-kjdb2025,bau,現行政策,見込み,低排出分析プラットフォーム（LEAP）による中国の水運の基準シナリオ（BAU）,1
+tsinghua3e-kjdb2025,cng2055,目標への道筋,目標,低排出分析プラットフォーム（LEAP）による中国の水運の3シナリオのうち政策シナリオ（2055CNG）,1
+tsinghua3e-kjdb2025,cng2055-2050,目標への道筋,目標,低排出分析プラットフォーム（LEAP）による中国の水運の政策シナリオ（2055CNG）と強化政策シナリオ（2050CNG）,1
+tsinghua3e-natcommun2024,cn2060-pathways,目標への道筋,目標,バイオ炭の持続可能な技術的な可能量（Sustainable Technical Potential）と、2060年の炭素中立に整合する既存の緩和の道筋の負の排出の需要の比較,1
+tsukuba-kusaka2012,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+tw-netzero2050,plan,計画・目標,目標,計画・目標,3
+tyut-egyr2023,baseline,現行政策,見込み,長期エネルギー代替計画システム（LEAP）による水素の製造の構成の基準シナリオ（baseline）,1
+uarizona-romanpalacios2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+ubs-humanoids2025,view,見立て,見込み,見立て,1
+ucs-killerheat2019,no-action,別の未来像,幅,No action（RCP8.5）。同じ報告に Slow action（RCP4.5）と Rapid action（気温上昇を2℃以下に抑える場合）がある,2
+ucs-killerheat2019,rapid-action,目標への道筋,目標,Rapid action（気温上昇を2℃以下に抑える場合）。同じ報告に No action（RCP8.5）と Slow action（RCP4.5）がある,1
+ujs-est2026,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+uk-dft-mds2025,plan,計画・目標,目標,計画・目標,1
+uk-gst2055,expert,見立て,見込み,専門家への調査・予測の集まり,14
+uk-gst2055,s1,別の未来像,幅,Global Strategic Trends: Out to 2055 の経路シナリオ 1「Existential threats drive a new multilateral accommodation」,1
+uk-gst2055,s2,別の未来像,幅,Global Strategic Trends: Out to 2055 の経路シナリオ 2「The current system endures in a multipolar world」,1
+uk-gst2055,s3,別の未来像,幅,Global Strategic Trends: Out to 2055 の経路シナリオ 3「Changing spheres of influence」,1
+uk-gst2055,s4,別の未来像,幅,Global Strategic Trends: Out to 2055 の経路シナリオ 4「Competition and decoupling leads to conflict and a deglobalised world」,1
+uk-gst2055,s5,別の未来像,幅,Global Strategic Trends: Out to 2055 の経路シナリオ 5「Incremental instability leads to a new networked order」,1
+un-pop2300,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+un-pop2300,high,変種,幅,World Population to 2300 の高位シナリオ（High）,1
+un-pop2300,low,変種,幅,World Population to 2300 の低位シナリオ（Low）,1
+un-pop2300,medium,中位・基準,見込み,World Population to 2300 の中位シナリオ（Medium）,1
+un-wpp2024,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,7
+un-wup2025,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+undesa-pb167,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+unep-coral2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+unep-gro2024,historical-trends,現行政策,見込み,Global Resources Outlook 2024 の Historical Trends（これまでの傾向）シナリオ,1
+unep-gro2024,sustainability-transition,目標への道筋,目標,Global Resources Outlook 2024 の Sustainability Transition（持続可能性への移行）シナリオ,1
+unep-turningoffthetap2023,system-change,目標への道筋,目標,UNEP Turning off the Tap（2023）のシステム変革（再使用・リサイクル・転換と多様化の 3 つの市場の転換を同時に行う場合）,1
+unibas-borrelli2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+unicef-sowc2024,wic-2050s,中位・基準,見込み,世界子供白書2024の2050年代のシナリオ（ウィトゲンシュタイン・センターの分析）,1
+uob-cassidymani2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+us-lts2021,nz2050-12,目標への道筋,目標,米国の長期戦略（LTS）の2050年実質ゼロの道筋（Balanced Advanced・Lower Industry など12シナリオ）,1
+us-lts2021,nz2050-removal,目標への道筋,目標,米国の長期戦略（LTS）の2050年実質ゼロの道筋（除去の低・中・高のケース）,1
+usfs-brown2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+usgs-ucerf3,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+uw,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+valour2026,view,見立て,見込み,見立て,1
+vleg2021,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+vopson2020,view,見立て,見込み,見立て,3
+vtpi-avip2026,view,見立て,見込み,見立て,1
+vu-sspineq2026,ssp-set,シナリオの幅,見込み,更新版 SSP（SSP1〜SSP5）,2
+wang2024,three-climate,目標への道筋,目標,3つの気候シナリオの全面的な実施（実質ゼロ排出（NZE）など）,1
+wangwen-lihan2024,view,見立て,見込み,見立て,1
+wb-groundswell2021,climate-friendly,目標への道筋,目標,World Bank Groundswell Part 2（2021）の対策を進める場合のシナリオ,1
+wb-groundswell2021,pessimistic,現行政策,見込み,World Bank Groundswell Part 2（2021）の対策を急がない場合の推計（6地域）,1
+wb-mineralsclimate2020,below2c,目標への道筋,目標,World Bank Minerals for Climate Action の2℃未満のシナリオ,1
+wbf2022,view,見立て,見込み,見立て,1
+wei2020,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+whitehouse-eo14300,plan,計画・目標,目標,計画・目標,1
+who-ageing,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+who-factsheet,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+wir2018,bau,現行政策,見込み,これまでどおり（世界不平等レポート2018）,1
+wir2018,european-path,別の未来像,幅,欧州の道（世界不平等レポート2018のシナリオ3）,1
+wmo-ozone2022,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+wnn,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+works-mirai2040,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+worldbank-tdth2012,pledges-not-met,ストレス,幅,Turn Down the Heat（2012）の、各国の排出削減の約束が守られない場合,2
+worldbank-whatawaste3,bau,現行政策,見込み,世界銀行 What a Waste 3.0（2026）のこれまでどおりのシナリオ（business as usual）,1
+worldbank-whatawaste3,high-ambition,目標への道筋,目標,世界銀行 What a Waste 3.0（2026）の野心的なシナリオ（high ambition）,1
+wri-aqueduct2015,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2
+wri-aqueduct2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+wri-sff2019,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+wso-lancetneurol2023,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,1
+xfsprogs,fixed,法則・慣性,見込み,法則・仕様・慣性で決まる見通し,1
+xia-aisixiang2025,view,見立て,見込み,見立て,1
+xinhua-ilrs,plan,計画・目標,目標,計画・目標,1
+xpt2023,expert,見立て,見込み,専門家への調査・予測の集まり,2
+xu2020,rcp26-ssp3,別の未来像,幅,Xu ほか（2020）の RCP2.6・SSP3 の組み合わせ（他に RCP8.5）,1
+xu2020,rcp85-ssp3,別の未来像,幅,Xu ほか（2020）の RCP8.5・SSP3 の組み合わせ（他に RCP2.6）,1
+yangjiemian2025,view,見立て,見込み,見立て,1
+ynnu-fenvs2026,s0,現行政策,見込み,慣性的な拡大（S0。4つの統治の経路の基準）,1
+ynnu-fenvs2026,s3,目標への道筋,目標,協調実施（S3。4つの統治の経路の一つ）,1
+zeng2022,s1,現行政策,見込み,S1（基準）,1
+zeng2022,s3,別の未来像,幅,S3（LFP 系が市場を支配）,1
+zeng2022,s3-s4,別の未来像,幅,S3（LFP 系が市場を支配）・S4（次世代のコバルトなしの電池）、貿易は2019年の形のまま,1
+zhirnov2016,main,中位・基準,見込み,出典が中心に置く推計（出典がシナリオ名を付けていないもの）,2

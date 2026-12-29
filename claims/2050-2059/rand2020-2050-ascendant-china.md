@@ -12,24 +12,14 @@ domain: [政治, 経済]
 direction: 到達
 quantity: null
 conditions: 大きな危機や後退がない「勝利する中国」ほど楽観的ではないが、中国が国家の大戦略をおおむね実行できる場合
-scenario: RAND「China's Grand Strategy」（2020）の4つのシナリオのうち「Ascendant China（台頭する中国）」。RAND は「停滞する中国」と並んで最もありうるとした
 trend_keys: [china-trajectory, multipolarity, conflict-war]
 stance: 支持
 trend_keys_proposed: []
 needs: [西太平洋での抑止と同盟の協力, 先端技術の競争への備え]
 functions: [defend-security, sense-measure, communicate]
 tech_domains: [防衛・安全保障, 宇宙, 通信・ネットワーク]
-source:
-  title: "China's Grand Strategy: Trends, Trajectories, and Long-Term Competition"
-  publisher: ランド研究所（RAND Corporation）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.rand.org/pubs/research_reports/RR2798.html
-  accessed: 2026-12-10
-  language: en
+source_id: rand2020
+scenario_id: ascendant
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

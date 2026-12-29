@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2020年に64%（無宗教30%）。同じシナリオで2070年に46%
 conditions: キリスト教からの離脱（宗教の乗り換え）が年齢・性別ごとに近年の率のまま続き、出生・死亡・移民も推計に含める場合
-scenario: ピュー・リサーチ・センター「Modeling the Future of Religion in America」の4つのシナリオのうち Steady switching（乗り換えが一定の率で続く）
 trend_keys: [secularization, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [宗教の共同体に代わる地域のつながりと支え合いの場, 信仰の有無が混ざる社会での合意づくり]
 functions: [connect-people, govern-trust]
 tech_domains: [通信・ネットワーク]
-source:
-  title: Modeling the Future of Religion in America
-  publisher: ピュー・リサーチ・センター（Pew Research Center）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2022
-  series: null
-  url: https://www.pewresearch.org/religion/2022/09/13/modeling-the-future-of-religion-in-america/
-  accessed: 2026-12-11
-  language: en
+source_id: pew-religion2022
+scenario_id: steady-switching
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

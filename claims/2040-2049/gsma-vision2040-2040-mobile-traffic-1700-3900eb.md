@@ -17,24 +17,14 @@ quantity:
   high: 3900
   baseline: null
 conditions: '需要の伸びが低いシナリオと高いシナリオの差による推計の幅（中位の値は報道発表に無い）。固定無線アクセス（FWA）とモノのインターネット（IoT）の通信を含む。第6世代の移動通信（6G）の新しい用途（XR・AI など）が広がるほど高い側になる'
-scenario: null
 trend_keys: [data-traffic-growth, connectivity, compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: ['都市部の基地局の容量の拡大', '移動通信の周波数の確保', '上りの通信の増加への対応']
 functions: [communicate, connect-people]
 tech_domains: [通信・ネットワーク]
-source:
-  title: '6G mobile networks will need up to three times today''s spectrum to meet surging data demands, new GSMA report shows（報告書は Vision 2040: Spectrum for the Future of Mobile Connectivity）'
-  publisher: 移動通信の事業者の業界団体（GSMA）
-  publisher_type: 企業
-  region: 国際
-  country: null
-  year: 2025
-  series: 'GSMA Vision 2040'
-  url: https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows/
-  accessed: 2026-12-10
-  language: en
+source_id: gsma-vision2040
+scenario_id: main
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

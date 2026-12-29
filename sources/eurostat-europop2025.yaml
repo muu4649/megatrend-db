@@ -1,0 +1,20 @@
+id: eurostat-europop2025
+title: Population projections in the EU（Statistics Explained, EUROPOP2025）
+publisher: 欧州連合統計局（Eurostat）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2026
+series: EUROPOP（Eurostat の人口推計）
+edition: null
+url: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_projections_in_the_EU
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -3,7 +3,7 @@ id: amrreview2016-2050-amr-deaths-10m
 title: 対策を急がなければ、薬剤耐性の感染症による死者は2050年に年1,000万人に達し、それまでに累計100兆ドルの経済の生産が失われうる
 title_en: Without proactive action, drug-resistant infections could kill 10 million people a year by 2050 and put a cumulative USD 100 trillion of economic output at risk
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2014, 2050]
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 報告書の時点（2016年）で年70万人。2050年までの累計の経済の損失は100兆ドル
 conditions: 薬剤耐性の広がりを遅らせる積極的な対策をとらない前提。KPMG とランド研究所のシナリオ分析にもとづく。抗菌薬が効かなくなって帝王切開・人工関節・腸の手術などが危険になる二次的な影響は含まない
-scenario: 対策をとらない場合（薬剤耐性に関するレビュー、KPMG とランド研究所の分析）
 trend_keys: [antimicrobial-resistance]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい抗菌薬とその代わりになる治療, 抗菌薬の無駄な使用を減らす迅速な診断]
 functions: [treat-prevent, diagnose, sense-measure]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 'Tackling Drug-Resistant Infections Globally: Final Report and Recommendations'
-  publisher: 薬剤耐性に関するレビュー（Review on Antimicrobial Resistance）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2016
-  series: null
-  url: https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: amrreview2016
+scenario_id: no-action
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

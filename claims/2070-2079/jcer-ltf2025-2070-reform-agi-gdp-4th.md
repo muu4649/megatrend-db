@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 総人口は1億人規模。標準シナリオでは2075年に11位
 conditions: AGIの社会実装が進み、生成AIと合わせて労働者が担うタスクの9割以上を代替または補完できる。雇用・金融資本市場・産業・教育・財政の制度改革が着実に実行される
-scenario: 日本経済研究センター 長期経済予測「2075年 次世代AIでよみがえる日本経済」の改革シナリオ（第1章の「改革の未来」に当たる）
 trend_keys: [agi, work-transformation, population-decline-developed]
 stance: 支持
 trend_keys_proposed: []
 needs: [AIを業務に組み込む人材の育成, 物理的な作業を担うロボットとAIの結合, 医療・介護など重点産業の生産性向上]
 functions: [decide-autonomy, automate-labor, learn-transfer-skill]
 tech_domains: [計算・AI・ソフトウェア, ロボット・自動化]
-source:
-  title: 2075年 次世代AIでよみがえる日本経済（長期経済予測）各章の概要
-  publisher: 日本経済研究センター（JCER）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2025
-  series: JCER 長期経済予測
-  url: "https://www.jcer.or.jp/jcer_download_log.php?f=eyJwb3N0X2lkIjoxMjg4MTYsImZpbGVfcG9zdF9pZCI6MTI4ODczfQ==&post_id=128816&file_post_id=128873"
-  accessed: 2026-12-10
-  language: ja
+source_id: jcer-ltf2025
+scenario_id: reform
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

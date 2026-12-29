@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2040年の現状維持の流入（年2900万トン）
 conditions: すべての対策を同時に、すぐに始める前提。2040 年のプラスチックの扱いは、削減 1.3 億トン（30%）、置き換え 7100 万トン（17%）、リサイクル 8400 万トン（20%）、処分 1.01 億トン（23%）、不適正な処理 4400 万トン（10%）
-scenario: Breaking the Plastic Wave（2020）のシステム変革シナリオ（System Change Scenario）
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [再使用の仕組みと新しい配送の形, 紙や堆肥化できる素材への置き換え, 機械的リサイクルと化学的リサイクルの拡大]
 functions: [material-recover, material-substitute, repair-disassemble]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: Breaking the Plastic Wave - A Comprehensive Assessment of Pathways Towards Stopping Ocean Plastic Pollution（One Pager）
-  publisher: ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.systemiq.earth/wp-content/uploads/2020/07/Breaking-the-Plastic-Wave-One-Pager.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: pew-plasticwave2020
+scenario_id: system-change
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

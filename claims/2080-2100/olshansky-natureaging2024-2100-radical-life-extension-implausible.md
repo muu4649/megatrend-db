@@ -12,14 +12,14 @@ domain: [社会]
 direction: 維持
 quantity: {value: 15, unit: '%（2019年生まれの女性のうち100歳まで生きる人の割合の上限の目安）', low: null, high: null, baseline: 男性は5%。調べた集団の平均は女性5.1%・男性1.8%}
 conditions: 老化の過程そのものを遅らせる治療（ジェロセラピューティクス）が実用にならない場合
-scenario: null
 trend_keys: [radical-life-extension, health-longevity, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [老化そのものを遅らせる治療, 寿命より健康寿命を延ばす医療]
 functions: [extend-healthspan, treat-prevent]
 tech_domains: [医薬・バイオ]
-source: {title: Implausibility of radical life extension in humans in the twenty-first century, publisher: S. Jay Olshansky（イリノイ大学シカゴ校）ほか, publisher_type: 学術, region: 米国, country: null, year: 2024, series: null, url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11564081/', accessed: 2026-12-10, language: en}
+source_id: olshansky-natureaging2024
+scenario_id: main
 verification: 確認済み
 collected_by: us-b
 updated: 2026-12-10

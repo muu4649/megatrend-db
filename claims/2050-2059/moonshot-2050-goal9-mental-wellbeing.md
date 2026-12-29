@@ -12,24 +12,14 @@ domain: [価値観, 技術]
 direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。人文・社会科学と技術の協働と、こころを測る技術を社会が受け入れることが前提
-scenario: null
 trend_keys: [values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [こころの状態を測り支えるサービス, 多様な人どうしの共感を助ける意思疎通の手段]
 functions: [sense-measure, connect-people, treat-prevent]
 tech_domains: [センサ・計測, 計算・AI・ソフトウェア, 医療機器・診断]
-source:
-  title: ムーンショット目標9「2050年までに、こころの安らぎや活力を増大することで、精神的に豊かで躍動的な社会を実現」
-  publisher: 内閣府 総合科学技術・イノベーション会議（CSTI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2021
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub9.html
-  accessed: 2026-12-11
-  language: ja
+source_id: moonshot-goal9
+scenario_id: plan
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

@@ -1,0 +1,23 @@
+id: pew-plasticwave2020
+title: Breaking the Plastic Wave - A Comprehensive Assessment of Pathways Towards Stopping Ocean Plastic Pollution（One Pager）
+publisher: ピュー慈善財団（The Pew Charitable Trusts）・SYSTEMIQ
+publisher_type: 財団・市民団体
+region: 米国
+country: null
+year: 2020
+series: null
+edition: null
+url: https://www.systemiq.earth/wp-content/uploads/2020/07/Breaking-the-Plastic-Wave-One-Pager.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: Breaking the Plastic Wave（2020）の現状維持シナリオ（Business-as-Usual）
+- id: system-change
+  type: 目標への道筋
+  name: Breaking the Plastic Wave（2020）のシステム変革シナリオ（System Change Scenario）

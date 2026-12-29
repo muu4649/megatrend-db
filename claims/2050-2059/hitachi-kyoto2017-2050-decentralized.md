@@ -12,24 +12,14 @@ domain: [社会, 経済]
 direction: 転換
 quantity: null
 conditions: 発表から8〜10年後までに地方分散を選ぶ政策を取り、17〜20年後まで地方税収・地域内エネルギー自給率・地方雇用など経済循環を高める政策を続けた場合。続かなければ持続不能なシナリオへ分かれるおそれがある
-scenario: 日立京大ラボ「2050年に向けた未来シナリオ」の地方分散シナリオ（もう一方は都市集中シナリオ）
 trend_keys: [urbanization, inequality]
 stance: 反対
 trend_keys_proposed: []
 needs: [地域内のエネルギー自給, 地域公共交通の維持, 地方での雇用と経済循環]
 functions: [energy-generate, move-transport, supply-localize]
 tech_domains: [発電・再生可能エネルギー, 輸送機器・モビリティ]
-source:
-  title: AIの活用により、持続可能な日本の未来に向けた政策を提言
-  publisher: 京都大学・日立製作所（日立京大ラボ）
-  publisher_type: 企業
-  region: 日本
-  country: null
-  year: 2017
-  series: null
-  url: https://www.hitachi.com/ja-jp/press/articles/2017/09/0905/
-  accessed: 2026-12-10
-  language: ja
+source_id: hitachi-kyoto2017
+scenario_id: decentralized
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

@@ -12,24 +12,14 @@ domain: [技術, 社会]
 direction: 増加
 quantity: null
 conditions: 無条件（人工知能（AI）と高速の通信などの技術の融合が進む前提の分析。機器の数の具体的な値は2040年については示さない）
-scenario: null
 trend_keys: [connectivity, cyber-security, ai-diffusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [膨大な機器をつなぐ通信網, 機器とデータの安全の確保, 都市のセンサのデータの処理]
 functions: [communicate, secure-info, sense-measure]
 tech_domains: [通信・ネットワーク, センサ・計測, 計算・AI・ソフトウェア]
-source:
-  title: 'Global Trends 2040: A More Contested World - Structural Forces: Technology'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
-  url: https://archive.dni.gov/index.php/gt2040-home/gt2040-structural-forces/technology
-  accessed: 2026-12-10
-  language: en
+source_id: nic-gt2040
+scenario_id: expert
 verification: 確認済み
 collected_by: comm-a
 updated: 2026-12-10

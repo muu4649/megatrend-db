@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 貿易の障壁が取り払われ、量の成長を優先して持続可能な発展への国際合意が失敗し、資源の採掘が北極や深海まで広がる世界
-scenario: ドイツポスト DHL「Logistik 2050」シナリオ 1「Untamed Economy – Impending Collapse（抑えのない成長―迫る崩壊）」
 trend_keys: [transport-demand-growth, extreme-weather, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [物流の輸送力の増強, 気候の災害に強い供給網, 北極の航路の利用]
 functions: [move-transport, climate-adapt, disaster-protect]
 tech_domains: [輸送機器・モビリティ, 防災・気候適応]
-source:
-  title: "Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie"
-  publisher: ドイツポスト DHL（Deutsche Post DHL）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2012
-  series: Delivering Tomorrow
-  url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
-  accessed: 2026-12-10
-  language: de
+source_id: dhl-logistics2050
+scenario_id: s1
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024年のエネルギー由来の二酸化炭素排出は約38ギガトン
 conditions: 現行政策シナリオ（CPS）。すでに施行された法律と規制だけが続く前提。2050年の排出も2024年の水準（約38ギガトン）前後にとどまる
-scenario: IEA World Energy Outlook 2025 の現行政策シナリオ（Current Policies Scenario, CPS）
 trend_keys: [carbon-neutrality, climate-warming]
 stance: 反対
 trend_keys_proposed: []
 needs: [3℃前後の温暖化を前提にした暑熱・水害への備え, 気候リスクを織り込んだ設備投資と保険]
 functions: [climate-adapt, disaster-protect, carbon-capture]
 tech_domains: [防災・気候適応, 建設・土木・都市, 水処理・環境]
-source:
-  title: World Energy Outlook 2025 - Executive Summary
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IEA World Energy Outlook
-  url: https://www.iea.org/reports/world-energy-outlook-2025/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-weo2025
+scenario_id: cps
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

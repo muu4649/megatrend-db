@@ -1,0 +1,20 @@
+id: rhg-rco2026
+title: 'Rhodium Climate Outlook 2026: Probabilistic Global Emissions and Energy Baseline Projections'
+publisher: ロジウム・グループ（Rhodium Group）
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2026
+series: Rhodium Climate Outlook
+edition: null
+url: https://rhg.com/research/rhodium-climate-outlook-2026/
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: baseline
+  type: 現行政策
+  name: RCO Baseline（Rhodium Climate Outlook 2026 の基準の道筋）

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 流出の回数は2020年の4倍。1963〜2019年に回数は年4.98%、死者は年8.7%増えた
 conditions: 1963〜2019年の75件（24か国、死者17,232人）から求めた増え方がそのまま続く前提。新型コロナ（SARS-CoV-2）・インフルエンザ・蚊などが媒介するウイルスは除く。検出と報告の向上が増加に含まれている可能性がある
-scenario: null
 trend_keys: [pandemic-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しい感染症の早期の検知と封じ込め, ワクチンと治療薬の迅速な開発]
 functions: [sense-measure, diagnose, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断, センサ・計測]
-source:
-  title: Historical trends demonstrate a pattern of increasingly frequent and severe spillover events of high-consequence zoonotic viruses
-  publisher: ギンコ・バイオワークス（Ginkgo Bioworks）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2023
-  series: null
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10626885/
-  accessed: 2026-12-11
-  language: en
+source_id: meadows-bmjgh2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

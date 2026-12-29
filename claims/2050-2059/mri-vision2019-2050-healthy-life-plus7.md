@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 未病（発症前）の段階での予防が強化され、ライフサイエンスが発達する場合。発表ページには延びる幅の試算の方法と基準の年は示されていない
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [発症前の段階で体の変化をとらえる予防, 老化に伴う病気の進行を抑える医療]
 functions: [extend-healthspan, diagnose, treat-prevent]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 未来社会構想2050を発表
-  publisher: 三菱総合研究所（MRI）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2019
-  series: MRI 未来社会構想
-  url: https://www.mri.co.jp/knowledge/insight/ecovision/20191011.html
-  accessed: 2026-12-10
-  language: ja
+source_id: mri-vision2019
+scenario_id: view
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

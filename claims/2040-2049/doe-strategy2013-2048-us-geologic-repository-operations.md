@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 出現
 quantity: null
 conditions: 議会が同意にもとづく立地・新しい実施組織・資金の仕組みを定める立法をすることが前提。処分場の立地を2026年、敷地の調査と設計・許認可を2042年までに終える段取り
-scenario: null
 trend_keys: [nuclear-waste]
 stance: 支持
 trend_keys_proposed: []
 needs: [使用済み核燃料の集中した中間貯蔵と輸送, 地層処分場の調査・設計・建設]
 functions: [pollutant-remove, sense-measure, structure-durable]
 tech_domains: [原子力・核融合, 建設・土木・都市]
-source:
-  title: Strategy for the Management and Disposal of Used Nuclear Fuel and High-Level Radioactive Waste
-  publisher: 米国エネルギー省（DOE）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2013
-  series: null
-  url: https://www.energy.gov/sites/prod/files/Strategy%20for%20the%20Management%20and%20Disposal%20of%20Used%20Nuclear%20Fuel%20and%20High%20Level%20Radioactive%20Waste.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: doe-strategy2013
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-risk
 updated: 2026-12-14

@@ -17,24 +17,14 @@ quantity:
   high: 79.1
   baseline: 2021年に約6,740万人、2044年に6,930万人で頂点
 conditions: 中央シナリオ。合計特殊出生率は2022年以降1.8で一定、2070年の平均寿命は女性90.0歳・男性87.5歳、純移民は年7万人で一定
-scenario: null
 trend_keys: [population-peak, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [高齢者の医療と介護, 働き手の割合の低下を補う生産性の向上]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: "68,1 millions d'habitants en 2070 : une population un peu plus nombreuse qu'en 2021, mais plus âgée（Insee Première No 1881）"
-  publisher: フランス国立統計経済研究所（INSEE）
-  publisher_type: 政府
-  region: 欧州
-  country: フランス
-  year: 2021
-  series: INSEE 人口推計（Projections de population）
-  url: https://www.insee.fr/fr/statistiques/5893969
-  accessed: 2026-12-11
-  language: fr
+source_id: insee-proj2021
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

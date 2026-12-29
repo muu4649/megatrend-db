@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2016年に1,180万人・18%
 conditions: 国家統計局（ONS）の2016年基準の全国人口推計（主推計）による
-scenario: null
 trend_keys: [ageing, health-longevity]
 stance: 支持
 trend_keys_proposed: []
 needs: [85歳以上の人の介護と生活の支援, 高齢者が住み続けられる住まいと地域]
 functions: [assist-body, extend-healthspan, automate-labor]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: 'Living longer: how our population is changing and why it matters'
-  publisher: 英国国家統計局（ONS）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2018
-  series: null
-  url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/ageing/articles/livinglongerhowourpopulationischangingandwhyitmatters/2018-08-13
-  accessed: 2026-12-11
-  language: en
+source_id: ons-livinglonger2018
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

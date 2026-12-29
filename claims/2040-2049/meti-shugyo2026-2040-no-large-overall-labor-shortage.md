@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022 年に 6,706 万人
 conditions: 国内投資が名目年 4% 伸びて 2040 年度に 200 兆円となり（官民の目標）、産業構造の転換と、AI・ロボットの利活用・学び直しによる労働の質の向上（約 200 万人分）が一定程度進む「2040 年新機軸ケース」。職種・学歴・地域の間の需給のずれは残る
-scenario: 2040 年新機軸ケース（経済産業省・経済産業研究所の 2040 年の産業構造推計）
 trend_keys: [labor-shortage, work-transformation]
 stance: 反対
 trend_keys_proposed: []
 needs: [省力化の設備とサービスへの投資, 職種と地域の間の人の移動の支援]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: 2040 年の就業構造推計（改訂版）と人材需給ミスマッチを踏まえた取組について（資料 4）
-  publisher: 経済産業省（METI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 2040 年の就業構造推計
-  url: https://www.mhlw.go.jp/content/12602000/001715120.pdf
-  accessed: 2026-12-11
-  language: ja
+source_id: meti-shugyo2026
+scenario_id: shinkijiku
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

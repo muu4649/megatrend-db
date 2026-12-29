@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 政府が掲げた研究開発の目標で、実現を約束するものではない。従来の深層学習の限界（未知の事象への弱さ、学習の費用の大きさ）を越える技術が開発される前提
-scenario: null
 trend_keys: [automation-robotics, agi]
 stance: 支持
 trend_keys_proposed: []
 needs: [人手不足の現場で人に代わって働くロボット, 人が立ち入りにくい環境での自律作業, 科学研究の自動化]
 functions: [automate-labor, decide-autonomy, extreme-environment]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source:
-  title: ムーンショット目標3「2050年までに、AIとロボットの共進化により、自ら学習・行動し人と共生するロボットを実現」
-  publisher: 内閣府 総合科学技術・イノベーション会議（CSTI）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: ムーンショット型研究開発制度
-  url: https://www8.cao.go.jp/cstp/moonshot/sub3.html
-  accessed: 2026-12-10
-  language: ja
+source_id: moonshot-goal3
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

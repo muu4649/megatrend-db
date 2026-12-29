@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2000年以降に年2000万トンから年5000万トンへ増えた。回収率は平均で約 20%
 conditions: 基準のシナリオ（直線的な成長）。電子機器の革新・生産・消費がこれまでどおり伸び、短命で使い捨ての製品が多いままの前提
-scenario: Future E-waste Scenarios（2019）の基準のシナリオ（business-as-usual の直線的な成長）
 trend_keys: [circular-economy, e-waste-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [電子ごみの回収率の向上, 基板・電池からの金属の回収, 長く使え修理しやすい電子機器]
 functions: [material-recover, repair-disassemble, pollutant-remove]
 tech_domains: [半導体・電子部品, 金属・鉱業, 水処理・環境]
-source:
-  title: Future E-waste Scenarios（Global E-waste Monitor のサイトの紹介ページ「E-waste will double by 2050」）
-  publisher: StEP イニシアティブ・国連大学（UNU）ViE-SCYCLE・国連環境計画 国際環境技術センター（UNEP IETC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://ewastemonitor.info/e-waste-will-double-by-2050/
-  accessed: 2026-12-10
-  language: en
+source_id: step-futureewaste2019
+scenario_id: bau
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

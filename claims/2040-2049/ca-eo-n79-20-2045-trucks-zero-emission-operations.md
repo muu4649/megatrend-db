@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 港や鉄道の貨物駅に出入りするドレージのトラックは2035年までに100%排出ゼロ。新しく売る乗用車・小型トラックも2035年に100%排出ゼロ
 conditions: 州知事の行政命令 N-79-20（2020年9月23日）で、州の大気資源局（CARB）が義務づけを設けるとしたもの。2045年の目標は「可能な範囲で」の条件付き
-scenario: null
 trend_keys: [mobility-transformation, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [排出ゼロのトラックとバス, 港と物流の拠点の大型車の充電の設備, 送配電の増強]
 functions: [move-transport, energy-store, energy-transmit]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: Governor Newsom Announces California Will Phase Out Gasoline-Powered Cars & Drastically Reduce Demand for Fossil Fuel in California's Fight Against Climate Change（Executive Order N-79-20）
-  publisher: カリフォルニア州知事室（Office of the Governor of California）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://www.gov.ca.gov/2020/09/23/governor-newsom-announces-california-will-phase-out-gasoline-powered-cars-drastically-reduce-demand-for-fossil-fuel-in-californias-fight-against-climate-change/
-  accessed: 2026-12-10
-  language: en
+source_id: ca-eo-n79-20
+scenario_id: plan
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

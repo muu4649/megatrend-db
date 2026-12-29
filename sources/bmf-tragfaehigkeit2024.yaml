@@ -1,0 +1,20 @@
+id: bmf-tragfaehigkeit2024
+title: Sechster Bericht zur Tragfähigkeit der öffentlichen Finanzen（連邦議会資料 Drucksache 20/11235）
+publisher: ドイツ連邦財務省（BMF）
+publisher_type: 政府
+region: 欧州
+country: ドイツ
+year: 2024
+series: BMF 財政の持続可能性報告（Tragfähigkeitsbericht）
+edition: null
+url: https://dserver.bundestag.de/btd/20/112/2011235.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: de
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

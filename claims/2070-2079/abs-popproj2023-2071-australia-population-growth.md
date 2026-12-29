@@ -17,24 +17,14 @@ quantity:
   high: 45.9
   baseline: 2022年6月末に2,601万人
 conditions: 中位の系列。合計特殊出生率1.6、純海外移動は2031〜32年度以降に年22.5万人で一定。純海外移動をゼロとする場合は2036年に頂点を迎え、2071年に2,390万人へ減る
-scenario: null
 trend_keys: [population-peak, migration]
 stance: 反対
 trend_keys_proposed: []
 needs: [増える人口に向けた住宅と都市の基盤, 移民の受け入れと技能の活用]
 functions: [structure-durable, move-transport, learn-transfer-skill]
 tech_domains: [建設・土木・都市, 輸送機器・モビリティ]
-source:
-  title: Population Projections, Australia, 2022 (base) - 2071
-  publisher: オーストラリア統計局（ABS）
-  publisher_type: 政府
-  region: その他
-  country: オーストラリア
-  year: 2023
-  series: ABS Population Projections, Australia
-  url: https://www.abs.gov.au/statistics/people/population/population-projections-australia/latest-release
-  accessed: 2026-12-11
-  language: en
+source_id: abs-popproj2023
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

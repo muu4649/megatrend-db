@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 過去1万5000年で指数は900点まで上がった
 conditions: 東西の社会発展指数が今の流れのまま伸び続けると仮定した外挿
-scenario: null
 trend_keys: [economic-power-shift, long-term-civilization]
 stance: 支持
 trend_keys_proposed: []
 needs: [東アジアを中心にした技術と資本の集積への対応]
 functions: [energy-generate, compute, supply-localize]
 tech_domains: [発電・再生可能エネルギー, 計算・AI・ソフトウェア]
-source:
-  title: "Why the West Rules—For Now（ロング・ナウ財団での講演の要約）"
-  publisher: Ian Morris（スタンフォード大学）、ロング・ナウ財団の講演の要約
-  publisher_type: 学術
-  region: 米国
-  country: null
-  year: 2011
-  series: null
-  url: https://longnow.org/talks/02011-morris/
-  accessed: 2026-12-10
-  language: en
+source_id: morris2011
+scenario_id: view
 verification: 一部未検証
 collected_by: ult-b
 updated: 2026-12-10

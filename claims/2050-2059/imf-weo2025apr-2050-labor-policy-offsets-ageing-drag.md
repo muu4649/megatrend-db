@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 健康な高齢化だけで年約0.4ポイント上乗せ
 conditions: 労働供給を増やす政策の組み合わせ（健康な高齢化の促進、退職年齢の引き上げ、2040年までに男女の就業率の差を4分の3縮める）がとられる場合
-scenario: IMF World Economic Outlook 2025年4月版 第2章の労働供給の政策パッケージのシナリオ
 trend_keys: [growth-slowdown, health-longevity, ageing]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [高齢者が長く働くための健康管理と職場の工夫, 女性の就業を広げる保育・介護の支え]
 functions: [extend-healthspan, learn-transfer-skill, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: 'World Economic Outlook, April 2025: A Critical Juncture Amid Policy Shifts - Chapter 2（人口の高齢化）'
-  publisher: 国際通貨基金（IMF）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IMF World Economic Outlook
-  url: https://www.imf.org/-/media/files/publications/weo/2025/april/english/ch2.pdf.md
-  accessed: 2026-12-10
-  language: en
+source_id: imf-weo2025apr
+scenario_id: policy-package
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

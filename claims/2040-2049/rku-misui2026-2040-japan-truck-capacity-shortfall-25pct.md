@@ -17,24 +17,14 @@ quantity:
   high: 45.2
   baseline: 2024年度は需要と供給が一致すると置く。2030年度は7.0%（1.7億トン）不足、2050年度は41.6%（8.9億トン）不足
 conditions: 需要中位×供給中位のケース。1運行あたりの荷待ち・荷役などの時間を減らさず、トラックの生産効率も今のままとする現状維持シナリオ。幅は需要と供給の高位・低位の組み合わせによる。特定技能の外国人の運転者の受け入れは見込まない。自家用のトラックは含めない
-scenario: トラック輸送の労働需給ギャップの将来推計の現状維持シナリオ（運転時間比率は現状維持、生産効率は固定）
 trend_keys: [labor-shortage]
 stance: 支持
 trend_keys_proposed: []
 needs: [トラックの運転者に頼らない幹線の輸送, 荷待ち・荷役の時間の削減, 鉄道と船への貨物の移し替え]
 functions: [automate-labor, move-transport, decide-autonomy]
 tech_domains: [ロボット・自動化, 輸送機器・モビリティ, 計算・AI・ソフトウェア]
-source:
-  title: トラック輸送における労働需給ギャップの将来推計（国土交通省の会議の資料1-2）
-  publisher: 流通経済大学（味水佑毅）
-  publisher_type: 学術
-  region: 日本
-  country: null
-  year: 2026
-  series: null
-  url: https://www.mlit.go.jp/seisakutokatsu/freight/content/001984795.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: rku-misui2026
+scenario_id: status-quo
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

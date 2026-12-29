@@ -12,24 +12,14 @@ domain: [環境, 技術]
 direction: 減少
 quantity: null
 conditions: 2030 年までにプラスチックの廃棄物を 50% 減らし 70% をリサイクルする中間の目標がある。プラスチックに完全に代わる素材はまだ見つかっていない
-scenario: null
 trend_keys: [circular-economy, pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: [土壌や海で短い期間に分解する代替材料, 廃棄物の精密な選別, マイクロプラスチックの測定と処理]
 functions: [material-substitute, material-recover, pollutant-remove]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: イノベート・コリア 2045：未来のための挑戦と変革（仮訳）／Innovate Korea 2045 Challenges and Changes for the Future
-  publisher: 韓国 科学技術情報通信部（MSIT）
-  publisher_type: 政府
-  region: その他
-  country: 韓国
-  year: 2020
-  series: 韓国の科学技術長期ビジョン（Vision 2025・Vision 2040・Innovate Korea 2045）
-  url: https://spap.jst.go.jp/resource/pdf/aprc-fy2022-pd-kor03.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: innovatekorea2045
+scenario_id: plan
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

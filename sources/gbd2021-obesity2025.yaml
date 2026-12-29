@@ -1,0 +1,21 @@
+id: gbd2021-obesity2025
+title: 'Global, regional, and national prevalence of adult overweight and obesity, 1990-2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021'
+publisher: ワシントン大学 保健指標評価研究所（IHME）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2025
+series: Global Burden of Disease Study（GBD 2021 Adult BMI Collaborators、The Lancet）
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11920007/
+other_urls:
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11920006/
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

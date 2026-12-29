@@ -12,14 +12,14 @@ domain: [政治, 経済]
 direction: 転換
 quantity: null
 conditions: 西側の民主主義国が複数の圧力のもとで繁栄と社会の結束を保てずに苦しむ一方、中国が国内の課題をうまく乗り越えて経済が再び伸び、ソフトパワーを強める場合（ロシアのウクライナでの勝利は必要条件ではない）
-scenario: 'Global Strategic Trends: Out to 2055 の経路シナリオ 3「Changing spheres of influence」'
 trend_keys: [china-overtakes-us, china-trajectory, multipolarity]
 stance: 支持
 trend_keys_proposed: []
 needs: [陣営ごとに分かれる技術標準への対応, 決済と通貨の多様化への対応, 経済的な依存を減らす供給網の組み替え]
 functions: [exchange-value, supply-localize, govern-trust]
 tech_domains: [金融・サービス・ビジネス方法]
-source: {title: 'Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size', publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）, publisher_type: 政府, region: 欧州, country: 英国, year: 2024, series: Global Strategic Trends, url: 'https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf', accessed: 2026-12-10, language: en}
+source_id: uk-gst2055
+scenario_id: s3
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

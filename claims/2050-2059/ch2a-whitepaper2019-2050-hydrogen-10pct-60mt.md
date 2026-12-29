@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 最終エネルギーに占める水素の割合は10%近く
 conditions: 中国水素エネルギー連盟の白書（2019 年）の見通し。算定のモデルや前提は報道に示されていない。水素と電力が協調して最終エネルギーの消費の主体になることを想定
-scenario: null
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [交通と工業の燃料の脱炭素, 大量の水素の製造・貯蔵・輸送の基盤, 輸入の石油と国内の石炭の消費の削減]
 functions: [energy-store, energy-transmit, move-transport]
 tech_domains: [蓄電・電池・水素, 輸送機器・モビリティ]
-source:
-  title: 首个氢能白皮书发布：2050年氢能将成为中国终端能源主体（『中国能源報』2019 年 7 月 1 日）
-  publisher: 中国水素エネルギー連盟（中国氢能联盟）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2019
-  series: 中国氢能源及燃料电池产业白皮书
-  url: https://paper.people.com.cn/zgnyb/html/2019-07/01/content_1933767.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: ch2a-whitepaper2019
+scenario_id: view
 verification: 一部未検証
 collected_by: cnkr-a
 updated: 2026-12-10

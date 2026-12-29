@@ -1,0 +1,20 @@
+id: lshtm-colongonzalez2021
+title: 'Projecting the risk of mosquito-borne diseases in a warmer and more populated world: a multi-model, multi-scenario intercomparison modelling study'
+publisher: ロンドン大学衛生熱帯医学大学院（LSHTM）
+publisher_type: 学術
+region: 欧州
+country: 英国
+year: 2021
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8280459/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

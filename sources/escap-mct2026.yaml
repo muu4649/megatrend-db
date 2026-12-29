@@ -1,0 +1,20 @@
+id: escap-mct2026
+title: 'Shaping the future of low-emission mobility and logistics: Note by the secretariat (ESCAP/MCT/2026/4)'
+publisher: 国連アジア太平洋経済社会委員会（ESCAP）事務局
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2026
+series: null
+edition: null
+url: https://www.unescap.org/sites/default/d8files/event-documents/ESCAP_MCT_2026_4_EN.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

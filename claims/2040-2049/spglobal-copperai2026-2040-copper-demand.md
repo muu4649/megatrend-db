@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在（2025 年ごろ）から約 50% 増
 conditions: 経済の基盤の需要（電線・建設・機械など）が 2040 年に 2300 万トンで全体の 53%、電気自動車・蓄電池・再生可能エネルギー・送電網・途上国の電化による需要が 700 万トン超増えて 1570 万トン、AI・データセンターと防衛がそれぞれ約 3 倍で計約 400 万トン増える前提
-scenario: null
 trend_keys: [critical-mineral-demand, material-use-growth, compute-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [銅の新しい鉱山と製錬の能力, データセンターと送電網の銅の確保, 銅の使用量を減らす設計]
 functions: [resource-secure, material-recover, material-substitute]
 tech_domains: [金属・鉱業, 送配電・パワーエレクトロニクス]
-source:
-  title: "Copper in the Age of AI: The Challenges of Electrification（報道発表）"
-  publisher: S&P グローバル（S&P Global）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: null
-  url: https://press.spglobal.com/2026-01-08-Substantial-Shortfall-in-Copper-Supply-Widens-as-the-Race-for-AI-and-Growing-Defense-Spending-Add-to-Accelerating-Demand,-New-S-P-Global-Study-Finds
-  accessed: 2026-12-10
-  language: en
+source_id: spglobal-copperai2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-materials
 updated: 2026-12-10

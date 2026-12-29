@@ -1,0 +1,20 @@
+id: ec-crma
+title: Critical Raw Materials Act
+publisher: 欧州委員会 域内市場・産業・起業・中小企業総局（DG GROW）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2024
+series: null
+edition: null
+url: https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

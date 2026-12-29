@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じ予測でM7以上は51%、M7.5以上は20%（30年以内）
 conditions: 2014年のカリフォルニア地震確率作業部会による第3版の統一カリフォルニア地震破壊予測（UCERF3）に基づく30年間の確率
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [建物とインフラの耐震化, 地震の早期警報, 被災後の電力・水道・通信の早い復旧]
 functions: [disaster-protect, sense-measure, structure-durable]
 tech_domains: [防災・気候適応, センサ・計測, 建設・土木・都市]
-source:
-  title: Earthquake outlook for the San Francisco Bay region 2014–2043（USGS Fact Sheet 2016-3020）
-  publisher: 米国地質調査所（USGS）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2016
-  series: null
-  url: https://www.usgs.gov/publications/earthquake-outlook-san-francisco-bay-region-2014-2043
-  accessed: 2026-12-10
-  language: en
+source_id: usgs-ucerf3
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

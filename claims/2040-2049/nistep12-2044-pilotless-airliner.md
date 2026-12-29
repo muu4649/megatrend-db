@@ -17,24 +17,16 @@ quantity:
   high: null
   baseline: 科学技術的実現時期（世界のどこかで技術的に実現する時期）は2035年
 conditions: 第12回デルファイ調査の都市・建築・土木・交通分野（モビリティの細目）の2回目の回答の集計。航空機と航空管制の両方の高精度化が前提
-scenario: null
 trend_keys: [mobility-transformation, automation-robotics]
 stance: 支持
 trend_keys_proposed: []
 needs: [操縦士の不足への対応, 航空の安全の確保と運航の効率化]
 functions: [move-transport, decide-autonomy, communicate, time-position]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
+source_id: nistep12
+scenario_id: expert
+locator:
   title: 第12回科学技術予測調査 科学技術等の中長期的な将来予測に関するアンケート調査（デルファイ調査）［調査資料-346］解説資料・概要
-  publisher: 文部科学省 科学技術・学術政策研究所（NISTEP）
-  publisher_type: 公的研究機関
-  region: 日本
-  country: null
-  year: 2025
-  series: NISTEP 科学技術予測調査
-  url: https://nistep.repo.nii.ac.jp/record/2000213/files/NISTEP-RM346-SlideJ.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: tech-jp
 updated: 2026-12-10

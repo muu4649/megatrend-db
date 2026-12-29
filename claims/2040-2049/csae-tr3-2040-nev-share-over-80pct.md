@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 乗用車では85%以上で、その8割が電池式の電気自動車（BEV）。ハイブリッド車（HEV）・プラグインハイブリッド車（PHEV）・発電用エンジン付きの電気自動車（REEV）を合わせた内燃機関を積む乗用車は新車の約3分の1
 conditions: 工業情報化部の指導の下で中国汽車工程学会が業界の専門家を集めて作った技術の路線図の目標。自動車産業の二酸化炭素の排出は2028年に頭打ちになり、2040年に頭打ちの時より60%以上減るとする
-scenario: null
 trend_keys: [mobility-transformation, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [電池式の電気自動車の電池と充電の基盤, 内燃機関とモーターを組み合わせる駆動の効率化, 自動車の製造と利用の脱炭素]
 functions: [move-transport, energy-store, energy-efficiency]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: 《节能与新能源汽车技术路线图3.0》の発表を伝える中央テレビ（央視新聞）の記事（環球網の転載）
-  publisher: 中国汽車工程学会（China SAE）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 节能与新能源汽车技术路线图
-  url: https://china.huanqiu.com/article/4OqH1N7Whb0
-  accessed: 2026-12-10
-  language: zh
+source_id: csae-tr3
+scenario_id: plan
 verification: 一部未検証
 collected_by: tech-ict
 updated: 2026-12-10

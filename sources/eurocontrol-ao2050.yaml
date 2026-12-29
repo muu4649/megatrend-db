@@ -1,0 +1,20 @@
+id: eurocontrol-ao2050
+title: EUROCONTROL Aviation Outlook 2050
+publisher: 欧州航空航法安全機構（EUROCONTROL）
+publisher_type: 国際機関
+region: 欧州
+country: null
+year: 2022
+series: EUROCONTROL Aviation Outlook
+edition: null
+url: https://www.eurocontrol.int/publication/eurocontrol-aviation-outlook-2050
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

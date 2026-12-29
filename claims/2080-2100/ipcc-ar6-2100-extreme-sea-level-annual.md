@@ -15,24 +15,14 @@ quantity:
   unit: "%超（100年に1度の極端な高海面が毎年起きる検潮所の割合）"
   baseline: 最近まで100年に1度の頻度
 conditions: 地域の相対的な海面上昇による。地盤の隆起が大きい一部の地域を除く
-scenario: null
 trend_keys: [sea-level-rise, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の浸水への備え, 砂浜の侵食の対策, 沿岸の都市での高潮と豪雨の複合災害への備え]
 functions: [disaster-protect, climate-adapt, structure-durable]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: Climate Change 2021 - The Physical Science Basis, Summary for Policymakers（IPCC 第6次評価報告書 第1作業部会）
-  publisher: 気候変動に関する政府間パネル（IPCC）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Reports
-  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8E7A4E3AE6C364220F3B76A189CC4D4C/9781009157889pre2_3-32.pdf/summary-for-policymakers.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ipcc-ar6
+scenario_id: main
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: imo-ghgstrategy2023
+title: IMO's work to cut GHG emissions from ships（2023 IMO Strategy on Reduction of GHG Emissions from Ships）
+publisher: 国際海事機関（IMO）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2023
+series: IMO GHG Strategy
+edition: null
+url: https://www.imo.org/en/MediaCentre/HotTopics/Pages/Cutting-GHG-emissions.aspx
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

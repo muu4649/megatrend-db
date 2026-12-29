@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 現在の除去は年2.2 GtCO2で、その99.9%が森林・土壌などの従来の方法。新しい方法は年0.002 GtCO2
 conditions: 気温上昇を1.5℃に抑え、排出も最も大きく減らすシナリオ群。費用で選ぶパリ協定に沿うシナリオでは、実質ゼロへの努力の80%以上を排出の削減が担い、残りを除去が担う
-scenario: 1.5℃の最も野心的なシナリオ群（Highest Ambition）の中央値（The State of Carbon Dioxide Removal 第3版）
 trend_keys: [carbon-dioxide-removal, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [二酸化炭素の除去の大規模化と費用の低減, 除去した炭素の量の計測・報告・検証, 二酸化炭素の長期の貯留先の確保]
 functions: [carbon-capture, sense-measure]
 tech_domains: [水処理・環境, センサ・計測]
-source:
-  title: The State of Carbon Dioxide Removal, 3rd Edition - Executive Summary
-  publisher: 「二酸化炭素除去の現状」研究班（State of CDR）
-  publisher_type: 学術
-  region: 国際
-  country: null
-  year: 2026
-  series: The State of Carbon Dioxide Removal
-  url: https://www.stateofcdr.org/asset/The-State-of-CDR-Executive-summary_Engish-June-2026.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: stateofcdr2026
+scenario_id: highest-ambition
 verification: 確認済み
 collected_by: dec-2050-b
 updated: 2026-12-11

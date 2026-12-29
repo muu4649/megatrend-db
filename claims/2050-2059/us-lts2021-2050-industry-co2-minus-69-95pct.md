@@ -17,24 +17,14 @@ quantity:
   high: 95
   baseline: '削減の基準の年は本文に明記なし。産業部門は米国の温室効果ガス排出の約23%、エネルギー由来の排出の約30%を占める'
 conditions: '2050年までに経済全体で排出の実質ゼロに届く12のシナリオの幅。先進的な非炭素燃料（水素・低炭素のバイオ燃料）・省エネ・電化への投資が進み、セメント・化学・鉄鋼の排出の一部を二酸化炭素の回収・貯留（CCS）で処理する前提'
-scenario: '米国の長期戦略（LTS）の2050年実質ゼロの道筋（Balanced Advanced・Lower Industry など12シナリオ）'
 trend_keys: [heavy-industry-decarbonization, carbon-neutrality, hydrogen]
 stance: 支持
 trend_keys_proposed: []
 needs: ['産業の熱工程の電化', '低炭素の水素・バイオ燃料の工場への供給', 'セメント・化学・鉄鋼の工程の排出の回収']
 functions: [energy-efficiency, material-substitute, carbon-capture]
 tech_domains: [材料・化学, 金属・鉱業, 蓄電・電池・水素]
-source:
-  title: "The Long-Term Strategy of the United States: Pathways to Net-Zero Greenhouse Gas Emissions by 2050"
-  publisher: '米国国務省・大統領府（DOS・EOP）'
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://unfccc.int/sites/default/files/resource/US-LongTermStrategy-2021.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: us-lts2021
+scenario_id: nz2050-12
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

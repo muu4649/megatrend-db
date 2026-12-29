@@ -12,14 +12,14 @@ domain: [技術]
 direction: 増加
 quantity: {value: 5700, unit: 2060年の世界のデータセンターの電力の需要（TWh）, low: null, high: null, baseline: '2025年に約400TWh（世界の電力消費の1.2%）、2030年1,100TWh（2.7%）、2040年2,700TWh'}
 conditions: DNVのエネルギー体系のモデルによる「最も起こりそうな」道筋。人工知能（AI）の当初の指数関数的な伸びが、時間とともに直線的な伸びに落ち着く前提
-scenario: null
 trend_keys: [compute-demand-growth, ai-diffusion, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [データセンター向けの大量の電力の供給, 計算と冷却の電力の効率化]
 functions: [compute, energy-generate, energy-efficiency, heat-manage]
 tech_domains: [半導体・電子部品, 計算・AI・ソフトウェア, 発電・再生可能エネルギー]
-source: {title: Energy Transition Outlook 2026, publisher: DNV, publisher_type: 企業, region: 欧州, country: ノルウェー, year: 2026, series: DNV Energy Transition Outlook, url: 'https://www.dnv.com/energy-transition-outlook/2026/', accessed: 2026-12-10, language: en}
+source_id: dnv-eto2026
+scenario_id: main
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

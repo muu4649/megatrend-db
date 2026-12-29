@@ -12,24 +12,14 @@ domain: [政治, 経済]
 direction: 転換
 quantity: null
 conditions: 欧州・インド太平洋などで危機と紛争が続いて資源・影響力・価値をめぐる競争が加速し、保護主義と資源ナショナリズムが常態になり、緊張の緩和と軍備管理の交渉が失敗する場合
-scenario: "Global Strategic Trends: Out to 2055 の経路シナリオ 4「Competition and decoupling leads to conflict and a deglobalised world」"
 trend_keys: [conflict-war, supply-chain-regionalization, multipolarity]
 stance: 支持
 trend_keys_proposed: []
 needs: [地域の中で完結する供給網と資源の確保, 紛争の抑止と防衛, 海上交通と宇宙の安全]
 functions: [supply-localize, defend-security, resource-secure]
 tech_domains: [防衛・安全保障, 製造・加工, 金属・鉱業]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: uk-gst2055
+scenario_id: s4
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

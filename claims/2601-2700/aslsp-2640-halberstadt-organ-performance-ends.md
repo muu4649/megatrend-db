@@ -12,14 +12,14 @@ domain: [価値観, 社会]
 direction: 到達
 quantity: {value: 4, unit: '%（2026年までの25年が全演奏期間に占める割合、約）', low: null, high: null, baseline: 2026年が演奏の25年目}
 conditions: 財団が教会とオルガンを維持し、音の切り替え（音を足す・抜く行事）を続けることが前提
-scenario: null
 trend_keys: [long-term-thinking, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [数百年続く行事を支える資金と組織, 建物と楽器の超長期の保守]
 functions: [preserve-record, structure-durable]
 tech_domains: [記録・保存]
-source: {title: John-Cage-Orgel-Kunstprojekt Halberstadt（公式サイト）, publisher: ジョン・ケージ・オルガン財団ハルバーシュタット（John-Cage-Orgel-Stiftung Halberstadt）, publisher_type: 財団・市民団体, region: 欧州, country: ドイツ, year: 2026, series: null, url: 'https://www.aslsp.org/', accessed: 2026-12-10, language: de}
+source_id: aslsp
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

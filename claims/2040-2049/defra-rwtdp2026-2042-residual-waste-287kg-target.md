@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年に約575kg（2024年は535kg）
 conditions: 環境法（Environment Act 2021）にもとづき2023年1月に法律で定めた目標。対象はイングランド。中間の目標は2030年12月までに1人あたり437kg
-scenario: null
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [分別収集と再使用の仕組み, 包装の削減, 修理して長く使う製品]
 functions: [material-recover, repair-disassemble]
 tech_domains: [水処理・環境, 材料・化学]
-source:
-  title: Residual waste reduction Environment Act target delivery plan
-  publisher: 英国環境・食料・農村地域省（Defra）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: null
-  url: https://www.gov.uk/government/publications/residual-waste-reduction-environment-act-target-delivery-plan/residual-waste-reduction-environment-act-target-delivery-plan
-  accessed: 2026-12-14
-  language: en
+source_id: defra-rwtdp2026
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

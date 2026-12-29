@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2019年は2200万トン、2060年の基準シナリオでは4400万トン
 conditions: 世界が協調して流出をなくすことを目標に、需要の抑制・リサイクルの誘因・収集と処理の基盤への投資を組み合わせる政策パッケージ。使用量は基準より33%少ない8億2700万トン
-scenario: 'OECD Global Plastics Outlook: Policy Scenarios to 2060 の Global Ambition（世界的な野心）シナリオ'
 trend_keys: [pollution, circular-economy]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [使い捨てプラスチックの代替, 品質の高い再生プラスチックの供給, 途上国のごみの収集と処理]
 functions: [material-recover, material-substitute, pollutant-remove]
 tech_domains: [材料・化学, 水処理・環境]
-source:
-  title: 'Global Plastics Outlook: Policy scenarios to 2060（OECD 環境局による説明資料、WTO の会合、2022年9月19日）'
-  publisher: 経済協力開発機構（OECD）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2022
-  series: OECD Global Plastics Outlook
-  url: https://www.wto.org/english/tratop_e/ppesp_e/oecd.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: oecd-gpo2022
+scenario_id: global-ambition
 verification: 確認済み
 collected_by: dec-2060-b
 updated: 2026-12-11

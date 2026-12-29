@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年は水素が欧州のエネルギー消費の2%未満で、その96%は天然ガスから製造
 conditions: 欧州委員会の水素政策の目標。途中の段階として REPowerEU 計画（2022）は 2030 年に域内での生産 1,000 万トンと輸入 1,000 万トンを掲げる。実現を約束するものではない
-scenario: null
 trend_keys: [hydrogen, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [再生可能エネルギーによる水の電気分解, 水素の輸送と貯蔵, 鉄鋼・化学など熱を多く使う産業の燃料の転換]
 functions: [energy-store, energy-transmit, energy-generate]
 tech_domains: [蓄電・電池・水素, 発電・再生可能エネルギー, 材料・化学]
-source:
-  title: Hydrogen（EU's energy system）
-  publisher: 欧州委員会 エネルギー総局（DG ENER）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2024
-  series: null
-  url: https://energy.ec.europa.eu/topics/eus-energy-system/hydrogen_en
-  accessed: 2026-12-10
-  language: en
+source_id: ec-hydrogen
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

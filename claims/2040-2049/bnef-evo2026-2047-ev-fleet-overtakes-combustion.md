@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 電動の乗用車の台数がエンジン車を上回るのは2047年
 conditions: ブルームバーグNEF（BNEF）の電気自動車の見通しのモデルによる予測。電動の乗用車が新車の販売の50%を超えるのは2035年で、保有の入れ替わりはそれより10年以上遅れる
-scenario: null
 trend_keys: [mobility-transformation, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [残るエンジン車の排出の削減, 中古の電動車と電池の再利用, 充電の基盤の広域の整備]
 functions: [move-transport, energy-store, material-recover]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
-  title: Electric Vehicle Outlook 2026
-  publisher: ブルームバーグNEF（BloombergNEF、BNEF）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2026
-  series: BNEF Electric Vehicle Outlook
-  url: https://about.bnef.com/insights/clean-transport/electric-vehicle-outlook/
-  accessed: 2026-12-10
-  language: en
+source_id: bnef-evo2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

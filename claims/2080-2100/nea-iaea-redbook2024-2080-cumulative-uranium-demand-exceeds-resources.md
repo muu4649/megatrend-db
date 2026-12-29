@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 低需要ケースでは2110年代に上回る
 conditions: 高需要ケース（原子力発電の設備容量が大きく伸びる場合）。資源量は2023年時点で確認されたものに限り、今後の探鉱で見つかる資源や再処理による節約は含まない。低需要ケースでは2110年代
-scenario: null
 trend_keys: [resource-scarcity, nuclear-fission]
 stance: 支持
 trend_keys_proposed: []
 needs: [新しいウラン資源の探鉱, ウランを効率よく使う燃料サイクル]
 functions: [resource-secure, material-recover, energy-generate]
 tech_domains: [金属・鉱業, 原子力・核融合]
-source:
-  title: Uranium 2024 - Resources, Production and Demand（Red Book）の報道（World Nuclear News「Invest now to secure long-term uranium future, Red Book says」）
-  publisher: 経済協力開発機構 原子力機関（OECD/NEA）・国際原子力機関（IAEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: Uranium Red Book（Uranium Resources, Production and Demand）
-  url: https://world-nuclear-news.org/articles/invest-now-to-secure-long-term-uranium-future-red-book-says
-  accessed: 2026-12-10
-  language: en
+source_id: nea-iaea-redbook2024
+scenario_id: main
 verification: 一部未検証
 collected_by: intl-b
 updated: 2026-12-10

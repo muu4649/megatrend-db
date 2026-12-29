@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024年は3.8%、2049年は6.2%
 conditions: 現行の法律どおりの推計。医療機関への支払いの伸びを経済全体の生産性の伸びの分だけ抑える規定などの費用削減が続くことが前提。入院保険（HI）信託基金は2033年に枯渇し、その時点で収入は費用の89%しか賄えないとされる
-scenario: null
 trend_keys: [ageing, debt]
 stance: 支持
 trend_keys_proposed: []
 needs: [医療の提供の効率化, 高齢者の慢性疾患の管理, 医療費の伸びの抑制]
 functions: [diagnose, treat-prevent, assist-body]
 tech_domains: [医療機器・診断, 医薬・バイオ]
-source:
-  title: 2025 Annual Report of the Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds
-  publisher: メディケア信託基金理事会（Medicare Trustees）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2025
-  series: Medicare Trustees Report
-  url: https://www.cms.gov/oact/tr/2025
-  accessed: 2026-12-10
-  language: en
+source_id: medicare-tr2025
+scenario_id: main
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

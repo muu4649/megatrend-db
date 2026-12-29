@@ -17,24 +17,14 @@ quantity:
   high: 61
   baseline: '2019年は22%'
 conditions: '1.5℃に整合しEUが2050年に気候中立に届く科学文献のシナリオから、実現性に大きな懸念があるものを除いた36本。産業の最終エネルギーは2019〜2040年に18〜44%減る前提の幅'
-scenario: '欧州気候変動に関する科学諮問委員会の実現可能な道筋（filtered scenarios、36本）'
 trend_keys: [heavy-industry-decarbonization, hydrogen, ccus-scale-up]
 stance: 支持
 trend_keys_proposed: []
 needs: ['産業の熱の電化（高温のヒートポンプ・電気の炉）', '水素による製鉄・化学の工程', '工場の排ガスからの二酸化炭素の回収と利用']
 functions: [energy-efficiency, material-substitute, carbon-capture, heat-manage]
 tech_domains: [金属・鉱業, 材料・化学, 蓄電・電池・水素]
-source:
-  title: 'Scientific advice for the determination of an EU-wide 2040 climate target and a greenhouse gas budget for 2030-2050'
-  publisher: '欧州気候変動に関する科学諮問委員会（ESABCC）'
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://climate-advisory-board.europa.eu/reports-and-publications/scientific-advice-for-the-determination-of-an-eu-wide-2040/scientific-advice-for-the-determination-of-an-eu-wide-2040-climate-target-and-a-greenhouse-gas-budget-for-2030-2050.pdf/@@display-file/file
-  accessed: 2026-12-14
-  language: en
+source_id: esabcc-advice2023
+scenario_id: filtered-36
 verification: 確認済み
 collected_by: hier-decarb
 updated: 2026-12-14

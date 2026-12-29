@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年に1,689GW。風力は2050年に557GW、2070年に1,792GW
 conditions: エネルギー起源の二酸化炭素の排出が2040年に頭打ちし、2070年に実質ゼロになる経路。二酸化炭素の回収・貯留（CCS）が使えず、水素が多く使える場合。世界の排出も同じ年に実質ゼロになる前提
-scenario: エネルギー・環境・水評議会（CEEW）の実質ゼロの経路の分析のうち「2040_2070_NoCCS_HighH2」（2040年頭打ち・2070年実質ゼロ・CCSなし・水素多）
 trend_keys: [energy-transition, electricity-demand-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [太陽光と風力の大量の導入に見合う送電網と調整力, 発電設備の用地と部材の大量の供給]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: Implications of a net-zero target for India's sectoral energy transitions and climate policy
-  publisher: エネルギー・環境・水評議会（CEEW）
-  publisher_type: シンクタンク
-  region: その他
-  country: インド
-  year: 2022
-  series: null
-  url: https://academic.oup.com/oocc/article/2/1/kgac001/6524955
-  accessed: 2026-12-11
-  language: en
+source_id: ceew2022
+scenario_id: 2040-2070-noccs-highh2
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

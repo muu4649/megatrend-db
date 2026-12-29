@@ -1,0 +1,20 @@
+id: fri2025
+title: 'Belief updating in AI-risk debates: Exploring the limits of adversarial collaboration'
+publisher: Josh Rosenberg・Ezra Karger ほか（予測研究所（FRI））、学術誌 Risk Analysis
+publisher_type: シンクタンク
+region: 米国
+country: null
+year: 2025
+series: null
+edition: null
+url: https://forecastingresearch.org/research/belief-updating-in-ai-risk-debates-exploring-the-limits-of-adversarial-collaboration
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

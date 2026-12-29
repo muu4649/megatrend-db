@@ -17,24 +17,14 @@ quantity:
   high: -0.29
   baseline: 20世紀末の日本周辺海域の表面海水のpH
 conditions: 4℃上昇シナリオ（代表濃度経路 RCP8.5）。2℃上昇シナリオ（RCP2.6）では低下は0.06〜0.09で、2060年頃までに酸性化の進行が止まる
-scenario: null
 trend_keys: [ocean-change, biodiversity-loss]
 stance: 支持
 trend_keys_proposed: []
 needs: [サンゴ・貝類と水産業への影響の監視, 酸性化に強い養殖の方法]
 functions: [ecosystem-restore, sense-measure, food-produce]
 tech_domains: [センサ・計測, 農業・食品]
-source:
-  title: 日本の気候変動2025 ―大気と陸・海洋に関する観測・予測評価報告書― 概要版
-  publisher: 文部科学省・気象庁
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 日本の気候変動
-  url: https://www.data.jma.go.jp/cpdinfo/ccj/2025/pdf/cc2025_gaiyo.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: jma-ccj2025
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

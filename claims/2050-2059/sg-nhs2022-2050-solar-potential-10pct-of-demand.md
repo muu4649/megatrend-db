@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 技術的な導入の上限 約8.6GWp
 conditions: シンガポール太陽エネルギー研究所（SERIS）の太陽光発電ロードマップの更新で見積もった技術的な上限がすべて実現した場合
-scenario: null
 trend_keys: [energy-transition, electricity-demand-growth]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [国外からの低炭素の電力の輸入, 屋根・水面・壁面での太陽光の最大化, 蓄電による変動の吸収]
 functions: [energy-generate, energy-transmit, energy-store]
 tech_domains: [発電・再生可能エネルギー, 送配電・パワーエレクトロニクス, 蓄電・電池・水素]
-source:
-  title: Singapore's National Hydrogen Strategy
-  publisher: シンガポール貿易産業省（MTI）
-  publisher_type: 政府
-  region: その他
-  country: シンガポール
-  year: 2022
-  series: null
-  url: https://isomer-user-content.by.gov.sg/1004/d39b6777-d0c6-4758-93fb-4e4fa3694f22/ebrochure_HPO_Oct_26.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: sg-nhs2022
+scenario_id: main
 verification: 確認済み
 collected_by: tech-asia
 updated: 2026-12-10

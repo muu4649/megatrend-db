@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 中国工程院の「中国工程科技 2040 発展戦略研究」が、2040 年までに実現が見込まれるとした 9 つの総合的な将来像（愿景）の一つ。研究組の描く像で、政府が決めた計画ではない。10% が何に対する割合かは文中に明記されていない
-scenario: null
 trend_keys: [ocean-economy, automation-robotics, china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [深海の鉱物資源の採掘と選鉱, 無人で動く海洋の装備, 海の生物資源と養殖の高度化]
 functions: [resource-secure, extreme-environment, automate-labor, food-produce]
 tech_domains: [金属・鉱業, ロボット・自動化, 農業・食品]
-source:
-  title: 愿景驱动的中国工程科技2040发展战略研究
-  publisher: 中国工程院（CAE）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2024
-  series: 中国工程科技 2040 発展戦略研究
-  url: https://www.engineering.org.cn/sscae/CN/1160105489537229114
-  accessed: 2026-12-10
-  language: zh
+source_id: cae-vision2040
+scenario_id: plan
 verification: 確認済み
 collected_by: cnkr-a
 updated: 2026-12-10

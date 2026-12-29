@@ -3,7 +3,7 @@ id: iea-rail2019-2050-base-rail-freight-share-falls
 title: 基準シナリオでは、鉄道の貨物は2050年に2倍の21兆トンキロになるが、貨物全体に占める割合は7%から5%へ下がる
 title_en: In the IEA Base Scenario, rail freight doubles to 21 trillion tonne-km by 2050, but its share of global freight falls from 7% to 5%
 kind: トレンド
-certainty: シナリオ
+certainty: モデル予測
 target_year: 2050
 year_range: [2017, 2050]
 bucket: 2050-2059
@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2017年に7%。陸上の貨物（道路と鉄道）に占める割合は2017年の28%から2050年に23%
 conditions: 建設中・計画中の事業だけを織り込み、鉄道に新たな政策の重点を置かない基準シナリオ。鉄道の貨物は、すでに鉄道の割合が大きい国で経済成長にほぼ沿って伸びると置く
-scenario: IEA「The Future of Rail」の基準シナリオ（Base Scenario）
 trend_keys: [rail-modal-shift, transport-demand-growth]
 stance: 反対
 trend_keys_proposed: []
 needs: [道路の貨物の低排出化, 鉄道の貨物の競争力の強化, 鉄道と道路をつなぐ積み替えの拠点]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: "The Future of Rail: Opportunities for energy and the environment"
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/files/fb7dc9e4-d5ff-4a22-ac07-ef3ca73ac680/The_Future_of_Rail.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: iea-rail2019
+scenario_id: base
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

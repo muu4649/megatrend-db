@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023年に約4億トン。先進技術シナリオでは2030年代半ばの約5億3000万トンを頂点に2050年に約4億7000万トン（いずれも図からの読み取り）
 conditions: レファレンスシナリオ（RS）の場合。既存と最終投資決定済み・建設中の設備による供給は2030年代前半を頂点に減り、2050年には約4億トン強となるため、計画・構想段階の案件が必要になる
-scenario: 日本エネルギー経済研究所「IEEJ Outlook 2026」のレファレンスシナリオ（他に先進技術シナリオ）
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 反対
 trend_keys_proposed: []
 needs: [LNGの新たな供給源の確保, ガスの輸送・貯蔵の設備, ガス火力から出る排出の削減]
 functions: [resource-secure, energy-store, carbon-capture]
 tech_domains: [蓄電・電池・水素, 水処理・環境]
-source:
-  title: "Challenges for global energy transition: Based on the major findings from IEEJ Outlook 2026（第16回 IEA-IEF-OPEC エネルギー見通しシンポジウムでの発表）"
-  publisher: 日本エネルギー経済研究所（IEEJ）
-  publisher_type: シンクタンク
-  region: 日本
-  country: null
-  year: 2026
-  series: IEEJ Outlook
-  url: https://www.ief.org/_resources/files/events/16th-iea-ief-opec-symposium-on-energy-outlooks/speaker-presentations/session-iii/ken-koyama.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: ieej-outlook2026
+scenario_id: reference
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

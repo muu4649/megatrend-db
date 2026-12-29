@@ -1,0 +1,23 @@
+id: worldbank-whatawaste3
+title: 'What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050'
+publisher: 世界銀行（World Bank）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2026
+series: World Bank What a Waste
+edition: null
+url: https://www.worldbank.org/what-a-waste
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: bau
+  type: 現行政策
+  name: 世界銀行 What a Waste 3.0（2026）のこれまでどおりのシナリオ（business as usual）
+- id: high-ambition
+  type: 目標への道筋
+  name: 世界銀行 What a Waste 3.0（2026）の野心的なシナリオ（high ambition）

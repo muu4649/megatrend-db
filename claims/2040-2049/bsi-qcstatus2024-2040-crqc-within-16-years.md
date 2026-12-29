@@ -12,24 +12,14 @@ domain: [技術, 政治]
 direction: 出現
 quantity: null
 conditions: 2024年の評価からの年数。16年は控えめな見立てで、誤り訂正と誤りの抑制の今の経験則と量子計算機の装置が十分に確かめられれば10年（2034年ごろ）に縮みうる
-scenario: null
 trend_keys: [quantum, cyber-security]
 stance: 支持
 trend_keys_proposed: []
 needs: [耐量子暗号への移行, 暗号の資産の棚卸しと切り替えやすい設計, 長く秘密を守るべきデータの保護]
 functions: [secure-info, compute]
 tech_domains: [計算・AI・ソフトウェア, 通信・ネットワーク]
-source:
-  title: Status of quantum computer development（2024年の改訂版。EU の耐量子暗号への移行の工程表で引用）
-  publisher: ドイツ連邦情報セキュリティ庁（BSI）
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2024
-  series: A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography
-  url: https://ec.europa.eu/newsroom/dae/redirection/document/117507
-  accessed: 2026-12-14
-  language: en
+source_id: bsi-qcstatus2024
+scenario_id: expert
 verification: 一部未検証
 collected_by: hier-frontier
 updated: 2026-12-14

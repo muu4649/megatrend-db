@@ -17,24 +17,14 @@ quantity:
   high: 9.9
   baseline: 2010年代に1.9%
 conditions: 排出が多い経路（RCP8.5）。28の気候モデルの推計を細かくし補正した気温を使う。人口の構成、暑さと死亡の関係、適応の力は2010年代のまま置き、体の慣れや冷房の普及は考えない。寒さによる死亡は推計していない
-scenario: RCP8.5（同じ論文に RCP4.5 と、高齢化を共有社会経済経路（SSP）で入れた推計がある）
 trend_keys: [heat-exposure, climate-warming, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [暑さで重くなる心臓と呼吸器の病気への医療, 高齢者を暑さから守る見守りと警報, 住まいの冷房]
 functions: [climate-adapt, heat-manage, treat-prevent]
 tech_domains: [防災・気候適応, 医療機器・診断]
-source:
-  title: Projecting heat-related excess mortality under climate change scenarios in China
-  publisher: 暨南大学（JNU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2021
-  series: Nature Communications 12, 1039
-  url: https://www.nature.com/articles/s41467-021-21305-1
-  accessed: 2026-12-14
-  language: en
+source_id: jnu-yang2021
+scenario_id: rcp85
 verification: 確認済み
 collected_by: hier-climate
 updated: 2026-12-14

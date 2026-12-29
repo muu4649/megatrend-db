@@ -12,24 +12,17 @@ domain: [政治]
 direction: 増加
 quantity: null
 conditions: 無条件（シナリオではなく報告の中心の判断。米国と同盟国、中国が最も大きな影響力を持つ前提）
-scenario: null
 trend_keys: [multipolarity, conflict-war]
 stance: 支持
 trend_keys_proposed: []
 needs: [同盟国と中堅国の防衛力の増強, 陣営をまたぐ供給網の危険の管理]
 functions: [defend-security, sense-measure, supply-localize]
 tech_domains: [防衛・安全保障, センサ・計測]
-source:
+source_id: nic-gt2040
+scenario_id: expert
+locator:
   title: 'Global Trends 2040: A More Contested World - International: More Contested, Uncertain, and Conflict Prone'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/emerging-dynamics/international-dynamics
-  accessed: 2026-12-14
-  language: en
 verification: 確認済み
 collected_by: hier-gov
 updated: 2026-12-14

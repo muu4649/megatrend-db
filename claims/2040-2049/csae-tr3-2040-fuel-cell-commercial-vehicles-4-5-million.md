@@ -17,24 +17,17 @@ quantity:
   high: 5
   baseline: 2040年には年に百万台規模の新しい製品が出るとする
 conditions: 中国汽車工程学会の理事長が「省エネ・新エネルギー車の技術の路線図 3.0」の発表の際に示した初めの段階の判断。燃料電池を商用車の低炭素化の要の手段とみる前提
-scenario: null
 trend_keys: [hydrogen, mobility-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [商用車向けの燃料電池と水素タンク, 水素の供給と充填の基盤, 長距離の物流の脱炭素]
 functions: [move-transport, energy-store]
 tech_domains: [輸送機器・モビリティ, 蓄電・電池・水素]
-source:
+source_id: csae-tr3
+scenario_id: view
+locator:
   title: 《节能与新能源汽车技术路线图3.0》の発表を伝える科技日報の記事「围绕智能网联汽车演进等方向 我国发布节能与新能源汽车技术路线图3.0」
-  publisher: 中国汽車工程学会（China SAE）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 节能与新能源汽车技术路线图
   url: https://www.stdaily.com/web/gdxw/2025-10/23/content_419647.html
-  accessed: 2026-12-10
-  language: zh
 verification: 一部未検証
 collected_by: tech-ict
 updated: 2026-12-10

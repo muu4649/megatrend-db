@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 年の欄は1980年を0とする7ビット（0〜127）
 conditions: exFATの仕様（改訂1.00）の時刻の欄を使う場合
-scenario: null
 trend_keys: [digital-time-limits]
 stance: 支持
 trend_keys_proposed: []
 needs: [持ち運ぶ記録媒体の時刻の形式の更新, 機器の組み込みソフトウェアの長期の保守]
 functions: [time-position, data-store]
 tech_domains: [記録・保存, 計算・AI・ソフトウェア]
-source:
-  title: exFAT File System Specification（Revision 1.00）
-  publisher: マイクロソフト（Microsoft）
-  publisher_type: 企業
-  region: 米国
-  country: null
-  year: 2025
-  series: Microsoft Learn - Win32 apps
-  url: https://learn.microsoft.com/en-us/windows/win32/fileio/exfat-specification
-  accessed: 2026-12-10
-  language: en
+source_id: microsoft-exfat
+scenario_id: fixed
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

@@ -15,24 +15,17 @@ quantity:
   unit: か国（農村が最も多い居住地である国）
   baseline: 2025年に62か国、1975年に116か国
 conditions: 世界人口推計2024年版（WPP 2024）の中位推計を前提に、居住地を都市・町・農村に分ける国際共通の基準で推計
-scenario: null
 trend_keys: [urbanization, africa-population-growth]
 stance: 支持
 trend_keys_proposed: []
 needs: [農村から都市・町へ移る人の住まいと仕事, サハラ以南アフリカの農村の電力・水・医療, 人の減る農村での農業の担い手]
 functions: [energy-generate, water-supply, automate-labor, food-produce]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, 農業・食品]
-source:
+source_id: un-wup2025
+scenario_id: main
+locator:
   title: World Urbanization Prospects 2025 - Summary of Results（UN DESA Voice「Latest urbanization data reveal world's most populous cities」2025年12月）
-  publisher: 国連経済社会局 人口部（UN DESA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: UN World Urbanization Prospects
   url: https://desapublications.un.org/un-desa-voice/feature/december-2025/latest-urbanization-data-reveal-worlds-most-populous-cities
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: intl-a
 updated: 2026-12-10

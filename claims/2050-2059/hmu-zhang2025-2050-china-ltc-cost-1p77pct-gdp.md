@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年に1.16%
 conditions: 中国健康与養老追跡調査（CHARLS）の第4回・第5回の調査から求めた要介護の状態の移り変わりの確率（マルコフモデル）、国連の世界人口推計（2024年版）の人口、職員の平均賃金をもとにした介護の費用、ARIMA モデルによる GDP の予測を組み合わせた中位の方案
-scenario: 中位の方案（中方案）
 trend_keys: [health-spending-growth, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [要介護の高齢者の急増に見合う介護の担い手, 要介護になるのを防ぐ健康管理, 介護の費用の抑制]
 functions: [assist-body, automate-labor, extend-healthspan]
 tech_domains: [ロボット・自動化, 医療機器・診断]
-source:
-  title: 2025～2050年我国失能老人长期护理总费用及其占GDP比例预测
-  publisher: 哈爾浜医科大学（HMU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2025
-  series: 中国卫生事业管理
-  url: https://opaj.napstic.cn/periodicalArticle/0120251201101291
-  accessed: 2026-12-14
-  language: zh
+source_id: hmu-zhang2025
+scenario_id: medium
 verification: 確認済み
 collected_by: hier-society
 updated: 2026-12-14

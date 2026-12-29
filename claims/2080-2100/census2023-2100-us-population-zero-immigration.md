@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年の推計人口より約107百万人少ない
 conditions: 2023年以降の国際移動をゼロと置いた仮想の系列。出生・死亡の仮定は中位推計と同じ
-scenario: ゼロ移民シナリオ（Zero-immigration scenario、Census Bureau 2023 National Population Projections の4系列の一つ）
 trend_keys: [population-decline-developed, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [急な人口減少の下での労働力の確保, 高齢者の生活と医療の支援, 縮む地域のインフラの維持]
 functions: [automate-labor, assist-body, structure-durable]
 tech_domains: [ロボット・自動化, 医療機器・診断, 建設・土木・都市]
-source:
-  title: U.S. Census Bureau 2023 National Population Projections（Press Release CB23-189）
-  publisher: 米国勢調査局（Census Bureau）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2023
-  series: Census Bureau National Population Projections
-  url: https://www.census.gov/newsroom/press-releases/2023/population-projections.html
-  accessed: 2026-12-10
-  language: en
+source_id: census2023
+scenario_id: zero-immigration
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: iea-indonesia2022
+title: An Energy Sector Roadmap to Net Zero Emissions in Indonesia（Executive summary）
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2022
+series: null
+edition: null
+url: https://www.iea.org/reports/an-energy-sector-roadmap-to-net-zero-emissions-in-indonesia/executive-summary
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: aps
+  type: 約束の実現
+  name: IEA「An Energy Sector Roadmap to Net Zero Emissions in Indonesia」の Announced Pledges Scenario（APS、表明済みの約束のシナリオ）

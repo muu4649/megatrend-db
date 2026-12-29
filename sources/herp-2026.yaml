@@ -1,0 +1,20 @@
+id: herp-2026
+title: 南海トラフで発生する地震（海溝型地震の長期評価、2026年1月1日での算定）
+publisher: 地震調査研究推進本部（HERP）
+publisher_type: 政府
+region: 日本
+country: null
+year: 2026
+series: 地震調査研究推進本部 長期評価
+edition: null
+url: https://www.jishin.go.jp/regional_seismicity/rs_kaiko/k_nankai/
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: ja
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

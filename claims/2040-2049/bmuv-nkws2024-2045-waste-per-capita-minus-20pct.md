@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: '2020年（1人あたりの原料の消費は今、年16トン強）'
 conditions: '国家循環経済戦略（NKWS）の目標。一次原料の消費は、国際資源パネル（IRP）の「2050年に世界平均で1人あたり年6〜8トン」の提案を目安とし、2045年の数値の目標は示していない。2030年の中間の目標は廃棄物の10%減と、二次原料の割合（今は13%）の倍増'
-scenario: null
 trend_keys: [circular-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: ['長く使えて修理しやすい製品の設計', '再生材の品質を上げる選別と再処理', '製品の材料と修理の情報の共有']
 functions: [material-recover, repair-disassemble]
 tech_domains: [材料・化学, 製造・加工]
-source:
-  title: 'Die Nationale Kreislaufwirtschaftsstrategie. Das Wichtigste in Kürze（BMUV Informationspapier, Stand November 2024）'
-  publisher: 'ドイツ連邦環境省（BMUV）'
-  publisher_type: 政府
-  region: 欧州
-  country: ドイツ
-  year: 2024
-  series: null
-  url: https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Abfallwirtschaft/nationale_kreislaufwirtschaftsstrategie_info_bf.pdf
-  accessed: 2026-12-14
-  language: de
+source_id: bmuv-nkws2024
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-resource
 updated: 2026-12-14

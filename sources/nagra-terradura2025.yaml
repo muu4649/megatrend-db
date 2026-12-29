@@ -1,0 +1,20 @@
+id: nagra-terradura2025
+title: Terradura（Nagra の地層処分場の計画のページ、Milestones）
+publisher: スイス放射性廃棄物管理共同組合（Nagra）
+publisher_type: 企業
+region: 欧州
+country: スイス
+year: 2025
+series: null
+edition: null
+url: https://nagra.ch/en/terradura/projektphasen
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

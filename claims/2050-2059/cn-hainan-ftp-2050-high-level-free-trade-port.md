@@ -12,24 +12,14 @@ domain: [経済, 政治]
 direction: 到達
 quantity: null
 conditions: 2025年に政策と制度の体系を初歩的に確立し、2035年に貿易・投資・資金・人・輸送の往来の自由と便利、データの安全で秩序ある越境流通を実現する前提
-scenario: null
 trend_keys: [china-trajectory]
 stance: 支持
 trend_keys_proposed: []
 needs: [越境の資金・データの流れの管理, 通関と物流の電子化]
 functions: [exchange-value, secure-info, move-transport]
 tech_domains: [金融・サービス・ビジネス方法, 通信・ネットワーク, 輸送機器・モビリティ]
-source:
-  title: 海南自由贸易港建设总体方案
-  publisher: 中国共産党中央委員会・国務院（中共中央・国务院）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2020
-  series: null
-  url: http://www.gov.cn/zhengce/2020-06/01/content_5516608.htm
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-hainan-ftp
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

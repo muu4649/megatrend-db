@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2050年に約90億人を養う前提
 conditions: 効率の改善が無い場合。生産の頂点（ピーク・リン）は2009年の研究で2030〜2040年頃とされ、時期は動きうるが不足の問題は残るとする
-scenario: null
 trend_keys: [resource-scarcity, food-system]
 stance: 支持
 trend_keys_proposed: []
 needs: [リンの使い方の効率化, 下水・排せつ物・食品廃棄物からのリンの回収]
 functions: [material-recover, resource-secure, food-produce]
 tech_domains: [水処理・環境, 農業・食品, 金属・鉱業]
-source:
-  title: GPRI Statement on Global Phosphorus Scarcity（2010年9月26日、Resilience に転載）
-  publisher: 世界リン研究イニシアチブ（Global Phosphorus Research Initiative, GPRI）
-  publisher_type: 学術
-  region: 国際
-  country: null
-  year: 2010
-  series: null
-  url: https://www.resilience.org/stories/2010-10-19/gpri-statement-global-phosphorus-scarcity/
-  accessed: 2026-12-10
-  language: en
+source_id: gpri
+scenario_id: expert
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

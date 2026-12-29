@@ -1,0 +1,20 @@
+id: base-de2022
+title: New timetable for the repository search
+publisher: 連邦放射性廃棄物処分安全庁（BASE）
+publisher_type: 政府
+region: 欧州
+country: ドイツ
+year: 2022
+series: null
+edition: null
+url: https://www.base.bund.de/shareddocs/kurzmeldungen/en/2022/timetable-repository-search.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

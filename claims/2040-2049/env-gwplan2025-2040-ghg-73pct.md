@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2013年度に14.1億トン。2022年度の実績は10.8億トン（22.9%減）
 conditions: 2030年度目標（46%減）と2050年ネット・ゼロを結ぶ直線的な経路。エネルギー基本計画などと一体で対策を実施し、毎年のフォローアップで柔軟に見直す
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [工場・建物・車両の脱炭素型への更新, 吸収源の確保と二酸化炭素の回収・貯留]
 functions: [carbon-capture, energy-efficiency, energy-generate]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: 地球温暖化対策計画（令和7年2月18日閣議決定）本文・概要
-  publisher: 環境省
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2025
-  series: 地球温暖化対策計画
-  url: https://www.env.go.jp/earth/ondanka/keikaku/250218.html
-  accessed: 2026-12-10
-  language: ja
+source_id: env-gwplan2025
+scenario_id: plan
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 出生・死亡・移動の今の傾向が続く場合。移民を倍（5年ごとに約2,000万人）にする高い移民のシナリオとも比べた
-scenario: null
 trend_keys: [population-decline-developed, ageing, migration]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口が大きく減る地域での生活基盤の維持, 女性の就業を広げる働き方と子育ての支援]
 functions: [structure-durable, automate-labor, learn-transfer-skill]
 tech_domains: [建設・土木・都市, ロボット・自動化]
-source:
-  title: Is there a demographic need for migration in Europe?（報道発表。報告書 Demographic Scenarios for the EU - Migration, Population and Education の公表）
-  publisher: 国際応用システム分析研究所（IIASA）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: オーストリア
-  year: 2019
-  series: null
-  url: https://www.eurekalert.org/news-releases/860119
-  accessed: 2026-12-11
-  language: en
+source_id: iiasa-cepam2019
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2060-a
 updated: 2026-12-11

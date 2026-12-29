@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 今後10年以内は30%程度、30年以内は70%程度。算定基準日は2026年1月1日
 conditions: 地震が時間に関係なくランダムに起こると仮定する計算（ポアソン過程）。平均発生間隔は27.5年。地震の規模はM6.7〜7.3
-scenario: null
 trend_keys: [geologic-hazards]
 stance: 支持
 trend_keys_proposed: []
 needs: [人口と経済の中枢が集まる地域の耐震化, 本社機能やデータの分散とバックアップ]
 functions: [disaster-protect, structure-durable, supply-localize]
 tech_domains: [建設・土木・都市, 防災・気候適応]
-source:
-  title: 今までに公表した活断層及び海溝型地震の長期評価結果一覧（令和8年1月14日現在、算定基準日 令和8年1月1日）
-  publisher: 地震調査研究推進本部 地震調査委員会（地震本部）
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2026
-  series: 長期評価による地震発生確率値の更新
-  url: https://www.jishin.go.jp/main/choukihyoka/ichiran.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: herp
+scenario_id: main
 verification: 確認済み
 collected_by: jp-a
 updated: 2026-12-10

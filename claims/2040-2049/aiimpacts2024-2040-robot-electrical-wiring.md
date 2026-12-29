@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 最も資源のある研究所の一つが、そうしようと決めれば1年未満で実現できる状態を「可能」とする。実際に使われるか、費用と普及は問わない。年は論文が示す調査（2023年10月）からの年数17年を足したもの
-scenario: null
 trend_keys: [automation-robotics, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [建設・設備の工事を代わるロボット, 熟練者の技能をロボットへ移す仕組み]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア, 建設・土木・都市]
-source:
-  title: Thousands of AI Authors on the Future of AI
-  publisher: AI インパクツ（AI Impacts）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2024
-  series: Expert Survey on Progress in AI（Katja Grace ほか）
-  url: https://arxiv.org/html/2401.02843v3
-  accessed: 2026-12-14
-  language: en
+source_id: aiimpacts2024
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-ai
 updated: 2026-12-14

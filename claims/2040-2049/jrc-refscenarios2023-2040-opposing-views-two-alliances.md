@@ -12,24 +12,14 @@ domain: [政治, 価値観]
 direction: 分岐
 quantity: null
 conditions: 4 本の参照シナリオの一つで予測ではない。競争は強まるが多極ではなく 2 つの陣営に分かれ、価値観の移行は再生型の同盟の中だけで起きる。2100 年に向けた気温上昇の軌道は 2.5℃
-scenario: Opposing Views（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）
 trend_keys: [multipolarity, values-shift]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [陣営ごとに異なる規格・評価の指標への対応, 循環経済の技術, 防衛と軍民両用の技術]
 functions: [material-recover, govern-trust, defend-security]
 tech_domains: [防衛・安全保障, 材料・化学]
-source:
-  title: Reference foresight scenarios on the global standing of the EU in 2040
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://op.europa.eu/en/publication-detail/-/publication/773aa7a0-47a6-11ee-bbdc-01aa75ed71a1/
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-refscenarios2023
+scenario_id: opposing-views
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

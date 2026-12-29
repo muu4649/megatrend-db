@@ -1,0 +1,20 @@
+id: cae-foresight2040
+title: 中国工程科技2040技术预见方法体系及其应用（Methodology System and Application of Technology Foresight on China's Engineering Science and Technology Toward 2040）
+publisher: 中国工程院（CAE）
+publisher_type: 公的研究機関
+region: 中国
+country: null
+year: 2024
+series: 中国工程科技 技術予見（2035・2040）
+edition: null
+url: https://www.engineering.org.cn/sscae/CN/1160105490430615868
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: zh
+license: null
+supersedes: null
+scenarios:
+- id: expert
+  type: 見立て
+  name: 専門家への調査・予測の集まり

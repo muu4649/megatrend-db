@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 公表政策シナリオでは最大30%
 conditions: 持続可能な開発シナリオ（SDS）。冷房の機器と建物の効率を高める政策が強く進む場合。エアコンの台数の増加そのものは止まらない
-scenario: IEA The Future of Cooling in Southeast Asia の持続可能な開発シナリオ（Sustainable Development Scenario）
 trend_keys: [cooling-demand]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [エアコンの最低の効率の基準とラベル, 建物の断熱・遮熱の基準, 高効率の冷房機器と冷媒]
 functions: [energy-efficiency, heat-manage]
 tech_domains: [防災・気候適応, 建設・土木・都市]
-source:
-  title: The Future of Cooling in Southeast Asia
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2019
-  series: null
-  url: https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia
-  accessed: 2026-12-11
-  language: en
+source_id: iea-coolingsea2019
+scenario_id: sds
 verification: 確認済み
 collected_by: dec-2040-b
 updated: 2026-12-11

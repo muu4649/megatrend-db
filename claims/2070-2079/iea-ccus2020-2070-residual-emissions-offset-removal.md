@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 世界のエネルギー部門の二酸化炭素の排出が2070年に実質ゼロに達する持続可能な開発シナリオ（SDS）。二酸化炭素の回収の約6割は化石燃料に結びついたもの
-scenario: 国際エネルギー機関（IEA）「CCUS in Clean Energy Transitions」（2020）の持続可能な開発シナリオ（SDS）
 trend_keys: [carbon-dioxide-removal, heavy-industry-decarbonization]
 stance: 支持
 trend_keys_proposed: []
 needs: [バイオマスの発電・燃料に付ける二酸化炭素の回収と貯留, 大気から直接回収する装置の費用の低下, 二酸化炭素を地下に貯める場所と輸送の網]
 functions: [carbon-capture, energy-generate, move-transport]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー]
-source:
-  title: CCUS in Clean Energy Transitions
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2020
-  series: Energy Technology Perspectives
-  url: https://www.iea.org/reports/ccus-in-clean-energy-transitions
-  accessed: 2026-12-11
-  language: en
+source_id: iea-ccus2020
+scenario_id: sds
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

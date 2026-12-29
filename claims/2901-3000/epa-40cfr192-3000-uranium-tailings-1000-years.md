@@ -17,24 +17,14 @@ quantity:
   high: 1000
   baseline: いかなる場合も少なくとも200年
 conditions: 年は1980年代〜2030年代に覆いを終えた処分地を想定した目安（基準は処分からの年数で定める）
-scenario: null
 trend_keys: [nuclear-waste, pollution]
 stance: 支持
 trend_keys_proposed: []
 needs: [千年規模で崩れない覆土と遮へいの設計, 処分地の記録と土地利用の制限の長期の維持]
 functions: [structure-durable, pollutant-remove, preserve-record]
 tech_domains: [原子力・核融合, 建設・土木・都市]
-source:
-  title: "40 CFR 192.02 - Standards（コーネル大学 法律情報研究所の掲載版で確認）"
-  publisher: 環境保護庁（EPA）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2026
-  series: Code of Federal Regulations, Title 40, Part 192
-  url: https://www.law.cornell.edu/cfr/text/40/192.02
-  accessed: 2026-12-10
-  language: en
+source_id: epa-40cfr192
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

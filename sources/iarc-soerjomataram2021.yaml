@@ -1,0 +1,20 @@
+id: iarc-soerjomataram2021
+title: 'Planning for tomorrow: global cancer incidence and the role of prevention 2020–2070（Nature Reviews Clinical Oncology 18, 663–672）'
+publisher: 国際がん研究機関（IARC）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2021
+series: null
+edition: null
+url: https://doi.org/10.1038/s41571-021-00514-z
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

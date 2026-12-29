@@ -12,24 +12,14 @@ domain: [政治]
 direction: 消滅
 quantity: null
 conditions: 4 本の参照シナリオの一つで予測ではない。世界的な気候対策の合意がなく、2100 年に向けた気温上昇の軌道は 3℃
-scenario: Storms（JRC 参照フォーサイト・シナリオ「2040 年の EU の世界での立ち位置」の 4 本の一つ）
 trend_keys: [global-governance]
 stance: 反対
 trend_keys_proposed: []
 needs: [気候の変化への適応, 食料・水・エネルギーの域内での確保, 防衛の強化]
 functions: [climate-adapt, supply-localize, defend-security, food-produce]
 tech_domains: [防災・気候適応, 防衛・安全保障, 農業・食品]
-source:
-  title: Reference foresight scenarios on the global standing of the EU in 2040
-  publisher: 欧州委員会 共同研究センター（JRC）
-  publisher_type: 公的研究機関
-  region: 欧州
-  country: null
-  year: 2023
-  series: null
-  url: https://op.europa.eu/en/publication-detail/-/publication/773aa7a0-47a6-11ee-bbdc-01aa75ed71a1/
-  accessed: 2026-12-10
-  language: en
+source_id: jrc-refscenarios2023
+scenario_id: storms
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

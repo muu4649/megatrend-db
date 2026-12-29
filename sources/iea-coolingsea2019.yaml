@@ -1,0 +1,23 @@
+id: iea-coolingsea2019
+title: The Future of Cooling in Southeast Asia
+publisher: 国際エネルギー機関（IEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2019
+series: null
+edition: null
+url: https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: sds
+  type: 目標への道筋
+  name: IEA The Future of Cooling in Southeast Asia の持続可能な開発シナリオ（Sustainable Development Scenario）
+- id: steps
+  type: 現行政策
+  name: IEA The Future of Cooling in Southeast Asia の公表政策シナリオ（Stated Policies Scenario）

@@ -1,0 +1,20 @@
+id: psu-fountain2022
+title: Glaciers of the Olympic Mountains, Washington—The Past and Future 100 Years
+publisher: ポートランド州立大学（PSU）
+publisher_type: 学術
+region: 米国
+country: null
+year: 2022
+series: null
+edition: null
+url: https://doi.org/10.1029/2022jf006670
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

@@ -1,0 +1,23 @@
+id: ynnu-fenvs2026
+title: Spatial governance of China's data-center expansion as a climate-action lever under resource and digital lock-in
+publisher: 雲南師範大学（YNNU）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2026
+series: Frontiers in Environmental Science
+edition: null
+url: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1990264/full
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: s0
+  type: 現行政策
+  name: 慣性的な拡大（S0。4つの統治の経路の基準）
+- id: s3
+  type: 目標への道筋
+  name: 協調実施（S3。4つの統治の経路の一つ）

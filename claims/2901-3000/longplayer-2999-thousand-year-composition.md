@@ -12,14 +12,14 @@ domain: [価値観, 社会]
 direction: 到達
 quantity: {value: 1000, unit: 年（同じ組み合わせを繰り返さない演奏の長さ）, low: null, high: null, baseline: 1999年12月31日の真夜中に演奏開始}
 conditions: 財団が技術の変化に合わせて演奏の手段を移し替え、世代を越えて管理を引き継ぐことが前提
-scenario: null
 trend_keys: [long-term-thinking, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [千年単位で作品と管理の責任を受け継ぐ仕組み, 技術が替わっても再生を続ける方法]
 functions: [preserve-record, data-store]
 tech_domains: [記録・保存]
-source: {title: About Longplayer（公式サイト）, publisher: ロングプレイヤー財団（Longplayer Trust）, publisher_type: 財団・市民団体, region: 欧州, country: 英国, year: 2000, series: null, url: 'https://longplayer.org/about/', accessed: 2026-12-10, language: en}
+source_id: longplayer
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

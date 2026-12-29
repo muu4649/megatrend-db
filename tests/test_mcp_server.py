@@ -113,6 +113,7 @@ def test_vocab_and_timing():
 
 def test_reload_when_files_change(tmp_path, monkeypatch):
     shutil.copytree(ROOT / "vocab", tmp_path / "vocab")
+    shutil.copytree(ROOT / "sources", tmp_path / "sources")
     (tmp_path / "examples" / "seeds").mkdir(parents=True)
     paths = mtlib.claim_paths(ROOT)[:3]
 
@@ -169,3 +170,34 @@ def test_tree_lists_mains_parts_and_gaps():
     assert cdm["key_level"] == "sub" and cdm["main_trends"]
     match = ms.mt_match(text="介護 見守り ロボット")
     assert match["main_trends"] and "main_trends" in match["claims"][0]
+
+
+def test_sources_and_claim_with_source():
+    """出典の一覧・1 つの出典の詳細・見通しの全文に添える出典."""
+    out = ms.mt_sources(query="NGFS")
+    assert out["total"] >= 1
+    sid = out["sources"][0]["id"]
+    one = ms.mt_sources(source_id=sid)
+    assert one["id"] == sid and one["scenarios"] and all(x["view"] in mtlib.VIEWS for x in one["scenarios"])
+    cid = next(cid for x in one["scenarios"] for cid in x["claims"])
+    text = ms.mt_get_claim(cid)
+    assert f"source_id: {sid}" in text and f"<!-- 出典 sources/{sid}.yaml" in text
+    goals = ms.mt_sources(view="目標", limit=100)
+    assert goals["total"] > 0 and all(any(x["view"] == "目標" for x in r["scenarios"]) for r in goals["sources"])
+    with pytest.raises(ms.InputError):
+        ms.mt_sources(source_id="no-such-source")
+    with pytest.raises(ms.InputError):
+        ms.mt_sources(view="予想")
+
+
+def test_cdm_views_box_and_goal_gap():
+    gap = ms.mt_cdm(level="period", goal_gap_only=True, limit=100)
+    assert gap["total"] > 0 and all(r["goal_gap"] and r["goal_support"] for r in gap["rows"])
+    est = ms.mt_cdm(level="period", box="確立", limit=100)
+    assert all(r["box"] == "確立" and r["agreement"] == "高い" for r in est["rows"])
+    one = ms.mt_cdm(trend_key="carbon-neutrality", level="period")
+    assert one["rule_version"] == mtlib.RULE_VERSION and "votes" in one["rows"][0]
+    with pytest.raises(ms.InputError):
+        ms.mt_cdm(box="強い")
+    hits = ms.mt_search(view="目標", limit=5)
+    assert hits["total"] > 0 and all(r["view"] == "目標" for r in hits["claims"])

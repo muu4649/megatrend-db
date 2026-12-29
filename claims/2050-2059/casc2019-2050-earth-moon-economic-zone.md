@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: null
 conditions: 2030年までに信頼性が高く低費用の宇宙輸送の基礎技術を確立し、2040年までにその輸送システムを築く前提
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [地球と月の間の定期的で低費用の輸送, 月と周辺の宇宙での資源と設備の利用, 宇宙での活動を支える通信と測位]
 functions: [space-operate, move-transport, resource-secure]
 tech_domains: [宇宙, 輸送機器・モビリティ]
-source:
-  title: "China Will Create 'Space Economic Zone' by Midcentury: Report（財新グローバル。中国航天科技集団の包為民氏の発言を伝える科技日報の報道を紹介）"
-  publisher: 中国航天科技集団（CASC）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2019
-  series: null
-  url: https://www.caixinglobal.com/2019-11-01/china-will-create-space-economic-zone-by-midcentury-report-101477919.html
-  accessed: 2026-12-10
-  language: en
+source_id: casc2019
+scenario_id: plan
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

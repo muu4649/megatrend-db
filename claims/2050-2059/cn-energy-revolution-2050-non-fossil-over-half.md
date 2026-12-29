@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2030年に約20%、エネルギー消費の総量を標準炭換算60億トン以内（同じ戦略の目標）
 conditions: 2030年までに再生可能エネルギー・天然ガス・原子力の利用を増やし、二酸化炭素の排出を2030年前後にピークにする前提。2060年の炭素中立の表明（2020年）より前の文書
-scenario: null
 trend_keys: [energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [エネルギー消費の総量を増やさない省エネ, 非化石電源の大量導入]
 functions: [energy-generate, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 原子力・核融合, 送配電・パワーエレクトロニクス]
-source:
-  title: 能源生产和消费革命战略（2016—2030）
-  publisher: 国家発展改革委員会・国家能源局（NDRC・NEA）
-  publisher_type: 政府
-  region: 中国
-  country: null
-  year: 2016
-  series: null
-  url: https://nyj.guizhou.gov.cn/zwgk/xxgkml/zcwj_2/zfgz/201705/W020170509546264345870.pdf
-  accessed: 2026-12-10
-  language: zh
+source_id: cn-energy-revolution
+scenario_id: plan
 verification: 確認済み
 collected_by: cn-a
 updated: 2026-12-10

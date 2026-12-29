@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2023 年より 120 万人多い。1 世帯の平均の人数は 2023 年の 2.25 人から 2043 年に 2.08 人
 conditions: 2023 年を起点とする人口と世帯の推計（中位）。世帯の数は 20 年で約 100 万増えるが、1 世帯あたりの人数は減る
-scenario: null
 trend_keys: [single-person-households, ageing, values-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [一人で暮らす高齢者の見守りと生活の支え, 小さな世帯向けの住まいとサービス]
 functions: [assist-body, sense-measure, connect-people]
 tech_domains: [医療機器・診断, センサ・計測, 通信・ネットワーク]
-source:
-  title: "Previsioni della popolazione residente e delle famiglie – Base 1/1/2023（Statistiche Report）"
-  publisher: イタリア国家統計局（ISTAT）
-  publisher_type: 政府
-  region: 欧州
-  country: イタリア
-  year: 2024
-  series: ISTAT 人口と世帯の推計
-  url: https://www.istat.it/wp-content/uploads/2024/07/Previsioni-popolazione-famiglie_2023.pdf
-  accessed: 2026-12-11
-  language: it
+source_id: istat-prev2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

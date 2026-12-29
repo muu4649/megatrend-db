@@ -1,0 +1,20 @@
+id: ubs-humanoids2025
+title: UBS の人型ロボットの報告（2025年）を伝える第一財経グローバルの記事「World to Have 300 Million Humanoid Robots by 2050, UBS Report Says」
+publisher: UBS（スイスの金融機関）
+publisher_type: 企業
+region: 欧州
+country: スイス
+year: 2025
+series: null
+edition: null
+url: https://www.yicaiglobal.com/news/300-million-humanoid-robots-to-roam-the-globe-by-2050-ubs-report-says
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: view
+  type: 見立て
+  name: 見立て

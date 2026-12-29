@@ -1,0 +1,481 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/muu4649/megatrend-db/main/schema/claim.schema.json",
+ "title": "megatrend-db の見通し（claims/<年代>/<id>.md の front matter）",
+ "description": "scripts/check.py --index が vocab/ から作る。手で直さない。出典・シナリオの指し先、bucket と target_year の対応、確度とシナリオの型の組み合わせなど、宣言で書けない検査は scripts/check.py が行う。",
+ "type": "object",
+ "required": [
+  "id",
+  "title",
+  "kind",
+  "certainty",
+  "target_year",
+  "bucket",
+  "scope",
+  "domain",
+  "direction",
+  "conditions",
+  "trend_keys",
+  "stance",
+  "needs",
+  "functions",
+  "source_id",
+  "scenario_id",
+  "verification",
+  "collected_by",
+  "updated"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+   "description": "ファイル名と同じ。<出典の id>-<target_year>-<内容>"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "description": "見通しを 1 文で（数値が成り立つ前提を含む）"
+  },
+  "title_en": {
+   "type": "string"
+  },
+  "kind": {
+   "enum": [
+    "トレンド",
+    "事象",
+    "閾値",
+    "状態"
+   ]
+  },
+  "certainty": {
+   "enum": [
+    "確定",
+    "準確定",
+    "モデル予測",
+    "専門家予測",
+    "計画・目標",
+    "シナリオ",
+    "推測"
+   ],
+   "description": "根拠の強さ（vocab/certainty.yaml）"
+  },
+  "target_year": {
+   "type": "integer"
+  },
+  "year_range": {
+   "anyOf": [
+    {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "bucket": {
+   "enum": [
+    "2040-2049",
+    "2050-2059",
+    "2060-2069",
+    "2070-2079",
+    "2080-2100",
+    "2101-2200",
+    "2201-2300",
+    "2301-2400",
+    "2401-2500",
+    "2501-2600",
+    "2601-2700",
+    "2701-2800",
+    "2801-2900",
+    "2901-3000",
+    "3001-"
+   ]
+  },
+  "scope": {
+   "type": "string",
+   "minLength": 1
+  },
+  "domain": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "社会",
+     "技術",
+     "経済",
+     "環境",
+     "政治",
+     "価値観",
+     "宇宙・地球"
+    ]
+   },
+   "minItems": 1
+  },
+  "direction": {
+   "enum": [
+    "増加",
+    "減少",
+    "頂点",
+    "底",
+    "転換",
+    "出現",
+    "消滅",
+    "維持",
+    "到達",
+    "分岐"
+   ]
+  },
+  "quantity": {
+   "anyOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "value": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "unit": {
+       "type": "string"
+      },
+      "low": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "high": {
+       "anyOf": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "baseline": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "conditions": {
+   "type": "string",
+   "minLength": 1
+  },
+  "trend_keys": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "carbon-neutrality",
+     "climate-change-impacts",
+     "nature-and-food",
+     "circular-resource-economy",
+     "demographic-transition",
+     "long-life-society",
+     "ai-and-automation",
+     "digital-infrastructure",
+     "frontier-science-tech",
+     "geoeconomic-shift",
+     "growth-and-fiscal-limits",
+     "values-and-governance",
+     "beyond-earth",
+     "long-term-stewardship",
+     "planetary-and-existential-risks",
+     "population-peak",
+     "ageing",
+     "population-decline-developed",
+     "africa-population-growth",
+     "urbanization",
+     "single-person-households",
+     "migration",
+     "inequality",
+     "health-longevity",
+     "pandemic-risk",
+     "work-transformation",
+     "education-skills",
+     "values-shift",
+     "labor-shortage",
+     "long-run-depopulation",
+     "education-attainment-rise",
+     "secularization",
+     "chronic-disease-burden",
+     "antimicrobial-resistance",
+     "vector-borne-disease-spread",
+     "long-term-thinking",
+     "ai-diffusion",
+     "agi",
+     "automation-robotics",
+     "quantum",
+     "computing-limits",
+     "connectivity",
+     "biotech-genomics",
+     "brain-science-medicine",
+     "human-enhancement",
+     "materials-revolution",
+     "energy-transition",
+     "fusion",
+     "hydrogen",
+     "heavy-industry-decarbonization",
+     "shipping-fuel-transition",
+     "nuclear-fission",
+     "storage-batteries",
+     "space-economy",
+     "space-settlement",
+     "interstellar",
+     "digital-time-limits",
+     "radical-life-extension",
+     "compute-demand-growth",
+     "electricity-demand-growth",
+     "mobility-transformation",
+     "urban-air-mobility",
+     "long-term-archiving",
+     "space-mass-settlement",
+     "economic-power-shift",
+     "china-trajectory",
+     "growth-slowdown",
+     "debt",
+     "health-spending-growth",
+     "circular-economy",
+     "renewable-carbon-feedstock",
+     "resource-scarcity",
+     "critical-mineral-demand",
+     "ocean-economy",
+     "food-system",
+     "water-stress",
+     "supply-chain-regionalization",
+     "consumption",
+     "china-overtakes-us",
+     "oil-demand-peak",
+     "material-use-growth",
+     "transport-demand-growth",
+     "rail-modal-shift",
+     "housing-surplus",
+     "infrastructure-renewal",
+     "climate-warming",
+     "sea-level-rise",
+     "glacier-loss",
+     "extreme-weather",
+     "heat-exposure",
+     "climate-tipping",
+     "biodiversity-loss",
+     "soil-degradation",
+     "ocean-change",
+     "pollution",
+     "ozone-layer-recovery",
+     "geologic-hazards",
+     "space-hazards",
+     "nuclear-waste",
+     "carbon-dioxide-removal",
+     "cooling-demand",
+     "multipolarity",
+     "conflict-war",
+     "democracy-governance",
+     "global-governance",
+     "cyber-security",
+     "polar-arctic",
+     "existential-risk",
+     "long-term-civilization",
+     "astronomical-events",
+     "calendar-time",
+     "ict-emissions-growth",
+     "network-energy-growth",
+     "data-traffic-growth",
+     "leo-constellation-growth",
+     "molecular-data-storage",
+     "ccus-scale-up",
+     "hydrogen-trade",
+     "energy-demand-peak",
+     "energy-self-sufficiency",
+     "oil-to-chemicals",
+     "e-waste-growth",
+     "subsea-cable-risk",
+     "windstorm-change",
+     "weather-modification",
+     "pension-strain",
+     "space-exploration-spread",
+     "supersonic-air-travel",
+     "whole-brain-emulation",
+     "tech-realization-acceleration"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 3
+  },
+  "stance": {
+   "enum": [
+    "支持",
+    "反対",
+    "条件付き"
+   ]
+  },
+  "trend_keys_proposed": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "needs": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "functions": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "energy-generate",
+     "energy-store",
+     "energy-transmit",
+     "energy-efficiency",
+     "heat-manage",
+     "resource-secure",
+     "material-recover",
+     "material-substitute",
+     "carbon-capture",
+     "pollutant-remove",
+     "water-supply",
+     "food-produce",
+     "compute",
+     "communicate",
+     "data-store",
+     "sense-measure",
+     "decide-autonomy",
+     "secure-info",
+     "time-position",
+     "move-transport",
+     "automate-labor",
+     "structure-durable",
+     "repair-disassemble",
+     "lightweight",
+     "manufacture-precise",
+     "supply-localize",
+     "diagnose",
+     "treat-prevent",
+     "assist-body",
+     "extend-healthspan",
+     "climate-adapt",
+     "disaster-protect",
+     "ecosystem-restore",
+     "space-operate",
+     "space-protect",
+     "extreme-environment",
+     "connect-people",
+     "learn-transfer-skill",
+     "govern-trust",
+     "exchange-value",
+     "defend-security",
+     "preserve-record"
+    ]
+   },
+   "minItems": 1
+  },
+  "tech_domains": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "材料・化学",
+     "金属・鉱業",
+     "半導体・電子部品",
+     "計算・AI・ソフトウェア",
+     "通信・ネットワーク",
+     "センサ・計測",
+     "光・フォトニクス",
+     "発電・再生可能エネルギー",
+     "蓄電・電池・水素",
+     "送配電・パワーエレクトロニクス",
+     "原子力・核融合",
+     "輸送機器・モビリティ",
+     "宇宙",
+     "ロボット・自動化",
+     "医療機器・診断",
+     "医薬・バイオ",
+     "農業・食品",
+     "水処理・環境",
+     "建設・土木・都市",
+     "防災・気候適応",
+     "防衛・安全保障",
+     "金融・サービス・ビジネス方法",
+     "製造・加工",
+     "記録・保存"
+    ]
+   }
+  },
+  "source_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+   "description": "sources/<id>.yaml の id"
+  },
+  "scenario_id": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+   "description": "出典の scenarios の id"
+  },
+  "locator": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "title": {
+     "type": "string"
+    },
+    "url": {
+     "type": "string",
+     "pattern": "^https?://"
+    },
+    "year": {
+     "type": "integer"
+    },
+    "page": {
+     "type": [
+      "string",
+      "integer"
+     ]
+    }
+   }
+  },
+  "verification": {
+   "enum": [
+    "確認済み",
+    "一部未検証",
+    "未検証"
+   ]
+  },
+  "collected_by": {
+   "type": "string",
+   "pattern": "^[a-z]+(?:-[a-z0-9]+)*$"
+  },
+  "updated": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+id: nea-iaea-redbook2024
+title: Uranium 2024 - Resources, Production and Demand（Red Book）の報道（World Nuclear News「Invest now to secure long-term uranium future, Red Book says」）
+publisher: 経済協力開発機構 原子力機関（OECD/NEA）・国際原子力機関（IAEA）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2025
+series: Uranium Red Book（Uranium Resources, Production and Demand）
+edition: null
+url: https://world-nuclear-news.org/articles/invest-now-to-secure-long-term-uranium-future-red-book-says
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

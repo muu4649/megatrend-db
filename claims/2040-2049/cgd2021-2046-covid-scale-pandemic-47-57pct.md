@@ -17,24 +17,14 @@ quantity:
   high: 57
   baseline: 新型コロナ級の流行が1年に起きる確率は2.5〜3.3%
 conditions: 感染症の疫学と災害保険の手法を組み合わせた Metabiota 社のモデル（流行を模擬した事象の目録）による推計。2021年時点の推計
-scenario: null
 trend_keys: [pandemic-risk]
 stance: 支持
 trend_keys_proposed: []
 needs: [流行の早期の検出と監視, ワクチン・治療薬・検査を短期間で量産する仕組み, 流行の損失に備える保険と資金]
 functions: [sense-measure, treat-prevent, exchange-value]
 tech_domains: [医薬・バイオ, 医療機器・診断, 金融・サービス・ビジネス方法]
-source:
-  title: The Next Pandemic Could Come Soon and Be Deadlier
-  publisher: 世界開発センター（Center for Global Development, CGD）
-  publisher_type: シンクタンク
-  region: 米国
-  country: null
-  year: 2021
-  series: null
-  url: https://www.cgdev.org/blog/the-next-pandemic-could-come-soon-and-be-deadlier
-  accessed: 2026-12-10
-  language: en
+source_id: cgd2021
+scenario_id: main
 verification: 確認済み
 collected_by: tech-health
 updated: 2026-12-10

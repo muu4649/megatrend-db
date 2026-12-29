@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2024 年の人口から 2049 年に 310 万人（4.5%）増えて 7,240 万人。同じ期間の自然減（死亡−出生）は 250 万人
 conditions: 2024 年を起点とする主推計。国外からの純移入は 2027 年以降に年 23 万人（2022 年起点の推計の年 34 万人より少ない）、合計特殊出生率は長期に 1.42、2049 年の平均寿命は女性 85.9 歳・男性 82.4 歳と置く
-scenario: null
 trend_keys: [migration, ageing]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [移民の受け入れと定着の支援, 高齢者の医療と介護, 働き手の確保]
 functions: [assist-body, automate-labor, learn-transfer-skill]
 tech_domains: [医療機器・診断, ロボット・自動化]
-source:
-  title: "National population projections: 2024-based"
-  publisher: 英国国家統計局（ONS）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: ONS National population projections
-  url: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationprojections/bulletins/nationalpopulationprojections/latest
-  accessed: 2026-12-11
-  language: en
+source_id: ons-npp2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2040-a
 updated: 2026-12-11

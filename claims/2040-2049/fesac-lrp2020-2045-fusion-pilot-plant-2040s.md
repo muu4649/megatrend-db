@@ -12,24 +12,14 @@ domain: [技術]
 direction: 出現
 quantity: null
 conditions: 研究計画の目標で、実現の約束ではない。新しい研究施設への継続的な投資と、官民の連携（費用を分け合う仕組みを含む）の拡大が前提
-scenario: null
 trend_keys: [fusion]
 stance: 支持
 trend_keys_proposed: []
 needs: [燃焼プラズマを保つ科学と技術, 核融合炉の過酷な環境に耐える材料, 燃料の増殖と発電の技術]
 functions: [energy-generate, extreme-environment, heat-manage]
 tech_domains: [原子力・核融合, 材料・化学]
-source:
-  title: "Powering the Future: Fusion & Plasmas - A long-range plan to deliver fusion energy and to advance plasma science"
-  publisher: 米国エネルギー省 核融合エネルギー科学諮問委員会（FESAC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2020
-  series: null
-  url: https://science.osti.gov/-/media/fes/fesac/pdf/2020/202012/FESAC_Report_2020_Powering_the_Future.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: fesac-lrp2020
+scenario_id: plan
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

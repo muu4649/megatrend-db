@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: ピークの気温上昇は数十年にわたり1.5℃を超える
 conditions: 2050年ネットゼロ排出シナリオ（NZE）。エネルギー由来の二酸化炭素排出を2050年に実質ゼロにする規範的な道筋。一時的な1.5℃の超過を許す
-scenario: IEA World Energy Outlook 2025 の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）
 trend_keys: [carbon-neutrality, climate-warming]
 stance: 支持
 trend_keys_proposed: []
 needs: [2050年までのエネルギー部門の脱炭素化, 1.5℃の超過分を戻すための二酸化炭素の除去]
 functions: [carbon-capture, energy-generate, energy-store]
 tech_domains: [水処理・環境, 発電・再生可能エネルギー, 蓄電・電池・水素]
-source:
-  title: World Energy Outlook 2025 - Executive Summary
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2025
-  series: IEA World Energy Outlook
-  url: https://www.iea.org/reports/world-energy-outlook-2025/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-weo2025
+scenario_id: nze
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10

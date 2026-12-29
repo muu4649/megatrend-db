@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 「アジアの世紀」シナリオでは52%・174兆ドル。2050年の1人あたり GDP は2万600ドル（購買力平価）で、アジアの世紀の4万800ドルの約半分
 conditions: 高い成長を続けてきた経済が5〜10年のうちに中所得国の罠に陥り、中位・低位の成長の国も改善しない前提（過去30年の中南米と同じ道）。悲観のシナリオ
-scenario: Middle Income Trap（アジア開発銀行「Asia 2050」）
 trend_keys: [economic-power-shift]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [生産性を高める技術革新と人材の育成, 汚職を抑え説明責任を果たす制度の立て直し]
 functions: [learn-transfer-skill, govern-trust]
 tech_domains: [計算・AI・ソフトウェア]
-source:
-  title: 'Asia 2050: Realizing the Asian Century - Executive Summary'
-  publisher: アジア開発銀行（ADB）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2011
-  series: null
-  url: https://www.adb.org/sites/default/files/publication/28608/asia2050-executive-summary.pdf
-  accessed: 2026-12-11
-  language: en
+source_id: adb-asia2050
+scenario_id: middle-income-trap
 verification: 確認済み
 collected_by: dec-2050-a
 updated: 2026-12-11

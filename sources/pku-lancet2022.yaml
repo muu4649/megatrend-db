@@ -1,0 +1,20 @@
+id: pku-lancet2022
+title: 'The path to healthy ageing in China: a Peking University-Lancet Commission（The Lancet 400巻, 2022）'
+publisher: 北京大学・ランセット 中国の健康な高齢化委員会（PKU-Lancet Commission）
+publisher_type: 学術
+region: 中国
+country: null
+year: 2022
+series: null
+edition: null
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9801271/
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: fixed
+  type: 法則・慣性
+  name: 法則・仕様・慣性で決まる見通し

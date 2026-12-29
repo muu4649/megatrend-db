@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 速さは最大で時速1億マイル
 conditions: 構想の発表は2016年。打ち上げは「次の一世代のうち」とされ、到着の年は担当の換算。帆・地上のレーザー・探査機の小型化などの技術が実証されることが前提
-scenario: null
 trend_keys: [interstellar]
 stance: 支持
 trend_keys_proposed: []
 needs: [超軽量の探査機と光の帆, 地上から帆を押す大出力のレーザー]
 functions: [space-operate, communicate, energy-transmit]
 tech_domains: [宇宙, 光・フォトニクス]
-source:
-  title: Breakthrough Starshot（公式ページ）
-  publisher: ブレークスルー・イニシアチブ（Breakthrough Initiatives）
-  publisher_type: 財団・市民団体
-  region: 米国
-  country: null
-  year: 2016
-  series: null
-  url: https://breakthroughinitiatives.org/initiative/3
-  accessed: 2026-12-10
-  language: en
+source_id: starshot2016
+scenario_id: plan
 verification: 確認済み
 collected_by: ult-b
 updated: 2026-12-10

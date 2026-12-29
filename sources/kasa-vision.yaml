@@ -1,0 +1,20 @@
+id: kasa-vision
+title: 비전 및 목표（宇宙航空庁のビジョンと目標）
+publisher: 韓国宇宙航空庁（KASA）
+publisher_type: 政府
+region: その他
+country: 韓国
+year: 2024
+series: null
+edition: null
+url: https://kasa.go.kr/kor/sub02_01.do
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: ko
+license: null
+supersedes: null
+scenarios:
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

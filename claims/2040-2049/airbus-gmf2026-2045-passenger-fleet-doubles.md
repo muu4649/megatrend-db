@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年末に23,310機
 conditions: 旅客の輸送量（有償旅客キロ）が年3.9%、世界の国内総生産が年2.6%で伸びる前提。20年間の新造の旅客機は42,060機で、うち19,820機は古い機材の置き換え
-scenario: null
 trend_keys: [transport-demand-growth, mobility-transformation, economic-power-shift]
 stance: 支持
 trend_keys_proposed: []
 needs: [航空機の量産と納入の能力の拡大, 燃費のよい新しい機材への置き換え, アジア太平洋・インドの空港と航空路の容量]
 functions: [move-transport, energy-efficiency]
 tech_domains: [輸送機器・モビリティ]
-source:
-  title: Global Market Forecast 2026-2045
-  publisher: エアバス（Airbus）
-  publisher_type: 企業
-  region: 欧州
-  country: フランス
-  year: 2026
-  series: Airbus Global Market Forecast
-  url: https://www.airbus.com/en/products-services/commercial-aircraft/global-market-forecast
-  accessed: 2026-12-10
-  language: en
+source_id: airbus-gmf2026
+scenario_id: main
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

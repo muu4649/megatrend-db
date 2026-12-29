@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 新車の販売に占める比率が50%に達するのは早くても2045年
 conditions: 自動運転車が過去の車の技術（自動変速機・エアバッグ・ハイブリッド車など）と同じような速さで広がる前提。技術の壁や利用者の好みによってはさらに遅れる。運転手なしで通常の条件のすべてを走れる水準（レベル5）を対象とする
-scenario: null
 trend_keys: [mobility-transformation, automation-robotics]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [人が運転する車と自動運転車が混ざる道路の安全, 長距離のトラック・バスの自動化, 自動運転の専用の車線]
 functions: [decide-autonomy, move-transport, sense-measure]
 tech_domains: [輸送機器・モビリティ, 計算・AI・ソフトウェア, センサ・計測]
-source:
-  title: "Autonomous Vehicle Implementation Predictions: Implications for Transport Planning (15 July 2026)"
-  publisher: ビクトリア交通政策研究所（VTPI）
-  publisher_type: シンクタンク
-  region: その他
-  country: カナダ
-  year: 2026
-  series: Autonomous Vehicle Implementation Predictions
-  url: https://www.vtpi.org/avip.pdf
-  accessed: 2026-12-10
-  language: en
+source_id: vtpi-avip2026
+scenario_id: view
 verification: 確認済み
 collected_by: tech-ict
 updated: 2026-12-10

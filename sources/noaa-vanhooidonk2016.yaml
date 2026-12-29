@@ -1,0 +1,23 @@
+id: noaa-vanhooidonk2016
+title: Local-scale projections of coral reef futures and implications of the Paris Agreement（Scientific Reports 6, 39666）
+publisher: 国連環境計画（UNEP）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2016
+series: Coral Bleaching Futures（van Hooidonk ほか、Scientific Reports 2016。UNEP の 2017 年の報告と同じ推計）
+edition: null
+url: https://doi.org/10.1038/srep39666
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: rcp45
+  type: 別の未来像
+  name: RCP4.5（代表濃度経路）

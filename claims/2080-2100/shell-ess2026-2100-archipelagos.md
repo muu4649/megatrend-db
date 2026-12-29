@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 産業革命前
 conditions: 各国が自国の利益と安全保障を優先し、多国間の協調から後退し、貿易と移民をめぐる緊張が続く場合。2045年でもCO2の排出は年350億トンを超える
-scenario: "Shell 2026 Energy Security Scenarios の「Archipelagos」"
 trend_keys: [climate-warming, carbon-neutrality, supply-chain-regionalization]
 stance: 支持
 trend_keys_proposed: []
 needs: [2℃を超える温暖化への適応, エネルギーの自給と安全保障]
 functions: [climate-adapt, energy-generate, supply-localize]
 tech_domains: [防災・気候適応, 発電・再生可能エネルギー]
-source:
-  title: Temperature implications for a troubled world（Shell Climate Change blog、2026 Energy Security Scenarios の解説）
-  publisher: シェル（Shell plc）
-  publisher_type: 企業
-  region: 欧州
-  country: 英国
-  year: 2026
-  series: Shell Energy Security Scenarios
-  url: https://blogs.shell.com/2026/01/19/temperature-implications-for-a-troubled-world/
-  accessed: 2026-12-10
-  language: en
+source_id: shell-ess2026
+scenario_id: archipelagos
 verification: 確認済み
 collected_by: eu-b
 updated: 2026-12-10

@@ -1,0 +1,20 @@
+id: unep-coral2020
+title: Projections of future coral bleaching conditions using IPCC CMIP6 models
+publisher: 国連環境計画（UNEP）
+publisher_type: 国際機関
+region: 国際
+country: null
+year: 2020
+series: Coral Bleaching Futures の更新（van Hooidonk ほか、CMIP6 の気候モデル）
+edition: null
+url: https://news.miami.edu/rosenstiel/stories/2020/11/new-report-projects-coral-bleaching-globally-in-this-century.html
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

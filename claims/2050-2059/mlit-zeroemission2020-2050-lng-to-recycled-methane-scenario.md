@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 同じシナリオで LNG 約35%、水素・アンモニア約10%
 conditions: 国際海事機関（IMO）の2018年の戦略の目標（2050年に2008年比で総量50%以上の削減）を満たす道筋として作ったもの。平均燃費は2030年に40%、2050年に45%改善し、2035年以降の新造船はすべてLNGなどの代替燃料を使う前提。LNG燃料船の約2割が船上で二酸化炭素を回収する
-scenario: 国際海運のゼロエミッションに向けたロードマップ（2020）の「LNG→カーボンリサイクルメタン移行シナリオ」
 trend_keys: [shipping-fuel-transition, hydrogen, carbon-neutrality]
 stance: 条件付き
 trend_keys_proposed: []
 needs: [合成メタン・バイオメタンの大量の製造と船への補給, LNG燃料船のメタンの漏れ（メタンスリップ）の対策, 船上での二酸化炭素の回収と陸揚げ]
 functions: [move-transport, carbon-capture, material-substitute]
 tech_domains: [輸送機器・モビリティ, 水処理・環境]
-source:
-  title: 国際海運のゼロエミッションに向けたロードマップ 概要説明資料
-  publisher: 国土交通省・国際海運GHGゼロエミッションプロジェクト
-  publisher_type: 政府
-  region: 日本
-  country: null
-  year: 2020
-  series: null
-  url: https://www.mlit.go.jp/common/001377661.pdf
-  accessed: 2026-12-10
-  language: ja
+source_id: mlit-zeroemission2020
+scenario_id: lng-to-emethane
 verification: 確認済み
 collected_by: logi-a
 updated: 2026-12-10

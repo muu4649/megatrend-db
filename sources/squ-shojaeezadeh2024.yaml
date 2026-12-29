@@ -1,0 +1,20 @@
+id: squ-shojaeezadeh2024
+title: 'Soil erosion in the United States: Present and future (2020–2050)'
+publisher: スルタン・カブース大学（SQU）
+publisher_type: 学術
+region: その他
+country: オマーン
+year: 2024
+series: CATENA 242, 108074
+edition: null
+url: https://opus.lib.uts.edu.au/handle/10453/185086
+other_urls: []
+archive_url: null
+accessed: '2026-12-14'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: ssp-set
+  type: シナリオの幅
+  name: SSP-RCP の3つの組み合わせ（2.6・4.5・8.5）

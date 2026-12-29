@@ -12,24 +12,14 @@ domain: [経済, 宇宙・地球]
 direction: 増加
 quantity: null
 conditions: 宇宙の利用が国家と民間に広がり続ける場合。市場の規模の数値は示していない。英国政府・国防省の公式の方針ではない
-scenario: null
 trend_keys: [space-economy]
 stance: 支持
 trend_keys_proposed: []
 needs: [衛星による環境・農地・漁場の監視, 衛星によるインターネット接続, 宇宙で使う資源の採掘と加工]
 functions: [sense-measure, communicate, resource-secure]
 tech_domains: [宇宙, センサ・計測, 通信・ネットワーク]
-source:
-  title: "Global Strategic Trends: Out to 2055 (Seventh Edition) - Bite-size"
-  publisher: 英国国防省 開発・概念・ドクトリンセンター（DCDC）
-  publisher_type: 政府
-  region: 欧州
-  country: 英国
-  year: 2024
-  series: Global Strategic Trends
-  url: https://assets.publishing.service.gov.uk/media/669923bda3c2a28abb50d236/GST_7_Bite_size_web.pdf
-  accessed: 2026-12-14
-  language: en
+source_id: uk-gst2055
+scenario_id: expert
 verification: 確認済み
 collected_by: hier-frontier
 updated: 2026-12-14

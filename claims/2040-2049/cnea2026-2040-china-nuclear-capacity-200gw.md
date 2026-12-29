@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2025年末に商業運転中60基・6,369万kW、建設中と承認済みを含めて112基・1億2,500万kW
 conditions: 業界団体の発展報告の発表の場での会長の見通し（算定の方法は報道に記載なし）。2030年より前に運転中の設備で米国を上回る
-scenario: null
 trend_keys: [nuclear-fission]
 stance: 支持
 trend_keys_proposed: []
 needs: [原子炉の建設と部品の供給, データセンターなどへの安定した脱炭素電源, 運転員と技術者の育成]
 functions: [energy-generate, manufacture-precise, learn-transfer-skill]
 tech_domains: [原子力・核融合, 製造・加工]
-source:
-  title: China's nuclear power capacity ranks 1st globally（中国日報の記事。中国核能行業協会『中国核能発展報告2026』を報道）
-  publisher: 中国核能行業協会（CNEA）
-  publisher_type: 企業
-  region: 中国
-  country: null
-  year: 2026
-  series: 中国核能発展報告（中国核能发展报告）
-  url: https://global.chinadaily.com.cn/a/202604/17/WS69e25269a310d6866eb441ef.html
-  accessed: 2026-12-10
-  language: en
+source_id: cnea2026
+scenario_id: expert
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

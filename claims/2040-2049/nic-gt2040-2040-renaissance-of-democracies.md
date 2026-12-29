@@ -12,24 +12,17 @@ domain: [政治, 技術]
 direction: 転換
 quantity: null
 conditions: 官民連携の研究が技術の飛躍と好景気を生み、汚職対策と透明性の取り組みで民主主義国の政府への信頼が戻る。中国は統制の強化と高齢化・債務で中所得国の罠にはまる
-scenario: Renaissance of Democracies（民主主義の再興）。Global Trends 2040 の5つのシナリオの一つ
 trend_keys: [democracy-governance, multipolarity, ai-diffusion]
 stance: 反対
 trend_keys_proposed: []
 needs: [民主主義国どうしの研究協力と技術標準づくり, 偽情報への耐性, 開かれた研究・起業の環境]
 functions: [govern-trust, secure-info, decide-autonomy]
 tech_domains: [計算・AI・ソフトウェア, 医薬・バイオ, ロボット・自動化]
-source:
+source_id: nic-gt2040
+scenario_id: renaissance-of-democracies
+locator:
   title: 'Global Trends 2040: A More Contested World - Scenario 1: Renaissance of Democracies'
-  publisher: 米国家情報会議（NIC）
-  publisher_type: 政府
-  region: 米国
-  country: null
-  year: 2021
-  series: NIC Global Trends
   url: https://archive.dni.gov/index.php/gt2040-home/scenarios-for-2040/renaissance-of-democracies
-  accessed: 2026-12-10
-  language: en
 verification: 確認済み
 collected_by: us-a
 updated: 2026-12-10

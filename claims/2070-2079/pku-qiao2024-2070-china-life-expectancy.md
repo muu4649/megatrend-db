@@ -17,24 +17,14 @@ quantity:
   high: 94.51
   baseline: 2020年に女性80.88歳・男性75.37歳
 conditions: 2020年までの実績にロジスティック曲線を当てはめ、寿命の上限の置き方を変えて高・中・低の3通りとしたもの。男性は低位82.39歳、中位85.79歳、高位86.25歳
-scenario: null
 trend_keys: [health-longevity, ageing]
 stance: 支持
 trend_keys_proposed: []
 needs: [長い老後の医療と介護, 健康寿命を延ばす予防と治療, 長寿に合わせた年金の仕組み]
 functions: [extend-healthspan, treat-prevent, assist-body]
 tech_domains: [医薬・バイオ, 医療機器・診断]
-source:
-  title: 中国人口老龄化的过去、现在和未来（『社会政策研究』2024年第1期）
-  publisher: 北京大学（PKU）
-  publisher_type: 学術
-  region: 中国
-  country: null
-  year: 2024
-  series: null
-  url: https://www.caoss.org.cn/upload/news/20240731/c43ccdd4a75c44fa9c783f67af137dd4.pdf
-  accessed: 2026-12-11
-  language: zh
+source_id: pku-qiao2024
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-a
 updated: 2026-12-11

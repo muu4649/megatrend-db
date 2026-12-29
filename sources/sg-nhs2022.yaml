@@ -1,0 +1,23 @@
+id: sg-nhs2022
+title: Singapore's National Hydrogen Strategy
+publisher: シンガポール貿易産業省（MTI）
+publisher_type: 政府
+region: その他
+country: シンガポール
+year: 2022
+series: null
+edition: null
+url: https://isomer-user-content.by.gov.sg/1004/d39b6777-d0c6-4758-93fb-4e4fa3694f22/ebrochure_HPO_Oct_26.pdf
+other_urls: []
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）
+- id: plan
+  type: 計画・目標
+  name: 計画・目標

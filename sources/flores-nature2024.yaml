@@ -1,0 +1,20 @@
+id: flores-nature2024
+title: Critical transitions in the Amazon forest system（Nature 626, 555–564）
+publisher: Bernardo M. Flores ほか（Flores et al.）
+publisher_type: 学術
+region: その他
+country: ブラジル
+year: 2024
+series: null
+edition: null
+url: https://doi.org/10.1038/s41586-023-06970-0
+other_urls: []
+archive_url: null
+accessed: '2026-12-11'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

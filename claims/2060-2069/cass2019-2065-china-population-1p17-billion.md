@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2029年に14.4億人でピーク、今世紀半ばに13.6億人（同じ推計）
 conditions: 出生率が当時の水準のまま変わらない前提
-scenario: null
 trend_keys: [china-trajectory, population-decline-developed, ageing]
 stance: 反対
 trend_keys_proposed: []
 needs: [働き手の減少を補う生産性の向上, 年金の財源の確保, 高齢者の生活の支援]
 functions: [automate-labor, assist-body, exchange-value]
 tech_domains: [ロボット・自動化, 医療機器・診断, 金融・サービス・ビジネス方法]
-source:
-  title: China's ageing population, low birth rate to cause 'unstoppable' population decline, experts say（ABC ニュース。中国社会科学院『人口と労働 緑書』を報道）
-  publisher: 中国社会科学院（CASS）
-  publisher_type: 公的研究機関
-  region: 中国
-  country: null
-  year: 2019
-  series: 人口と労働 緑書（人口与劳动绿皮书）
-  url: https://www.abc.net.au/news/10687996
-  accessed: 2026-12-10
-  language: en
+source_id: cass2019
+scenario_id: main
 verification: 一部未検証
 collected_by: cn-b
 updated: 2026-12-10

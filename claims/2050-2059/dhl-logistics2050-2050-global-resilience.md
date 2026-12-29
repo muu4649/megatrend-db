@@ -12,24 +12,14 @@ domain: [経済, 環境]
 direction: 転換
 quantity: null
 conditions: 安価な自動化された生産で消費が伸びた後、速まる気候変動で災害が重なり、切り詰めた生産の仕組みが寸断されて多くの製品が品不足になった世界
-scenario: ドイツポスト DHL「Logistik 2050」シナリオ 5「Global Resilience – Local Adaptation（世界の強靱さ―地域の適応）」
 trend_keys: [supply-chain-regionalization, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [供給の安全を保つ物流, 予備の輸送の基盤, 生産地の近くの大きな倉庫]
 functions: [supply-localize, disaster-protect, climate-adapt, move-transport]
 tech_domains: [輸送機器・モビリティ, 防災・気候適応]
-source:
-  title: "Delivering Tomorrow: Logistik 2050 – Eine Szenariostudie"
-  publisher: ドイツポスト DHL（Deutsche Post DHL）
-  publisher_type: 企業
-  region: 欧州
-  country: ドイツ
-  year: 2012
-  series: Delivering Tomorrow
-  url: https://epflicht.ulb.uni-bonn.de/download/pdf/275580
-  accessed: 2026-12-10
-  language: de
+source_id: dhl-logistics2050
+scenario_id: s5
 verification: 確認済み
 collected_by: logi-b
 updated: 2026-12-10

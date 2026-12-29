@@ -12,14 +12,14 @@ domain: [社会, 経済]
 direction: 増加
 quantity: {value: 1100, unit: 万人（労働供給の不足）, low: null, high: null, baseline: 2030年に341万人余の不足。労働供給は2022年の約6587万人から2040年に5767万人へ減り、労働需要は約6868万人でほぼ横ばい}
 conditions: ほとんど経済成長しない日本を前提とした労働需給シミュレーション。人口は国立社会保障・人口問題研究所の平成29年推計の中位推計。経済が成長すれば労働需要は増え、不足は大きくなる
-scenario: null
 trend_keys: [labor-shortage, population-decline-developed, work-transformation]
 stance: 支持
 trend_keys_proposed: []
 needs: [少ない人手で生活と事業を回す省人化, 働き手の参加の拡大と学び直し]
 functions: [automate-labor, decide-autonomy, learn-transfer-skill]
 tech_domains: [ロボット・自動化, 計算・AI・ソフトウェア]
-source: {title: 未来予測2040 労働供給制約社会がやってくる, publisher: リクルートワークス研究所, publisher_type: シンクタンク, region: 日本, country: null, year: 2023, series: リクルートワークス研究所 未来予測, url: 'https://www.works-i.com/research/report/item/forecast2040.pdf', accessed: 2026-12-10, language: ja}
+source_id: works-mirai2040
+scenario_id: main
 verification: 確認済み
 collected_by: jp-b
 updated: 2026-12-10

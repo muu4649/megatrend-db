@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 1990年比で2030年に少なくとも55%減、2040年に90%減を経由する
 conditions: 欧州気候法（Regulation (EU) 2021/1119）による法的な拘束力のある目標で、加盟国全体での達成を求める。実現を約束するものではない
-scenario: null
 trend_keys: [carbon-neutrality, energy-transition]
 stance: 支持
 trend_keys_proposed: []
 needs: [化石燃料からの転換, 残る排出を相殺する炭素除去, 排出と除去の計測・検証]
 functions: [energy-generate, carbon-capture, energy-efficiency, sense-measure]
 tech_domains: [発電・再生可能エネルギー, 水処理・環境, センサ・計測]
-source:
-  title: European Climate Law（Regulation (EU) 2021/1119）
-  publisher: 欧州連合（EU）
-  publisher_type: 国際機関
-  region: 欧州
-  country: null
-  year: 2021
-  series: null
-  url: https://climate.ec.europa.eu/eu-action/european-climate-law_en
-  accessed: 2026-12-10
-  language: en
+source_id: eu-climatelaw
+scenario_id: plan
 verification: 確認済み
 collected_by: eu-a
 updated: 2026-12-10

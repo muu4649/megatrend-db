@@ -1,0 +1,21 @@
+id: cnpc-etri2025
+title: China to hit oil demand peak by 2030（中国日報の記事。中国石油経済技術研究院の2025年版の見通しを報道）
+publisher: 中国石油経済技術研究院（CNPC ETRI）
+publisher_type: 企業
+region: 中国
+country: null
+year: 2025
+series: World and China Energy Outlook 2060
+edition: null
+url: https://www.chinadailyhk.com/article/625738
+other_urls:
+- https://www.caixinglobal.com/2025-12-13/global-oil-demand-to-keep-rising-for-another-15-years-chinese-report-says-102392863.html
+archive_url: null
+accessed: '2026-12-10'
+language: en
+license: null
+supersedes: null
+scenarios:
+- id: main
+  type: 中位・基準
+  name: 出典が中心に置く推計（出典がシナリオ名を付けていないもの）

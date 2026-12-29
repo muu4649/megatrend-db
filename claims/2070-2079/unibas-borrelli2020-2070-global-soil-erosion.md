@@ -17,24 +17,14 @@ quantity:
   high: 66
   baseline: 2015年。土地利用の変化だけでは SSP1-RCP2.6 で10%減、SSP2-RCP4.5 で2%増、SSP5-RCP8.5 で10%増
 conditions: 3つの共有社会経済経路と代表的濃度経路の組み合わせ（SSP1-RCP2.6・SSP2-RCP4.5・SSP5-RCP8.5）で、土壌流亡予測式（RUSLE）にもとづく全球のモデル（GloSEM）を用いた場合。谷の侵食と川岸の侵食は含まない
-scenario: null
 trend_keys: [soil-degradation, food-system, extreme-weather]
 stance: 支持
 trend_keys_proposed: []
 needs: [土壌の侵食を抑える保全型の農業, 農地の土壌の状態の監視, 川や貯水池に流れ込む土砂の対策]
 functions: [food-produce, ecosystem-restore, sense-measure]
 tech_domains: [農業・食品, センサ・計測, 建設・土木・都市]
-source:
-  title: Land use and climate change impacts on global soil erosion by water (2015-2070)
-  publisher: バーゼル大学（Unibas）
-  publisher_type: 学術
-  region: 欧州
-  country: スイス
-  year: 2020
-  series: null
-  url: https://doi.org/10.1073/pnas.2001403117
-  accessed: 2026-12-11
-  language: en
+source_id: unibas-borrelli2020
+scenario_id: main
 verification: 確認済み
 collected_by: dec-2070-b
 updated: 2026-12-11

@@ -17,24 +17,17 @@ quantity:
   high: 6.8
   baseline: 1995〜2014年を基準。海洋性氷崖不安定を考慮した場合は最大16m
 conditions: GHG排出が非常に多いシナリオ（SSP5-8.5）。範囲は海洋性氷崖不安定（MICI）が無い場合。2100年以後の予測は確信度が低い
-scenario: null
 trend_keys: [sea-level-rise, climate-tipping]
 stance: 支持
 trend_keys_proposed: []
 needs: [沿岸の大都市と港湾の数世紀単位の移転・防護の計画, 南極の氷床の変化を早く捉える観測]
 functions: [climate-adapt, disaster-protect, sense-measure]
 tech_domains: [建設・土木・都市, 防災・気候適応, センサ・計測]
-source:
+source_id: ipcc-ar6-wg1
+scenario_id: main
+locator:
   title: IPCC 第6次評価報告書 第1作業部会報告書 概要（各章の概要、第9章、日本語訳、気象庁、2022年12月22日版）
-  publisher: 気候変動に関する政府間パネル（IPCC）、日本語訳は気象庁
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2021
-  series: IPCC Assessment Report（AR6 WG1）
   url: https://www.data.jma.go.jp/cpdinfo/ipcc/ar6/IPCC_AR6_WGI_ES_JP.pdf
-  accessed: 2026-12-10
-  language: ja
 verification: 確認済み
 collected_by: ult-a
 updated: 2026-12-10

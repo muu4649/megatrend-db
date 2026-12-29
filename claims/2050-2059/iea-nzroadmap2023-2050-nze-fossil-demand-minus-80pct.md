@@ -17,24 +17,14 @@ quantity:
   high: null
   baseline: 2022年は石油約100百万バレル/日、天然ガス4兆1500億立方メートル、石炭約58億トン（石炭換算）
 conditions: 2050年ネットゼロ排出シナリオ（NZE）。2030年までに再生可能エネルギーの設備容量を3倍（11,000ギガワット）にするなど、目標から逆算した規範的な道筋
-scenario: IEA Net Zero Roadmap 2023 Update の2050年ネットゼロ排出シナリオ（Net Zero Emissions by 2050 Scenario, NZE）
 trend_keys: [energy-transition, carbon-neutrality]
 stance: 支持
 trend_keys_proposed: []
 needs: [化石燃料に代わる電力と燃料の大量の供給, 化石燃料の設備・雇用の転換]
 functions: [energy-generate, energy-store, energy-transmit, energy-efficiency]
 tech_domains: [発電・再生可能エネルギー, 蓄電・電池・水素, 送配電・パワーエレクトロニクス]
-source:
-  title: 'Net Zero Roadmap: A Global Pathway to Keep the 1.5 °C Goal in Reach (2023 Update) - Executive Summary'
-  publisher: 国際エネルギー機関（IEA）
-  publisher_type: 国際機関
-  region: 国際
-  country: null
-  year: 2023
-  series: IEA Net Zero Roadmap
-  url: https://www.iea.org/reports/net-zero-roadmap-a-global-pathway-to-keep-the-15-0c-goal-in-reach/executive-summary
-  accessed: 2026-12-10
-  language: en
+source_id: iea-nzroadmap2023
+scenario_id: nze
 verification: 確認済み
 collected_by: intl-b
 updated: 2026-12-10
